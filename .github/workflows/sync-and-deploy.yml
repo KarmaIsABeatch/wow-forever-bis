@@ -1,6 +1,7 @@
-# Refreshes the data from Blizzard and publishes the site on GitHub Pages.
+# Reads the guild's raids on Warcraft Logs and publishes the site on GitHub Pages.
 # Runs every 3 hours, on every code/config change, and from the "Run workflow" button
 # (Actions tab -> "Sync & deploy" -> Run workflow).
+# Run from another branch, it only refreshes that branch's data: the site is published from main only.
 name: Sync & deploy
 
 on:
@@ -13,6 +14,7 @@ on:
       - "data/**"
       - "web/public/data/**"
       - "samples/**"
+      - "imports/**"
       - "**.md"
 
 permissions:
@@ -21,7 +23,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: sync-and-deploy
+  group: sync-and-deploy-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -35,17 +37,17 @@ jobs:
           cache: npm
       - run: npm ci
 
-      - name: Sync from the Blizzard API
+      - name: Read the guild's raids on Warcraft Logs
         id: sync
-        # If Blizzard is down we still deploy the last good data
+        # If Warcraft Logs is down we still deploy the last good data
         continue-on-error: true
         run: npm run sync
         env:
-          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
-          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
-          # Optional: what top players wear (Warcraft Logs); skipped when not set
           WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID }}
           WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET }}
+          # Only used to know who is in the guild (players outside it are left out)
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
 
       - name: Save the new data in the repository
         run: |
@@ -54,36 +56,29 @@ jobs:
           git add data web/public/data
           if ! git diff --cached --quiet; then
             git commit -m "Data refresh $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase --autostash origin main
-            git push
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
 
       - name: Build the website
-        run: |
-          npm run build
-          # The addon also reads the items of the BiS lists in config/bis
-          npm run bis-ids
-          (cd addon && zip -qr ../dist/MinuitBisExport.zip MinuitBisExport)
-          # PC uploader (tools/uploader) with the addon inside, for the officer who owns the repository
-          mkdir -p /tmp/pkg/MinuitBisUploader
-          cp tools/uploader/* /tmp/pkg/MinuitBisUploader/
-          cp -r addon/MinuitBisExport /tmp/pkg/MinuitBisUploader/
-          (cd /tmp/pkg && zip -qr "$GITHUB_WORKSPACE/dist/MinuitBisUploader.zip" MinuitBisUploader)
+        run: npm run build
 
       - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main'
       - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
         with:
           path: dist
 
       - name: Fail the run if the sync failed (after deploying the last good data)
         if: steps.sync.outcome == 'failure'
         run: |
-          echo "::error::The Blizzard sync failed. The site shows the last good data. Open the 'Sync from the Blizzard API' step for details."
+          echo "::error::Reading Warcraft Logs failed. The site shows the last good data. Open the 'Read the guild's raids on Warcraft Logs' step for details."
           exit 1
 
   deploy:
     needs: sync
-    if: always() && needs.sync.result != 'cancelled'
+    if: always() && needs.sync.result != 'cancelled' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

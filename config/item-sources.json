@@ -1,4 +1,0 @@
-{
-  "_help": "Optional: where non-raid items come from, so the wishlist can filter by dungeon / crafted / reputation. Format: \"<itemId>\": { \"type\": \"dungeon\" | \"crafted\" | \"reputation\" | \"quest\" | \"pvp\" | \"world\", \"note\": \"Stratholme\" }",
-  "items": {}
-}

@@ -1,0 +1,8 @@
+{
+  "_help": "Raid names in English and French (Warcraft Logs only gives English names). When a new raid opens it shows up by itself with its English name; add a line here for the French one. The number is the raid's zone id on Warcraft Logs (in the address of its rankings page, e.g. .../zone/rankings/3002).",
+  "names": {
+    "3001": { "en": "Onyxia's Lair", "fr": "Repaire d'Onyxia" },
+    "3002": { "en": "Hyjal Summit", "fr": "Sommet d'Hyjal" },
+    "3003": { "en": "Barrow Deeps", "fr": "Profondeurs des Tertres" }
+  }
+}

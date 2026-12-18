@@ -1,77 +1,15 @@
 {
  "guild": {
   "name": "Minuit",
-  "slug": "minuit",
-  "memberCount": 164
+  "url": "https://forever.warcraftlogs.com/guild/id/838091"
  },
- "region": "eu",
- "generatedAt": "2026-12-18T19:07:09.719Z",
- "lastSuccessAt": "2026-12-18T19:07:09.719Z",
- "raiderCount": 51,
- "staleCount": 0,
- "errors": [
-  "sanglier-lehardi: profile HTTP 404, equipment HTTP 404 (no earlier data)"
- ],
- "catalogSize": 1054,
- "unweightedStats": [
-  "ARCANE_RESISTANCE",
-  "ATTACK_POWER_VS_BEAST",
-  "ATTACK_POWER_VS_DEMON",
-  "ATTACK_POWER_VS_DRAGONKIN",
-  "ATTACK_POWER_VS_ELEMENTAL",
-  "ATTACK_POWER_VS_HUMANOID",
-  "ATTACK_POWER_VS_UNDEAD",
-  "BONUS_STAT_ATTACK_POWER_VS_BEAST",
-  "BONUS_STAT_ATTACK_POWER_VS_DEMON",
-  "BONUS_STAT_ATTACK_POWER_VS_DRAGONKIN",
-  "BONUS_STAT_ATTACK_POWER_VS_ELEMENTAL",
-  "BONUS_STAT_ATTACK_POWER_VS_GIANT",
-  "BONUS_STAT_ATTACK_POWER_VS_HUMANOID",
-  "BONUS_STAT_ATTACK_POWER_VS_UNDEAD",
-  "BONUS_STAT_PHYSICAL_DAMAGE_DONE",
-  "BONUS_STAT_SPELL_DAMAGE_VS_BEAST",
-  "BONUS_STAT_SPELL_DAMAGE_VS_DEMON",
-  "BONUS_STAT_SPELL_DAMAGE_VS_HUMANOID",
-  "BONUS_STAT_SPELL_DAMAGE_VS_UNDEAD",
-  "FIRE_RESISTANCE",
-  "FROST_RESISTANCE",
-  "NATURE_RESISTANCE",
-  "SHADOW_RESISTANCE",
-  "SPELL_DAMAGE_VS_DEMON",
-  "SPELL_DAMAGE_VS_DRAGONKIN",
-  "SPELL_DAMAGE_VS_ELEMENTAL",
-  "SPELL_DAMAGE_VS_HUMANOID",
-  "SPELL_DAMAGE_VS_UNDEAD"
- ],
- "addonExport": {
-  "items": 295,
-  "locale": "enUS",
-  "lootSource": "importer",
-  "at": "2026-12-18T16:19:30.000Z"
- },
- "talentCheck": {
-  "read": 51,
-  "hitTexts": [
-   "Divine Precision: Improves your chance to hit with Holy spells by 4%, and reduces the duration of Silence effects on you by 10%.",
-   "Insect Swarm: The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 308 Nature damage over 14 sec.",
-   "Insect Swarm: The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 686 Nature damage over 16 sec.",
-   "Maelstrom Weapon: Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a 31% chance (based on weapon speed) to reduce the cast time and Mana cost of yo",
-   "Maelstrom Weapon: Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 60% chance (based on weapon speed) to reduce the cast time and Mana cost of yo",
-   "Nature's Reach: Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%.",
-   "Precision: Improves your chance to hit by 3%.",
-   "Precision: Improves your chance to hit with all spells by 6%.",
-   "Shadow Focus: Improves your chance to hit with Shadow spells by 3%.",
-   "Shadow Focus: Improves your chance to hit with Shadow spells by 5%.",
-   "Suppression: Improves your chance to hit by 1% and reduces all threat you generate by 4%.",
-   "Suppression: Improves your chance to hit by 5% and reduces all threat you generate by 20%.",
-   "Tidal Focus: Reduces the Mana cost of your healing spells by 1% and improves your chance to hit by 1%.",
-   "Tidal Focus: Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%."
-  ]
- },
- "topGear": {
-  "specs": 28,
-  "refreshed": 0,
-  "queries": 0,
-  "pointsLeft": 999
+ "generatedAt": "2026-12-18T19:51:07.553Z",
+ "lastSuccessAt": "2026-12-18T19:51:07.553Z",
+ "reports": 6,
+ "since": "2026-12-09",
+ "errors": [],
+ "points": {
+  "spent": 260,
+  "limit": 1000
  }
 }
