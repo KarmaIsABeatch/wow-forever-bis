@@ -645,7 +645,8 @@
     "HIT": {
      "cap": 17,
      "after": 0,
-     "talent": 5
+     "talent": 5,
+     "spell": true
     }
    },
    "wcl": {
@@ -685,7 +686,8 @@
    "caps": {
     "HIT": {
      "cap": 17,
-     "after": 0
+     "after": 0,
+     "spell": true
     }
    },
    "wcl": {
@@ -806,7 +808,8 @@
    "caps": {
     "HIT": {
      "cap": 17,
-     "after": 0
+     "after": 0,
+     "spell": true
     }
    },
    "wcl": {
@@ -848,7 +851,8 @@
    "caps": {
     "HIT": {
      "cap": 17,
-     "after": 0
+     "after": 0,
+     "spell": true
     }
    },
    "wcl": {
@@ -888,7 +892,8 @@
    "caps": {
     "HIT": {
      "cap": 17,
-     "after": 0
+     "after": 0,
+     "spell": true
     }
    },
    "wcl": {
@@ -928,7 +933,8 @@
    "caps": {
     "HIT": {
      "cap": 17,
-     "after": 0
+     "after": 0,
+     "spell": true
     }
    },
    "wcl": {
@@ -969,7 +975,8 @@
    "caps": {
     "HIT": {
      "cap": 17,
-     "after": 0
+     "after": 0,
+     "spell": true
     }
    },
    "talentWeights": {
@@ -1020,7 +1027,8 @@
    "caps": {
     "HIT": {
      "cap": 17,
-     "after": 0
+     "after": 0,
+     "spell": true
     }
    },
    "wcl": {
@@ -1061,7 +1069,8 @@
    "caps": {
     "HIT": {
      "cap": 17,
-     "after": 0
+     "after": 0,
+     "spell": true
     }
    },
    "wcl": {

@@ -116,7 +116,7 @@
   {
    "slot": "trinket_1",
    "itemId": 13965,
-   "score": 0
+   "score": 27
   },
   {
    "slot": "trinket_2",
@@ -211,6 +211,13 @@
    "curated": false
   },
   {
+   "slot": "ranged",
+   "itemId": 278666,
+   "score": 67.7,
+   "owned": false,
+   "curated": false
+  },
+  {
    "slot": "finger_1",
    "itemId": 278311,
    "score": 86.8,
@@ -251,19 +258,147 @@
    "score": 712.2,
    "owned": false,
    "curated": false
-  },
-  {
-   "slot": "ranged",
-   "itemId": 278666,
-   "score": 67.7,
-   "owned": false,
-   "curated": false
   }
  ],
  "bisCompletion": 12,
  "avgItemLevel": 62,
  "itemLevelKnown": 7,
  "wishlist": [
+  {
+   "itemId": 279486,
+   "slot": "chest",
+   "gain": 80.8,
+   "replaces": [
+    272739
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280900,
+   "slot": "feet",
+   "gain": 61,
+   "replaces": [
+    16734
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280904,
+   "slot": "head",
+   "gain": 48.3,
+   "replaces": [
+    22411
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278297,
+   "slot": "shoulder",
+   "gain": 47.6,
+   "replaces": [
+    272741
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278239,
+   "slot": "hands",
+   "gain": 45.4,
+   "replaces": [
+    13162
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278666,
+   "slot": "ranged",
+   "gain": 44.7,
+   "replaces": [
+    18738
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278311,
+   "slot": "finger",
+   "gain": 37.8,
+   "replaces": [
+    272408
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 18404,
+   "slot": "neck",
+   "gain": 37.7,
+   "replaces": [
+    275736
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278303,
+   "slot": "waist",
+   "gain": 37.5,
+   "replaces": [
+    272791
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278932,
+   "slot": "legs",
+   "gain": 36.7,
+   "replaces": [
+    280024
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278304,
+   "slot": "trinket",
+   "gain": 36,
+   "replaces": [
+    13209
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 270275,
+   "slot": "trinket",
+   "gain": 35,
+   "replaces": [
+    13209
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 18204,
+   "slot": "back",
+   "gain": 26,
+   "replaces": [
+    272414
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278220,
+   "slot": "weapons",
+   "gain": -125.4,
+   "replaces": [
+    19323
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278224,
+   "slot": "weapons",
+   "gain": -135.6,
+   "replaces": [
+    19323
+   ],
+   "isBis": true
+  },
   {
    "itemId": 278669,
    "slot": "weapons",
@@ -319,15 +454,6 @@
    "isBis": false
   },
   {
-   "itemId": 279486,
-   "slot": "chest",
-   "gain": 80.8,
-   "replaces": [
-    272739
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278228,
    "slot": "weapons",
    "gain": 72,
@@ -353,51 +479,6 @@
     272739
    ],
    "isBis": false
-  },
-  {
-   "itemId": 280900,
-   "slot": "feet",
-   "gain": 61,
-   "replaces": [
-    16734
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 280904,
-   "slot": "head",
-   "gain": 48.3,
-   "replaces": [
-    22411
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278297,
-   "slot": "shoulder",
-   "gain": 47.6,
-   "replaces": [
-    272741
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278239,
-   "slot": "hands",
-   "gain": 45.4,
-   "replaces": [
-    13162
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278666,
-   "slot": "ranged",
-   "gain": 44.7,
-   "replaces": [
-    18738
-   ],
-   "isBis": true
   },
   {
    "itemId": 278260,
@@ -427,33 +508,6 @@
    "isBis": false
   },
   {
-   "itemId": 278311,
-   "slot": "finger",
-   "gain": 37.8,
-   "replaces": [
-    272408
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 18404,
-   "slot": "neck",
-   "gain": 37.7,
-   "replaces": [
-    275736
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278303,
-   "slot": "waist",
-   "gain": 37.5,
-   "replaces": [
-    272791
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278475,
    "slot": "neck",
    "gain": 36.8,
@@ -463,24 +517,6 @@
    "isBis": false
   },
   {
-   "itemId": 278932,
-   "slot": "legs",
-   "gain": 36.7,
-   "replaces": [
-    280024
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278304,
-   "slot": "trinket",
-   "gain": 36,
-   "replaces": [
-    13965
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 280903,
    "slot": "shoulder",
    "gain": 36,
@@ -488,15 +524,6 @@
     272741
    ],
    "isBis": false
-  },
-  {
-   "itemId": 270275,
-   "slot": "trinket",
-   "gain": 35,
-   "replaces": [
-    13965
-   ],
-   "isBis": true
   },
   {
    "itemId": 278271,
@@ -521,7 +548,7 @@
    "slot": "trinket",
    "gain": 31,
    "replaces": [
-    13965
+    13209
    ],
    "isBis": false
   },
@@ -530,7 +557,7 @@
    "slot": "trinket",
    "gain": 30,
    "replaces": [
-    13965
+    13209
    ],
    "isBis": false
   },
@@ -557,7 +584,7 @@
    "slot": "trinket",
    "gain": 27,
    "replaces": [
-    13965
+    13209
    ],
    "isBis": false
   },
@@ -584,18 +611,9 @@
    "slot": "trinket",
    "gain": 26.4,
    "replaces": [
-    13965
+    13209
    ],
    "isBis": false
-  },
-  {
-   "itemId": 18204,
-   "slot": "back",
-   "gain": 26,
-   "replaces": [
-    272414
-   ],
-   "isBis": true
   },
   {
    "itemId": 280906,
@@ -674,7 +692,7 @@
    "slot": "trinket",
    "gain": 18.9,
    "replaces": [
-    13965
+    13209
    ],
    "isBis": false
   },
@@ -692,7 +710,7 @@
    "slot": "trinket",
    "gain": 18,
    "replaces": [
-    13965
+    13209
    ],
    "isBis": false
   },
@@ -773,7 +791,7 @@
    "slot": "trinket",
    "gain": 12,
    "replaces": [
-    13965
+    13209
    ],
    "isBis": false
   },
@@ -785,26 +803,8 @@
     272791
    ],
    "isBis": false
-  },
-  {
-   "itemId": 13142,
-   "slot": "waist",
-   "gain": 10.1,
-   "replaces": [
-    272791
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278215,
-   "slot": "back",
-   "gain": 8.4,
-   "replaces": [
-    272414
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:08:00.354Z",
+ "updatedAt": "2026-12-18T18:25:49.037Z",
  "stale": false
 }

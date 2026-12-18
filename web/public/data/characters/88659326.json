@@ -125,7 +125,7 @@
   {
    "slot": "trinket_2",
    "itemId": 13965,
-   "score": 0
+   "score": 16
   },
   {
    "slot": "back",
@@ -150,118 +150,124 @@
  "bis": [
   {
    "slot": "head",
-   "itemId": 278237,
-   "score": 92.2,
+   "itemId": 278488,
+   "score": 0,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "neck",
-   "itemId": 278271,
-   "score": 59.1,
+   "itemId": 279498,
+   "score": 0,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "shoulder",
-   "itemId": 278660,
-   "score": 73.8,
+   "itemId": 272105,
+   "score": 74.3,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "back",
    "itemId": 278412,
    "score": 60.9,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "chest",
    "itemId": 278509,
    "score": 129.5,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "wrist",
-   "itemId": 278435,
-   "score": 48.7,
+   "itemId": 278977,
+   "score": 0,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "hands",
-   "itemId": 278390,
-   "score": 80.4,
+   "itemId": 279503,
+   "score": 0,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "waist",
    "itemId": 278308,
    "score": 84,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "legs",
-   "itemId": 15065,
-   "score": 90.8,
-   "owned": true,
-   "curated": false
+   "itemId": 278294,
+   "score": 89.1,
+   "owned": false,
+   "curated": true
   },
   {
    "slot": "feet",
-   "itemId": 278211,
-   "score": 73,
+   "itemId": 278930,
+   "score": 0,
    "owned": false,
-   "curated": false
+   "curated": true
+  },
+  {
+   "slot": "ranged",
+   "itemId": 220606,
+   "score": 0,
+   "owned": false,
+   "curated": true
   },
   {
    "slot": "finger_1",
-   "itemId": 278433,
-   "score": 61.1,
+   "itemId": 280212,
+   "score": 0,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "finger_2",
-   "itemId": 278311,
-   "score": 58.9,
+   "itemId": 278945,
+   "score": 0,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "trinket_1",
-   "itemId": 278939,
-   "score": 30.5,
+   "itemId": 280065,
+   "score": 0,
    "owned": false,
-   "curated": false
+   "curated": true
   },
   {
    "slot": "trinket_2",
-   "itemId": 270275,
-   "score": 24.5,
-   "owned": false,
-   "curated": false
+   "itemId": 13965,
+   "score": 16,
+   "owned": true,
+   "curated": true
   },
   {
    "slot": "main_hand",
    "itemId": 278477,
    "score": 1024.5,
    "owned": false,
-   "curated": false
-  },
-  {
-   "slot": "ranged",
-   "itemId": 22397,
-   "score": 0,
-   "owned": true,
-   "curated": false
+   "curated": true
   }
  ],
- "bisCompletion": 13,
+ "bisSource": {
+  "name": "Icy Veins",
+  "list": "Full Raid Best in Slot",
+  "url": "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot",
+  "updated": "2026-12-16"
+ },
+ "bisCompletion": 6,
  "avgItemLevel": 61.1,
  "itemLevelKnown": 7,
  "wishlist": [
@@ -272,6 +278,116 @@
    "replaces": [
     19323
    ],
+   "isBis": true
+  },
+  {
+   "itemId": 272105,
+   "slot": "shoulder",
+   "gain": 31.6,
+   "replaces": [
+    12927
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 220606,
+   "slot": "ranged",
+   "gain": 0,
+   "replaces": [
+    22397
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278294,
+   "slot": "legs",
+   "gain": -1.7,
+   "replaces": [
+    15065
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278412,
+   "slot": "back",
+   "gain": -1.9,
+   "replaces": [
+    13340
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278308,
+   "slot": "waist",
+   "gain": -4.4,
+   "replaces": [
+    272396
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278509,
+   "slot": "chest",
+   "gain": -7.4,
+   "replaces": [
+    252484
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278488,
+   "slot": "head",
+   "gain": null,
+   "replaces": [],
+   "isBis": true
+  },
+  {
+   "itemId": 279498,
+   "slot": "neck",
+   "gain": null,
+   "replaces": [],
+   "isBis": true
+  },
+  {
+   "itemId": 278977,
+   "slot": "wrist",
+   "gain": null,
+   "replaces": [],
+   "isBis": true
+  },
+  {
+   "itemId": 279503,
+   "slot": "hands",
+   "gain": null,
+   "replaces": [],
+   "isBis": true
+  },
+  {
+   "itemId": 278930,
+   "slot": "feet",
+   "gain": null,
+   "replaces": [],
+   "isBis": true
+  },
+  {
+   "itemId": 280212,
+   "slot": "finger",
+   "gain": null,
+   "replaces": [],
+   "isBis": true
+  },
+  {
+   "itemId": 278945,
+   "slot": "finger",
+   "gain": null,
+   "replaces": [],
+   "isBis": true
+  },
+  {
+   "itemId": 280065,
+   "slot": "trinket",
+   "gain": null,
+   "replaces": [],
    "isBis": true
   },
   {
@@ -290,7 +406,7 @@
    "replaces": [
     12927
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 278939,
@@ -299,7 +415,7 @@
    "replaces": [
     11819
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 278390,
@@ -308,7 +424,7 @@
    "replaces": [
     16712
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 280996,
@@ -326,7 +442,7 @@
    "replaces": [
     272408
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 278480,
@@ -344,7 +460,7 @@
    "replaces": [
     272408
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 278211,
@@ -353,7 +469,7 @@
    "replaces": [
     16711
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 276337,
@@ -389,7 +505,7 @@
    "replaces": [
     11819
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 272437,
@@ -416,7 +532,7 @@
    "replaces": [
     226788
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 11815,
@@ -443,7 +559,7 @@
    "replaces": [
     12587
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 12553,
@@ -551,7 +667,7 @@
    "replaces": [
     19491
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 278212,
@@ -581,6 +697,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:08:00.354Z",
+ "updatedAt": "2026-12-18T18:25:49.037Z",
  "stale": false
 }
