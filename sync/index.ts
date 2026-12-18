@@ -3,6 +3,7 @@
  *
  *   token -> guild roster -> each raider's profile, equipment, specializations, media
  *   -> item catalog (equipment payloads first, static item API when it answers, manual items)
+ *   -> what each spec's top players wear (Warcraft Logs, optional, about once a day)
  *   -> BiS (guide lists in config/bis, else the stat score) / wishlist / loot rankings -> web/public/data/*.json
  *
  * Errors never wipe data: a character that fails keeps its last good file, marked stale.
@@ -12,6 +13,8 @@ import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { BlizzardClient } from "./blizzard.js";
+import { WclClient, WCL_SITE } from "./wcl.js";
+import { popularItems, refreshTopGear, stubFromLogs, type TopGearCache } from "./top-gear.js";
 import { itemFromPayload, l10n, mergeItem, stubFromAtlasLoot } from "./catalog.js";
 import { addGuideStubs, guideItemIds, readGuides } from "./guides.js";
 import { readAddonExport, type AddonExport } from "./addon-import.js";
@@ -24,7 +27,7 @@ import { capsFor, chooseSpec, readTalents, weightsFor } from "./specs.js";
 import { CLASSES, equipSlotOf, slotGroupOf } from "../shared/gamedata.js";
 import type {
   CatalogItem, CharacterData, EquipSlot, EquippedItem, ItemSource, L10n, LootRaid, Meta,
-  RosterEntry, WeightsFile,
+  RosterEntry, TopGearFile, WeightsFile,
 } from "../shared/types.js";
 
 type Json = any; // Raw Blizzard payloads
@@ -250,7 +253,7 @@ async function main() {
   };
   const needStatic = [...new Set([...wanted, ...equippedIdsAll])].filter((id) => {
     const c = catalog.get(id);
-    if (c && c.origin !== "manual" && c.itemLevel) return false; // complete
+    if (c && c.origin !== "manual" && !c.statsUnknown && c.itemLevel) return false; // complete
     return !recentlyMissed(id);
   });
   await pool(needStatic, 4, async (id) => {
@@ -262,7 +265,7 @@ async function main() {
     delete staticMisses[id];
     const d = r.data as Json;
     const old = catalog.get(id);
-    if (!old || old.origin === "manual" || old.origin === "static" || old.origin === "atlasloot" || old.origin === "guide") {
+    if (!old || ["manual", "static", "atlasloot", "guide", "logs"].includes(old.origin)) {
       const fresh = itemFromPayload({ ...d.preview_item, item: { id } }, "static", { itemLevel: d.level });
       catalog.set(id, mergeItem(old, fresh));
     } else {
@@ -275,6 +278,41 @@ async function main() {
     const icon = (r.data as Json)?.assets?.find((a: Json) => a.key === "icon")?.value;
     if (icon) item.icon = icon;
   });
+
+  // ---- Top players' gear (Warcraft Logs): optional, never breaks the sync ----
+  const topGear = await readJson<TopGearCache>(path.join(CACHE, "top-gear.json"), { specs: {}, items: {} });
+  let topGearInfo: Meta["topGear"];
+  const wcl = WclClient.fromEnv();
+  if (wcl) {
+    try {
+      const run = await refreshTopGear(wcl, weightsFile.specs, topGear);
+      errors.push(...run.errors);
+      topGearInfo = { specs: Object.keys(topGear.specs).length, refreshed: run.refreshed.length, queries: run.queries, pointsLeft: run.pointsLeft };
+      console.log(`Warcraft Logs: ${run.refreshed.length} specs refreshed (${run.queries} queries), ${Object.keys(topGear.specs).length} specs known`);
+    } catch (err) {
+      errors.push(`Warcraft Logs: ${(err as Error).message}`);
+    }
+  }
+  // What the web shows: per slot the items at least 5% of the spec's top players wear (5 at most)
+  const topGearOut: TopGearFile = {
+    generatedAt: startedAt, source: { name: "Warcraft Logs", url: WCL_SITE }, specs: {},
+  };
+  for (const [key, spec] of Object.entries(topGear.specs)) {
+    if (!weightsFile.specs[key] || !spec.players) continue;
+    const slots: typeof spec.slots = {};
+    for (const [g, list] of Object.entries(spec.slots) as [keyof typeof spec.slots, { id: number; n: number }[]][]) {
+      const keep = list.filter((e) => e.n >= 2 && e.n / spec.players >= 0.05).slice(0, 5);
+      if (keep.length) slots[g] = keep;
+    }
+    topGearOut.specs[key] = { ...spec, slots };
+  }
+  const topGearIds = new Set(Object.values(topGearOut.specs).flatMap((s) => Object.values(s.slots).flatMap((l) => (l ?? []).map((e) => e.id))));
+  // The logs know item levels Blizzard's equipment payload lacks, and items nobody here wears
+  for (const [id, info] of Object.entries(topGear.items)) {
+    const it = catalog.get(Number(id));
+    if (it) it.itemLevel ??= info.itemLevel;
+    else if (topGearIds.has(Number(id))) catalog.set(Number(id), stubFromLogs(Number(id), info));
+  }
 
   // Manual items (officers) fill gaps the API can't
   for (const m of bonusCfg.manualItems ?? []) {
@@ -289,13 +327,13 @@ async function main() {
   for (const [id, info] of Object.entries(loot.items ?? {})) {
     const n = Number(id);
     const existing = catalog.get(n);
-    if (existing && existing.origin !== "atlasloot" && existing.origin !== "guide") continue;
+    if (existing && !["atlasloot", "guide", "logs"].includes(existing.origin)) continue;
     const stub = stubFromAtlasLoot(n, info);
-    if (stub) catalog.set(n, { ...stub, icon: existing?.icon });
+    if (stub) catalog.set(n, { ...stub, icon: existing?.icon, ...(existing?.itemLevel ? { itemLevel: existing.itemLevel } : {}) });
   }
   // ...and from the guide BiS lists: name only, the slot is where the list puts it
   addGuideStubs(guides, catalog, errors);
-  const needStubIcon = [...catalog.values()].filter((i) => (i.origin === "atlasloot" || i.origin === "guide") && !i.icon);
+  const needStubIcon = [...catalog.values()].filter((i) => ["atlasloot", "guide", "logs"].includes(i.origin) && !i.icon);
   await pool(needStubIcon, 4, async (item) => {
     const r = await api.itemMedia(item.id);
     const icon = (r.data as Json)?.assets?.find((a: Json) => a.key === "icon")?.value;
@@ -364,7 +402,8 @@ async function main() {
     const guide = guides[specKey];
     const ctx: CharContext = {
       classId, level: p.level ?? 60, specKey, weights, bonus: bonusCfg.bonus ?? {}, equipped: equippedItems,
-      caps: caps.states, shield: !!spec?.shield, offTypeOk: guideItemIds(guide),
+      caps: caps.states, shield: !!spec?.shield,
+      offTypeOk: new Set([...guideItemIds(guide), ...popularItems(topGear.specs[specKey], 0.1)]),
     };
     contexts.set(p.id, ctx);
     const score = makeScorer(ctx);
@@ -442,6 +481,7 @@ async function main() {
     c.bis.forEach((b) => b.itemId && usedIds.add(b.itemId));
     c.wishlist.forEach((w) => { usedIds.add(w.itemId); w.replaces.forEach((r) => usedIds.add(r)); });
   }
+  for (const id of topGearIds) usedIds.add(id);
   for (const r of lootOut) for (const b of r.bosses) for (const i of b.items) {
     usedIds.add(i.itemId);
     i.candidates.forEach((c) => usedIds.add(c.resolvedItemId));
@@ -471,6 +511,7 @@ async function main() {
   await writeJson(path.join(OUT, "roster.json"), roster);
   await writeJson(path.join(OUT, "items.json"), items);
   await writeJson(path.join(OUT, "loot.json"), lootOut);
+  await writeJson(path.join(OUT, "top-gear.json"), topGearOut);
   const { _help, ...weightsPublic } = weightsFile as WeightsFile & { _help?: string };
   void _help;
   await writeJson(path.join(OUT, "weights.json"), weightsPublic);
@@ -483,10 +524,12 @@ async function main() {
     errors, catalogSize: catalog.size, unweightedStats: [...unweighted].sort(),
     ...(addonInfo ? { addonExport: addonInfo } : {}),
     talentCheck: { read: talentCheck.read, hitTexts: [...talentCheck.hitTexts].sort().slice(0, 30) },
+    ...(topGearInfo ? { topGear: topGearInfo } : {}),
   };
   await writeJson(path.join(OUT, "meta.json"), meta);
   await writeJson(path.join(CACHE, "catalog.json"), [...catalog.values()].sort((a, b) => a.id - b.id));
   await writeJson(path.join(CACHE, "static-misses.json"), staticMisses);
+  await writeJson(path.join(CACHE, "top-gear.json"), topGear);
 
   console.log(`Done: ${characters.length} characters (${meta.staleCount} stale), ${catalog.size} items in catalog, ${api.requestCount} API requests.`);
   if (errors.length) console.log("Errors:\n  " + errors.join("\n  "));

@@ -290,7 +290,8 @@ export function computeBis(
     const [mh, oh] = listed;
     push("main_hand", mh, true);
     if (!isTwoHand(mh.inventoryType)) {
-      const fill = oh ? undefined : offs(mh.id).find((i) => i !== mh);
+      // A main hand we only know by name might be a two-hander: no off hand from the score then
+      const fill = oh || mh.statsUnknown ? undefined : offs(mh.id).find((i) => i !== mh);
       push("off_hand", oh ?? fill, !!oh);
     }
   } else {

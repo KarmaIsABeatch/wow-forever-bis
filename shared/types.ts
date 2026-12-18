@@ -48,8 +48,11 @@ export interface CatalogItem {
   limitCategory?: string;
   icon?: string;
   sources?: ItemSource[];
-  /** Where the stats came from ("guide": only the name, from a BiS list in config/bis). */
-  origin: "equipment" | "addon" | "static" | "manual" | "atlasloot" | "guide";
+  /**
+   * Where the stats came from. "guide": only the name, from a BiS list in config/bis;
+   * "logs": only name, quality and item level, from gear in Warcraft Logs rankings.
+   */
+  origin: "equipment" | "addon" | "static" | "manual" | "atlasloot" | "guide" | "logs";
   /** True when we only know the name/slot (from AtlasLoot or a guide's BiS list): it can't be scored yet. */
   statsUnknown?: boolean;
   /** ISO time the record was last refreshed from the API. */
@@ -138,6 +141,26 @@ export interface CharacterData {
   /** True when the latest sync failed for this character and older data is shown. */
   stale: boolean;
   staleReason?: string;
+}
+
+/** One spec's top players (Warcraft Logs rankings): how many of them wear each item, per slot. */
+export interface TopGearSpec {
+  /** Different players counted. */
+  players: number;
+  /** Encounters whose rankings were read (Warcraft Logs encounter ids). */
+  encounters: number[];
+  /** ISO time of the query. */
+  fetchedAt: string;
+  /** Per slot group, most worn first: n = players wearing the item (a ring in either finger slot counts once). */
+  slots: Partial<Record<SlotGroup, { id: number; n: number }[]>>;
+}
+
+/** web/public/data/top-gear.json */
+export interface TopGearFile {
+  generatedAt: string;
+  source: { name: string; url: string };
+  /** Spec key -> what its top players wear. */
+  specs: Record<string, TopGearSpec>;
 }
 
 export interface RosterEntry {
@@ -250,4 +273,6 @@ export interface Meta {
   addonExport?: { items: number; locale: string; at?: string; lootSource?: "export" | "importer" };
   /** How many raiders' talents could be read, and the talent texts that mention hit (to check the hit cap reading). */
   talentCheck?: { read: number; hitTexts: string[] };
+  /** Warcraft Logs top players' gear: specs known, specs refreshed and queries made this run, points left this hour. */
+  topGear?: { specs: number; refreshed: number; queries: number; pointsLeft: number | null };
 }
