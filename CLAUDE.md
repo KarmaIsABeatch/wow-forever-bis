@@ -22,7 +22,8 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 - Guild "Minuit" (slug `minuit`), roster gives rank numbers 0–9, class id, level, slug.
 - Specializations: `specialization_groups[].specializations[].spent_points` per tree; we pick the max.
 
-- Item probe (18 Dec): new Forever raid items (278xxx–281xxx) 404 in every static namespace and item search. Their stats come from the in-game addon export (`addon/MinuitBisExport` → `imports/MinuitBisExport.lua`, parsed by `sync/addon-import.ts`) or from gear worn in the guild (we scan all level-60 members).
+- Item probe (18 Dec): new Forever raid items (278xxx–281xxx) 404 in every static namespace and item search. Their stats come from the in-game addon export (`addon/MinuitBisExport` → `imports/MinuitBisExport.lua`, parsed by `sync/addon-import.ts`) or from gear worn in the guild (we scan all level-60 members). Static misses are retried daily (`STATIC_RETRY_DAYS`).
+- Addon v2 runs by itself 20 s after login and also saves AtlasLoot's raid lists (`AtlasLootForeverJournal.RAIDS`/`RAID_LOOT`, `AtlasLootForeverJournalTier1`) as `db.loot`. The sync uses those lists (via `sync/atlasloot.ts` `buildLoot`, shared with the importer) instead of `config/loot-atlasloot.json` when present; `config/loot.json` corrections still apply on top.
 - Forever stat types include ratings (`CRIT_RATING`, `HIT_RATING`, `DODGE_RATING`, `PARRY_RATING`, `EXPERTISE_RATING`, `DEFENSE_SKILL_RATING`), `SPELL_POWER`, `EXTRA_ARMOR`.
 
 ## Layout

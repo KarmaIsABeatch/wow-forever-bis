@@ -13,7 +13,8 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { BlizzardClient } from "./blizzard.js";
 import { itemFromPayload, l10n, mergeItem, stubFromAtlasLoot } from "./catalog.js";
-import { readAddonExport } from "./addon-import.js";
+import { readAddonExport, type AddonExport } from "./addon-import.js";
+import type { LootConfig } from "./atlasloot.js";
 import {
   bisCompletion, computeBis, computeWishlist, makeScorer, upgradeFor,
   type BonusTable, type CharContext, type CuratedBis,
@@ -29,7 +30,7 @@ type Json = any; // Raw Blizzard payloads
 const ROOT = path.resolve(import.meta.dirname, "..");
 const OUT = path.join(ROOT, "web/public/data");
 const CACHE = path.join(ROOT, "data");
-const STATIC_RETRY_DAYS = 7;
+const STATIC_RETRY_DAYS = 1; // re-ask Blizzard daily for items it didn't know
 
 async function readJson<T>(file: string, fallback: T): Promise<T> {
   try {
@@ -67,11 +68,7 @@ interface GuildConfig {
   excludeRaiders: string[];
   specOverrides: Record<string, string>;
 }
-interface LootConfig {
-  raids: { id: string; name: L10n; size: number; bosses: { id: string; name: L10n; items: number[] }[] }[];
-  tokens: Record<string, Record<string, number[]>>;
-  items?: Record<string, { name: string; slot: string; quality: number }>;
-}
+
 interface LootOverlay {
   raids: { id: string; name?: L10n; size?: number; bosses?: { id: string; name?: L10n; items?: number[]; removeItems?: number[] }[] }[];
   tokens?: Record<string, Record<string, number | number[]>>;
@@ -111,10 +108,26 @@ async function main() {
   const errors: string[] = [];
   const cfg = await readJson<GuildConfig>(path.join(ROOT, "config/guild.json"), null as never);
   const weightsFile = await readJson<WeightsFile>(path.join(ROOT, "config/stat-weights.json"), null as never);
-  const loot = mergeLoot(
-    await readJson<LootConfig>(path.join(ROOT, "config/loot-atlasloot.json"), { raids: [], tokens: {} }),
-    await readJson<LootOverlay>(path.join(ROOT, "config/loot.json"), { raids: [] }),
-  );
+  // In-game export (addon/MinuitBisExport, uploaded to imports/): item stats + the raid loot lists
+  // the addon read from AtlasLoot. Its loot lists replace config/loot-atlasloot.json, so new loot
+  // arrives without anyone running the importer.
+  const importedLoot = await readJson<LootConfig>(path.join(ROOT, "config/loot-atlasloot.json"), { raids: [], tokens: {} });
+  const addonFile = path.join(ROOT, "imports/MinuitBisExport.lua");
+  let addonExport: AddonExport | null = null;
+  if (existsSync(addonFile)) {
+    try {
+      const englishNames = Object.fromEntries(Object.entries(importedLoot.items ?? {}).map(([id, i]) => [id, i.name]));
+      addonExport = readAddonExport(await readFile(addonFile, "utf8"), englishNames);
+    } catch (err) {
+      errors.push(`imports/MinuitBisExport.lua could not be read: ${(err as Error).message}`);
+    }
+  }
+  const baseLoot: LootConfig = addonExport?.loot
+    ? { ...addonExport.loot, items: { ...importedLoot.items, ...addonExport.loot.items } }
+    : importedLoot;
+  const loot = mergeLoot(baseLoot, await readJson<LootOverlay>(path.join(ROOT, "config/loot.json"), { raids: [] }));
+  const lootSource = addonExport?.loot ? ("export" as const) : ("importer" as const);
+  for (const w of addonExport?.lootWarnings ?? []) errors.push(`Loot lists from the in-game export: ${w}`);
   const sourcesCfg = await readJson<{ items: Record<string, ItemSource> }>(path.join(ROOT, "config/item-sources.json"), { items: {} });
   const bonusCfg = await readJson<{ bonus: BonusTable; manualItems: Partial<CatalogItem>[] }>(path.join(ROOT, "config/item-bonus.json"), { bonus: {}, manualItems: [] });
   const curated: Record<string, CuratedBis> = {};
@@ -206,29 +219,23 @@ async function main() {
     }
   }
 
-  // In-game export (addon/MinuitBisExport): stats for items Blizzard's web API lacks
-  const addonFile = path.join(ROOT, "imports/MinuitBisExport.lua");
+  // Stats from the in-game export for items Blizzard's web API lacks (worn gear still wins: it has FR + EN)
   let addonInfo: Meta["addonExport"];
-  if (existsSync(addonFile)) {
-    try {
-      const englishNames = Object.fromEntries(Object.entries(loot.items ?? {}).map(([id, i]) => [id, i.name]));
-      const exp = readAddonExport(await readFile(addonFile, "utf8"), englishNames);
-      if (exp) {
-        for (const [id, item] of exp.items) {
-          const old = catalog.get(id);
-          if (old?.origin === "equipment") {
-            old.itemLevel ??= item.itemLevel;
-            old.classes ??= item.classes;
-          } else {
-            catalog.set(id, mergeItem(old, item));
-          }
-        }
-        addonInfo = { items: exp.items.size, locale: exp.locale, at: exp.finishedAt ? new Date(exp.finishedAt * 1000).toISOString() : undefined };
-        console.log(`Addon export: ${exp.items.size} items (${exp.locale})`);
+  if (addonExport) {
+    for (const [id, item] of addonExport.items) {
+      const old = catalog.get(id);
+      if (old?.origin === "equipment") {
+        old.itemLevel ??= item.itemLevel;
+        old.classes ??= item.classes;
+      } else {
+        catalog.set(id, mergeItem(old, item));
       }
-    } catch (err) {
-      errors.push(`imports/MinuitBisExport.lua could not be read: ${(err as Error).message}`);
     }
+    addonInfo = {
+      items: addonExport.items.size, locale: addonExport.locale, lootSource,
+      at: addonExport.finishedAt ? new Date(addonExport.finishedAt * 1000).toISOString() : undefined,
+    };
+    console.log(`Addon export: ${addonExport.items.size} items (${addonExport.locale}), loot lists from ${lootSource}`);
   }
 
   // Items we must know about: loot tables, tokens' class items, curated BiS

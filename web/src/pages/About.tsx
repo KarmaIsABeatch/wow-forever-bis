@@ -108,6 +108,9 @@ export function About() {
           <p className="text-xs text-muted">
             {t("about.addonLast", { n: meta.addonExport.items })}
             {meta.addonExport.at ? <> · <TimeAgo iso={meta.addonExport.at} /></> : null}
+            {meta.addonExport.lootSource ? (
+              <> · {t(meta.addonExport.lootSource === "export" ? "about.lootFromExport" : "about.lootFromImporter")}</>
+            ) : null}
           </p>
         ) : null}
       </div>

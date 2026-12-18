@@ -178,6 +178,9 @@ export interface Meta {
   catalogSize: number;
   /** Stat types seen on items that have no weight anywhere (shown on About page). */
   unweightedStats: string[];
-  /** Last in-game export uploaded by an officer (imports/MinuitBisExport.lua). */
-  addonExport?: { items: number; locale: string; at?: string };
+  /**
+   * Last in-game export (imports/MinuitBisExport.lua). lootSource: "export" = raid loot lists the addon
+   * read from AtlasLoot; "importer" = config/loot-atlasloot.json.
+   */
+  addonExport?: { items: number; locale: string; at?: string; lootSource?: "export" | "importer" };
 }

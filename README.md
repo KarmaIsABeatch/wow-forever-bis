@@ -103,26 +103,31 @@ All interface texts are in `i18n/fr.json` and `i18n/en.json` (same keys in both 
 
 ---
 
-## 4. Raid item stats: the in-game export (officers)
-Blizzard's web API has none of the new Forever raid items, so their stats come from a small addon that reads them in game.
+## 4. Raid loot and item stats: the in-game export (officers)
+Blizzard's web API has none of the new Forever raid items, so their stats come from a small addon that reads them in game. Since version 2 the addon also copies the raid loot lists (bosses, items, tier tokens) from **AtlasLoot Forever Edition**, so new bosses and new loot reach the site without anyone editing files.
 
+**Install it once:**
 1. Download **MinuitBisExport.zip** from the site's **About** page (or from the `addon` folder here).
-2. Unzip it into `World of Warcraft\_forever_\Interface\AddOns` (you get a `MinuitBisExport` folder). Restart the game and enable the addon on the character screen.
-3. In game type `/bisexport` and wait for the **Done** message (about a minute).
-4. Log out (or `/reload`) so the game writes the file.
-5. On GitHub, open the `imports` folder → **Add file** → **Upload files** → drop `WTF\Account\<YOUR ACCOUNT>\SavedVariables\MinuitBisExport.lua` → **Commit changes**.
-6. The site rebuilds within a few minutes. Redo this when new raid loot is added (after an AtlasLoot update).
+2. Unzip it into `World of Warcraft\_forever_\Interface\AddOns` (you get a `MinuitBisExport` folder; replace the old one if you had version 1).
+3. Keep **AtlasLoot Forever Edition** installed and up to date (the CurseForge app does that for you).
+4. Restart the game and enable the addon on the character screen.
 
-Gear worn by guild members still wins when both exist, because it comes in French and English. If the export was made on a French client, English item names come from AtlasLoot.
+**Then, every time you play:** the addon runs by itself about 20 seconds after you log in and says *Raid item data updated* in chat (`/bisexport` still runs it by hand). The game writes the file when you log out.
+
+**Send the file to the site** when AtlasLoot gets new loot: on GitHub, open the `imports` folder → **Add file** → **Upload files** → drop `WTF\Account\<YOUR ACCOUNT>\SavedVariables\MinuitBisExport.lua` → **Commit changes**. The site rebuilds within a few minutes. The file holds no character, account or realm name.
+
+Gear worn by guild members still wins when both exist, because it comes in French and English. AtlasLoot's names are English, so an export from a French client still gives both names. The site's **About** page shows when the last export was made and where the loot lists came from.
 
 ## 5. When the AtlasLoot addon gets an update
-New loot (e.g. the 3 Barrow Deeps bosses not known yet) arrives with addon updates. A developer (or Claude) runs:
+Nothing to edit: log in once with the updated AtlasLoot and send the new export (section 4). The loot lists travel inside it.
+
+If the export has no loot lists (addon version 1, or AtlasLoot not installed), the site uses `config/loot-atlasloot.json` instead. A developer (or Claude) can regenerate that file with:
 
 ```
 npm run import-atlasloot -- <path to the unzipped AtlasLoot_Forever_Edition folder>
 ```
 
-and commits the new `config/loot-atlasloot.json` and `addon/MinuitBisExport/ItemIDs.lua` (officers then redo the in-game export). Until then, officers can add items in `loot.json`.
+which also refreshes the addon's built-in list (`addon/MinuitBisExport/ItemIDs.lua`). Officers can always fix the lists in `loot.json`.
 
 ---
 
@@ -132,7 +137,8 @@ and commits the new `config/loot-atlasloot.json` and `addon/MinuitBisExport/Item
 | A raider is missing | Check their guild rank is in `raiderRanks`, they're level 60, and they logged out at least once since. Or add them to `extraRaiders`. |
 | "Outdated" badge on a character | Blizzard didn't answer for this character on the last refresh (some EU characters return errors). The site shows the last good data; it usually fixes itself. |
 | Gear is old | The player must log out for Blizzard to update it, then wait for the next refresh (or force one). |
-| An item shows as `#12345` | Blizzard's item API doesn't know it yet. Add it to `manualItems` in `item-bonus.json` (see its `_help`). |
+| An item shows as `#12345` or "stats unknown" | Blizzard's item API doesn't know it. For raid items, send a fresh in-game export (section 4). Otherwise add it to `manualItems` in `item-bonus.json` (see its `_help`). |
+| A new boss or raid item is missing | Update AtlasLoot Forever Edition, log in once, log out, then send the export (section 4). Or add it by hand in `loot.json`. |
 | The Actions run is red | Click it, then the red step, to read the error. "Missing BLIZZARD_CLIENT_ID" = secrets not set (section 1.2). A JSON error = a typo in a config file. |
 
 ## 7. Custom domain (later)

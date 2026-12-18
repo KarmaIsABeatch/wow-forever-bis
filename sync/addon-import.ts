@@ -5,6 +5,7 @@
  */
 import type { CatalogItem, L10n, Quality } from "../shared/types.js";
 import { normalizeStatType, parseEquipText } from "./catalog.js";
+import { buildLoot, type AtlasRaid, type AtlasTierSet, type LootConfig } from "./atlasloot.js";
 
 type LuaValue = string | number | boolean | null | LuaTable;
 interface LuaTable { [key: string]: LuaValue }
@@ -111,6 +112,47 @@ export interface AddonExport {
   locale: string;
   finishedAt?: number;
   items: Map<number, CatalogItem>;
+  /** Raid loot lists the addon read from AtlasLoot at export time (absent with the built-in list). */
+  loot?: LootConfig;
+  /** Problems found in those lists, e.g. a tier token name we can't map to classes. */
+  lootWarnings?: string[];
+}
+
+/** Lua array-like table -> JS array, in index order. */
+function arr(t: LuaValue | undefined): LuaValue[] {
+  if (!t || typeof t !== "object") return [];
+  return Object.keys(t)
+    .filter((k) => /^\d+$/.test(k))
+    .sort((a, b) => Number(a) - Number(b))
+    .map((k) => t[k]);
+}
+
+/** db.loot (saved by addon v2 from AtlasLoot's memory) -> our loot config. */
+function lootFromExport(raw: LuaValue | undefined): (LootConfig & { warnings: string[] }) | undefined {
+  if (!raw || typeof raw !== "object") return undefined;
+  const raids: AtlasRaid[] = arr(raw.raids).map((r) => {
+    const rt = r as LuaTable;
+    return {
+      name: String(rt.name ?? ""),
+      size: Number(rt.size ?? 0),
+      bosses: arr(rt.bosses).map((b) => {
+        const bt = b as LuaTable;
+        return {
+          name: String(bt.name ?? ""),
+          items: arr(bt.items).map((e) => {
+            const [id, name, slot, quality] = arr(e);
+            return { id: Number(id), name: String(name ?? ""), slot: String(slot ?? ""), quality: Number(quality ?? 4) };
+          }),
+        };
+      }),
+    };
+  }).filter((r) => r.name);
+  if (!raids.length) return undefined;
+  const tier1: AtlasTierSet[] = arr(raw.tier1).map((t) => ({
+    classToken: String((t as LuaTable).class ?? ""),
+    raid: arr((t as LuaTable).raid).map(Number),
+  }));
+  return buildLoot(raids, tier1);
 }
 
 export function readAddonExport(src: string, englishNames: Record<number, string> = {}): AddonExport | null {
@@ -119,6 +161,10 @@ export function readAddonExport(src: string, englishNames: Record<number, string
   if (!db || typeof db.items !== "object" || db.items === null) return null;
   const locale = String(db.locale ?? "enUS");
   const isFr = locale === "frFR";
+  const lootFound = lootFromExport(db.loot);
+  // AtlasLoot's names are English whatever the client language (and newer than the importer's copy)
+  englishNames = { ...englishNames };
+  for (const [id, info] of Object.entries(lootFound?.items ?? {})) englishNames[Number(id)] = info.name;
   const items = new Map<number, CatalogItem>();
   for (const [idStr, raw] of Object.entries(db.items as LuaTable)) {
     const e = raw as LuaTable;
@@ -175,5 +221,11 @@ export function readAddonExport(src: string, englishNames: Record<number, string
     if (lines.some((l) => /^Unique/i.test(l))) item.uniqueEquipped = true;
     items.set(id, item);
   }
-  return { locale, finishedAt: Number(db.finishedAt) || undefined, items };
+  const result: AddonExport = { locale, finishedAt: Number(db.finishedAt) || undefined, items };
+  if (lootFound) {
+    const { warnings, ...loot } = lootFound;
+    result.loot = loot;
+    result.lootWarnings = warnings;
+  }
+  return result;
 }
