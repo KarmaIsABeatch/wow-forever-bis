@@ -1,0 +1,15 @@
+{
+ "guild": {
+  "name": "Minuit",
+  "url": "https://forever.warcraftlogs.com/guild/id/838091"
+ },
+ "generatedAt": "2026-12-18T19:32:06.473Z",
+ "lastSuccessAt": "2026-12-18T19:32:06.473Z",
+ "reports": 6,
+ "since": "2026-12-09",
+ "errors": [],
+ "points": {
+  "spent": 256,
+  "limit": 1000
+ }
+}
