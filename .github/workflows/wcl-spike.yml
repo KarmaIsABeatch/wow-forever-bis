@@ -1,0 +1,44 @@
+# Warcraft Logs test: checks the key and what the WoW Forever logs API returns
+# (classes, zones, one page of rankings with gear). Player names are never printed.
+# Run it from the Actions tab: "Warcraft Logs spike" -> "Run workflow".
+name: Warcraft Logs spike
+
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: "Zone id (3001 Onyxia's Lair, 3002 Hyjal Summit, 3003 The Barrow Deeps)"
+        default: "3002"
+      class:
+        description: "Class slug"
+        default: "Warrior"
+      spec:
+        description: "Spec slug"
+        default: "Fury"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/wcl-spike.ts"
+      - ".github/workflows/wcl-spike.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  spike:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Call the Warcraft Logs API
+        run: npm run wcl-spike
+        env:
+          WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID }}
+          WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET }}
+          WCL_ZONE: ${{ inputs.zone }}
+          WCL_CLASS: ${{ inputs.class }}
+          WCL_SPEC: ${{ inputs.spec }}
