@@ -64,7 +64,8 @@ async function main() {
   const start = await wcl.rateLimit();
   if (!start) {
     const r = await wcl.query("query { rateLimitData { limitPerHour } }");
-    report("Token or API problem", r.errors.join("\n") || `HTTP ${r.status}`);
+    report("Token or API problem", `${r.errors.join("\n") || `HTTP ${r.status}`}\ntoken from: ${wcl.tokenUrl || "none"}`);
+    report("Diagnosis", await diagnose());
     return;
   }
   report("Key works", `Token from ${wcl.tokenUrl}\nAPI ${wcl.site}/api/v2/client\nPoints: ${start.pointsSpentThisHour} spent of ${start.limitPerHour} per hour, reset in ${start.pointsResetIn} s`);
@@ -152,6 +153,58 @@ async function main() {
   report(`Ranking counts per spec on ${enc.name}`, counts.join("\n"));
 
   report("Requests", `${wcl.requestCount} requests`);
+}
+
+/**
+ * When the first query fails: try each token URL with each API host and report what answers.
+ * Prints statuses, token claim names and error texts, never the key or the token.
+ */
+async function diagnose(): Promise<string> {
+  const id = process.env.WCL_CLIENT_ID?.trim() ?? "";
+  const secret = process.env.WCL_CLIENT_SECRET?.trim() ?? "";
+  const lines = [`client id length ${id.length}, secret length ${secret.length}`];
+  const basic = Buffer.from(`${id}:${secret}`).toString("base64");
+  const tokenUrls = ["https://forever.warcraftlogs.com/oauth/token", "https://www.warcraftlogs.com/oauth/token"];
+  const apiHosts = ["https://forever.warcraftlogs.com", "https://www.warcraftlogs.com", "https://classic.warcraftlogs.com"];
+  for (const tu of tokenUrls) {
+    let token = "";
+    try {
+      const res = await fetch(tu, {
+        method: "POST",
+        headers: { Authorization: `Basic ${basic}`, "Content-Type": "application/x-www-form-urlencoded" },
+        body: "grant_type=client_credentials",
+      });
+      const text = await res.text();
+      let body: Json = null;
+      try { body = JSON.parse(text); } catch { /* not JSON */ }
+      token = body?.access_token ?? "";
+      let claims = "";
+      if (token.split(".").length === 3) {
+        try {
+          const payload = JSON.parse(Buffer.from(token.split(".")[1], "base64url").toString("utf8"));
+          claims = ` claims: ${Object.keys(payload).join(",")}; scopes: ${JSON.stringify(payload.scopes ?? payload.scope ?? null)}`;
+        } catch { /* not a JWT */ }
+      }
+      lines.push(`${tu}: HTTP ${res.status}, ${res.headers.get("content-type")}, token ${token ? `yes (${body.token_type}, expires_in ${body.expires_in})` : `no: ${text.slice(0, 160).replace(/\s+/g, " ")}`}${claims}`);
+    } catch (err) {
+      lines.push(`${tu}: ${(err as Error).message}`);
+    }
+    if (!token) continue;
+    for (const host of apiHosts) {
+      try {
+        const res = await fetch(`${host}/api/v2/client`, {
+          method: "POST",
+          headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ query: "query { rateLimitData { limitPerHour pointsSpentThisHour } }" }),
+        });
+        const text = await res.text();
+        lines.push(`  -> ${host}/api/v2/client: HTTP ${res.status}, www-authenticate: ${res.headers.get("www-authenticate") ?? "-"}, body: ${text.slice(0, 200).replace(/\s+/g, " ")}`);
+      } catch (err) {
+        lines.push(`  -> ${host}/api/v2/client: ${(err as Error).message}`);
+      }
+    }
+  }
+  return lines.join("\n");
 }
 
 function esc(s: string, title = false) {
