@@ -61,6 +61,28 @@ export function Character({ id }: { id: string }) {
               {t("char.talents")}: {c.talentPoints.map((tp) => `${pick(tp.name)} ${tp.points}`).join(" / ")}
             </p>
           ) : null}
+          {c.caps?.length ? (
+            <p className="mt-1 flex flex-wrap gap-1.5 text-xs">
+              {c.caps.map((cap) => {
+                const pct = cap.group !== "DEFENSE";
+                const reached = cap.value >= cap.cap;
+                const parts = [t("char.capGear", { n: pct ? `${cap.gear}%` : String(cap.gear) })];
+                if (cap.talent) parts.push(t(cap.talentSource === "talents" ? "char.capTalents" : "char.capGuide", { n: `${cap.talent}%` }));
+                return (
+                  <span
+                    key={cap.group}
+                    title={`${parts.join(" + ")}. ${t("char.capHint")}`}
+                    className={`rounded border px-1.5 py-0.5 tabular-nums ${reached ? "border-[#1eff00]/40 text-[#1eff00]" : "border-line text-muted"}`}
+                  >
+                    {t(`cap.${cap.group}`)} {pct ? `${cap.value}%` : cap.value} / {pct ? `${cap.cap}%` : cap.cap}
+                  </span>
+                );
+              })}
+            </p>
+          ) : null}
+          {c.talentAdjust?.length ? (
+            <p className="text-xs text-muted">{t("char.talentAdjust", { names: c.talentAdjust.join(", ") })}</p>
+          ) : null}
         </div>
         <dl className="grid grid-cols-3 gap-4 text-center text-sm">
           <div>

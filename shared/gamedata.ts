@@ -2,7 +2,7 @@
  * Static game rules (level-60 Classic-style) used to decide who can equip what.
  * WoW Forever may change some of these: adjust here if needed.
  */
-import type { EquipSlot, SlotGroup } from "./types.js";
+import type { CapGroup, EquipSlot, SlotGroup } from "./types.js";
 
 export const CLASSES: Record<number, { slug: string; color: string }> = {
   1: { slug: "warrior", color: "#C69B6D" },
@@ -117,6 +117,45 @@ export function canEquip(
   }
   return true;
 }
+
+/**
+ * Highest armor type the class wears at level 60 (cloth 1, leather 2, mail 3, plate 4).
+ * Guilds give plate to plate wearers, so BiS lists and upgrades only use this type for armor pieces.
+ */
+export function primaryArmor(classId: number): number {
+  return Math.max(0, ...(PROFICIENCY[classId]?.armor ?? []).filter((a) => a >= CLOTH && a <= PLATE));
+}
+
+/** False for a cloth/leather/mail/plate piece that is not the class's own armor type (cloaks are always fine). */
+export function isPreferredArmor(classId: number, item: { itemClass: number; itemSubclass: number; inventoryType: string }): boolean {
+  if (item.itemClass !== 4 || item.inventoryType === "CLOAK") return true;
+  if (item.itemSubclass < CLOTH || item.itemSubclass > PLATE) return true;
+  const primary = primaryArmor(classId);
+  return !primary || item.itemSubclass === primary;
+}
+
+/** Stats that count toward each cap, with what one point is worth (in %, or defense skill for DEFENSE). */
+export const CAP_STATS: Record<CapGroup, Record<string, number>> = {
+  HIT: { HIT_RATING: 0.1, HIT_PCT: 1, SPELL_HIT_PCT: 1 },
+  EXPERTISE: { EXPERTISE_RATING: 0.1 },
+  DEFENSE: { DEFENSE_SKILL_RATING: 1, DEFENSE: 1 },
+};
+
+/** What a level-60 character has before gear and talents. */
+export const CAP_BASE: Record<CapGroup, number> = { HIT: 0, EXPERTISE: 0, DEFENSE: 300 };
+
+/** Old percent stats, read as rating points of the stat they map to (1% = 10 rating, 1% block = 5). */
+export const STAT_ALIASES: Record<string, [stat: string, perPoint: number]> = {
+  HIT_PCT: ["HIT_RATING", 10],
+  SPELL_HIT_PCT: ["HIT_RATING", 10],
+  CRIT_PCT: ["CRIT_RATING", 10],
+  SPELL_CRIT_PCT: ["CRIT_RATING", 10],
+  HASTE_PCT: ["HASTE_RATING", 10],
+  DODGE_PCT: ["DODGE_RATING", 10],
+  PARRY_PCT: ["PARRY_RATING", 10],
+  BLOCK_PCT: ["BLOCK_RATING", 5],
+  DEFENSE: ["DEFENSE_SKILL_RATING", 1],
+};
 
 export const isTwoHand = (t: string) => t === "TWOHWEAPON";
 export const isMainHandCapable = (t: string) => t === "WEAPON" || t === "WEAPONMAINHAND" || t === "TWOHWEAPON";

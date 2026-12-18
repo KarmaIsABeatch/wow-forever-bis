@@ -1,9 +1,9 @@
 {
-  "_help": "Stat weights per spec. Item score = sum(stat x weight). Values are PROVISIONAL guesses from public Classic stat priorities: adjust them as the guild learns WoW Forever. Units: 1 point = the value of 1 spell power (casters/healers) or 1 attack power (physical). '_PCT' stats are per 1%. WEAPON_DPS / RANGED_DPS multiply the weapon's damage per second. Spec keys are '<class>-<spec name in English>' in lowercase with dashes. WoW Forever items use ratings: CRIT_RATING / HIT_RATING / DODGE_RATING / PARRY_RATING / EXPERTISE_RATING are per rating point (10 rating = 1%, 5 block rating = 1% block, as shown in game). SPELL_POWER boosts both damage and healing.",
-  "provisional": true,
+  "_help": "Stat weights per spec: item score = sum(stat x weight). Spec keys are '<class>-<spec>' in lowercase with dashes. Units: physical specs count in attack power (1 AP = 1), casters in spell damage, healers in healing power, tanks in stamina. WoW Forever items use ratings: 10 hit / crit / haste / expertise / dodge / parry rating = 1%, 5 block rating = 1% block, defense rating = defense skill. Old percent stats (HIT_PCT, CRIT_PCT...) are read as 10 rating points each. SPELL_POWER boosts damage and healing. WEAPON_DPS / RANGED_DPS multiply a weapon's damage per second; OFFHAND_DPS is used for a weapon held in the off hand (dual wield). ARMOR multiplies the item's armor value (tanks only); EXTRA_ARMOR is bonus armor shown as a stat. caps: once the character's gear reaches 'cap' (in %, or defense skill for DEFENSE, base 300 at level 60), the stat counts 'after' x its weight; 'talent' is the % the usual talents add when the talents can't be read. Caps change upgrade gains (wishlist, loot), not the item scores shown. talentWeights: weights that replace the normal ones when the character has that talent (English name). shield: tank who keeps a one-hand weapon and a shield (no two-handers in BiS and upgrades). Armor pieces always use the class's own armor type (plate for warriors and paladins...). tree: talent tree when it differs from the key (Feral Combat is split in cat and bear: the gear picks one, or use specOverrides in guild.json). role: dps, tank or healer. wcl: class and spec names on Warcraft Logs (rankings of top players). source / priority: the guide the weights follow.",
+  "provisional": false,
   "note": {
-    "en": "Provisional weights, based on public Classic stat priorities. Officers will refine them for WoW Forever.",
-    "fr": "Pondérations provisoires, basées sur les priorités de stats publiques de Classic. Les officiers les affineront pour WoW Forever."
+    "en": "Weights follow each spec's current WoW Forever guide (Method.gg, and Icy Veins for Discipline Priest and Restoration Shaman), patch 1.60.1, read on 18 December 2026. The guides give an order of stats; the numbers are our translation of that order. Officers can adjust them in config/stat-weights.json.",
+    "fr": "Les pondérations suivent le guide WoW Forever actuel de chaque spé (Method.gg, et Icy Veins pour Prêtre Discipline et Chaman Restauration), patch 1.60.1, lu le 18 décembre 2026. Les guides donnent un ordre de stats ; les chiffres sont notre traduction de cet ordre. Les officiers peuvent les ajuster dans config/stat-weights.json."
   },
   "specs": {
     "warrior-arms": {
@@ -12,19 +12,41 @@
         "en": "Arms",
         "fr": "Armes"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/arms-warrior/bis-gear-and-stats",
+        "updated": "2026-12-14"
+      },
+      "priority": {
+        "en": "Hit (8%) > Crit > Haste > Strength > Agility > Stamina",
+        "fr": "Toucher (8%) > Critique > Hâte > Force > Agilité > Endurance"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.1
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Warrior",
+        "specName": "Arms"
+      },
       "weights": {
+        "WEAPON_DPS": 13,
+        "HIT_RATING": 3,
+        "CRIT_RATING": 2.7,
+        "EXPERTISE_RATING": 2.4,
+        "HASTE_RATING": 2.3,
         "STRENGTH": 2,
-        "AGILITY": 1.2,
+        "AGILITY": 1.3,
         "ATTACK_POWER": 1,
-        "CRIT_PCT": 25,
-        "HIT_PCT": 20,
-        "STAMINA": 0.2,
-        "WEAPON_DPS": 12,
-        "RANGED_DPS": 1,
-        "CRIT_RATING": 2.5,
-        "HIT_RATING": 2.0,
-        "EXPERTISE_RATING": 1.6,
-        "HASTE_RATING": 2.0
+        "RANGED_DPS": 0.5,
+        "STAMINA": 0.1
       }
     },
     "warrior-fury": {
@@ -33,19 +55,42 @@
         "en": "Fury",
         "fr": "Fureur"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/fury-warrior",
+        "updated": "2026-12-14"
+      },
+      "priority": {
+        "en": "Hit (8%) > Crit > Haste > Strength > Agility > Hit past 8% > Stamina",
+        "fr": "Toucher (8%) > Critique > Hâte > Force > Agilité > Toucher au-delà de 8% > Endurance"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.35
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Warrior",
+        "specName": "Fury"
+      },
       "weights": {
-        "STRENGTH": 2,
-        "AGILITY": 1.2,
-        "ATTACK_POWER": 1,
-        "CRIT_PCT": 25,
-        "HIT_PCT": 22,
-        "STAMINA": 0.2,
         "WEAPON_DPS": 12,
-        "RANGED_DPS": 1,
-        "CRIT_RATING": 2.5,
-        "HIT_RATING": 2.2,
-        "EXPERTISE_RATING": 1.76,
-        "HASTE_RATING": 2.0
+        "OFFHAND_DPS": 6,
+        "HIT_RATING": 3.2,
+        "CRIT_RATING": 2.8,
+        "EXPERTISE_RATING": 2.6,
+        "HASTE_RATING": 2.4,
+        "STRENGTH": 2,
+        "AGILITY": 1.3,
+        "ATTACK_POWER": 1,
+        "RANGED_DPS": 0.5,
+        "STAMINA": 0.1
       }
     },
     "warrior-protection": {
@@ -54,27 +99,54 @@
         "en": "Protection",
         "fr": "Protection"
       },
+      "role": "tank",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/protection-warrior/bis-gear-and-stats",
+        "updated": "2026-12-14"
+      },
+      "priority": {
+        "en": "Stamina > Expertise (6.5%) > Hit (8%) > Defense (440) > Armor > Crit > Agility > Strength > Expertise past cap > Defense past cap > Parry > Dodge",
+        "fr": "Endurance > Expertise (6,5%) > Toucher (8%) > Défense (440) > Armure > Critique > Agilité > Force > Expertise au-delà du plafond > Défense au-delà du plafond > Parade > Esquive"
+      },
+      "caps": {
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0.3
+        },
+        "HIT": {
+          "cap": 8,
+          "after": 0.1
+        },
+        "DEFENSE": {
+          "cap": 440,
+          "after": 0.3
+        }
+      },
+      "shield": true,
+      "wcl": {
+        "className": "Warrior",
+        "specName": "Protection"
+      },
       "weights": {
-        "STAMINA": 1.5,
-        "DEFENSE": 1.5,
-        "ARMOR": 0.1,
-        "DODGE_PCT": 12,
-        "PARRY_PCT": 12,
-        "BLOCK_PCT": 6,
-        "BLOCK_VALUE": 0.5,
-        "STRENGTH": 0.8,
-        "AGILITY": 1,
-        "HIT_PCT": 8,
-        "WEAPON_DPS": 2,
-        "RANGED_DPS": 0.5,
-        "HIT_RATING": 0.8,
-        "DODGE_RATING": 1.2,
-        "PARRY_RATING": 1.2,
-        "BLOCK_RATING": 1.2,
-        "DEFENSE_SKILL_RATING": 1.5,
-        "EXPERTISE_RATING": 0.64,
-        "EXTRA_ARMOR": 0.1,
-        "HEALTH_REGEN": 0.3
+        "STAMINA": 1,
+        "WEAPON_DPS": 1,
+        "EXPERTISE_RATING": 0.9,
+        "HIT_RATING": 0.85,
+        "DEFENSE_SKILL_RATING": 0.8,
+        "CRIT_RATING": 0.4,
+        "AGILITY": 0.35,
+        "STRENGTH": 0.3,
+        "HASTE_RATING": 0.25,
+        "PARRY_RATING": 0.22,
+        "DODGE_RATING": 0.2,
+        "BLOCK_RATING": 0.2,
+        "HEALTH_REGEN": 0.2,
+        "RANGED_DPS": 0.2,
+        "ATTACK_POWER": 0.15,
+        "BLOCK_VALUE": 0.1,
+        "ARMOR": 0.05,
+        "EXTRA_ARMOR": 0.05
       }
     },
     "paladin-holy": {
@@ -83,16 +155,30 @@
         "en": "Holy",
         "fr": "Sacré"
       },
+      "role": "healer",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/holy-paladin/bis-gear-and-stats",
+        "updated": "2026-11-30"
+      },
+      "priority": {
+        "en": "Healing power > Intellect > Crit > MP5 > Spirit > Haste",
+        "fr": "Puissance des soins > Intelligence > Critique > Mp5 > Esprit > Hâte"
+      },
+      "wcl": {
+        "className": "Paladin",
+        "specName": "Holy",
+        "metric": "hps"
+      },
       "weights": {
         "SPELL_HEALING_DONE": 1,
-        "INTELLECT": 0.9,
-        "SPIRIT": 0.1,
-        "MANA_REGENERATION": 2,
-        "SPELL_CRIT_PCT": 12,
-        "STAMINA": 0.1,
-        "CRIT_RATING": 1.2,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.96
+        "INTELLECT": 0.8,
+        "CRIT_RATING": 0.7,
+        "MANA_REGENERATION": 0.6,
+        "SPIRIT": 0.3,
+        "HASTE_RATING": 0.25,
+        "STAMINA": 0.1
       }
     },
     "paladin-protection": {
@@ -101,30 +187,56 @@
         "en": "Protection",
         "fr": "Protection"
       },
+      "role": "tank",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/protection-paladin/bis-gear-and-stats",
+        "updated": "2026-12-01"
+      },
+      "priority": {
+        "en": "Defense (440) > Stamina > Hit > Expertise > Spell power > Block chance > Crit > Block value",
+        "fr": "Défense (440) > Endurance > Toucher > Expertise > Puissance des sorts > Chance de blocage > Critique > Valeur de blocage"
+      },
+      "caps": {
+        "DEFENSE": {
+          "cap": 440,
+          "after": 0.3
+        },
+        "HIT": {
+          "cap": 8,
+          "after": 0.1
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0.3
+        }
+      },
+      "shield": true,
+      "wcl": {
+        "className": "Paladin",
+        "specName": "Protection"
+      },
       "weights": {
-        "STAMINA": 1.5,
-        "DEFENSE": 1.5,
-        "ARMOR": 0.1,
-        "DODGE_PCT": 12,
-        "PARRY_PCT": 12,
-        "BLOCK_PCT": 6,
-        "BLOCK_VALUE": 0.5,
-        "STRENGTH": 0.8,
-        "AGILITY": 1,
-        "HIT_PCT": 8,
-        "WEAPON_DPS": 2,
-        "SPELL_DAMAGE_DONE": 0.4,
-        "SPELL_DAMAGE_HOLY": 0.4,
-        "INTELLECT": 0.3,
-        "HIT_RATING": 0.8,
-        "DODGE_RATING": 1.2,
-        "PARRY_RATING": 1.2,
-        "BLOCK_RATING": 1.2,
-        "DEFENSE_SKILL_RATING": 1.5,
-        "EXPERTISE_RATING": 0.64,
-        "SPELL_POWER": 0.4,
-        "EXTRA_ARMOR": 0.1,
-        "HEALTH_REGEN": 0.3
+        "DEFENSE_SKILL_RATING": 1.2,
+        "STAMINA": 1,
+        "WEAPON_DPS": 0.8,
+        "HIT_RATING": 0.7,
+        "EXPERTISE_RATING": 0.6,
+        "SPELL_POWER": 0.5,
+        "SPELL_DAMAGE_DONE": 0.5,
+        "SPELL_DAMAGE_HOLY": 0.5,
+        "BLOCK_RATING": 0.4,
+        "CRIT_RATING": 0.3,
+        "DODGE_RATING": 0.3,
+        "PARRY_RATING": 0.3,
+        "AGILITY": 0.3,
+        "STRENGTH": 0.25,
+        "BLOCK_VALUE": 0.2,
+        "HEALTH_REGEN": 0.2,
+        "INTELLECT": 0.15,
+        "ATTACK_POWER": 0.1,
+        "ARMOR": 0.05,
+        "EXTRA_ARMOR": 0.05
       }
     },
     "paladin-retribution": {
@@ -133,22 +245,45 @@
         "en": "Retribution",
         "fr": "Vindicte"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/retribution-paladin/bis-gear-and-stats",
+        "updated": "2026-11-09"
+      },
+      "priority": {
+        "en": "Hit (8%) > Expertise (6.5%) > Spell power > Strength / Attack power > Intellect > Crit",
+        "fr": "Toucher (8%) > Expertise (6,5%) > Puissance des sorts > Force / Puissance d'attaque > Intelligence > Critique"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.1
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Paladin",
+        "specName": "Retribution"
+      },
       "weights": {
+        "WEAPON_DPS": 11,
+        "HIT_RATING": 2.6,
+        "EXPERTISE_RATING": 2.2,
         "STRENGTH": 2,
-        "AGILITY": 1,
+        "SPELL_POWER": 1.5,
+        "SPELL_DAMAGE_DONE": 1.5,
+        "SPELL_DAMAGE_HOLY": 1.5,
         "ATTACK_POWER": 1,
-        "CRIT_PCT": 20,
-        "HIT_PCT": 18,
-        "STAMINA": 0.2,
-        "WEAPON_DPS": 12,
-        "INTELLECT": 0.3,
-        "SPELL_DAMAGE_DONE": 0.3,
-        "SPELL_DAMAGE_HOLY": 0.3,
-        "CRIT_RATING": 2.0,
-        "HIT_RATING": 1.8,
-        "EXPERTISE_RATING": 1.44,
-        "SPELL_POWER": 0.3,
-        "HASTE_RATING": 1.6
+        "INTELLECT": 0.9,
+        "CRIT_RATING": 0.8,
+        "HASTE_RATING": 0.8,
+        "AGILITY": 0.5,
+        "MANA_REGENERATION": 0.3,
+        "STAMINA": 0.1
       }
     },
     "hunter-beast-mastery": {
@@ -157,20 +292,46 @@
         "en": "Beast Mastery",
         "fr": "Maîtrise des bêtes"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/beast-mastery-hunter/bis-gear-and-stats",
+        "updated": "2026-11-29"
+      },
+      "priority": {
+        "en": "Agility > Strength > Intellect; with the Careful Aim talent: Agility = Intellect > Strength",
+        "fr": "Agilité > Force > Intelligence ; avec le talent Careful Aim : Agilité = Intelligence > Force"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.1
+        }
+      },
+      "talentWeights": {
+        "Careful Aim": {
+          "INTELLECT": 1.8
+        }
+      },
+      "wcl": {
+        "className": "Hunter",
+        "specName": "BeastMastery"
+      },
       "weights": {
-        "AGILITY": 2,
+        "RANGED_DPS": 14,
+        "HIT_RATING": 2.4,
+        "CRIT_RATING": 2.2,
+        "AGILITY": 1.8,
+        "HASTE_RATING": 1.8,
         "RANGED_ATTACK_POWER": 1,
-        "ATTACK_POWER": 0.9,
-        "CRIT_PCT": 25,
-        "HIT_PCT": 25,
-        "INTELLECT": 0.3,
-        "STAMINA": 0.2,
-        "RANGED_DPS": 15,
-        "WEAPON_DPS": 0.5,
-        "CRIT_RATING": 2.5,
-        "HIT_RATING": 2.5,
-        "EXPERTISE_RATING": 2.0,
-        "HASTE_RATING": 2.0
+        "ATTACK_POWER": 1,
+        "STRENGTH": 0.7,
+        "INTELLECT": 0.5,
+        "MANA_REGENERATION": 0.3,
+        "EXPERTISE_RATING": 0.3,
+        "WEAPON_DPS": 0.3,
+        "STAMINA": 0.15,
+        "SPIRIT": 0.05
       }
     },
     "hunter-marksmanship": {
@@ -179,20 +340,46 @@
         "en": "Marksmanship",
         "fr": "Précision"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/marksmanship-hunter/bis-gear-and-stats",
+        "updated": "2026-11-29"
+      },
+      "priority": {
+        "en": "Agility > Strength > Intellect; with the Careful Aim talent: Agility = Intellect > Strength",
+        "fr": "Agilité > Force > Intelligence ; avec le talent Careful Aim : Agilité = Intelligence > Force"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.1
+        }
+      },
+      "talentWeights": {
+        "Careful Aim": {
+          "INTELLECT": 1.8
+        }
+      },
+      "wcl": {
+        "className": "Hunter",
+        "specName": "Marksmanship"
+      },
       "weights": {
-        "AGILITY": 2,
+        "RANGED_DPS": 14,
+        "HIT_RATING": 2.4,
+        "CRIT_RATING": 2.2,
+        "AGILITY": 1.8,
+        "HASTE_RATING": 1.8,
         "RANGED_ATTACK_POWER": 1,
-        "ATTACK_POWER": 0.9,
-        "CRIT_PCT": 25,
-        "HIT_PCT": 25,
-        "INTELLECT": 0.3,
-        "STAMINA": 0.2,
-        "RANGED_DPS": 15,
-        "WEAPON_DPS": 0.5,
-        "CRIT_RATING": 2.5,
-        "HIT_RATING": 2.5,
-        "EXPERTISE_RATING": 2.0,
-        "HASTE_RATING": 2.0
+        "ATTACK_POWER": 1,
+        "STRENGTH": 0.7,
+        "INTELLECT": 0.5,
+        "MANA_REGENERATION": 0.3,
+        "EXPERTISE_RATING": 0.3,
+        "WEAPON_DPS": 0.3,
+        "STAMINA": 0.15,
+        "SPIRIT": 0.05
       }
     },
     "hunter-survival": {
@@ -201,20 +388,46 @@
         "en": "Survival",
         "fr": "Survie"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/survival-hunter/bis-gear-and-stats",
+        "updated": "2026-11-29"
+      },
+      "priority": {
+        "en": "Agility > Strength > Intellect; with the Careful Aim talent: Agility = Intellect > Strength",
+        "fr": "Agilité > Force > Intelligence ; avec le talent Careful Aim : Agilité = Intelligence > Force"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.1
+        }
+      },
+      "talentWeights": {
+        "Careful Aim": {
+          "INTELLECT": 1.8
+        }
+      },
+      "wcl": {
+        "className": "Hunter",
+        "specName": "Survival"
+      },
       "weights": {
-        "AGILITY": 2.2,
+        "RANGED_DPS": 14,
+        "HIT_RATING": 2.4,
+        "CRIT_RATING": 2.2,
+        "AGILITY": 1.8,
+        "HASTE_RATING": 1.8,
         "RANGED_ATTACK_POWER": 1,
-        "ATTACK_POWER": 0.9,
-        "CRIT_PCT": 25,
-        "HIT_PCT": 25,
-        "INTELLECT": 0.3,
-        "STAMINA": 0.2,
-        "RANGED_DPS": 15,
-        "WEAPON_DPS": 0.5,
-        "CRIT_RATING": 2.5,
-        "HIT_RATING": 2.5,
-        "EXPERTISE_RATING": 2.0,
-        "HASTE_RATING": 2.0
+        "ATTACK_POWER": 1,
+        "STRENGTH": 0.7,
+        "WEAPON_DPS": 0.6,
+        "INTELLECT": 0.5,
+        "MANA_REGENERATION": 0.3,
+        "EXPERTISE_RATING": 0.3,
+        "STAMINA": 0.15,
+        "SPIRIT": 0.05
       }
     },
     "rogue-assassination": {
@@ -223,19 +436,42 @@
         "en": "Assassination",
         "fr": "Assassinat"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/assassination-rogue",
+        "updated": "2026-12-10"
+      },
+      "priority": {
+        "en": "Weapon damage > Hit = Expertise > Agility > Crit > Strength > Stamina",
+        "fr": "Dégâts de l'arme > Toucher = Expertise > Agilité > Critique > Force > Endurance"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.3
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Rogue",
+        "specName": "Assassination"
+      },
       "weights": {
-        "STRENGTH": 1,
-        "AGILITY": 1.8,
-        "ATTACK_POWER": 1,
-        "CRIT_PCT": 22,
-        "HIT_PCT": 25,
-        "STAMINA": 0.2,
         "WEAPON_DPS": 12,
-        "RANGED_DPS": 0.5,
-        "CRIT_RATING": 2.2,
-        "HIT_RATING": 2.5,
-        "EXPERTISE_RATING": 2.0,
-        "HASTE_RATING": 1.76
+        "OFFHAND_DPS": 6,
+        "HIT_RATING": 2.7,
+        "EXPERTISE_RATING": 2.7,
+        "AGILITY": 2.1,
+        "CRIT_RATING": 1.9,
+        "HASTE_RATING": 1.8,
+        "STRENGTH": 1,
+        "ATTACK_POWER": 1,
+        "RANGED_DPS": 0.4,
+        "STAMINA": 0.1
       }
     },
     "rogue-combat": {
@@ -244,19 +480,42 @@
         "en": "Combat",
         "fr": "Combat"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/combat-rogue/bis-gear-and-stats",
+        "updated": "2026-12-10"
+      },
+      "priority": {
+        "en": "Weapon damage > Hit = Expertise > Agility > Crit > Strength > Stamina",
+        "fr": "Dégâts de l'arme > Toucher = Expertise > Agilité > Critique > Force > Endurance"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.3
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Rogue",
+        "specName": "Combat"
+      },
       "weights": {
-        "STRENGTH": 1,
-        "AGILITY": 1.8,
-        "ATTACK_POWER": 1,
-        "CRIT_PCT": 22,
-        "HIT_PCT": 25,
-        "STAMINA": 0.2,
         "WEAPON_DPS": 13,
-        "RANGED_DPS": 0.5,
-        "CRIT_RATING": 2.2,
-        "HIT_RATING": 2.5,
-        "EXPERTISE_RATING": 2.0,
-        "HASTE_RATING": 1.76
+        "OFFHAND_DPS": 6.5,
+        "HIT_RATING": 2.7,
+        "EXPERTISE_RATING": 2.7,
+        "AGILITY": 2.1,
+        "CRIT_RATING": 1.9,
+        "HASTE_RATING": 1.8,
+        "STRENGTH": 1,
+        "ATTACK_POWER": 1,
+        "RANGED_DPS": 0.4,
+        "STAMINA": 0.1
       }
     },
     "rogue-subtlety": {
@@ -265,19 +524,42 @@
         "en": "Subtlety",
         "fr": "Finesse"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/bis-gear-and-stats",
+        "updated": "2026-12-10"
+      },
+      "priority": {
+        "en": "Weapon damage > Hit = Expertise > Agility > Crit > Strength > Stamina",
+        "fr": "Dégâts de l'arme > Toucher = Expertise > Agilité > Critique > Force > Endurance"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.3
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Rogue",
+        "specName": "Subtlety"
+      },
       "weights": {
-        "STRENGTH": 1,
-        "AGILITY": 1.8,
-        "ATTACK_POWER": 1,
-        "CRIT_PCT": 22,
-        "HIT_PCT": 25,
-        "STAMINA": 0.2,
         "WEAPON_DPS": 12,
-        "RANGED_DPS": 0.5,
-        "CRIT_RATING": 2.2,
-        "HIT_RATING": 2.5,
-        "EXPERTISE_RATING": 2.0,
-        "HASTE_RATING": 1.76
+        "OFFHAND_DPS": 6,
+        "HIT_RATING": 2.7,
+        "EXPERTISE_RATING": 2.7,
+        "AGILITY": 2.1,
+        "CRIT_RATING": 1.9,
+        "HASTE_RATING": 1.8,
+        "STRENGTH": 1,
+        "ATTACK_POWER": 1,
+        "RANGED_DPS": 0.4,
+        "STAMINA": 0.1
       }
     },
     "priest-discipline": {
@@ -286,16 +568,30 @@
         "en": "Discipline",
         "fr": "Discipline"
       },
+      "role": "healer",
+      "source": {
+        "name": "Icy Veins",
+        "url": "https://www.icy-veins.com/wow-forever/discipline-priest-healer-pve-stat-priority",
+        "updated": "2026-11-22"
+      },
+      "priority": {
+        "en": "Healing power > MP5 > Intellect > Spirit > Crit",
+        "fr": "Puissance des soins > Mp5 > Intelligence > Esprit > Critique"
+      },
+      "wcl": {
+        "className": "Priest",
+        "specName": "Discipline",
+        "metric": "hps"
+      },
       "weights": {
         "SPELL_HEALING_DONE": 1,
-        "INTELLECT": 0.8,
-        "SPIRIT": 0.6,
-        "MANA_REGENERATION": 2.5,
-        "SPELL_CRIT_PCT": 10,
-        "STAMINA": 0.1,
-        "CRIT_RATING": 1.0,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.8
+        "MANA_REGENERATION": 0.9,
+        "INTELLECT": 0.7,
+        "SPIRIT": 0.5,
+        "CRIT_RATING": 0.4,
+        "HASTE_RATING": 0.3,
+        "STAMINA": 0.1
       }
     },
     "priest-holy": {
@@ -304,16 +600,30 @@
         "en": "Holy",
         "fr": "Sacré"
       },
+      "role": "healer",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/holy-priest/bis-gear-and-stats",
+        "updated": "2026-12-16"
+      },
+      "priority": {
+        "en": "Healing power = Spirit > MP5 > Intellect > Stamina > Crit",
+        "fr": "Puissance des soins = Esprit > Mp5 > Intelligence > Endurance > Critique"
+      },
+      "wcl": {
+        "className": "Priest",
+        "specName": "Holy",
+        "metric": "hps"
+      },
       "weights": {
         "SPELL_HEALING_DONE": 1,
-        "INTELLECT": 0.8,
-        "SPIRIT": 0.7,
-        "MANA_REGENERATION": 2.5,
-        "SPELL_CRIT_PCT": 10,
-        "STAMINA": 0.1,
-        "CRIT_RATING": 1.0,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.8
+        "SPIRIT": 0.95,
+        "MANA_REGENERATION": 0.8,
+        "INTELLECT": 0.6,
+        "HASTE_RATING": 0.2,
+        "STAMINA": 0.15,
+        "CRIT_RATING": 0.12
       }
     },
     "priest-shadow": {
@@ -322,18 +632,39 @@
         "en": "Shadow",
         "fr": "Ombre"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/shadow-priest/bis-gear-and-stats",
+        "updated": "2026-12-04"
+      },
+      "priority": {
+        "en": "Hit (17%, Shadow Focus gives 5%) > Spell damage > Crit > Intellect > Spirit",
+        "fr": "Toucher (17%, Focalisation de l'ombre en donne 5%) > Dégâts des sorts > Critique > Intelligence > Esprit"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0,
+          "talent": 5
+        }
+      },
+      "wcl": {
+        "className": "Priest",
+        "specName": "Shadow"
+      },
       "weights": {
+        "HIT_RATING": 1.5,
         "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_SHADOW": 1,
-        "SPELL_HIT_PCT": 14,
-        "SPELL_CRIT_PCT": 6,
-        "INTELLECT": 0.3,
-        "STAMINA": 0.2,
-        "SPIRIT": 0.2,
-        "CRIT_RATING": 0.6,
-        "HIT_RATING": 1.4,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.48
+        "SPELL_DAMAGE_SHADOW": 1,
+        "CRIT_RATING": 0.8,
+        "HASTE_RATING": 0.6,
+        "INTELLECT": 0.35,
+        "MANA_REGENERATION": 0.3,
+        "SPELL_PENETRATION": 0.3,
+        "SPIRIT": 0.2,
+        "STAMINA": 0.1
       }
     },
     "shaman-elemental": {
@@ -342,19 +673,39 @@
         "en": "Elemental",
         "fr": "Élémentaire"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/elemental-shaman/bis-gear-and-stats",
+        "updated": "2026-12-08"
+      },
+      "priority": {
+        "en": "Hit (17%) > Spell power > Haste > Crit > Intellect > MP5 > Spirit",
+        "fr": "Toucher (17%) > Puissance des sorts > Hâte > Critique > Intelligence > Mp5 > Esprit"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Shaman",
+        "specName": "Elemental"
+      },
       "weights": {
-        "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_NATURE": 1,
-        "SPELL_DAMAGE_FIRE": 0.3,
-        "SPELL_HIT_PCT": 12,
-        "SPELL_CRIT_PCT": 12,
-        "INTELLECT": 0.4,
-        "STAMINA": 0.2,
-        "MANA_REGENERATION": 1,
-        "CRIT_RATING": 1.2,
-        "HIT_RATING": 1.2,
+        "HIT_RATING": 1.5,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.96
+        "SPELL_DAMAGE_DONE": 1,
+        "HASTE_RATING": 0.95,
+        "SPELL_DAMAGE_NATURE": 0.9,
+        "CRIT_RATING": 0.85,
+        "INTELLECT": 0.4,
+        "MANA_REGENERATION": 0.35,
+        "SPELL_PENETRATION": 0.3,
+        "SPELL_DAMAGE_FIRE": 0.2,
+        "SPIRIT": 0.1,
+        "STAMINA": 0.1
       }
     },
     "shaman-enhancement": {
@@ -363,19 +714,46 @@
         "en": "Enhancement",
         "fr": "Amélioration"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/enhancement-shaman/bis-gear-and-stats",
+        "updated": "2026-12-03"
+      },
+      "priority": {
+        "en": "Hit (8%, up to 17%) > Strength > Intellect > Crit / Agility > Spirit / MP5",
+        "fr": "Toucher (8%, jusqu'à 17%) > Force > Intelligence > Critique / Agilité > Esprit / Mp5"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.5
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Shaman",
+        "specName": "Enhancement"
+      },
       "weights": {
+        "WEAPON_DPS": 13,
+        "HIT_RATING": 2.8,
+        "EXPERTISE_RATING": 2,
         "STRENGTH": 2,
-        "AGILITY": 1,
+        "INTELLECT": 1.2,
+        "HASTE_RATING": 1.2,
+        "CRIT_RATING": 1.1,
+        "AGILITY": 1.1,
         "ATTACK_POWER": 1,
-        "CRIT_PCT": 20,
-        "HIT_PCT": 18,
-        "STAMINA": 0.2,
-        "WEAPON_DPS": 14,
-        "INTELLECT": 0.3,
-        "CRIT_RATING": 2.0,
-        "HIT_RATING": 1.8,
-        "EXPERTISE_RATING": 1.44,
-        "HASTE_RATING": 1.6
+        "MANA_REGENERATION": 0.35,
+        "SPIRIT": 0.35,
+        "SPELL_POWER": 0.3,
+        "SPELL_DAMAGE_DONE": 0.3,
+        "SPELL_DAMAGE_NATURE": 0.2,
+        "STAMINA": 0.1
       }
     },
     "shaman-restoration": {
@@ -384,16 +762,30 @@
         "en": "Restoration",
         "fr": "Restauration"
       },
+      "role": "healer",
+      "source": {
+        "name": "Icy Veins",
+        "url": "https://www.icy-veins.com/wow-forever/restoration-shaman-healer-pve-stat-priority",
+        "updated": "2026-11-04"
+      },
+      "priority": {
+        "en": "Healing power > Crit > Intellect > Spirit > MP5",
+        "fr": "Puissance des soins > Critique > Intelligence > Esprit > Mp5"
+      },
+      "wcl": {
+        "className": "Shaman",
+        "specName": "Restoration",
+        "metric": "hps"
+      },
       "weights": {
         "SPELL_HEALING_DONE": 1,
-        "INTELLECT": 0.8,
-        "SPIRIT": 0.1,
-        "MANA_REGENERATION": 2.5,
-        "SPELL_CRIT_PCT": 10,
-        "STAMINA": 0.1,
-        "CRIT_RATING": 1.0,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.8
+        "CRIT_RATING": 0.8,
+        "INTELLECT": 0.65,
+        "SPIRIT": 0.45,
+        "MANA_REGENERATION": 0.4,
+        "HASTE_RATING": 0.3,
+        "STAMINA": 0.1
       }
     },
     "mage-arcane": {
@@ -402,19 +794,40 @@
         "en": "Arcane",
         "fr": "Arcanes"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/arcane-mage/bis-gear-and-stats",
+        "updated": "2026-12-02"
+      },
+      "priority": {
+        "en": "Hit (17%) > Spell damage > Crit > Spell piercing > Haste > Intellect > Spirit > Stamina",
+        "fr": "Toucher (17%) > Dégâts des sorts > Critique > Perforation des sorts > Hâte > Intelligence > Esprit > Endurance"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Mage",
+        "specName": "Arcane"
+      },
       "weights": {
+        "HIT_RATING": 1.5,
         "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_ARCANE": 1,
-        "SPELL_DAMAGE_FROST": 0.3,
-        "SPELL_HIT_PCT": 14,
-        "SPELL_CRIT_PCT": 10,
-        "INTELLECT": 0.5,
-        "STAMINA": 0.2,
-        "SPIRIT": 0.2,
-        "CRIT_RATING": 1.0,
-        "HIT_RATING": 1.4,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.8
+        "SPELL_DAMAGE_ARCANE": 1,
+        "CRIT_RATING": 0.85,
+        "SPELL_PENETRATION": 0.7,
+        "HASTE_RATING": 0.65,
+        "INTELLECT": 0.45,
+        "MANA_REGENERATION": 0.35,
+        "SPIRIT": 0.3,
+        "SPELL_DAMAGE_FROST": 0.15,
+        "SPELL_DAMAGE_FIRE": 0.1,
+        "STAMINA": 0.1
       }
     },
     "mage-fire": {
@@ -423,18 +836,38 @@
         "en": "Fire",
         "fr": "Feu"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/fire-mage",
+        "updated": "2026-12-02"
+      },
+      "priority": {
+        "en": "Hit (17%) > Spell damage > Crit > Haste > Spell piercing > Intellect > Spirit",
+        "fr": "Toucher (17%) > Dégâts des sorts > Critique > Hâte > Perforation des sorts > Intelligence > Esprit"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Mage",
+        "specName": "Fire"
+      },
       "weights": {
+        "HIT_RATING": 1.5,
         "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_FIRE": 1,
-        "SPELL_HIT_PCT": 14,
-        "SPELL_CRIT_PCT": 12,
-        "INTELLECT": 0.4,
-        "STAMINA": 0.2,
-        "SPIRIT": 0.1,
-        "CRIT_RATING": 1.2,
-        "HIT_RATING": 1.4,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.96
+        "SPELL_DAMAGE_FIRE": 1,
+        "CRIT_RATING": 0.9,
+        "HASTE_RATING": 0.75,
+        "SPELL_PENETRATION": 0.6,
+        "INTELLECT": 0.4,
+        "MANA_REGENERATION": 0.3,
+        "SPIRIT": 0.15,
+        "STAMINA": 0.1
       }
     },
     "mage-frost": {
@@ -443,18 +876,38 @@
         "en": "Frost",
         "fr": "Givre"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/frost-mage/bis-gear-and-stats",
+        "updated": "2026-12-02"
+      },
+      "priority": {
+        "en": "Hit (17%) > Spell damage > Crit > Haste > Intellect > Spell piercing > Spirit > Stamina",
+        "fr": "Toucher (17%) > Dégâts des sorts > Critique > Hâte > Intelligence > Perforation des sorts > Esprit > Endurance"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Mage",
+        "specName": "Frost"
+      },
       "weights": {
+        "HIT_RATING": 1.5,
         "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_FROST": 1,
-        "SPELL_HIT_PCT": 14,
-        "SPELL_CRIT_PCT": 9,
-        "INTELLECT": 0.4,
-        "STAMINA": 0.2,
-        "SPIRIT": 0.1,
-        "CRIT_RATING": 0.9,
-        "HIT_RATING": 1.4,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.72
+        "SPELL_DAMAGE_FROST": 1,
+        "CRIT_RATING": 0.8,
+        "HASTE_RATING": 0.7,
+        "INTELLECT": 0.45,
+        "SPELL_PENETRATION": 0.4,
+        "MANA_REGENERATION": 0.3,
+        "SPIRIT": 0.25,
+        "STAMINA": 0.1
       }
     },
     "warlock-affliction": {
@@ -463,17 +916,39 @@
         "en": "Affliction",
         "fr": "Affliction"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/affliction-warlock/bis-gear-and-stats",
+        "updated": "2026-11-29"
+      },
+      "priority": {
+        "en": "Hit (17%) > Spell damage > Shadow damage > Spell piercing > Crit > Intellect > Haste > MP5 > Spirit",
+        "fr": "Toucher (17%) > Dégâts des sorts > Dégâts d'ombre > Perforation des sorts > Critique > Intelligence > Hâte > Mp5 > Esprit"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Warlock",
+        "specName": "Affliction"
+      },
       "weights": {
+        "HIT_RATING": 1.5,
         "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_SHADOW": 1,
-        "SPELL_HIT_PCT": 14,
-        "SPELL_CRIT_PCT": 6,
-        "INTELLECT": 0.3,
-        "STAMINA": 0.3,
-        "CRIT_RATING": 0.6,
-        "HIT_RATING": 1.4,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.48
+        "SPELL_DAMAGE_SHADOW": 0.95,
+        "SPELL_PENETRATION": 0.8,
+        "CRIT_RATING": 0.6,
+        "INTELLECT": 0.35,
+        "HASTE_RATING": 0.3,
+        "MANA_REGENERATION": 0.25,
+        "SPIRIT": 0.15,
+        "STAMINA": 0.15,
+        "SPELL_DAMAGE_FIRE": 0.1
       }
     },
     "warlock-demonology": {
@@ -482,17 +957,49 @@
         "en": "Demonology",
         "fr": "Démonologie"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/demonology-warlock/bis-gear-and-stats",
+        "updated": "2026-11-29"
+      },
+      "priority": {
+        "en": "Hit (17%) > Spell damage > Fire or Shadow damage (Fire Brand or Shadow Brand) > Spell piercing > Crit > Haste > Intellect > MP5 > Spirit",
+        "fr": "Toucher (17%) > Dégâts des sorts > Dégâts de feu ou d'ombre (Fire Brand ou Shadow Brand) > Perforation des sorts > Critique > Hâte > Intelligence > Mp5 > Esprit"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0
+        }
+      },
+      "talentWeights": {
+        "Shadow Brand": {
+          "SPELL_DAMAGE_SHADOW": 0.95,
+          "SPELL_DAMAGE_FIRE": 0.1
+        },
+        "Fire Brand": {
+          "SPELL_DAMAGE_FIRE": 0.95,
+          "SPELL_DAMAGE_SHADOW": 0.1
+        }
+      },
+      "wcl": {
+        "className": "Warlock",
+        "specName": "Demonology"
+      },
       "weights": {
+        "HIT_RATING": 1.5,
         "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_SHADOW": 1,
-        "SPELL_HIT_PCT": 14,
-        "SPELL_CRIT_PCT": 8,
-        "INTELLECT": 0.3,
-        "STAMINA": 0.4,
-        "CRIT_RATING": 0.8,
-        "HIT_RATING": 1.4,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.64
+        "SPELL_PENETRATION": 0.7,
+        "CRIT_RATING": 0.65,
+        "HASTE_RATING": 0.55,
+        "SPELL_DAMAGE_SHADOW": 0.5,
+        "SPELL_DAMAGE_FIRE": 0.5,
+        "INTELLECT": 0.35,
+        "MANA_REGENERATION": 0.25,
+        "SPIRIT": 0.15,
+        "STAMINA": 0.15
       }
     },
     "warlock-destruction": {
@@ -501,18 +1008,39 @@
         "en": "Destruction",
         "fr": "Destruction"
       },
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/destruction-warlock/bis-gear-and-stats",
+        "updated": "2026-11-29"
+      },
+      "priority": {
+        "en": "Hit (17%) > Spell piercing > Spell damage > Haste > Fire damage > Shadow damage > Crit > Intellect > MP5 > Spirit",
+        "fr": "Toucher (17%) > Perforation des sorts > Dégâts des sorts > Hâte > Dégâts de feu > Dégâts d'ombre > Critique > Intelligence > Mp5 > Esprit"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Warlock",
+        "specName": "Destruction"
+      },
       "weights": {
+        "HIT_RATING": 1.5,
+        "SPELL_PENETRATION": 1.05,
         "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_SHADOW": 1,
-        "SPELL_DAMAGE_FIRE": 0.4,
-        "SPELL_HIT_PCT": 14,
-        "SPELL_CRIT_PCT": 9,
-        "INTELLECT": 0.3,
-        "STAMINA": 0.3,
-        "CRIT_RATING": 0.9,
-        "HIT_RATING": 1.4,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.72
+        "HASTE_RATING": 0.9,
+        "SPELL_DAMAGE_FIRE": 0.85,
+        "SPELL_DAMAGE_SHADOW": 0.8,
+        "CRIT_RATING": 0.7,
+        "INTELLECT": 0.35,
+        "MANA_REGENERATION": 0.25,
+        "SPIRIT": 0.15,
+        "STAMINA": 0.15
       }
     },
     "druid-balance": {
@@ -521,45 +1049,136 @@
         "en": "Balance",
         "fr": "Équilibre"
       },
-      "weights": {
-        "SPELL_DAMAGE_DONE": 1,
-        "SPELL_DAMAGE_ARCANE": 0.6,
-        "SPELL_DAMAGE_NATURE": 0.6,
-        "SPELL_HIT_PCT": 12,
-        "SPELL_CRIT_PCT": 11,
-        "INTELLECT": 0.4,
-        "STAMINA": 0.2,
-        "MANA_REGENERATION": 1,
-        "CRIT_RATING": 1.1,
-        "HIT_RATING": 1.2,
-        "SPELL_POWER": 1,
-        "HASTE_RATING": 0.88
-      }
-    },
-    "druid-feral-combat": {
-      "classId": 11,
-      "name": {
-        "en": "Feral Combat",
-        "fr": "Combat farouche"
+      "role": "dps",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/balance-druid/bis-gear-and-stats",
+        "updated": "2026-11-30"
+      },
+      "priority": {
+        "en": "Spell piercing > Hit (17%) > Haste > Spell damage > Crit > Arcane damage > Nature damage > Intellect > MP5 > Spirit",
+        "fr": "Perforation des sorts > Toucher (17%) > Hâte > Dégâts des sorts > Critique > Dégâts des arcanes > Dégâts de nature > Intelligence > Mp5 > Esprit"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 17,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Druid",
+        "specName": "Balance"
       },
       "weights": {
-        "STRENGTH": 2.4,
-        "AGILITY": 2,
+        "SPELL_PENETRATION": 1.6,
+        "HIT_RATING": 1.5,
+        "HASTE_RATING": 1.2,
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_POWER": 1,
+        "CRIT_RATING": 0.9,
+        "SPELL_DAMAGE_ARCANE": 0.8,
+        "SPELL_DAMAGE_NATURE": 0.75,
+        "INTELLECT": 0.45,
+        "MANA_REGENERATION": 0.35,
+        "SPIRIT": 0.15,
+        "STAMINA": 0.1
+      }
+    },
+    "druid-feral-dps": {
+      "classId": 11,
+      "name": {
+        "en": "Feral (cat)",
+        "fr": "Farouche (félin)"
+      },
+      "role": "dps",
+      "tree": "feral-combat",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/bis-gear-and-stats",
+        "updated": "2026-12-02"
+      },
+      "priority": {
+        "en": "Weapon DPS > Strength > Agility > Crit > Hit (8%) > Expertise (6.5%) > Haste > Spirit > Intellect > Stamina",
+        "fr": "DPS de l'arme > Force > Agilité > Critique > Toucher (8%) > Expertise (6,5%) > Hâte > Esprit > Intelligence > Endurance"
+      },
+      "caps": {
+        "HIT": {
+          "cap": 8,
+          "after": 0.05
+        },
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0
+        }
+      },
+      "wcl": {
+        "className": "Druid",
+        "specName": "Feral"
+      },
+      "weights": {
+        "WEAPON_DPS": 14,
+        "STRENGTH": 2,
+        "AGILITY": 1.9,
+        "CRIT_RATING": 1.6,
+        "HIT_RATING": 1.5,
+        "EXPERTISE_RATING": 1.3,
+        "HASTE_RATING": 1,
         "ATTACK_POWER": 1,
-        "CRIT_PCT": 22,
-        "HIT_PCT": 20,
-        "STAMINA": 0.8,
-        "ARMOR": 0.05,
-        "DEFENSE": 0.5,
-        "DODGE_PCT": 5,
-        "CRIT_RATING": 2.2,
-        "HIT_RATING": 2.0,
-        "DODGE_RATING": 0.5,
-        "DEFENSE_SKILL_RATING": 0.5,
+        "SPIRIT": 0.1,
+        "INTELLECT": 0.08,
+        "STAMINA": 0.05
+      }
+    },
+    "druid-feral-tank": {
+      "classId": 11,
+      "name": {
+        "en": "Feral (bear)",
+        "fr": "Farouche (ours)"
+      },
+      "role": "tank",
+      "tree": "feral-combat",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/feral-tank-druid/bis-gear-and-stats",
+        "updated": "2026-12-11"
+      },
+      "priority": {
+        "en": "Expertise (6.5%) > Hit (8%) > Crit > Haste > Weapon DPS > Dodge > Defense (440) > Stamina > Agility > Strength > Attack power > Armor",
+        "fr": "Expertise (6,5%) > Toucher (8%) > Critique > Hâte > DPS de l'arme > Esquive > Défense (440) > Endurance > Agilité > Force > Puissance d'attaque > Armure"
+      },
+      "caps": {
+        "EXPERTISE": {
+          "cap": 6.5,
+          "after": 0.5
+        },
+        "HIT": {
+          "cap": 8,
+          "after": 0.05
+        },
+        "DEFENSE": {
+          "cap": 440,
+          "after": 0.6
+        }
+      },
+      "wcl": {
+        "className": "Druid",
+        "specName": "Guardian"
+      },
+      "weights": {
+        "WEAPON_DPS": 10,
         "EXPERTISE_RATING": 1.6,
-        "EXTRA_ARMOR": 0.05,
-        "HEALTH_REGEN": 0.3,
-        "HASTE_RATING": 1.76
+        "HIT_RATING": 1.5,
+        "CRIT_RATING": 1.3,
+        "HASTE_RATING": 1.2,
+        "DODGE_RATING": 1.1,
+        "DEFENSE_SKILL_RATING": 1.05,
+        "STAMINA": 1,
+        "AGILITY": 0.9,
+        "STRENGTH": 0.6,
+        "ATTACK_POWER": 0.3,
+        "HEALTH_REGEN": 0.2,
+        "ARMOR": 0.04,
+        "EXTRA_ARMOR": 0.02
       }
     },
     "druid-restoration": {
@@ -568,16 +1187,30 @@
         "en": "Restoration",
         "fr": "Restauration"
       },
+      "role": "healer",
+      "source": {
+        "name": "Method.gg",
+        "url": "https://www.method.gg/wow-forever/class-guides/restoration-druid/bis-gear-and-stats",
+        "updated": "2026-12-13"
+      },
+      "priority": {
+        "en": "Healing power > Intellect > Spirit > MP5 > Crit > Haste",
+        "fr": "Puissance des soins > Intelligence > Esprit > Mp5 > Critique > Hâte"
+      },
+      "wcl": {
+        "className": "Druid",
+        "specName": "Restoration",
+        "metric": "hps"
+      },
       "weights": {
         "SPELL_HEALING_DONE": 1,
-        "INTELLECT": 0.7,
-        "SPIRIT": 0.6,
-        "MANA_REGENERATION": 2.5,
-        "SPELL_CRIT_PCT": 7,
-        "STAMINA": 0.1,
-        "CRIT_RATING": 0.7,
         "SPELL_POWER": 1,
-        "HASTE_RATING": 0.56
+        "INTELLECT": 0.75,
+        "SPIRIT": 0.6,
+        "MANA_REGENERATION": 0.55,
+        "CRIT_RATING": 0.35,
+        "HASTE_RATING": 0.3,
+        "STAMINA": 0.1
       }
     }
   }

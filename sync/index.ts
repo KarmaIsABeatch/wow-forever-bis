@@ -16,9 +16,10 @@ import { itemFromPayload, l10n, mergeItem, stubFromAtlasLoot } from "./catalog.j
 import { readAddonExport, type AddonExport } from "./addon-import.js";
 import type { LootConfig } from "./atlasloot.js";
 import {
-  bisCompletion, computeBis, computeWishlist, makeScorer, upgradeFor,
+  bisCompletion, computeBis, computeWishlist, makeScorer, upgradeFor, weightOf,
   type BonusTable, type CharContext, type CuratedBis,
 } from "./upgrades.js";
+import { capsFor, chooseSpec, readTalents, weightsFor } from "./specs.js";
 import { CLASSES, equipSlotOf, slotGroupOf } from "../shared/gamedata.js";
 import type {
   CatalogItem, CharacterData, EquipSlot, EquippedItem, ItemSource, L10n, LootRaid, Meta,
@@ -319,36 +320,15 @@ async function main() {
   const tokenIds = new Set(Object.keys(loot.tokens).map(Number));
   const poolItems = [...catalog.values()].filter((i) => slotGroupOf(i.inventoryType) && !tokenIds.has(i.id) && !i.statsUnknown);
   const unweighted = new Set<string>();
-  const allWeighted = new Set(Object.values(weightsFile.specs).flatMap((s) => Object.keys(s.weights)));
-  for (const i of poolItems) for (const st of Object.keys(i.stats)) if (!allWeighted.has(st)) unweighted.add(st);
+  const allWeights = Object.values(weightsFile.specs).flatMap((s) => [s.weights, ...Object.values(s.talentWeights ?? {})]);
+  for (const i of poolItems) for (const st of Object.keys(i.stats)) if (!allWeights.some((w) => weightOf(w, st))) unweighted.add(st);
+  const talentCheck = { read: 0, hitTexts: new Set<string>() };
 
   const characters: CharacterData[] = [];
   const contexts = new Map<number, CharContext>();
   for (const f of fetched) {
     const p = f.profile;
     const classId: number = p.character_class?.id;
-    const cls = CLASSES[classId];
-
-    // Spec: override > most talent points > first spec of the class in the weights file
-    const groups: Json[] = f.specs?.specialization_groups ?? [];
-    const active = groups.find((g) => g.is_active) ?? groups[0];
-    const talentPoints = (active?.specializations ?? []).map((s: Json) => ({
-      name: l10n(s.specialization_name ?? s.specialization?.name), points: s.spent_points ?? 0,
-    }));
-    const top = [...talentPoints].sort((a, b) => b.points - a.points)[0];
-    let specKey = "";
-    let specSource: CharacterData["specSource"] = "default";
-    const override = cfg.specOverrides[f.slug];
-    if (override && weightsFile.specs[override]) {
-      specKey = override; specSource = "override";
-    } else if (top && top.points > 0 && cls) {
-      const guess = `${cls.slug}-${slugify(top.name.en)}`;
-      specKey = weightsFile.specs[guess] ? guess
-        : Object.keys(weightsFile.specs).find((k) => k.startsWith(guess) || guess.startsWith(k)) ?? "";
-      if (specKey) specSource = "talents";
-    }
-    if (!specKey) specKey = Object.keys(weightsFile.specs).find((k) => weightsFile.specs[k].classId === classId) ?? "";
-    const spec = weightsFile.specs[specKey];
 
     const equippedItems: Partial<Record<EquipSlot, CatalogItem>> = {};
     const enchants: Partial<Record<EquipSlot, L10n>> = {};
@@ -361,8 +341,29 @@ async function main() {
       if (ench?.display_string) enchants[slot] = l10n(ench.display_string);
     }
 
+    // Spec: override > most talent points (the gear splits cat and bear) > first spec of the class
+    const groups: Json[] = f.specs?.specialization_groups ?? [];
+    const active = groups.find((g) => g.is_active) ?? groups[0];
+    const talentPoints = (active?.specializations ?? []).map((s: Json) => ({
+      name: l10n(s.specialization_name ?? s.specialization?.name), points: s.spent_points ?? 0,
+    }));
+    const top = [...talentPoints].sort((a, b) => b.points - a.points)[0];
+    const { specKey, source: specSource } = chooseSpec({
+      specs: weightsFile.specs, classId, override: cfg.specOverrides[f.slug],
+      topTree: top && top.points > 0 ? top.name.en : undefined, equipped: equippedItems,
+    });
+    const spec = weightsFile.specs[specKey];
+
+    // Talents: some change the weights (talentWeights), and their hit counts toward the hit cap
+    const talents = readTalents(active);
+    if (talents.found) talentCheck.read++;
+    for (const t of talents.hitTexts) talentCheck.hitTexts.add(t);
+    const { weights, applied } = weightsFor(spec, talents);
+    const caps = capsFor(spec, weights, equippedItems, talents);
+
     const ctx: CharContext = {
-      classId, level: p.level ?? 60, specKey, weights: spec?.weights ?? {}, bonus: bonusCfg.bonus ?? {}, equipped: equippedItems,
+      classId, level: p.level ?? 60, specKey, weights, bonus: bonusCfg.bonus ?? {}, equipped: equippedItems,
+      caps: caps.states, shield: !!spec?.shield,
     };
     contexts.set(p.id, ctx);
     const score = makeScorer(ctx);
@@ -371,7 +372,7 @@ async function main() {
     const wishlist = computeWishlist(ctx, poolItems, bisIds, score);
 
     const equipped: EquippedItem[] = (Object.entries(equippedItems) as [EquipSlot, CatalogItem][]).map(([slot, it]) => ({
-      slot, itemId: it.id, score: score(it), ...(enchants[slot] ? { enchant: enchants[slot] } : {}),
+      slot, itemId: it.id, score: score(it, slot === "off_hand"), ...(enchants[slot] ? { enchant: enchants[slot] } : {}),
     }));
     const ilvls = Object.values(equippedItems).map((i) => i?.itemLevel).filter((x): x is number => !!x);
 
@@ -379,6 +380,8 @@ async function main() {
       id: p.id, slug: f.slug, name: p.name, surname: p.surname ?? "", level: p.level, rank: f.rank,
       classId, className: l10n(p.character_class?.name), specKey,
       specName: spec?.name ?? { en: "?", fr: "?" }, specSource, talentPoints,
+      ...(caps.status.length ? { caps: caps.status } : {}),
+      ...(applied.length ? { talentAdjust: applied } : {}),
       avatar: f.avatar, equipped, bis, bisCompletion: bisCompletion(bis),
       avgItemLevel: ilvls.length ? Math.round((ilvls.reduce((a, b) => a + b, 0) / ilvls.length) * 10) / 10 : null,
       itemLevelKnown: ilvls.length, wishlist, updatedAt: startedAt, stale: false,
@@ -474,6 +477,7 @@ async function main() {
     raiderCount: characters.length, staleCount: characters.filter((c) => c.stale).length,
     errors, catalogSize: catalog.size, unweightedStats: [...unweighted].sort(),
     ...(addonInfo ? { addonExport: addonInfo } : {}),
+    talentCheck: { read: talentCheck.read, hitTexts: [...talentCheck.hitTexts].sort().slice(0, 30) },
   };
   await writeJson(path.join(OUT, "meta.json"), meta);
   await writeJson(path.join(CACHE, "catalog.json"), [...catalog.values()].sort((a, b) => a.id - b.id));

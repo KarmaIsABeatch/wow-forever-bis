@@ -73,13 +73,18 @@ All files are in the `config` folder. Each has a `_help` line explaining it.
 | `excludeRaiders` | Remove characters (alts, retired raiders), same format. |
 | `specOverrides` | Force a spec when the guess from talents is wrong: `{ "thrall-exemple": "shaman-restoration" }` |
 
-Spec names you can use are the keys in `stat-weights.json` (e.g. `warrior-protection`, `druid-feral-combat`, `priest-holy`).
+Spec names you can use are the keys in `stat-weights.json` (e.g. `warrior-protection`, `druid-feral-tank`, `druid-feral-dps`, `priest-holy`). Feral druids are split into bear (`druid-feral-tank`) and cat (`druid-feral-dps`): the site picks one from the gear (defense, dodge and bonus armor mean bear), and `specOverrides` fixes it when it guesses wrong.
 
 ### `stat-weights.json`: how much each stat is worth per spec
 - Item score = sum of (stat × weight). Bigger weight = the stat matters more.
-- The starting values are **provisional** (based on public Classic stat priorities) and the site says so. When the guild agrees on better values, change them here and set `"provisional": false`.
-- Stat names: `STRENGTH`, `AGILITY`, `STAMINA`, `INTELLECT`, `SPIRIT`, `ATTACK_POWER`, `RANGED_ATTACK_POWER`, `SPELL_DAMAGE_DONE`, `SPELL_HEALING_DONE`, `MANA_REGENERATION` (mp5), `CRIT_PCT`, `HIT_PCT`, `SPELL_CRIT_PCT`, `SPELL_HIT_PCT`, `SPELL_DAMAGE_FIRE` (and `_FROST`, `_SHADOW`, `_ARCANE`, `_NATURE`, `_HOLY`), `DEFENSE`, `DODGE_PCT`, `PARRY_PCT`, `BLOCK_PCT`, `BLOCK_VALUE`, `ARMOR`, `WEAPON_DPS`, `RANGED_DPS`.
-- The **About** page lists stats seen on items that have no weight yet.
+- The values follow each spec's current WoW Forever guide (Method.gg, and Icy Veins for Discipline Priest and Restoration Shaman). Each spec says which guide (`source`, with its date) and the guide's stat order (`priority`). When a guide changes, adjust the weights to the new order and update `source.updated`.
+- Units: physical specs count in attack power, casters in spell damage, healers in healing power, tanks in stamina. Ratings: 10 hit / crit / haste / expertise / dodge / parry rating = 1%.
+- Stat names: `STRENGTH`, `AGILITY`, `STAMINA`, `INTELLECT`, `SPIRIT`, `ATTACK_POWER`, `RANGED_ATTACK_POWER`, `SPELL_POWER` (damage and healing), `SPELL_DAMAGE_DONE`, `SPELL_HEALING_DONE`, `MANA_REGENERATION` (mp5), `HIT_RATING`, `CRIT_RATING`, `HASTE_RATING`, `EXPERTISE_RATING`, `DEFENSE_SKILL_RATING`, `DODGE_RATING`, `PARRY_RATING`, `BLOCK_RATING`, `BLOCK_VALUE`, `SPELL_PENETRATION`, `SPELL_DAMAGE_FIRE` (and `_FROST`, `_SHADOW`, `_ARCANE`, `_NATURE`, `_HOLY`), `ARMOR` (the item's armor value, tanks), `EXTRA_ARMOR`, `WEAPON_DPS`, `OFFHAND_DPS` (weapon in the off hand), `RANGED_DPS`.
+- `caps`: hit, expertise and defense stop being worth much past a cap. `"HIT": { "cap": 8, "after": 0.35 }` means hit counts fully up to 8% from gear (+ talents), then 35% of its weight. The character page shows where each raider stands.
+- `talentWeights`: weights that change with a talent, e.g. hunters with **Careful Aim** value Intellect like Agility.
+- `shield: true`: a tank who keeps a one-hand weapon and a shield.
+- Armor pieces in BiS lists and upgrades are always the class's own armor type (plate for warriors and paladins, mail for hunters and shamans, leather for rogues and druids).
+- The **About** page shows each spec's guide, stat order and caps, and lists stats seen on items that have no weight yet.
 
 ### `bis/<spec>.json`: curated BiS lists (optional)
 Copy `bis/_example.json` to e.g. `bis/shaman-restoration.json` (on GitHub: open `_example.json`, copy its content, go back to the `bis` folder → **Add file** → **Create new file**). For each slot list item IDs from best to worst. A list decides the order; the score fills the gaps.

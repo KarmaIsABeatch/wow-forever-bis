@@ -26,8 +26,15 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 - Addon v2 keeps only the tooltip lines the sync reads (Equip/Use/Chance on hit, Classes, Unique, weapon Speed; EN + FR), so other addons' text (character names) never reaches the public repo. It runs by itself 20 s after login and also saves AtlasLoot's raid lists (`AtlasLootForeverJournal.RAIDS`/`RAID_LOOT`, `AtlasLootForeverJournalTier1`) as `db.loot`. The sync uses those lists (via `sync/atlasloot.ts` `buildLoot`, shared with the importer) instead of `config/loot-atlasloot.json` when present; `config/loot.json` corrections still apply on top.
 - Forever stat types include ratings (`CRIT_RATING`, `HIT_RATING`, `DODGE_RATING`, `PARRY_RATING`, `EXPERTISE_RATING`, `DEFENSE_SKILL_RATING`), `SPELL_POWER`, `EXTRA_ARMOR`.
 
+## Warcraft Logs (spike 18 Dec 2026)
+- Forever logs: `https://forever.warcraftlogs.com`, GraphQL `/api/v2/client`, token from `/oauth/token` (client credentials, Basic auth). Secrets `WCL_CLIENT_ID`, `WCL_CLIENT_SECRET`.
+- The key must be opted in ("Use New Limits", Web API section of the Forever profile), else every query is 401. Free key: 1000 points/hour.
+- Zones 3001 Onyxia (encounter 251084), 3002 Hyjal Summit (3337–3349), 3003 Barrow Deeps (3483–3491). Class/spec slugs as in game, `BeastMastery`; druids have `Feral` and `Guardian`.
+- `encounter.characterRankings(className, specName, metric, includeCombatantInfo: true)`: 100 rankings, ~7 points, each with `gear[18]` (`id`, `name`, `quality`, `icon`, `itemLevel`; index 3 shirt, 14 back, 15–17 weapons) and talents. Never store or show player names (API terms); keep only aggregated item counts and credit Warcraft Logs.
+- `npm run wcl-spike` / workflow "Warcraft Logs spike" reports into the run's annotations (readable with `gh api .../check-runs/{id}/annotations`).
+
 ## Layout
-- `sync/` writer (Node): `blizzard.ts` (API), `catalog.ts` (payload → CatalogItem), `upgrades.ts` (pure scoring/BiS), `index.ts` (orchestration).
+- `sync/` writer (Node): `blizzard.ts` (API), `wcl.ts` (all Warcraft Logs calls), `catalog.ts` (payload → CatalogItem), `upgrades.ts` (pure scoring/BiS, caps, armor-type and shield rules), `specs.ts` (spec choice, talents, caps per character), `index.ts` (orchestration).
 - `shared/` types + game rules used by both sides. `web/` Vite + React + Tailwind reader. `config/` officer-editable JSON.
 - `tools/uploader/`: Windows uploader (PowerShell 5.1, no admin) that PUTs `imports/MinuitBisExport.lua` through the Contents API when the export changes (fingerprint = sorted lines without scan times). Scheduled task every 15 min + at logon via `conhost.exe --headless` (no window; VBScript is being retired). Token = fine-grained PAT (Contents write, this repo only), DPAPI-encrypted. It refuses v1 exports, unfinished scans, cut files and any `|x` formatting code. `.ps1` files must stay UTF-8 **with BOM** (PS 5.1 reads BOM-less files as ANSI); `.bat` files CRLF. The workflow zips it with the addon as `dist/MinuitBisUploader.zip`.
 - Output: `web/public/data/` (committed by the workflow), cache: `data/catalog.json`, `data/static-misses.json`.

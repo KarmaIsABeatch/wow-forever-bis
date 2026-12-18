@@ -29,8 +29,10 @@ export function About() {
 
       <div className="panel p-4">
         <h2 className="font-display text-lg font-semibold text-gold">{t("about.weightsTitle")}</h2>
-        {weights?.provisional ? (
-          <p className="mt-1 rounded bg-amber-900/30 px-3 py-2 text-sm text-amber-200">{pick(weights.note)}</p>
+        {weights?.note ? (
+          <p className={weights.provisional ? "mt-1 rounded bg-amber-900/30 px-3 py-2 text-sm text-amber-200" : "mt-1 text-sm text-muted"}>
+            {pick(weights.note)}
+          </p>
         ) : null}
         <label className="mt-3 block text-sm">
           {t("about.weightsSpec")}{" "}
@@ -45,6 +47,43 @@ export function About() {
             })}
           </select>
         </label>
+        {w?.source ? (
+          <p className="mt-3 text-sm">
+            {t("about.weightsSource")}:{" "}
+            <a href={w.source.url} target="_blank" rel="noreferrer" className="text-gold underline decoration-gold/40 hover:decoration-gold">
+              {w.source.name}
+            </a>{" "}
+            <span className="text-muted">({t("about.weightsUpdated", { date: w.source.updated })})</span>
+          </p>
+        ) : null}
+        {w?.priority ? (
+          <p className="mt-1 text-sm">
+            <span className="text-muted">{t("about.weightsPriority")}:</span> {pick(w.priority)}
+          </p>
+        ) : null}
+        {w?.caps && Object.keys(w.caps).length ? (
+          <ul className="mt-2 space-y-0.5 text-sm">
+            {Object.entries(w.caps).map(([g, c]) =>
+              c ? (
+                <li key={g}>
+                  <span className="text-muted">{t(`cap.${g}`)}:</span>{" "}
+                  {t(c.after > 0 ? "about.capRule" : "about.capRuleZero", {
+                    cap: g === "DEFENSE" ? String(c.cap) : `${c.cap}%`, after: String(Math.round(c.after * 100)),
+                  })}
+                  {c.talent ? <> {t("about.capTalent", { n: `${c.talent}%` })}</> : null}
+                </li>
+              ) : null,
+            )}
+          </ul>
+        ) : null}
+        {w?.shield ? <p className="mt-1 text-sm text-muted">{t("about.shieldRule")}</p> : null}
+        {w?.talentWeights
+          ? Object.entries(w.talentWeights).map(([talent, extra]) => (
+              <p key={talent} className="mt-1 text-sm text-muted">
+                {t("about.talentRule", { talent, stats: Object.entries(extra).map(([k, v]) => `${statLabel(t, k)} ${v}`).join(", ") })}
+              </p>
+            ))
+          : null}
         {w ? (
           <table className="mt-3 w-full max-w-md text-sm">
             <tbody>

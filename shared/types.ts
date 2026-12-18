@@ -107,6 +107,10 @@ export interface CharacterData {
   specName: L10n;
   specSource: "talents" | "override" | "default";
   talentPoints: { name: L10n; points: number }[];
+  /** Hit / expertise / defense against their caps, for specs that have caps. */
+  caps?: CapStatus[];
+  /** Talents that changed the weights (English names, e.g. "Careful Aim"). */
+  talentAdjust?: string[];
   avatar?: string;
   equipped: EquippedItem[];
   bis: BisSlot[];
@@ -161,10 +165,53 @@ export interface LootRaid {
   bosses: LootBoss[];
 }
 
+/** Stats with a cap: HIT and EXPERTISE in %, DEFENSE in defense skill (base 300 at level 60). */
+export type CapGroup = "HIT" | "EXPERTISE" | "DEFENSE";
+
+/** Past `cap`, the stat counts `after` x its weight. `talent` = % the usual talents add when they can't be read. */
+export interface CapRule {
+  cap: number;
+  after: number;
+  talent?: number;
+}
+
+export interface SpecWeights {
+  classId: number;
+  name: L10n;
+  role?: "dps" | "tank" | "healer";
+  /** Talent tree slug when it differs from the key (Feral Combat is split into cat and bear). */
+  tree?: string;
+  /** Guide the weights follow. */
+  source?: { name: string; url: string; updated: string };
+  /** The guide's stat order, as written there. */
+  priority?: L10n;
+  caps?: Partial<Record<CapGroup, CapRule>>;
+  /** Tank who keeps a one-hand weapon and a shield: no two-handers or other off-hands in BiS and upgrades. */
+  shield?: boolean;
+  /** Weights that replace the normal ones when the character has this talent (English name). */
+  talentWeights?: Record<string, Record<string, number>>;
+  /** Class and spec names on Warcraft Logs. */
+  wcl?: { className: string; specName: string; metric?: "dps" | "hps" };
+  weights: Record<string, number>;
+}
+
 export interface WeightsFile {
   provisional: boolean;
   note?: L10n;
-  specs: Record<string, { classId: number; name: L10n; weights: Record<string, number> }>;
+  specs: Record<string, SpecWeights>;
+}
+
+/** Where a character stands against one cap (shown on the character page). */
+export interface CapStatus {
+  group: CapGroup;
+  /** Total now: base + talents + gear, in % (defense: skill). */
+  value: number;
+  cap: number;
+  /** Part that comes from gear. */
+  gear: number;
+  /** Part that comes from talents (read from the talents, or the guide's usual value). */
+  talent: number;
+  talentSource?: "talents" | "guide";
 }
 
 export interface Meta {
@@ -183,4 +230,6 @@ export interface Meta {
    * read from AtlasLoot; "importer" = config/loot-atlasloot.json.
    */
   addonExport?: { items: number; locale: string; at?: string; lootSource?: "export" | "importer" };
+  /** How many raiders' talents could be read, and the talent texts that mention hit (to check the hit cap reading). */
+  talentCheck?: { read: number; hitTexts: string[] };
 }
