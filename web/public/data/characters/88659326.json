@@ -384,6 +384,15 @@
    "isBis": false
   },
   {
+   "itemId": 17904,
+   "slot": "trinket",
+   "gain": 21,
+   "replaces": [
+    11819
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 13213,
    "slot": "trinket",
    "gain": 20,
@@ -735,6 +744,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T17:19:45.381Z",
+ "updatedAt": "2026-12-18T17:53:50.850Z",
  "stale": false
 }

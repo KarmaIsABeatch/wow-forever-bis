@@ -119,7 +119,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 19812,
+   "itemId": 17904,
    "score": 0
   },
   {
@@ -262,8 +262,8 @@
   }
  ],
  "bisCompletion": 0,
- "avgItemLevel": 65,
- "itemLevelKnown": 4,
+ "avgItemLevel": 64,
+ "itemLevelKnown": 5,
  "wishlist": [
   {
    "itemId": 278477,
@@ -820,6 +820,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T17:19:45.381Z",
+ "updatedAt": "2026-12-18T17:53:50.850Z",
  "stale": false
 }

@@ -5,14 +5,14 @@
   "memberCount": 164
  },
  "region": "eu",
- "generatedAt": "2026-12-18T17:19:45.381Z",
- "lastSuccessAt": "2026-12-18T17:19:45.381Z",
+ "generatedAt": "2026-12-18T17:53:50.850Z",
+ "lastSuccessAt": "2026-12-18T17:53:50.850Z",
  "raiderCount": 51,
  "staleCount": 0,
  "errors": [
   "sanglier-lehardi: profile HTTP 404, equipment HTTP 404 (no earlier data)"
  ],
- "catalogSize": 759,
+ "catalogSize": 770,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -30,6 +30,7 @@
   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD",
   "BONUS_STAT_PHYSICAL_DAMAGE_DONE",
   "BONUS_STAT_SPELL_DAMAGE_VS_BEAST",
+  "BONUS_STAT_SPELL_DAMAGE_VS_DEMON",
   "BONUS_STAT_SPELL_DAMAGE_VS_HUMANOID",
   "BONUS_STAT_SPELL_DAMAGE_VS_UNDEAD",
   "FIRE_RESISTANCE",

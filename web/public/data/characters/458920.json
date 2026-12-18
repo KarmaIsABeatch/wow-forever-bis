@@ -311,15 +311,6 @@
    "isBis": false
   },
   {
-   "itemId": 278209,
-   "slot": "weapons",
-   "gain": 89.3,
-   "replaces": [
-    13360
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278422,
    "slot": "chest",
    "gain": 38.6,
@@ -743,6 +734,6 @@
    "isBis": true
   }
  ],
- "updatedAt": "2026-12-18T17:19:45.381Z",
+ "updatedAt": "2026-12-18T17:53:50.850Z",
  "stale": false
 }

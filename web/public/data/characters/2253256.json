@@ -252,15 +252,8 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278209,
-   "score": 112.4,
-   "owned": false,
-   "curated": false
-  },
-  {
-   "slot": "off_hand",
-   "itemId": 278658,
-   "score": 37.6,
+   "itemId": 278229,
+   "score": 144.8,
    "owned": false,
    "curated": false
   },
@@ -272,7 +265,7 @@
    "curated": false
   }
  ],
- "bisCompletion": 18,
+ "bisCompletion": 19,
  "avgItemLevel": 65.2,
  "itemLevelKnown": 5,
  "wishlist": [
@@ -283,15 +276,6 @@
    "replaces": [
     13964,
     22253
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278209,
-   "slot": "weapons",
-   "gain": 109.2,
-   "replaces": [
-    13964
    ],
    "isBis": true
   },
@@ -393,7 +377,7 @@
    "replaces": [
     22253
    ],
-   "isBis": true
+   "isBis": false
   },
   {
    "itemId": 278210,
@@ -521,6 +505,15 @@
     12543
    ],
    "isBis": true
+  },
+  {
+   "itemId": 278209,
+   "slot": "weapons",
+   "gain": 11.2,
+   "replaces": [
+    13964
+   ],
+   "isBis": false
   },
   {
    "itemId": 276744,
@@ -820,6 +813,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T17:19:45.381Z",
+ "updatedAt": "2026-12-18T17:53:50.850Z",
  "stale": false
 }

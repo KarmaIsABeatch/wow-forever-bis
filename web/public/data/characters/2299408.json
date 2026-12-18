@@ -251,16 +251,16 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 278208,
-   "score": 30,
+   "itemId": 17904,
+   "score": 37.8,
    "owned": false,
    "curated": false
   },
   {
    "slot": "trinket_2",
-   "itemId": 272440,
-   "score": 19.5,
-   "owned": true,
+   "itemId": 278208,
+   "score": 30,
+   "owned": false,
    "curated": false
   },
   {
@@ -278,7 +278,7 @@
    "curated": false
   }
  ],
- "bisCompletion": 6,
+ "bisCompletion": 0,
  "avgItemLevel": 65.5,
  "itemLevelKnown": 6,
  "wishlist": [
@@ -351,6 +351,15 @@
     12602
    ],
    "isBis": false
+  },
+  {
+   "itemId": 17904,
+   "slot": "trinket",
+   "gain": 37.8,
+   "replaces": [
+    22321
+   ],
+   "isBis": true
   },
   {
    "itemId": 278224,
@@ -824,17 +833,8 @@
     279512
    ],
    "isBis": true
-  },
-  {
-   "itemId": 278500,
-   "slot": "chest",
-   "gain": 7.7,
-   "replaces": [
-    226992
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T17:19:45.381Z",
+ "updatedAt": "2026-12-18T17:53:50.850Z",
  "stale": false
 }

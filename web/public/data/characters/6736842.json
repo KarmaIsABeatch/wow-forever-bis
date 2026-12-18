@@ -254,15 +254,15 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 278208,
-   "score": 30,
+   "itemId": 17904,
+   "score": 37.8,
    "owned": false,
    "curated": false
   },
   {
    "slot": "trinket_2",
-   "itemId": 272440,
-   "score": 19.5,
+   "itemId": 278208,
+   "score": 30,
    "owned": false,
    "curated": false
   },
@@ -602,6 +602,15 @@
    "isBis": false
   },
   {
+   "itemId": 17904,
+   "slot": "trinket",
+   "gain": 32.2,
+   "replaces": [
+    270275
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278550,
    "slot": "back",
    "gain": 31.1,
@@ -838,17 +847,8 @@
     226867
    ],
    "isBis": false
-  },
-  {
-   "itemId": 278216,
-   "slot": "weapons",
-   "gain": 13.5,
-   "replaces": [
-    13529
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T17:19:45.381Z",
+ "updatedAt": "2026-12-18T17:53:50.850Z",
  "stale": false
 }

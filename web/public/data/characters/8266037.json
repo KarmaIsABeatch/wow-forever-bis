@@ -227,15 +227,8 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278209,
-   "score": 112.4,
-   "owned": false,
-   "curated": false
-  },
-  {
-   "slot": "off_hand",
-   "itemId": 278658,
-   "score": 37.6,
+   "itemId": 278229,
+   "score": 144.8,
    "owned": false,
    "curated": false
   },
@@ -247,7 +240,7 @@
    "curated": false
   }
  ],
- "bisCompletion": 12,
+ "bisCompletion": 13,
  "avgItemLevel": 56.3,
  "itemLevelKnown": 3,
  "wishlist": [
@@ -255,15 +248,6 @@
    "itemId": 278229,
    "slot": "weapons",
    "gain": 126.4,
-   "replaces": [
-    13161
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278209,
-   "slot": "weapons",
-   "gain": 94,
    "replaces": [
     13161
    ],
@@ -790,8 +774,17 @@
     16666
    ],
    "isBis": false
+  },
+  {
+   "itemId": 272438,
+   "slot": "trinket",
+   "gain": 14,
+   "replaces": [
+    20503
+   ],
+   "isBis": true
   }
  ],
- "updatedAt": "2026-12-18T17:19:45.381Z",
+ "updatedAt": "2026-12-18T17:53:50.850Z",
  "stale": false
 }

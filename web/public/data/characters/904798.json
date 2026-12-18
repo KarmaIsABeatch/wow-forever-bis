@@ -114,7 +114,11 @@
   {
    "slot": "main_hand",
    "itemId": 274270,
-   "score": 642.8
+   "score": 642.8,
+   "enchant": {
+    "en": "Windfury 4",
+    "fr": "Furie-des-vents 4"
+   }
   },
   {
    "slot": "ranged",
@@ -781,6 +785,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T17:19:45.381Z",
+ "updatedAt": "2026-12-18T17:53:50.850Z",
  "stale": false
 }
