@@ -362,7 +362,7 @@
         "resolvedItemId": 278208
        },
        {
-        "characterId": 538629,
+        "characterId": 420049,
         "gain": 1,
         "isBis": false,
         "resolvedItemId": 278208
@@ -374,7 +374,7 @@
         "resolvedItemId": 278208
        },
        {
-        "characterId": 420049,
+        "characterId": 538629,
         "gain": 1,
         "isBis": false,
         "resolvedItemId": 278208
@@ -7885,13 +7885,13 @@
         "resolvedItemId": 278304
        },
        {
-        "characterId": 538629,
+        "characterId": 420049,
         "gain": 18,
         "isBis": true,
         "resolvedItemId": 278304
        },
        {
-        "characterId": 420049,
+        "characterId": 538629,
         "gain": 18,
         "isBis": true,
         "resolvedItemId": 278304
@@ -11571,7 +11571,7 @@
         "resolvedItemId": 278939
        },
        {
-        "characterId": 538629,
+        "characterId": 420049,
         "gain": 1,
         "isBis": false,
         "resolvedItemId": 278939
@@ -11583,7 +11583,7 @@
         "resolvedItemId": 278939
        },
        {
-        "characterId": 420049,
+        "characterId": 538629,
         "gain": 1,
         "isBis": false,
         "resolvedItemId": 278939
@@ -13741,13 +13741,13 @@
         "resolvedItemId": 17064
        },
        {
-        "characterId": 538629,
+        "characterId": 420049,
         "gain": 2.8,
         "isBis": false,
         "resolvedItemId": 17064
        },
        {
-        "characterId": 420049,
+        "characterId": 538629,
         "gain": 2.8,
         "isBis": false,
         "resolvedItemId": 17064
