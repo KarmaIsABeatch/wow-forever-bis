@@ -113,6 +113,12 @@
         "resolvedItemId": 18202
        },
        {
+        "characterId": 601228,
+        "gain": 134.6,
+        "isBis": false,
+        "resolvedItemId": 18202
+       },
+       {
         "characterId": 19246938,
         "gain": 132,
         "isBis": false,
@@ -121,12 +127,6 @@
        {
         "characterId": 36572135,
         "gain": 125.2,
-        "isBis": false,
-        "resolvedItemId": 18202
-       },
-       {
-        "characterId": 601228,
-        "gain": 123.2,
         "isBis": false,
         "resolvedItemId": 18202
        },
@@ -502,13 +502,13 @@
         "resolvedItemId": 278208
        },
        {
-        "characterId": 420049,
+        "characterId": 538629,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
        },
        {
-        "characterId": 538629,
+        "characterId": 420049,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
@@ -532,25 +532,25 @@
         "resolvedItemId": 278208
        },
        {
-        "characterId": 1667784,
-        "gain": 2,
-        "isBis": false,
-        "resolvedItemId": 278208
-       },
-       {
         "characterId": 1647678,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
        },
        {
-        "characterId": 2205664,
+        "characterId": 1667784,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
        },
        {
         "characterId": 2253256,
+        "gain": 2,
+        "isBis": false,
+        "resolvedItemId": 278208
+       },
+       {
+        "characterId": 2205664,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
@@ -731,6 +731,12 @@
        {
         "characterId": 1441804,
         "gain": 17,
+        "isBis": false,
+        "resolvedItemId": 278209
+       },
+       {
+        "characterId": 601228,
+        "gain": 15.7,
         "isBis": false,
         "resolvedItemId": 278209
        }
@@ -1562,14 +1568,14 @@
       "itemId": 278218,
       "candidates": [
        {
-        "characterId": 10485005,
-        "gain": 199.5,
+        "characterId": 601228,
+        "gain": 237.2,
         "isBis": false,
         "resolvedItemId": 278218
        },
        {
-        "characterId": 601228,
-        "gain": 186.4,
+        "characterId": 10485005,
+        "gain": 199.5,
         "isBis": false,
         "resolvedItemId": 278218
        },
@@ -7638,14 +7644,14 @@
         "resolvedItemId": 18203
        },
        {
-        "characterId": 10485005,
-        "gain": 176.8,
+        "characterId": 601228,
+        "gain": 214.5,
         "isBis": false,
         "resolvedItemId": 18203
        },
        {
-        "characterId": 601228,
-        "gain": 163.6,
+        "characterId": 10485005,
+        "gain": 176.8,
         "isBis": false,
         "resolvedItemId": 18203
        },
@@ -7732,14 +7738,14 @@
       "itemId": 278220,
       "candidates": [
        {
-        "characterId": 10485005,
-        "gain": 223.3,
+        "characterId": 601228,
+        "gain": 261,
         "isBis": true,
         "resolvedItemId": 278220
        },
        {
-        "characterId": 601228,
-        "gain": 210.4,
+        "characterId": 10485005,
+        "gain": 223.3,
         "isBis": true,
         "resolvedItemId": 278220
        },
@@ -9273,13 +9279,13 @@
         "resolvedItemId": 278434
        },
        {
-        "characterId": 420049,
+        "characterId": 538629,
         "gain": 3.8,
         "isBis": false,
         "resolvedItemId": 278434
        },
        {
-        "characterId": 538629,
+        "characterId": 420049,
         "gain": 3.8,
         "isBis": false,
         "resolvedItemId": 278434
@@ -10247,6 +10253,12 @@
         "resolvedItemId": 278221
        },
        {
+        "characterId": 601228,
+        "gain": 19.1,
+        "isBis": false,
+        "resolvedItemId": 278221
+       },
+       {
         "characterId": 2299408,
         "gain": 14.8,
         "isBis": false,
@@ -10763,13 +10775,13 @@
         "resolvedItemId": 278304
        },
        {
-        "characterId": 904798,
+        "characterId": 675615,
         "gain": 3.6,
         "isBis": false,
         "resolvedItemId": 278304
        },
        {
-        "characterId": 675615,
+        "characterId": 904798,
         "gain": 3.6,
         "isBis": false,
         "resolvedItemId": 278304
@@ -11506,14 +11518,14 @@
       "itemId": 278224,
       "candidates": [
        {
-        "characterId": 10485005,
-        "gain": 215.5,
+        "characterId": 601228,
+        "gain": 253.2,
         "isBis": true,
         "resolvedItemId": 278224
        },
        {
-        "characterId": 601228,
-        "gain": 202.5,
+        "characterId": 10485005,
+        "gain": 215.5,
         "isBis": true,
         "resolvedItemId": 278224
        },
@@ -12978,14 +12990,14 @@
         "resolvedItemId": 278461
        },
        {
-        "characterId": 10485005,
-        "gain": 205.7,
+        "characterId": 601228,
+        "gain": 243.4,
         "isBis": false,
         "resolvedItemId": 278461
        },
        {
-        "characterId": 601228,
-        "gain": 192.9,
+        "characterId": 10485005,
+        "gain": 205.7,
         "isBis": false,
         "resolvedItemId": 278461
        },
@@ -13621,14 +13633,14 @@
         "resolvedItemId": 278555
        },
        {
-        "characterId": 10485005,
-        "gain": 208.6,
+        "characterId": 601228,
+        "gain": 246.3,
         "isBis": false,
         "resolvedItemId": 278555
        },
        {
-        "characterId": 601228,
-        "gain": 195.6,
+        "characterId": 10485005,
+        "gain": 208.6,
         "isBis": false,
         "resolvedItemId": 278555
        },
@@ -15193,13 +15205,13 @@
         "resolvedItemId": 278939
        },
        {
-        "characterId": 420049,
+        "characterId": 538629,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278939
        },
        {
-        "characterId": 538629,
+        "characterId": 420049,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278939
@@ -17830,14 +17842,14 @@
       "itemId": 17075,
       "candidates": [
        {
-        "characterId": 10485005,
-        "gain": 174.2,
+        "characterId": 601228,
+        "gain": 211.9,
         "isBis": false,
         "resolvedItemId": 17075
        },
        {
-        "characterId": 601228,
-        "gain": 161.2,
+        "characterId": 10485005,
+        "gain": 174.2,
         "isBis": false,
         "resolvedItemId": 17075
        },

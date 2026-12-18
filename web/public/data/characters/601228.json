@@ -10,10 +10,10 @@
   "en": "Rogue",
   "fr": "Voleur"
  },
- "specKey": "rogue-assassination",
+ "specKey": "rogue-combat",
  "specName": {
-  "en": "Assassination",
-  "fr": "Assassinat"
+  "en": "Combat",
+  "fr": "Combat"
  },
  "specSource": "talents",
  "talentPoints": [
@@ -22,21 +22,14 @@
     "en": "Assassination",
     "fr": "Assassinat"
    },
-   "points": 28
+   "points": 21
   },
   {
    "name": {
     "en": "Combat",
     "fr": "Combat"
    },
-   "points": 2
-  },
-  {
-   "name": {
-    "en": "Subtlety",
-    "fr": "Finesse"
-   },
-   "points": 21
+   "points": 30
   }
  ],
  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/140/601228-avatar.jpg",
@@ -107,8 +100,8 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 13209,
-   "score": 0
+   "itemId": 270275,
+   "score": 31.5
   },
   {
    "slot": "back",
@@ -117,17 +110,13 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 15246,
-   "score": 456.8
+   "itemId": 17705,
+   "score": 457.6
   },
   {
    "slot": "off_hand",
    "itemId": 22322,
-   "score": 520.4,
-   "enchant": {
-    "en": "Instant Poison VI (118 |4Charge:Charges;)",
-    "fr": "Poison instantané VI (118 |4charge:charges;)"
-   }
+   "score": 560.7
   },
   {
    "slot": "ranged",
@@ -231,20 +220,20 @@
    "slot": "trinket_2",
    "itemId": 270275,
    "score": 31.5,
-   "owned": false,
+   "owned": true,
    "curated": false
   },
   {
    "slot": "main_hand",
    "itemId": 278220,
-   "score": 667.2,
+   "score": 718.6,
    "owned": false,
    "curated": false
   },
   {
    "slot": "off_hand",
    "itemId": 278224,
-   "score": 659.3,
+   "score": 710.8,
    "owned": false,
    "curated": false
   },
@@ -256,79 +245,97 @@
    "curated": false
   }
  ],
- "bisCompletion": 0,
- "avgItemLevel": 54.3,
- "itemLevelKnown": 3,
+ "bisCompletion": 6,
+ "avgItemLevel": 53.5,
+ "itemLevelKnown": 4,
  "wishlist": [
   {
    "itemId": 278220,
    "slot": "weapons",
-   "gain": 210.4,
+   "gain": 261,
    "replaces": [
-    15246
+    17705
    ],
    "isBis": true
   },
   {
    "itemId": 278224,
    "slot": "weapons",
-   "gain": 202.5,
+   "gain": 253.2,
    "replaces": [
-    15246
+    17705
    ],
    "isBis": true
   },
   {
    "itemId": 278555,
    "slot": "weapons",
-   "gain": 195.6,
+   "gain": 246.3,
    "replaces": [
-    15246
+    17705
    ],
    "isBis": false
   },
   {
    "itemId": 278461,
    "slot": "weapons",
-   "gain": 192.9,
+   "gain": 243.4,
    "replaces": [
-    15246
+    17705
    ],
    "isBis": false
   },
   {
    "itemId": 278218,
    "slot": "weapons",
-   "gain": 186.4,
+   "gain": 237.2,
    "replaces": [
-    15246
+    17705
    ],
    "isBis": false
   },
   {
    "itemId": 18203,
    "slot": "weapons",
-   "gain": 163.6,
+   "gain": 214.5,
    "replaces": [
-    15246
+    17705
    ],
    "isBis": false
   },
   {
    "itemId": 17075,
    "slot": "weapons",
-   "gain": 161.2,
+   "gain": 211.9,
    "replaces": [
-    15246
+    17705
    ],
    "isBis": false
   },
   {
    "itemId": 18202,
    "slot": "weapons",
-   "gain": 123.2,
+   "gain": 134.6,
    "replaces": [
     22322
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 12940,
+   "slot": "weapons",
+   "gain": 115.4,
+   "replaces": [
+    17705
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13368,
+   "slot": "weapons",
+   "gain": 101.5,
+   "replaces": [
+    17705
    ],
    "isBis": false
   },
@@ -342,11 +349,11 @@
    "isBis": true
   },
   {
-   "itemId": 12940,
+   "itemId": 2163,
    "slot": "weapons",
-   "gain": 74.8,
+   "gain": 82.1,
    "replaces": [
-    15246
+    17705
    ],
    "isBis": false
   },
@@ -374,15 +381,6 @@
    "gain": 66.6,
    "replaces": [
     287020
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 13368,
-   "slot": "weapons",
-   "gain": 61.6,
-   "replaces": [
-    15246
    ],
    "isBis": false
   },
@@ -448,15 +446,6 @@
     276746
    ],
    "isBis": true
-  },
-  {
-   "itemId": 2163,
-   "slot": "weapons",
-   "gain": 44,
-   "replaces": [
-    15246
-   ],
-   "isBis": false
   },
   {
    "itemId": 278433,
@@ -540,6 +529,15 @@
    "isBis": false
   },
   {
+   "itemId": 15246,
+   "slot": "weapons",
+   "gain": 36.1,
+   "replaces": [
+    17705
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 280876,
    "slot": "shoulder",
    "gain": 35.6,
@@ -552,15 +550,6 @@
    "itemId": 278939,
    "slot": "trinket",
    "gain": 32,
-   "replaces": [
-    260205
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 270275,
-   "slot": "trinket",
-   "gain": 31.5,
    "replaces": [
     260205
    ],
@@ -711,6 +700,15 @@
    "isBis": true
   },
   {
+   "itemId": 278221,
+   "slot": "weapons",
+   "gain": 19.1,
+   "replaces": [
+    17705
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 280020,
    "slot": "ranged",
    "gain": 18.7,
@@ -790,17 +788,8 @@
     287021
    ],
    "isBis": false
-  },
-  {
-   "itemId": 19984,
-   "slot": "head",
-   "gain": 15.6,
-   "replaces": [
-    287019
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T16:23:25.804Z",
+ "updatedAt": "2026-12-18T16:36:50.375Z",
  "stale": false
 }

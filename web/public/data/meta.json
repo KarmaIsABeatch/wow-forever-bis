@@ -5,14 +5,14 @@
   "memberCount": 164
  },
  "region": "eu",
- "generatedAt": "2026-12-18T16:23:25.804Z",
- "lastSuccessAt": "2026-12-18T16:23:25.804Z",
+ "generatedAt": "2026-12-18T16:36:50.375Z",
+ "lastSuccessAt": "2026-12-18T16:36:50.375Z",
  "raiderCount": 51,
  "staleCount": 0,
  "errors": [
   "sanglier-lehardi: profile HTTP 404, equipment HTTP 404 (no earlier data)"
  ],
- "catalogSize": 758,
+ "catalogSize": 759,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",

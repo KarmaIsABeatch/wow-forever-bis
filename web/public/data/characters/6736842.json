@@ -517,6 +517,15 @@
    "isBis": false
   },
   {
+   "itemId": 17705,
+   "slot": "weapons",
+   "gain": 52.4,
+   "replaces": [
+    13529
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278958,
    "slot": "legs",
    "gain": 46.7,
@@ -838,17 +847,8 @@
     13529
    ],
    "isBis": false
-  },
-  {
-   "itemId": 18689,
-   "slot": "back",
-   "gain": 13.1,
-   "replaces": [
-    272414
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T16:23:25.804Z",
+ "updatedAt": "2026-12-18T16:36:50.375Z",
  "stale": false
 }
