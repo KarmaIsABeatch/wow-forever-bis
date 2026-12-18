@@ -78,6 +78,11 @@ async function main() {
   for (const c of roster) rosterNames.set(fold(c.name), [...(rosterNames.get(fold(c.name)) ?? []), c]);
   const rosterSurnames = new Set(roster.map((c) => fold(c.surname)));
 
+  if (process.env.WCL_FOLLOWUP && process.env.WCL_REPORT) {
+    await followUp(wcl, process.env.WCL_REPORT.trim(), roster);
+    return;
+  }
+
   // 1. Schema of the types we plan to use
   const intro = await q(wcl, "schema", `query {
     report: __type(name: "Report") { fields { name args { name } } }
@@ -347,6 +352,81 @@ async function main() {
     extra.push("No roster member with a server in this report: character rankings not tried.");
   }
   report("Attendance and character rankings", extra.join("\n"));
+}
+
+/** Second pass: how names look (to match them with the roster), what each ranking metric means, deaths, potions. */
+async function followUp(wcl: WclClient, code: string, roster: Json[]) {
+  const rep = await q(wcl, "report players and fights", `query($code: String) { reportData { report(code: $code) {
+    masterData { actors(type: "Player") { id name server subType } }
+    fights { id encounterID kill }
+  } } }`, { code });
+  const r: Json = rep.data?.reportData?.report;
+  if (!r) {
+    report(`Report ${code}`, rep.errors.join("\n") || "no data");
+    return;
+  }
+  const actors: Json[] = (r.masterData?.actors ?? []).filter((a: Json) => a.subType !== "Unknown");
+  const names = actors.map((a) => String(a.name ?? ""));
+  const sets = {
+    "first name": new Set(roster.map((c) => fold(c.name))),
+    "first name + space + surname": new Set(roster.map((c) => fold(`${c.name} ${c.surname}`))),
+    "first name + dash + surname": new Set(roster.map((c) => fold(`${c.name}-${c.surname}`))),
+    "first name + surname, no space": new Set(roster.map((c) => fold(`${c.name}${c.surname}`))),
+    surname: new Set(roster.map((c) => fold(c.surname))),
+  };
+  const lengths = names.map((n) => n.length).sort((a, b) => a - b);
+  const words = names.map((n) => n.trim().split(/\s+/).length);
+  const firstWord = new Set(roster.map((c) => fold(c.name)));
+  report("Name format", [
+    `${actors.length} players (Unknown left out)`,
+    `lengths ${lengths[0]}..${lengths[Math.floor(lengths.length / 2)]}..${lengths[lengths.length - 1]}; words per name: ${[...new Set(words)].join(",")}; with a space ${names.filter((n) => n.includes(" ")).length}; with a dash ${names.filter((n) => n.includes("-")).length}; non-ASCII ${names.filter((n) => /[^\x00-\x7f]/.test(n)).length}`,
+    ...Object.entries(sets).map(([k, set]) => `matches by ${k}: ${names.filter((n) => set.has(fold(n))).length}`),
+    `first word is a roster first name: ${names.filter((n) => firstWord.has(fold(n.split(/\s+/)[0]))).length}`,
+    `roster surnames that appear anywhere in a name: ${names.filter((n) => roster.some((c) => fold(n).includes(fold(c.surname)))).length}`,
+  ].join("\n"));
+
+  // What can Warcraft Logs tell about one of these characters by name?
+  const someone = actors[0];
+  if (someone) {
+    const ch = await q(wcl, "character by name", `query($n: String, $s: String) { characterData { character(name: $n, serverSlug: $s, serverRegion: "EU") {
+      id canonicalID classID level faction { name } guildRank guilds { id } hidden claimed
+    } } }`, { n: someone.name, s: String(someone.server ?? "normal").toLowerCase() });
+    const c: Json = ch.data?.characterData?.character;
+    report("Character lookup by name", ch.ok ? `found: ${Boolean(c)}; ${c ? `level ${c.level}, class ${c.classID}, in guild 838091: ${(c.guilds ?? []).some((g: Json) => g.id === 838091)}, hidden ${c.hidden}, claimed ${c.claimed}, canonicalID set: ${c.canonicalID != null}` : ""}` : ch.errors.join("; "));
+  }
+
+  const kills: number[] = (r.fights ?? []).filter((f: Json) => f.encounterID && f.kill).map((f: Json) => f.id);
+  const wipes: number[] = (r.fights ?? []).filter((f: Json) => f.encounterID && !f.kill).map((f: Json) => f.id);
+  const median = (xs: number[]) => (xs.length ? [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)] : null);
+
+  // Ranking metrics on one fight: what "default" means per role, and what one fight costs
+  const metricLines: string[] = [];
+  for (const metric of ["default", "hps"]) {
+    const rk = await q(wcl, `rankings ${metric}, one fight`, `query($code: String, $f: [Int]) { reportData { report(code: $code) {
+      rankings(fightIDs: $f${metric === "default" ? "" : `, playerMetric: ${metric}`})
+    } } }`, { code, f: kills.slice(0, 1) });
+    const fight: Json = rk.data?.reportData?.report?.rankings?.data?.[0];
+    metricLines.push(`${metric}: ${rk.ok ? Object.entries(fight?.roles ?? {}).map(([role, v]: [string, Json]) => `${role} median amount ${median((v.characters ?? []).map((c: Json) => c.amount))}, median rankPercent ${median((v.characters ?? []).map((c: Json) => c.rankPercent))}, ranks ${(v.characters ?? []).slice(0, 3).map((c: Json) => c.rank).join("/")}, totalParses ${median((v.characters ?? []).map((c: Json) => c.totalParses))}`).join("; ") : rk.errors.join("; ")}`);
+  }
+  report("Ranking metrics on one fight", metricLines.join("\n"));
+
+  // Deaths on wipes, potions and healthstones over all kills, combatantinfo over all kills
+  const one = async (label: string, field: string, f: number[]) => {
+    const res = await q(wcl, label, `query($code: String, $f: [Int]) { reportData { report(code: $code) { x: ${field} } } }`, { code, f });
+    return { value: res.data?.reportData?.report?.x ?? null, errors: res.errors };
+  };
+  const deaths = await one("deaths table, all boss pulls", "table(dataType: Deaths, fightIDs: $f)", [...kills, ...wipes]);
+  const entries: Json[] = deaths.value?.data?.entries ?? [];
+  report("Deaths", deaths.value ? `${entries.length} deaths over ${kills.length + wipes.length} pulls\nshape: ${shape(entries[0] ?? null, 4)}` : deaths.errors.join("; "));
+  const details = await one("player details, all kills", "playerDetails(fightIDs: $f)", kills);
+  const pd: Json = details.value?.data?.playerDetails ?? {};
+  const all: Json[] = [...(pd.tanks ?? []), ...(pd.healers ?? []), ...(pd.dps ?? [])];
+  report("Potions and healthstones (player details, all kills)", details.value
+    ? `${all.length} players; potionUse: ${all.filter((p) => p.potionUse > 0).length} used some, total ${all.reduce((t, p) => t + (p.potionUse ?? 0), 0)}, max ${Math.max(0, ...all.map((p) => p.potionUse ?? 0))}; healthstoneUse total ${all.reduce((t, p) => t + (p.healthstoneUse ?? 0), 0)}; specs per player ${[...new Set(all.map((p) => (p.specs ?? []).length))].join(",")}`
+    : details.errors.join("; "));
+  const ci = await one("combatantinfo, all kills", "events(dataType: CombatantInfo, fightIDs: $f, limit: 10000) { data nextPageTimestamp }", kills);
+  const ev: Json[] = ci.value?.data ?? [];
+  report("Combatantinfo over all kills", ci.value ? `${ev.length} events, next page ${ci.value.nextPageTimestamp ?? "none"}, with permanent enchants on chest: ${ev.filter((e) => e.gear?.[4]?.permanentEnchant).length}` : ci.errors.join("; "));
 }
 
 function esc(s: string, title = false) {

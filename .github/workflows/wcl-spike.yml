@@ -18,6 +18,10 @@ on:
       report:
         description: "guild mode: a report code to look at (optional, default: the latest with a boss kill)"
         default: ""
+      followup:
+        description: "guild mode: only the follow-up checks on that report (names, metrics, deaths, potions)"
+        type: boolean
+        default: false
       zone:
         description: "rankings mode: zone id (3001 Onyxia's Lair, 3002 Hyjal Summit, 3003 The Barrow Deeps)"
         default: "3002"
@@ -63,6 +67,7 @@ jobs:
           WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET }}
           WCL_GUILD_URL: ${{ inputs.guild_url }}
           WCL_REPORT: ${{ inputs.report }}
+          WCL_FOLLOWUP: ${{ inputs.followup && '1' || '' }}
       # GitHub keeps about 10 notices per step: print the rest of the report in more steps
       - name: Report, part 2
         if: always() && inputs.mode == 'guild'
