@@ -5,8 +5,8 @@
   "memberCount": 164
  },
  "region": "eu",
- "generatedAt": "2026-12-18T16:38:45.181Z",
- "lastSuccessAt": "2026-12-18T16:38:45.181Z",
+ "generatedAt": "2026-12-18T17:02:23.454Z",
+ "lastSuccessAt": "2026-12-18T17:02:23.454Z",
  "raiderCount": 51,
  "staleCount": 0,
  "errors": [
@@ -46,6 +46,7 @@
  "addonExport": {
   "items": 295,
   "locale": "enUS",
+  "lootSource": "importer",
   "at": "2026-12-18T16:19:30.000Z"
  }
 }

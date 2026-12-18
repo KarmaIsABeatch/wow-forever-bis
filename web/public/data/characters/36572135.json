@@ -10,10 +10,10 @@
   "en": "Rogue",
   "fr": "Voleur"
  },
- "specKey": "rogue-subtlety",
+ "specKey": "rogue-combat",
  "specName": {
-  "en": "Subtlety",
-  "fr": "Finesse"
+  "en": "Combat",
+  "fr": "Combat"
  },
  "specSource": "talents",
  "talentPoints": [
@@ -22,21 +22,14 @@
     "en": "Assassination",
     "fr": "Assassinat"
    },
-   "points": 12
+   "points": 21
   },
   {
    "name": {
     "en": "Combat",
     "fr": "Combat"
    },
-   "points": 8
-  },
-  {
-   "name": {
-    "en": "Subtlety",
-    "fr": "Finesse"
-   },
-   "points": 31
+   "points": 30
   }
  ],
  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/231/36572135-avatar.jpg",
@@ -127,7 +120,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 13965,
+   "itemId": 13209,
    "score": 0
   },
   {
@@ -142,7 +135,7 @@
   {
    "slot": "main_hand",
    "itemId": 17075,
-   "score": 618,
+   "score": 669.5,
    "enchant": {
     "en": "Enchanted: Crusader",
     "fr": "Enchanté : Croisé"
@@ -151,7 +144,7 @@
   {
    "slot": "off_hand",
    "itemId": 13368,
-   "score": 518.4,
+   "score": 559.1,
    "enchant": {
     "en": "Enchanted: Crusader",
     "fr": "Enchanté : Croisé"
@@ -265,14 +258,14 @@
   {
    "slot": "main_hand",
    "itemId": 278220,
-   "score": 667.2,
+   "score": 718.6,
    "owned": false,
    "curated": false
   },
   {
    "slot": "off_hand",
    "itemId": 278224,
-   "score": 659.3,
+   "score": 710.8,
    "owned": false,
    "curated": false
   },
@@ -291,7 +284,7 @@
   {
    "itemId": 278220,
    "slot": "weapons",
-   "gain": 148.8,
+   "gain": 159.5,
    "replaces": [
     13368
    ],
@@ -300,7 +293,7 @@
   {
    "itemId": 278224,
    "slot": "weapons",
-   "gain": 140.9,
+   "gain": 151.7,
    "replaces": [
     13368
    ],
@@ -309,7 +302,7 @@
   {
    "itemId": 278555,
    "slot": "weapons",
-   "gain": 134,
+   "gain": 144.8,
    "replaces": [
     13368
    ],
@@ -318,7 +311,7 @@
   {
    "itemId": 278461,
    "slot": "weapons",
-   "gain": 131.3,
+   "gain": 141.9,
    "replaces": [
     13368
    ],
@@ -327,7 +320,7 @@
   {
    "itemId": 18202,
    "slot": "weapons",
-   "gain": 125.2,
+   "gain": 136.2,
    "replaces": [
     13368
    ],
@@ -336,7 +329,7 @@
   {
    "itemId": 278218,
    "slot": "weapons",
-   "gain": 124.8,
+   "gain": 135.7,
    "replaces": [
     13368
    ],
@@ -766,29 +759,20 @@
    "isBis": false
   },
   {
-   "itemId": 278300,
-   "slot": "wrist",
-   "gain": 2.6,
-   "replaces": [
-    226830
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 18203,
    "slot": "weapons",
-   "gain": 2.4,
+   "gain": 2.6,
    "replaces": [
     17075
    ],
    "isBis": false
   },
   {
-   "itemId": 22322,
-   "slot": "weapons",
-   "gain": 2,
+   "itemId": 278300,
+   "slot": "wrist",
+   "gain": 2.6,
    "replaces": [
-    13368
+    226830
    ],
    "isBis": false
   },
@@ -800,8 +784,17 @@
     22321
    ],
    "isBis": false
+  },
+  {
+   "itemId": 22322,
+   "slot": "weapons",
+   "gain": 1.6,
+   "replaces": [
+    13368
+   ],
+   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T16:38:45.181Z",
+ "updatedAt": "2026-12-18T17:02:23.454Z",
  "stale": false
 }

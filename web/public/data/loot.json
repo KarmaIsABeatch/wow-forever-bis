@@ -113,6 +113,12 @@
         "resolvedItemId": 18202
        },
        {
+        "characterId": 36572135,
+        "gain": 136.2,
+        "isBis": false,
+        "resolvedItemId": 18202
+       },
+       {
         "characterId": 601228,
         "gain": 134.6,
         "isBis": false,
@@ -121,12 +127,6 @@
        {
         "characterId": 19246938,
         "gain": 132,
-        "isBis": false,
-        "resolvedItemId": 18202
-       },
-       {
-        "characterId": 36572135,
-        "gain": 125.2,
         "isBis": false,
         "resolvedItemId": 18202
        },
@@ -526,13 +526,13 @@
         "resolvedItemId": 278208
        },
        {
-        "characterId": 1647678,
+        "characterId": 1597425,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
        },
        {
-        "characterId": 1597425,
+        "characterId": 1647678,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
@@ -580,13 +580,13 @@
         "resolvedItemId": 278208
        },
        {
-        "characterId": 7578449,
+        "characterId": 7185609,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
        },
        {
-        "characterId": 7185609,
+        "characterId": 7578449,
         "gain": 2,
         "isBis": false,
         "resolvedItemId": 278208
@@ -1599,7 +1599,7 @@
        },
        {
         "characterId": 36572135,
-        "gain": 124.8,
+        "gain": 135.7,
         "isBis": false,
         "resolvedItemId": 278218
        },
@@ -7687,7 +7687,7 @@
        },
        {
         "characterId": 36572135,
-        "gain": 2.4,
+        "gain": 2.6,
         "isBis": false,
         "resolvedItemId": 18203
        }
@@ -7769,7 +7769,7 @@
        },
        {
         "characterId": 36572135,
-        "gain": 148.8,
+        "gain": 159.5,
         "isBis": true,
         "resolvedItemId": 278220
        },
@@ -11549,7 +11549,7 @@
        },
        {
         "characterId": 36572135,
-        "gain": 140.9,
+        "gain": 151.7,
         "isBis": true,
         "resolvedItemId": 278224
        },
@@ -13021,7 +13021,7 @@
        },
        {
         "characterId": 36572135,
-        "gain": 131.3,
+        "gain": 141.9,
         "isBis": false,
         "resolvedItemId": 278461
        },
@@ -13664,7 +13664,7 @@
        },
        {
         "characterId": 36572135,
-        "gain": 134,
+        "gain": 144.8,
         "isBis": false,
         "resolvedItemId": 278555
        },
