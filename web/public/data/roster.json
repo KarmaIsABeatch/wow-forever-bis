@@ -16,21 +16,12 @@
   },
   "rank": 8,
   "avgItemLevel": 62,
-  "bisCompletion": 6,
+  "bisCompletion": 12,
   "topUpgrades": [
    {
     "itemId": 278669,
     "slot": "weapons",
-    "gain": 90.8,
-    "replaces": [
-     19323
-    ],
-    "isBis": false
-   },
-   {
-    "itemId": 278477,
-    "slot": "weapons",
-    "gain": 86.8,
+    "gain": 105.3,
     "replaces": [
      19323
     ],
@@ -39,14 +30,23 @@
    {
     "itemId": 278614,
     "slot": "weapons",
-    "gain": 85.6,
+    "gain": 96.2,
+    "replaces": [
+     19323
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 278477,
+    "slot": "weapons",
+    "gain": 94.2,
     "replaces": [
      19323
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/81/7578449-avatar.jpg"
  },
@@ -72,16 +72,7 @@
    {
     "itemId": 278669,
     "slot": "weapons",
-    "gain": 230.2,
-    "replaces": [
-     12583
-    ],
-    "isBis": false
-   },
-   {
-    "itemId": 278477,
-    "slot": "weapons",
-    "gain": 226.2,
+    "gain": 259.2,
     "replaces": [
      12583
     ],
@@ -90,14 +81,23 @@
    {
     "itemId": 278614,
     "slot": "weapons",
-    "gain": 225,
+    "gain": 242,
+    "replaces": [
+     12583
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 278477,
+    "slot": "weapons",
+    "gain": 240,
     "replaces": [
      12583
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/178/58302386-avatar.jpg"
  },
@@ -121,35 +121,34 @@
   "bisCompletion": 12,
   "topUpgrades": [
    {
-    "itemId": 278220,
+    "itemId": 278216,
     "slot": "weapons",
-    "gain": 114.3,
+    "gain": 35.6,
     "replaces": [
-     13529
-    ],
-    "isBis": true
-   },
-   {
-    "itemId": 278228,
-    "slot": "weapons",
-    "gain": 111.6,
-    "replaces": [
-     2163,
      13529
     ],
     "isBis": false
    },
    {
-    "itemId": 278224,
+    "itemId": 278658,
     "slot": "weapons",
-    "gain": 109.8,
+    "gain": 28.8,
     "replaces": [
      13529
     ],
     "isBis": true
+   },
+   {
+    "itemId": 278220,
+    "slot": "weapons",
+    "gain": 28,
+    "replaces": [
+     2163
+    ],
+    "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/202/6736842-avatar.jpg"
  },
@@ -170,37 +169,37 @@
   },
   "rank": 3,
   "avgItemLevel": 67,
-  "bisCompletion": 6,
+  "bisCompletion": 19,
   "topUpgrades": [
    {
-    "itemId": 278509,
+    "itemId": 278500,
     "slot": "chest",
-    "gain": 90.4,
+    "gain": 66,
     "replaces": [
      13168
     ],
     "isBis": true
    },
    {
-    "itemId": 279486,
-    "slot": "chest",
-    "gain": 81,
+    "itemId": 278932,
+    "slot": "legs",
+    "gain": 53.3,
     "replaces": [
-     13168
+     226972
     ],
-    "isBis": false
+    "isBis": true
    },
    {
-    "itemId": 252484,
-    "slot": "chest",
-    "gain": 75.4,
+    "itemId": 278921,
+    "slot": "finger",
+    "gain": 51.5,
     "replaces": [
-     13168
+     20505
     ],
-    "isBis": false
+    "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/164/4914340-avatar.jpg"
  },
@@ -221,40 +220,37 @@
   },
   "rank": 6,
   "avgItemLevel": 58.4,
-  "bisCompletion": 6,
+  "bisCompletion": 12,
   "topUpgrades": [
    {
-    "itemId": 278228,
+    "itemId": 278221,
     "slot": "weapons",
-    "gain": 166.4,
+    "gain": 59,
     "replaces": [
-     22332,
+     22332
+    ],
+    "isBis": true
+   },
+   {
+    "itemId": 278658,
+    "slot": "weapons",
+    "gain": 46.7,
+    "replaces": [
      1168
     ],
     "isBis": true
    },
    {
-    "itemId": 278669,
+    "itemId": 278551,
     "slot": "weapons",
-    "gain": 163.2,
+    "gain": 46.1,
     "replaces": [
-     22332,
-     1168
-    ],
-    "isBis": false
-   },
-   {
-    "itemId": 278661,
-    "slot": "weapons",
-    "gain": 142.6,
-    "replaces": [
-     22332,
-     1168
+     22332
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/31/675615-avatar.jpg"
  },
@@ -275,12 +271,12 @@
   },
   "rank": 6,
   "avgItemLevel": 64,
-  "bisCompletion": 0,
+  "bisCompletion": 18,
   "topUpgrades": [
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 188.5,
+    "gain": 188.2,
     "replaces": [
      276404
     ],
@@ -289,23 +285,23 @@
    {
     "itemId": 278221,
     "slot": "weapons",
-    "gain": 112.8,
+    "gain": 103.8,
     "replaces": [
      276404
     ],
     "isBis": false
    },
    {
-    "itemId": 278422,
-    "slot": "chest",
-    "gain": 50,
+    "itemId": 279496,
+    "slot": "feet",
+    "gain": 40,
     "replaces": [
-     226984
+     226983
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/43/1552683-avatar.jpg"
  },
@@ -326,12 +322,12 @@
   },
   "rank": 6,
   "avgItemLevel": 65,
-  "bisCompletion": 0,
+  "bisCompletion": 18,
   "topUpgrades": [
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 164.4,
+    "gain": 165.3,
     "replaces": [
      18717
     ],
@@ -340,23 +336,23 @@
    {
     "itemId": 278221,
     "slot": "weapons",
-    "gain": 88.7,
+    "gain": 80.9,
     "replaces": [
      18717
     ],
     "isBis": false
    },
    {
-    "itemId": 252561,
+    "itemId": 278451,
     "slot": "head",
-    "gain": 54.3,
+    "gain": 40.2,
     "replaces": [
      10833
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/189/2938045-avatar.jpg"
  },
@@ -377,40 +373,37 @@
   },
   "rank": 6,
   "avgItemLevel": 65.5,
-  "bisCompletion": 0,
+  "bisCompletion": 24,
   "topUpgrades": [
    {
-    "itemId": 278228,
+    "itemId": 278221,
     "slot": "weapons",
-    "gain": 101.9,
+    "gain": 33.8,
     "replaces": [
-     22383,
+     22383
+    ],
+    "isBis": true
+   },
+   {
+    "itemId": 278658,
+    "slot": "weapons",
+    "gain": 32.8,
+    "replaces": [
      12602
     ],
     "isBis": true
    },
    {
-    "itemId": 278669,
+    "itemId": 278216,
     "slot": "weapons",
-    "gain": 98.7,
+    "gain": 28.2,
     "replaces": [
-     22383,
-     12602
-    ],
-    "isBis": false
-   },
-   {
-    "itemId": 278661,
-    "slot": "weapons",
-    "gain": 78.1,
-    "replaces": [
-     22383,
      12602
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/16/2299408-avatar.jpg"
  },
@@ -436,7 +429,7 @@
    {
     "itemId": 278661,
     "slot": "weapons",
-    "gain": 230.5,
+    "gain": 240.3,
     "replaces": [
      276403
     ],
@@ -445,23 +438,23 @@
    {
     "itemId": 278669,
     "slot": "weapons",
-    "gain": 229.9,
+    "gain": 219.2,
     "replaces": [
      276403
     ],
     "isBis": false
    },
    {
-    "itemId": 278614,
+    "itemId": 278217,
     "slot": "weapons",
-    "gain": 224.8,
+    "gain": 207.7,
     "replaces": [
      276403
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/23/1242391-avatar.jpg"
  },
@@ -487,32 +480,32 @@
    {
     "itemId": 278436,
     "slot": "legs",
-    "gain": 64.3,
+    "gain": 90.2,
     "replaces": [
      276746
     ],
     "isBis": true
    },
    {
-    "itemId": 278308,
-    "slot": "waist",
-    "gain": 57.5,
+    "itemId": 280897,
+    "slot": "shoulder",
+    "gain": 51.6,
     "replaces": [
-     272397
+     16708
     ],
     "isBis": true
    },
    {
-    "itemId": 280894,
-    "slot": "feet",
-    "gain": 56.7,
+    "itemId": 252605,
+    "slot": "head",
+    "gain": 51.5,
     "replaces": [
-     14616
+     18421
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/241/1597425-avatar.jpg"
  },
@@ -533,37 +526,37 @@
   },
   "rank": 3,
   "avgItemLevel": 63.8,
-  "bisCompletion": 12,
+  "bisCompletion": 19,
   "topUpgrades": [
+   {
+    "itemId": 278436,
+    "slot": "legs",
+    "gain": 71.6,
+    "replaces": [
+     15062
+    ],
+    "isBis": true
+   },
    {
     "itemId": 280894,
     "slot": "feet",
-    "gain": 58,
+    "gain": 66.8,
     "replaces": [
      16675
     ],
     "isBis": true
    },
    {
-    "itemId": 278308,
-    "slot": "waist",
-    "gain": 51.8,
+    "itemId": 278205,
+    "slot": "hands",
+    "gain": 42.6,
     "replaces": [
-     278256
-    ],
-    "isBis": true
-   },
-   {
-    "itemId": 278436,
-    "slot": "legs",
-    "gain": 50.5,
-    "replaces": [
-     15062
+     15063
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/210/2877906-avatar.jpg"
  },
@@ -589,7 +582,7 @@
    {
     "itemId": 278666,
     "slot": "ranged",
-    "gain": 152.3,
+    "gain": 144.9,
     "replaces": [
      2099
     ],
@@ -598,23 +591,23 @@
    {
     "itemId": 278219,
     "slot": "ranged",
-    "gain": 111,
+    "gain": 103.6,
     "replaces": [
      2099
     ],
     "isBis": false
    },
    {
-    "itemId": 278935,
-    "slot": "chest",
-    "gain": 98.9,
+    "itemId": 278436,
+    "slot": "legs",
+    "gain": 77.9,
     "replaces": [
-     16674
+     226882
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/222/6732254-avatar.jpg"
  },
@@ -635,12 +628,12 @@
   },
   "rank": 6,
   "avgItemLevel": 61.6,
-  "bisCompletion": 0,
+  "bisCompletion": 6,
   "topUpgrades": [
    {
     "itemId": 278666,
     "slot": "ranged",
-    "gain": 145.8,
+    "gain": 133.7,
     "replaces": [
      19107
     ],
@@ -649,23 +642,23 @@
    {
     "itemId": 278219,
     "slot": "ranged",
-    "gain": 104.5,
+    "gain": 92.4,
     "replaces": [
      19107
     ],
     "isBis": false
    },
    {
-    "itemId": 278308,
-    "slot": "waist",
-    "gain": 57.5,
+    "itemId": 278436,
+    "slot": "legs",
+    "gain": 71.6,
     "replaces": [
-     272397
+     15062
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/1667784-avatar.jpg"
  },
@@ -691,7 +684,7 @@
    {
     "itemId": 278666,
     "slot": "ranged",
-    "gain": 145.8,
+    "gain": 133.7,
     "replaces": [
      19107
     ],
@@ -700,23 +693,23 @@
    {
     "itemId": 278219,
     "slot": "ranged",
-    "gain": 104.5,
+    "gain": 92.4,
     "replaces": [
      19107
     ],
     "isBis": false
    },
    {
-    "itemId": 278935,
-    "slot": "chest",
-    "gain": 98.9,
+    "itemId": 278436,
+    "slot": "legs",
+    "gain": 79.7,
     "replaces": [
-     16674
+     16678
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/0/16488960-avatar.jpg"
  },
@@ -737,12 +730,12 @@
   },
   "rank": 6,
   "avgItemLevel": 60.4,
-  "bisCompletion": 0,
+  "bisCompletion": 6,
   "topUpgrades": [
    {
     "itemId": 278666,
     "slot": "ranged",
-    "gain": 161.3,
+    "gain": 152.9,
     "replaces": [
      12651
     ],
@@ -751,23 +744,23 @@
    {
     "itemId": 278219,
     "slot": "ranged",
-    "gain": 120,
+    "gain": 111.6,
     "replaces": [
      12651
     ],
     "isBis": false
    },
    {
-    "itemId": 18404,
-    "slot": "neck",
-    "gain": 64.8,
+    "itemId": 278436,
+    "slot": "legs",
+    "gain": 71.6,
     "replaces": [
-     270095
+     15062
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/201/7185609-avatar.jpg"
  },
@@ -793,7 +786,7 @@
    {
     "itemId": 278220,
     "slot": "weapons",
-    "gain": 191,
+    "gain": 195.3,
     "replaces": [
      10837
     ],
@@ -802,7 +795,7 @@
    {
     "itemId": 278224,
     "slot": "weapons",
-    "gain": 183.1,
+    "gain": 184.8,
     "replaces": [
      10837
     ],
@@ -811,14 +804,14 @@
    {
     "itemId": 278555,
     "slot": "weapons",
-    "gain": 176.2,
+    "gain": 171.6,
     "replaces": [
      10837
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/90/19246938-avatar.jpg"
  },
@@ -838,13 +831,13 @@
    "fr": "Combat"
   },
   "rank": 6,
-  "avgItemLevel": 53.5,
-  "bisCompletion": 6,
+  "avgItemLevel": 54.3,
+  "bisCompletion": 0,
   "topUpgrades": [
    {
     "itemId": 278220,
     "slot": "weapons",
-    "gain": 261,
+    "gain": 267.3,
     "replaces": [
      17705
     ],
@@ -853,23 +846,23 @@
    {
     "itemId": 278224,
     "slot": "weapons",
-    "gain": 253.2,
+    "gain": 256.9,
     "replaces": [
      17705
     ],
     "isBis": true
    },
    {
-    "itemId": 278555,
+    "itemId": 278461,
     "slot": "weapons",
-    "gain": 246.3,
+    "gain": 245.2,
     "replaces": [
      17705
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/140/601228-avatar.jpg"
  },
@@ -890,37 +883,37 @@
   },
   "rank": 5,
   "avgItemLevel": 61.6,
-  "bisCompletion": 6,
+  "bisCompletion": 12,
   "topUpgrades": [
    {
     "itemId": 278220,
     "slot": "weapons",
-    "gain": 180.4,
+    "gain": 156.1,
     "replaces": [
-     12939
-    ],
-    "isBis": true
-   },
-   {
-    "itemId": 278224,
-    "slot": "weapons",
-    "gain": 172.6,
-    "replaces": [
-     12939
+     12940
     ],
     "isBis": true
    },
    {
     "itemId": 278555,
     "slot": "weapons",
-    "gain": 165.7,
+    "gain": 132.5,
     "replaces": [
-     12939
+     12940
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 278218,
+    "slot": "weapons",
+    "gain": 126,
+    "replaces": [
+     12940
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/206/6760398-avatar.jpg"
  },
@@ -946,16 +939,7 @@
    {
     "itemId": 278220,
     "slot": "weapons",
-    "gain": 159.5,
-    "replaces": [
-     13368
-    ],
-    "isBis": true
-   },
-   {
-    "itemId": 278224,
-    "slot": "weapons",
-    "gain": 151.7,
+    "gain": 96.2,
     "replaces": [
      13368
     ],
@@ -964,14 +948,23 @@
    {
     "itemId": 278555,
     "slot": "weapons",
-    "gain": 144.8,
+    "gain": 72,
+    "replaces": [
+     13368
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 18202,
+    "slot": "weapons",
+    "gain": 67.4,
     "replaces": [
      13368
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/231/36572135-avatar.jpg"
  },
@@ -997,16 +990,7 @@
    {
     "itemId": 278220,
     "slot": "weapons",
-    "gain": 223.3,
-    "replaces": [
-     13286
-    ],
-    "isBis": true
-   },
-   {
-    "itemId": 278224,
-    "slot": "weapons",
-    "gain": 215.5,
+    "gain": 229.6,
     "replaces": [
      13286
     ],
@@ -1015,14 +999,23 @@
    {
     "itemId": 278555,
     "slot": "weapons",
-    "gain": 208.6,
+    "gain": 206,
+    "replaces": [
+     13286
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 278218,
+    "slot": "weapons",
+    "gain": 199.5,
     "replaces": [
      13286
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/13/10485005-avatar.jpg"
  },
@@ -1048,32 +1041,32 @@
    {
     "itemId": 278220,
     "slot": "weapons",
-    "gain": 180.4,
+    "gain": 156.1,
     "replaces": [
-     12939
+     12940
     ],
     "isBis": true
    },
    {
     "itemId": 278224,
     "slot": "weapons",
-    "gain": 172.6,
+    "gain": 145.7,
     "replaces": [
-     12939
+     12940
     ],
     "isBis": true
    },
    {
-    "itemId": 278555,
+    "itemId": 278461,
     "slot": "weapons",
-    "gain": 165.7,
+    "gain": 134,
     "replaces": [
-     12939
+     12940
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/52/14864180-avatar.jpg"
  },
@@ -1094,12 +1087,12 @@
   },
   "rank": 3,
   "avgItemLevel": 63,
-  "bisCompletion": 31,
+  "bisCompletion": 25,
   "topUpgrades": [
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 116.1,
+    "gain": 122.9,
     "replaces": [
      13937
     ],
@@ -1108,7 +1101,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 78,
+    "gain": 84.4,
     "replaces": [
      13937
     ],
@@ -1117,14 +1110,14 @@
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 56.5,
+    "gain": 58.9,
     "replaces": [
      13937
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/18/2276882-avatar.jpg"
  },
@@ -1150,7 +1143,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 110.5,
+    "gain": 110.3,
     "replaces": [
      18353
     ],
@@ -1159,7 +1152,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 72.4,
+    "gain": 71.8,
     "replaces": [
      18353
     ],
@@ -1168,14 +1161,14 @@
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 50.9,
+    "gain": 46.3,
     "replaces": [
      18353
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/238/14158830-avatar.jpg"
  },
@@ -1201,7 +1194,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 108.7,
+    "gain": 112.7,
     "replaces": [
      274998,
      270112
@@ -1211,7 +1204,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 70.6,
+    "gain": 74.2,
     "replaces": [
      274998,
      270112
@@ -1228,7 +1221,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/171/18495659-avatar.jpg"
  },
@@ -1254,7 +1247,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 201.4,
+    "gain": 180.9,
     "replaces": [
      13249
     ],
@@ -1263,7 +1256,7 @@
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 165,
+    "gain": 170.4,
     "replaces": [
      13249
     ],
@@ -1272,14 +1265,14 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 112.4,
+    "gain": 88.6,
     "replaces": [
      13249
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/174/6887342-avatar.jpg"
  },
@@ -1303,9 +1296,18 @@
   "bisCompletion": 0,
   "topUpgrades": [
    {
+    "itemId": 278551,
+    "slot": "weapons",
+    "gain": 182.8,
+    "replaces": [
+     13360
+    ],
+    "isBis": true
+   },
+   {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 194.2,
+    "gain": 181.1,
     "replaces": [
      13360,
      11262
@@ -1313,18 +1315,9 @@
     "isBis": false
    },
    {
-    "itemId": 278551,
-    "slot": "weapons",
-    "gain": 182.7,
-    "replaces": [
-     13360
-    ],
-    "isBis": true
-   },
-   {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 105.2,
+    "gain": 89.2,
     "replaces": [
      13360,
      11262
@@ -1332,7 +1325,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/61355961-avatar.jpg"
  },
@@ -1353,12 +1346,21 @@
   },
   "rank": 6,
   "avgItemLevel": 63.3,
-  "bisCompletion": 18,
+  "bisCompletion": 24,
   "topUpgrades": [
+   {
+    "itemId": 278551,
+    "slot": "weapons",
+    "gain": 182.8,
+    "replaces": [
+     13360
+    ],
+    "isBis": true
+   },
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 191.9,
+    "gain": 180,
     "replaces": [
      13360,
      15805
@@ -1366,18 +1368,9 @@
     "isBis": false
    },
    {
-    "itemId": 278551,
-    "slot": "weapons",
-    "gain": 180.7,
-    "replaces": [
-     13360
-    ],
-    "isBis": true
-   },
-   {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 102.9,
+    "gain": 91.6,
     "replaces": [
      13360,
      15805
@@ -1385,7 +1378,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/168/458920-avatar.jpg"
  },
@@ -1406,12 +1399,12 @@
   },
   "rank": 6,
   "avgItemLevel": 65.2,
-  "bisCompletion": 19,
+  "bisCompletion": 31,
   "topUpgrades": [
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 119.2,
+    "gain": 106.2,
     "replaces": [
      13964,
      22253
@@ -1421,7 +1414,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 78.2,
+    "gain": 68.1,
     "replaces": [
      13964,
      22253
@@ -1431,14 +1424,14 @@
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 61.6,
+    "gain": 60.6,
     "replaces": [
      13964
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/200/2253256-avatar.jpg"
  },
@@ -1464,7 +1457,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 126.4,
+    "gain": 118.9,
     "replaces": [
      13161
     ],
@@ -1473,23 +1466,23 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 85.4,
+    "gain": 80.8,
     "replaces": [
      13161
     ],
     "isBis": false
    },
    {
-    "itemId": 278414,
-    "slot": "legs",
-    "gain": 53,
+    "itemId": 278551,
+    "slot": "weapons",
+    "gain": 51.7,
     "replaces": [
-     16668
+     13161
     ],
-    "isBis": true
+    "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/8266037-avatar.jpg"
  },
@@ -1510,37 +1503,37 @@
   },
   "rank": 6,
   "avgItemLevel": 62.3,
-  "bisCompletion": 0,
+  "bisCompletion": 13,
   "topUpgrades": [
    {
     "itemId": 278477,
     "slot": "weapons",
-    "gain": 122,
+    "gain": 153.2,
+    "replaces": [
+     19323
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 278669,
+    "slot": "weapons",
+    "gain": 145.8,
     "replaces": [
      19323
     ],
     "isBis": true
    },
    {
-    "itemId": 278669,
-    "slot": "weapons",
-    "gain": 121.1,
-    "replaces": [
-     19323
-    ],
-    "isBis": false
-   },
-   {
     "itemId": 278217,
     "slot": "weapons",
-    "gain": 114.4,
+    "gain": 128.4,
     "replaces": [
      19323
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/224/2205664-avatar.jpg"
  },
@@ -1561,37 +1554,37 @@
   },
   "rank": 8,
   "avgItemLevel": 61.8,
-  "bisCompletion": 6,
+  "bisCompletion": 13,
   "topUpgrades": [
    {
     "itemId": 278477,
     "slot": "weapons",
-    "gain": 122,
+    "gain": 153.2,
+    "replaces": [
+     19323
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 278669,
+    "slot": "weapons",
+    "gain": 145.8,
     "replaces": [
      19323
     ],
     "isBis": true
    },
    {
-    "itemId": 278669,
-    "slot": "weapons",
-    "gain": 121.1,
-    "replaces": [
-     19323
-    ],
-    "isBis": false
-   },
-   {
     "itemId": 278217,
     "slot": "weapons",
-    "gain": 114.4,
+    "gain": 128.4,
     "replaces": [
      19323
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/78/5528398-avatar.jpg"
  },
@@ -1612,37 +1605,37 @@
   },
   "rank": 6,
   "avgItemLevel": 51,
-  "bisCompletion": 19,
+  "bisCompletion": 13,
   "topUpgrades": [
    {
     "itemId": 278477,
     "slot": "weapons",
-    "gain": 365.6,
+    "gain": 357.6,
+    "replaces": [
+     274270
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 278669,
+    "slot": "weapons",
+    "gain": 350.2,
     "replaces": [
      274270
     ],
     "isBis": true
    },
    {
-    "itemId": 278669,
-    "slot": "weapons",
-    "gain": 364.7,
-    "replaces": [
-     274270
-    ],
-    "isBis": false
-   },
-   {
     "itemId": 278217,
     "slot": "weapons",
-    "gain": 358,
+    "gain": 332.8,
     "replaces": [
      274270
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/94/904798-avatar.jpg"
  },
@@ -1663,12 +1656,22 @@
   },
   "rank": 6,
   "avgItemLevel": 64,
-  "bisCompletion": 0,
+  "bisCompletion": 6,
   "topUpgrades": [
    {
     "itemId": 278477,
     "slot": "weapons",
-    "gain": 522.8,
+    "gain": 499.8,
+    "replaces": [
+     278668,
+     19321
+    ],
+    "isBis": false
+   },
+   {
+    "itemId": 278669,
+    "slot": "weapons",
+    "gain": 492.4,
     "replaces": [
      278668,
      19321
@@ -1676,19 +1679,9 @@
     "isBis": true
    },
    {
-    "itemId": 278669,
-    "slot": "weapons",
-    "gain": 521.9,
-    "replaces": [
-     278668,
-     19321
-    ],
-    "isBis": false
-   },
-   {
     "itemId": 278217,
     "slot": "weapons",
-    "gain": 515.2,
+    "gain": 475,
     "replaces": [
      278668,
      19321
@@ -1696,7 +1689,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/12/1441804-avatar.jpg"
  },
@@ -1722,7 +1715,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 116,
+    "gain": 105.9,
     "replaces": [
      276632,
      22253
@@ -1732,7 +1725,7 @@
    {
     "itemId": 278221,
     "slot": "weapons",
-    "gain": 110,
+    "gain": 104.6,
     "replaces": [
      276632
     ],
@@ -1741,7 +1734,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 77.7,
+    "gain": 68.4,
     "replaces": [
      276632,
      22253
@@ -1749,7 +1742,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/5/538629-avatar.jpg"
  },
@@ -1773,9 +1766,18 @@
   "bisCompletion": 12,
   "topUpgrades": [
    {
+    "itemId": 278221,
+    "slot": "weapons",
+    "gain": 108.1,
+    "replaces": [
+     20035
+    ],
+    "isBis": true
+   },
+   {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 112.6,
+    "gain": 106.4,
     "replaces": [
      20035,
      18316
@@ -1783,18 +1785,9 @@
     "isBis": false
    },
    {
-    "itemId": 278221,
-    "slot": "weapons",
-    "gain": 110,
-    "replaces": [
-     20035
-    ],
-    "isBis": true
-   },
-   {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 74.3,
+    "gain": 68.9,
     "replaces": [
      20035,
      18316
@@ -1802,7 +1795,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/12995893-avatar.jpg"
  },
@@ -1828,7 +1821,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 116.6,
+    "gain": 106.7,
     "replaces": [
      13964,
      221344
@@ -1838,7 +1831,7 @@
    {
     "itemId": 278221,
     "slot": "weapons",
-    "gain": 108,
+    "gain": 103.5,
     "replaces": [
      13964
     ],
@@ -1847,7 +1840,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 78.3,
+    "gain": 69.2,
     "replaces": [
      13964,
      221344
@@ -1855,7 +1848,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/62/1647678-avatar.jpg"
  },
@@ -1879,9 +1872,18 @@
   "bisCompletion": 12,
   "topUpgrades": [
    {
+    "itemId": 278221,
+    "slot": "weapons",
+    "gain": 90.8,
+    "replaces": [
+     22383
+    ],
+    "isBis": true
+   },
+   {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 94.8,
+    "gain": 89.1,
     "replaces": [
      22383,
      18316
@@ -1889,18 +1891,9 @@
     "isBis": false
    },
    {
-    "itemId": 278221,
-    "slot": "weapons",
-    "gain": 92.2,
-    "replaces": [
-     22383
-    ],
-    "isBis": true
-   },
-   {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 56.5,
+    "gain": 51.6,
     "replaces": [
      22383,
      18316
@@ -1908,7 +1901,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/135/10934663-avatar.jpg"
  },
@@ -1929,12 +1922,12 @@
   },
   "rank": 5,
   "avgItemLevel": 65,
-  "bisCompletion": 6,
+  "bisCompletion": 0,
   "topUpgrades": [
    {
     "itemId": 278221,
     "slot": "weapons",
-    "gain": 104,
+    "gain": 100.4,
     "replaces": [
      13964
     ],
@@ -1943,7 +1936,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 104,
+    "gain": 98,
     "replaces": [
      13964,
      22253
@@ -1953,7 +1946,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 65.5,
+    "gain": 60.7,
     "replaces": [
      13964,
      22253
@@ -1961,7 +1954,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/20273096-avatar.jpg"
  },
@@ -1987,7 +1980,7 @@
    {
     "itemId": 278221,
     "slot": "weapons",
-    "gain": 104,
+    "gain": 100.4,
     "replaces": [
      13964
     ],
@@ -1996,7 +1989,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 104,
+    "gain": 98,
     "replaces": [
      13964,
      22253
@@ -2006,7 +1999,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 65.5,
+    "gain": 60.7,
     "replaces": [
      13964,
      22253
@@ -2014,7 +2007,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/223/15740127-avatar.jpg"
  },
@@ -2040,7 +2033,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 130.1,
+    "gain": 111.7,
     "replaces": [
      13964,
      18762
@@ -2050,7 +2043,7 @@
    {
     "itemId": 278221,
     "slot": "weapons",
-    "gain": 106.8,
+    "gain": 101.5,
     "replaces": [
      13964
     ],
@@ -2059,7 +2052,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 89.8,
+    "gain": 74.1,
     "replaces": [
      13964,
      18762
@@ -2067,7 +2060,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/58/8708666-avatar.jpg"
  },
@@ -2088,12 +2081,21 @@
   },
   "rank": 0,
   "avgItemLevel": 63.5,
-  "bisCompletion": 18,
+  "bisCompletion": 12,
   "topUpgrades": [
+   {
+    "itemId": 278221,
+    "slot": "weapons",
+    "gain": 98.6,
+    "replaces": [
+     287034
+    ],
+    "isBis": true
+   },
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 100.9,
+    "gain": 98,
     "replaces": [
      287034,
      22329
@@ -2101,18 +2103,9 @@
     "isBis": false
    },
    {
-    "itemId": 278221,
-    "slot": "weapons",
-    "gain": 96.2,
-    "replaces": [
-     287034
-    ],
-    "isBis": true
-   },
-   {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 62.4,
+    "gain": 60.7,
     "replaces": [
      287034,
      22329
@@ -2120,7 +2113,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/14/2468366-avatar.jpg"
  },
@@ -2141,12 +2134,21 @@
   },
   "rank": 5,
   "avgItemLevel": 62.8,
-  "bisCompletion": 18,
+  "bisCompletion": 12,
   "topUpgrades": [
+   {
+    "itemId": 278221,
+    "slot": "weapons",
+    "gain": 98.6,
+    "replaces": [
+     287034
+    ],
+    "isBis": true
+   },
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 96.8,
+    "gain": 95.5,
     "replaces": [
      287034,
      18316
@@ -2154,18 +2156,9 @@
     "isBis": false
    },
    {
-    "itemId": 278221,
-    "slot": "weapons",
-    "gain": 96.2,
-    "replaces": [
-     287034
-    ],
-    "isBis": true
-   },
-   {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 58.3,
+    "gain": 58.2,
     "replaces": [
      287034,
      18316
@@ -2173,7 +2166,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/107/6858091-avatar.jpg"
  },
@@ -2187,44 +2180,44 @@
    "en": "Druid",
    "fr": "Druide"
   },
-  "specKey": "druid-feral-combat",
+  "specKey": "druid-feral-tank",
   "specName": {
-   "en": "Feral Combat",
-   "fr": "Combat farouche"
+   "en": "Feral (bear)",
+   "fr": "Farouche (ours)"
   },
   "rank": 4,
   "avgItemLevel": 41.5,
-  "bisCompletion": 0,
+  "bisCompletion": 6,
   "topUpgrades": [
    {
-    "itemId": 278509,
-    "slot": "chest",
-    "gain": 107,
+    "itemId": 278477,
+    "slot": "weapons",
+    "gain": 146.3,
     "replaces": [
-     280016
+     279910
     ],
     "isBis": true
    },
    {
-    "itemId": 252484,
-    "slot": "chest",
-    "gain": 83.6,
+    "itemId": 280206,
+    "slot": "weapons",
+    "gain": 134.8,
     "replaces": [
-     280016
+     279910
     ],
     "isBis": false
    },
    {
-    "itemId": 278319,
-    "slot": "legs",
-    "gain": 81.6,
+    "itemId": 278509,
+    "slot": "chest",
+    "gain": 53.4,
     "replaces": [
-     270115
+     280016
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/18/17976082-avatar.jpg"
  },
@@ -2245,12 +2238,12 @@
   },
   "rank": 6,
   "avgItemLevel": 58,
-  "bisCompletion": 12,
+  "bisCompletion": 18,
   "topUpgrades": [
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 183.2,
+    "gain": 183,
     "replaces": [
      13360
     ],
@@ -2259,7 +2252,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 176,
+    "gain": 169.2,
     "replaces": [
      13360,
      15805
@@ -2269,7 +2262,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 86.2,
+    "gain": 76.3,
     "replaces": [
      13360,
      15805
@@ -2277,7 +2270,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/150/4358550-avatar.jpg"
  },
@@ -2303,7 +2296,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 123.6,
+    "gain": 120,
     "replaces": [
      13161
     ],
@@ -2312,23 +2305,23 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 83.3,
+    "gain": 82.1,
     "replaces": [
      13161
     ],
     "isBis": false
    },
    {
-    "itemId": 278414,
-    "slot": "legs",
-    "gain": 55.2,
+    "itemId": 278551,
+    "slot": "weapons",
+    "gain": 51.2,
     "replaces": [
-     16694
+     13161
     ],
-    "isBis": true
+    "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/209/420049-avatar.jpg"
  },
@@ -2342,44 +2335,44 @@
    "en": "Druid",
    "fr": "Druide"
   },
-  "specKey": "druid-feral-combat",
+  "specKey": "druid-feral-tank",
   "specName": {
-   "en": "Feral Combat",
-   "fr": "Combat farouche"
+   "en": "Feral (bear)",
+   "fr": "Farouche (ours)"
   },
   "rank": 1,
   "avgItemLevel": 29,
   "bisCompletion": 6,
   "topUpgrades": [
    {
-    "itemId": 278509,
-    "slot": "chest",
-    "gain": 94.7,
+    "itemId": 278477,
+    "slot": "weapons",
+    "gain": 193.4,
     "replaces": [
-     13378
+     250615
     ],
     "isBis": true
    },
    {
-    "itemId": 278319,
-    "slot": "legs",
-    "gain": 82.2,
+    "itemId": 280206,
+    "slot": "weapons",
+    "gain": 181.9,
     "replaces": [
-     18298
+     250615
     ],
-    "isBis": true
+    "isBis": false
    },
    {
-    "itemId": 252484,
-    "slot": "chest",
-    "gain": 71.3,
+    "itemId": 19323,
+    "slot": "weapons",
+    "gain": 98.9,
     "replaces": [
-     13378
+     250615
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/196/177545668-avatar.jpg"
  },
@@ -2393,44 +2386,44 @@
    "en": "Druid",
    "fr": "Druide"
   },
-  "specKey": "druid-feral-combat",
+  "specKey": "druid-feral-dps",
   "specName": {
-   "en": "Feral Combat",
-   "fr": "Combat farouche"
+   "en": "Feral (cat)",
+   "fr": "Farouche (félin)"
   },
   "rank": 8,
   "avgItemLevel": 61.1,
-  "bisCompletion": 19,
+  "bisCompletion": 13,
   "topUpgrades": [
    {
-    "itemId": 278390,
-    "slot": "hands",
-    "gain": 45.6,
+    "itemId": 278477,
+    "slot": "weapons",
+    "gain": 151.8,
     "replaces": [
-     16712
+     19323
     ],
     "isBis": true
    },
    {
-    "itemId": 278464,
-    "slot": "hands",
-    "gain": 39.8,
+    "itemId": 280206,
+    "slot": "weapons",
+    "gain": 121.9,
     "replaces": [
-     16712
+     19323
     ],
     "isBis": false
    },
    {
-    "itemId": 278939,
-    "slot": "trinket",
-    "gain": 38,
+    "itemId": 278660,
+    "slot": "shoulder",
+    "gain": 31.1,
     "replaces": [
-     11819
+     12927
     ],
     "isBis": true
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/126/88659326-avatar.jpg"
  },
@@ -2451,12 +2444,12 @@
   },
   "rank": 2,
   "avgItemLevel": 65.6,
-  "bisCompletion": 13,
+  "bisCompletion": 19,
   "topUpgrades": [
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 114,
+    "gain": 104,
     "replaces": [
      278209,
      279912
@@ -2466,7 +2459,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 73.7,
+    "gain": 66.1,
     "replaces": [
      278209,
      279912
@@ -2476,14 +2469,14 @@
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 50.4,
+    "gain": 48.7,
     "replaces": [
      278209
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/149/10144149-avatar.jpg"
  },
@@ -2497,44 +2490,44 @@
    "en": "Druid",
    "fr": "Druide"
   },
-  "specKey": "druid-feral-combat",
+  "specKey": "druid-feral-tank",
   "specName": {
-   "en": "Feral Combat",
-   "fr": "Combat farouche"
+   "en": "Feral (bear)",
+   "fr": "Farouche (ours)"
   },
   "rank": 6,
   "avgItemLevel": null,
-  "bisCompletion": 0,
+  "bisCompletion": 6,
   "topUpgrades": [
    {
-    "itemId": 278509,
-    "slot": "chest",
-    "gain": 83,
-    "replaces": [
-     287020
-    ],
-    "isBis": true
-   },
-   {
-    "itemId": 19323,
+    "itemId": 278477,
     "slot": "weapons",
-    "gain": 80.8,
+    "gain": 218.7,
     "replaces": [
      11809
     ],
     "isBis": true
    },
    {
-    "itemId": 278319,
-    "slot": "legs",
-    "gain": 71.7,
+    "itemId": 280206,
+    "slot": "weapons",
+    "gain": 207.2,
     "replaces": [
-     11821
+     11809
     ],
-    "isBis": true
+    "isBis": false
+   },
+   {
+    "itemId": 19323,
+    "slot": "weapons",
+    "gain": 124.2,
+    "replaces": [
+     11809
+    ],
+    "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/163/3112611-avatar.jpg"
  },
@@ -2555,12 +2548,12 @@
   },
   "rank": 6,
   "avgItemLevel": 64,
-  "bisCompletion": 6,
+  "bisCompletion": 12,
   "topUpgrades": [
    {
     "itemId": 278551,
     "slot": "weapons",
-    "gain": 179.8,
+    "gain": 185.6,
     "replaces": [
      18491
     ],
@@ -2569,7 +2562,7 @@
    {
     "itemId": 278664,
     "slot": "weapons",
-    "gain": 172.6,
+    "gain": 171.8,
     "replaces": [
      18491,
      15805
@@ -2579,7 +2572,7 @@
    {
     "itemId": 278229,
     "slot": "weapons",
-    "gain": 82.8,
+    "gain": 78.9,
     "replaces": [
      18491,
      15805
@@ -2587,7 +2580,7 @@
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/232/3729640-avatar.jpg"
  },
@@ -2601,44 +2594,44 @@
    "en": "Druid",
    "fr": "Druide"
   },
-  "specKey": "druid-feral-combat",
+  "specKey": "druid-feral-tank",
   "specName": {
-   "en": "Feral Combat",
-   "fr": "Combat farouche"
+   "en": "Feral (bear)",
+   "fr": "Farouche (ours)"
   },
   "rank": 3,
   "avgItemLevel": 64,
   "bisCompletion": 6,
   "topUpgrades": [
    {
-    "itemId": 278509,
-    "slot": "chest",
-    "gain": 94.7,
+    "itemId": 278477,
+    "slot": "weapons",
+    "gain": 154.9,
     "replaces": [
-     13378
+     279910
     ],
     "isBis": true
    },
    {
-    "itemId": 252484,
-    "slot": "chest",
-    "gain": 71.3,
+    "itemId": 280206,
+    "slot": "weapons",
+    "gain": 143.4,
     "replaces": [
-     13378
+     279910
     ],
     "isBis": false
    },
    {
-    "itemId": 278935,
-    "slot": "chest",
-    "gain": 58.9,
+    "itemId": 19323,
+    "slot": "weapons",
+    "gain": 60.4,
     "replaces": [
-     13378
+     279910
     ],
     "isBis": false
    }
   ],
-  "updatedAt": "2026-12-18T17:56:12.634Z",
+  "updatedAt": "2026-12-18T18:08:00.354Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/76/383308-avatar.jpg"
  }
