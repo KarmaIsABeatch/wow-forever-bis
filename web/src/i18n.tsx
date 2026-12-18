@@ -10,6 +10,7 @@ import type { L10n } from "../../shared/types";
 export type Lang = "en" | "fr";
 const STRINGS: Record<Lang, Record<string, string>> = { en, fr };
 const STORAGE_KEY = "lang";
+const PLURAL: Record<Lang, Intl.PluralRules> = { en: new Intl.PluralRules("en"), fr: new Intl.PluralRules("fr") };
 
 function initialLang(): Lang {
   const saved = localStorage.getItem(STORAGE_KEY);
@@ -37,7 +38,9 @@ export function LangProvider({ children }: { children: ReactNode }) {
     setLangState(l);
   };
   const t = (key: string, vars?: Record<string, string | number>) => {
-    let s = STRINGS[lang][key] ?? STRINGS.en[key] ?? key;
+    // "{n} kills" has a "_one" variant for 1 (and 0 in French): "1 kill", "0 kill"
+    const one = typeof vars?.n === "number" && PLURAL[lang].select(vars.n) === "one" ? `${key}_one` : "";
+    let s = (one && STRINGS[lang][one]) || STRINGS[lang][key] || STRINGS.en[key] || key;
     if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, String(v));
     return s;
   };

@@ -8,6 +8,8 @@ import type {
 } from "../shared/types.js";
 import { classifyPull, countKind, missing, type Consumables } from "./consumables.js";
 import type { CachedReport, WclZone } from "./logs.js";
+import { raidWeek } from "../shared/weeks.js";
+export { raidWeek };
 
 export const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 /** "Kalyth Valewind" or Blizzard's slug "kalyth-valewind" -> "kalyth-valewind". */
@@ -39,12 +41,6 @@ function median(xs: number[]): number {
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 }
 /** Wednesday 05:00 UTC starts a raid week on EU servers (the weekly reset). */
-export function raidWeek(ms: number): string {
-  const d = new Date(ms - 5 * 3600_000);
-  const back = (d.getUTCDay() + 7 - 3) % 7; // days since Wednesday
-  const wed = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - back));
-  return wed.toISOString().slice(0, 10);
-}
 function mostCommon<T extends string>(counts: Map<T, number>, fallback: T): T {
   let best = fallback;
   let n = -1;
@@ -82,6 +78,7 @@ export function build(reports: CachedReport[], o: BuildOptions): BuildResult {
   const nightDetails: NightDetail[] = [];
   const nightSummaries: NightSummary[] = [];
   const bossNames = new Map<number, string>();
+  const usage: Record<string, number> = {};
 
   for (const report of [...reports].sort((a, b) => a.start - b.start)) {
     for (const [id, name] of Object.entries(report.bosses)) bossNames.set(Number(id), name);
@@ -190,7 +187,10 @@ export function build(reports: CachedReport[], o: BuildOptions): BuildResult {
             acc.potions += potions;
             night.potions += potions;
             acc.extras += countKind(c, used, ["rune", "explosive", "buff"]);
-            for (const [k, n] of Object.entries(used)) night.used[k] = (night.used[k] ?? 0) + n;
+            for (const [k, n] of Object.entries(used)) {
+              night.used[k] = (night.used[k] ?? 0) + n;
+              usage[k] = (usage[k] ?? 0) + n;
+            }
           }
         }
 
@@ -335,6 +335,7 @@ export function build(reports: CachedReport[], o: BuildOptions): BuildResult {
       raiders,
       required,
       consumables: c.seen,
+      usage,
     },
     nights: nightDetails,
     raiders: details,

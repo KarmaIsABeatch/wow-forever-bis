@@ -1,32 +1,13 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import type { CatalogItem, ItemSource, LootRaid } from "../../shared/types";
-import { CLASSES, QUALITY_COLORS } from "../../shared/gamedata";
+import type { Role } from "../../shared/types";
 import { useI18n } from "./i18n";
-import { useData } from "./data";
+import { href } from "./router";
+import { classColor, fmtWeek, parseColor } from "./lib";
+import type { WeekPoint } from "../../shared/types";
 
-/** The game's quality colours; rare and epic are a touch lighter for text, so names stay readable on the night sky. */
-const QUALITY_TEXT: Record<string, string> = { RARE: "#3d95f5", EPIC: "#b768ff" };
-export const qualityColor = (q?: string) => QUALITY_COLORS[q ?? "COMMON"] ?? "#fff";
-export const qualityText = (q?: string) => QUALITY_TEXT[q ?? ""] ?? qualityColor(q);
-export const classColor = (id: number) => CLASSES[id]?.color ?? "#ccc";
-
-export function useItems() {
-  return useData<Record<string, CatalogItem>>("items.json");
-}
-
-export function statLabel(t: (k: string) => string, stat: string) {
-  const key = `stat.${stat}`;
-  const v = t(key);
-  if (v !== key) return v;
-  return stat.toLowerCase().replace(/_/g, " ").replace(/^\w/, (c) => c.toUpperCase());
-}
-
-/**
- * BiS completion as a moon phase: a new moon when nothing is in place yet, a full moon (with a halo)
- * when every BiS item is worn. It waxes from the right, like the moon over the northern hemisphere.
- */
-export function Moon({ value, size = 22, label, className = "" }: { value: number; size?: number; label?: string; className?: string }) {
+/** The guild's mark: Minuit is midnight, so a moon. */
+export function Moon({ value, size = 22, className = "" }: { value: number; size?: number; className?: string }) {
   const id = useId().replace(/:/g, "");
   const f = Math.max(0, Math.min(1, value / 100));
   const r = 10;
@@ -34,7 +15,7 @@ export function Moon({ value, size = 22, label, className = "" }: { value: numbe
   const rx = r * Math.abs(1 - 2 * f);
   const lit = `M ${c} ${c - r} A ${r} ${r} 0 0 1 ${c} ${c + r} A ${rx} ${r} 0 0 ${f > 0.5 ? 1 : 0} ${c} ${c - r} Z`;
   return (
-    <svg viewBox="0 0 24 24" width={size} height={size} className={`shrink-0 ${className}`} role={label ? "img" : undefined} aria-label={label} aria-hidden={label ? undefined : true}>
+    <svg viewBox="0 0 24 24" width={size} height={size} className={`shrink-0 ${className}`} aria-hidden>
       <defs>
         <radialGradient id={`moon-${id}`} cx="0.4" cy="0.38" r="0.75">
           <stop offset="0" stopColor="#fffaf0" />
@@ -42,152 +23,235 @@ export function Moon({ value, size = 22, label, className = "" }: { value: numbe
           <stop offset="1" stopColor="#d9c98f" />
         </radialGradient>
       </defs>
-      {f >= 1 ? <circle cx={c} cy={c} r={r + 1.4} fill="none" stroke="var(--color-moon)" strokeOpacity="0.3" strokeWidth="0.8" /> : null}
       <circle cx={c} cy={c} r={r} fill="#252c5c" stroke="rgb(243 232 194 / 0.28)" strokeWidth="0.7" />
       {f > 0 ? <path d={lit} fill={`url(#moon-${id})`} /> : null}
     </svg>
   );
 }
 
-function ItemIcon({ item, size = 28 }: { item?: CatalogItem; size?: number }) {
+/** A parse in Warcraft Logs' colours. */
+export function Parse({ value, className = "" }: { value: number | null | undefined; className?: string }) {
+  if (value === null || value === undefined) return <span className={`text-haze/60 ${className}`}>–</span>;
   return (
-    <span
-      className="icon-frame inline-block shrink-0 overflow-hidden bg-black/60"
-      style={{ width: size, height: size, borderColor: qualityColor(item?.quality) }}
-    >
-      {item?.icon ? (
-        <img src={item.icon} alt="" width={size} height={size} loading="lazy" className="block" />
-      ) : (
-        <span className="block h-full w-full bg-linear-to-br from-dusk-2 to-night" />
-      )}
+    <span className={`font-medium tabular-nums ${className}`} style={{ color: parseColor(value) }}>
+      {Math.floor(value)}
     </span>
   );
 }
 
-export function ItemTooltipBody({ item, score, specName }: { item: CatalogItem; score?: number; specName?: string }) {
-  const { t, pick } = useI18n();
-  const sub = pick(item.subclassName);
+export function RoleIcon({ role, className = "" }: { role: Role; className?: string }) {
+  const { t } = useI18n();
+  const paths: Record<Role, ReactNode> = {
+    tank: <path d="M8 1.5 13.5 3.5v4.2c0 3.3-2.3 5.7-5.5 6.8C4.8 13.4 2.5 11 2.5 7.7V3.5Z" />,
+    healer: <path d="M6.3 2h3.4v4.3H14v3.4H9.7V14H6.3V9.7H2V6.3h4.3Z" />,
+    dps: <path d="M12.8 1.5h1.7v1.7L7.6 10.1l1.6 1.6-1.2 1.2-1.4-1.4-2.4 2.4-1.5-1.5 2.4-2.4-1.4-1.4 1.2-1.2 1.6 1.6Z" />,
+  };
   return (
-    <div className="space-y-0.5 text-[14px] leading-snug">
-      <div className="text-[16px] font-medium" style={{ color: qualityText(item.quality) }}>{pick(item.name)}</div>
-      {item.itemLevel ? <div className="text-moon">{t("tooltip.ilvl", { n: item.itemLevel })}</div> : null}
-      {item.uniqueEquipped || item.limitCategory ? <div>{item.limitCategory ?? t("tooltip.unique")}</div> : null}
-      <div className="flex justify-between gap-6">
-        <span>{t(`slot.${slotKey(item.inventoryType)}`)}</span>
-        <span>{sub !== "Miscellaneous" && sub !== "Divers" ? sub : ""}</span>
-      </div>
-      {item.weapon ? (
-        <>
-          <div>{t("tooltip.damage", { min: item.weapon.min, max: item.weapon.max, speed: item.weapon.speed.toFixed(2) })}</div>
-          <div>{t("tooltip.dps", { n: item.weapon.dps.toFixed(1) })}</div>
-        </>
+    <svg viewBox="0 0 16 16" width="14" height="14" className={`inline-block shrink-0 fill-haze ${className}`} role="img" aria-label={t(`role.${role}`)}>
+      <title>{t(`role.${role}`)}</title>
+      {paths[role]}
+    </svg>
+  );
+}
+
+/** A raider's name in their class colour, linked to their page, with spec and role below. */
+export function RaiderName({ raider, sub = true }: { raider: { key: string; name: string; cls: string; spec: string; role: Role }; sub?: boolean }) {
+  const { t } = useI18n();
+  return (
+    <a href={href("raider", raider.key)} className="group block min-w-0 rounded-sm">
+      <span className="block truncate font-medium group-hover:underline" style={{ color: classColor(raider.cls) }}>
+        {raider.name}
+      </span>
+      {sub ? (
+        <span className="flex items-center gap-1.5 text-[13px] leading-tight text-haze">
+          <RoleIcon role={raider.role} />
+          <span className="truncate">{[specLabel(t, raider.spec), t(`class.${raider.cls}`)].filter(Boolean).join(" · ")}</span>
+        </span>
       ) : null}
-      {item.armor ? <div>{t("tooltip.armor", { n: item.armor })}</div> : null}
-      {Object.entries(item.stats).map(([k, v]) => (
-        <div key={k} className={item.parsedStats?.includes(k) ? "text-haze" : "text-[#1eff00]"}>
-          +{v} {statLabel(t, k)} {item.parsedStats?.includes(k) ? <span className="text-xs">{t("tooltip.parsed")}</span> : null}
-        </div>
+    </a>
+  );
+}
+
+export function specLabel(t: (k: string) => string, spec: string) {
+  if (!spec) return "";
+  const key = `spec.${spec}`;
+  const v = t(key);
+  return v === key ? spec : v;
+}
+
+/** A share (0-100) as a thin bar on its own track, with the figure beside it. */
+export function Meter({ value, label }: { value: number | null; label?: string }) {
+  if (value === null) return <span className="text-haze/60">–</span>;
+  const tone = value >= 90 ? "var(--color-moonwell)" : value >= 70 ? "#e8c25a" : "#ef7d7d";
+  return (
+    <span className="flex items-center gap-2" title={label}>
+      <span className="relative h-1.5 w-16 shrink-0 overflow-hidden rounded-full bg-dusk-2" aria-hidden>
+        <span className="absolute inset-y-0 left-0 rounded-full" style={{ width: `${value}%`, background: tone }} />
+      </span>
+      <span className="tabular-nums">{value}%</span>
+    </span>
+  );
+}
+
+/** Signed change, e.g. +4.2, with an arrow; quiet when there is nothing to compare. */
+export function Delta({ value }: { value: number | null }) {
+  const { t } = useI18n();
+  if (value === null) return <span className="text-haze/60">–</span>;
+  const up = value > 0;
+  const flat = Math.abs(value) < 1;
+  return (
+    <span
+      className={`tabular-nums ${flat ? "text-haze" : up ? "text-moonwell" : "text-[#ef9a9a]"}`}
+      title={t("trend.hint")}
+    >
+      {flat ? "=" : up ? "▲" : "▼"} {flat ? "" : `${up ? "+" : ""}${value}`}
+    </span>
+  );
+}
+
+/** Weekly average parse as a tiny line: earlier weeks quiet, the latest week marked. */
+export function Sparkline({ weeks, width = 72, height = 22 }: { weeks: WeekPoint[]; width?: number; height?: number }) {
+  const { t, lang } = useI18n();
+  const pts = weeks.slice(-12);
+  if (!pts.length) return <span className="inline-block" style={{ width }} />;
+  const pad = 4;
+  const x = (i: number) => (pts.length === 1 ? width / 2 : pad + (i * (width - 2 * pad)) / (pts.length - 1));
+  const y = (v: number) => height - pad - (v / 100) * (height - 2 * pad);
+  const d = pts.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)} ${y(p.avg).toFixed(1)}`).join(" ");
+  const last = pts[pts.length - 1];
+  const label = pts.map((p) => `${fmtWeek(p.week, lang)}: ${Math.round(p.avg)}`).join(", ");
+  return (
+    <svg width={width} height={height} className="shrink-0 overflow-visible" role="img" aria-label={`${t("trend.weekly")}: ${label}`}>
+      <title>{`${t("trend.weekly")}: ${label}`}</title>
+      <line x1={0} x2={width} y1={y(50)} y2={y(50)} stroke="var(--color-rule)" strokeWidth="1" />
+      {pts.length > 1 ? <path d={d} fill="none" stroke="var(--color-haze)" strokeOpacity="0.7" strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" /> : null}
+      <circle cx={x(pts.length - 1)} cy={y(last.avg)} r="3" fill="var(--color-moonwell)" stroke="var(--color-night)" strokeWidth="1.5" />
+    </svg>
+  );
+}
+
+/** A row of buttons for one filter (raid, role, stat...). */
+export function Segmented<T extends string | number>({
+  label, value, options, onChange,
+}: {
+  label: string;
+  value: T;
+  options: { value: T; label: string }[];
+  onChange: (v: T) => void;
+}) {
+  return (
+    <div role="group" aria-label={label} className="flex flex-wrap items-center gap-1 text-[15px]">
+      <span className="mr-1 text-[13px] text-haze">{label}</span>
+      {options.map((o) => (
+        <button
+          key={String(o.value)}
+          onClick={() => onChange(o.value)}
+          aria-pressed={o.value === value}
+          className={`rounded-full px-3 py-0.5 transition-colors ${
+            o.value === value ? "bg-dusk-2 text-moonlight ring-1 ring-moonwell/50" : "text-haze hover:text-moonlight"
+          }`}
+        >
+          {o.label}
+        </button>
       ))}
-      {item.statsUnknown ? <div className="max-w-64 text-[13px] italic text-haze">{t("loot.noStatsHint")}</div> : null}
-      {item.requiredLevel ? <div>{t("tooltip.req", { n: item.requiredLevel })}</div> : null}
-      {item.spells?.map((s, i) => (
-        <div key={i} className="text-[#1eff00]">{pick(s)}</div>
-      ))}
-      {score !== undefined && specName ? (
-        <div className="mt-1.5 border-t border-rule pt-1.5 text-moon">{t("tooltip.score", { spec: specName, n: score })}</div>
-      ) : null}
     </div>
   );
 }
 
-function slotKey(inv: string): string {
-  const m: Record<string, string> = {
-    HEAD: "head", NECK: "neck", SHOULDER: "shoulder", CLOAK: "back", CHEST: "chest", ROBE: "chest", WRIST: "wrist",
-    HAND: "hands", WAIST: "waist", LEGS: "legs", FEET: "feet", FINGER: "finger", TRINKET: "trinket",
-    WEAPON: "weapons", TWOHWEAPON: "weapons", WEAPONMAINHAND: "main_hand", WEAPONOFFHAND: "off_hand",
-    SHIELD: "off_hand", HOLDABLE: "off_hand", RANGED: "ranged", RANGEDRIGHT: "ranged", THROWN: "ranged", RELIC: "ranged",
-  };
-  return m[inv] ?? "weapons";
+/** Column header that sorts the table. */
+export function SortHeader<K extends string>({
+  k, label, sort, setSort, className = "", hint, compact = false,
+}: {
+  k: K;
+  label: ReactNode;
+  sort: { key: K; dir: 1 | -1 };
+  setSort: (s: { key: K; dir: 1 | -1 }) => void;
+  className?: string;
+  hint?: string;
+  /** Narrow columns (one per boss): less padding, and no room kept for the arrow until it shows. */
+  compact?: boolean;
+}) {
+  const active = sort.key === k;
+  return (
+    <th scope="col" aria-sort={active ? (sort.dir === 1 ? "ascending" : "descending") : "none"} className={`${compact ? "px-1.5" : "px-2"} py-2 font-medium ${className}`}>
+      <button
+        onClick={() => setSort({ key: k, dir: active ? (sort.dir === 1 ? -1 : 1) : -1 })}
+        className={`inline-flex items-center gap-1 rounded-sm hover:text-moonlight ${active ? "text-moonlight" : ""}`}
+        title={hint}
+      >
+        {label}
+        <span aria-hidden className={`text-[10px] ${active ? "" : compact ? "hidden" : "opacity-0"}`}>{sort.dir === 1 ? "▲" : "▼"}</span>
+      </button>
+    </th>
+  );
 }
 
-/** Item icon + coloured name with a hover (desktop) / tap (phone) tooltip. */
-export function ItemLink({
-  item, id, size = 28, showName = true, score, specName, className = "", focusable = true,
-}: {
-  item?: CatalogItem; id?: number; size?: number; showName?: boolean; score?: number; specName?: string; className?: string;
-  /** False inside a link (roster rows): the row is the keyboard stop, not each icon. */
-  focusable?: boolean;
-}) {
-  const { pick } = useI18n();
+/** Hover / focus / tap tooltip for a table cell or a chart mark. */
+export function Tip({ content, children, className = "" }: { content: ReactNode; children: ReactNode; className?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const [open, setOpen] = useState(false);
   const touch = useRef(false);
-  if (!item) {
-    return <span className="text-haze">{id ? `#${id}` : "—"}</span>;
-  }
   return (
     <>
       <span
         ref={ref}
-        tabIndex={focusable ? 0 : undefined}
-        className={`inline-flex min-w-0 cursor-help items-center gap-2 rounded-sm ${className}`}
+        tabIndex={0}
+        className={`cursor-default rounded-sm ${className}`}
         onMouseEnter={() => !touch.current && setOpen(true)}
         onMouseLeave={() => !touch.current && setOpen(false)}
         onFocus={() => !touch.current && setOpen(true)}
         onBlur={() => setOpen(false)}
-        onTouchStart={() => { touch.current = true; }}
-        onClick={(e) => {
-          if (touch.current) {
-            e.preventDefault();
-            e.stopPropagation();
-            setOpen((o) => !o);
-          }
+        onTouchStart={() => {
+          touch.current = true;
         }}
+        onClick={() => touch.current && setOpen((o) => !o)}
       >
-        <ItemIcon item={item} size={size} />
-        {showName ? (
-          <span className="truncate font-medium" style={{ color: qualityText(item.quality) }}>{pick(item.name)}</span>
-        ) : (
-          <span className="sr-only">{pick(item.name)}</span>
-        )}
+        {children}
       </span>
-      {open ? (
-        <Floating anchor={ref.current} onClose={() => setOpen(false)}>
-          <ItemTooltipBody item={item} score={score} specName={specName} />
-        </Floating>
-      ) : null}
+      {open ? <Floating anchor={ref.current} onClose={() => setOpen(false)}>{content}</Floating> : null}
     </>
   );
 }
 
-function Floating({ anchor, children, onClose }: { anchor: HTMLElement | null; children: ReactNode; onClose: () => void }) {
+export function Floating({ anchor, children, onClose, at }: { anchor: Element | null; children: ReactNode; onClose: () => void; at?: { x: number; y: number } }) {
   const box = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState<{ left: number; top: number } | null>(null);
-  const small = window.innerWidth < 640;
   useLayoutEffect(() => {
-    if (small || !anchor || !box.current) return;
-    const a = anchor.getBoundingClientRect();
+    if (!box.current) return;
+    const a = at ? { left: at.x, right: at.x, top: at.y, bottom: at.y } : anchor?.getBoundingClientRect();
+    if (!a) return;
     const b = box.current.getBoundingClientRect();
     let left = a.right + 10;
     if (left + b.width > window.innerWidth - 8) left = Math.max(8, a.left - b.width - 10);
-    let top = a.top;
+    let top = a.top - 4;
     if (top + b.height > window.innerHeight - 8) top = Math.max(8, window.innerHeight - b.height - 8);
     setPos({ left, top });
-  }, [anchor, small]);
+  }, [anchor, at?.x, at?.y]);
   useEffect(() => {
-    if (!small) return;
     const close = () => onClose();
-    window.addEventListener("scroll", close, { once: true });
+    window.addEventListener("scroll", close, { once: true, passive: true });
     return () => window.removeEventListener("scroll", close);
-  }, [small, onClose]);
-  const style = small
-    ? { left: 8, right: 8, bottom: 8 }
-    : { left: pos?.left ?? -9999, top: pos?.top ?? -9999, maxWidth: 340 };
+  }, [onClose]);
   return createPortal(
-    <div ref={box} role="tooltip" className="tooltip pointer-events-auto fixed z-50 p-3" style={style} onClick={onClose}>
+    <div
+      ref={box}
+      role="tooltip"
+      className="tooltip pointer-events-none fixed z-50 max-w-[300px] px-3 py-2 text-[14px] leading-snug"
+      style={{ left: pos?.left ?? -9999, top: pos?.top ?? -9999 }}
+    >
       {children}
     </div>,
     document.body,
+  );
+}
+
+export function StatTile({ label, children, sub }: { label: string; children: ReactNode; sub?: ReactNode }) {
+  return (
+    <div className="min-w-0">
+      <div className="text-[13px] text-haze">{label}</div>
+      <div className="mt-0.5 text-[1.75rem] leading-tight font-medium text-moonlight">{children}</div>
+      {sub ? <div className="mt-0.5 text-[13px] text-haze">{sub}</div> : null}
+    </div>
   );
 }
 
@@ -199,15 +263,6 @@ export function TimeAgo({ iso }: { iso: string }) {
   return <time dateTime={iso} title={new Date(iso).toLocaleString(lang === "fr" ? "fr-FR" : "en-GB")}>{text}</time>;
 }
 
-export function StaleBadge() {
-  const { t } = useI18n();
-  return (
-    <span title={t("common.staleHint")} className="rounded-sm bg-red-950/70 px-1.5 py-0.5 text-[12px] font-medium text-red-300">
-      {t("common.stale")}
-    </span>
-  );
-}
-
 export function Loading() {
   const { t } = useI18n();
   return <div className="py-20 text-haze">{t("common.loading")}</div>;
@@ -216,29 +271,17 @@ export function LoadError() {
   const { t } = useI18n();
   return <div className="py-20 text-red-300">{t("common.error")}</div>;
 }
-
-/** Where an item comes from, in words: "Hyjal Summit, The Wild King", "Crafted"... */
-export function useSourceLabel() {
-  const { t, pick } = useI18n();
-  const { data: loot } = useData<LootRaid[]>("loot.json");
-  return (sources?: ItemSource[]): string => {
-    if (!sources?.length) return t("source.unknown");
-    const s = sources[0];
-    if (s.type === "raid") {
-      const raid = loot?.find((r) => r.id === s.raid);
-      const boss = raid?.bosses.find((b) => b.id === s.boss);
-      return [pick(raid?.name), pick(boss?.name)].filter(Boolean).join(", ") || t("source.raid");
-    }
-    return [t(`source.${s.type}`), s.note].filter(Boolean).join(", ");
-  };
+export function Empty({ children }: { children: ReactNode }) {
+  return <p className="py-10 text-haze">{children}</p>;
 }
 
-export function sourceType(sources?: ItemSource[]): string {
-  return sources?.[0]?.type ?? "unknown";
+export function PageTitle({ title, sub }: { title: string; sub?: ReactNode }) {
+  return (
+    <div className="mb-6">
+      <h1 className="font-display text-[2rem] leading-tight text-moonlight">{title}</h1>
+      {sub ? <p className="mt-1 max-w-3xl text-haze">{sub}</p> : null}
+    </div>
+  );
 }
 
-/** "+42" in green for a known gain; nothing for no gain. */
-export function Gain({ value, className = "" }: { value: number | null | undefined; className?: string }) {
-  if (value === null || value === undefined || value <= 0) return null;
-  return <span className={`tabular-nums text-gain ${className}`}>+{Math.round(value)}</span>;
-}
+export const ext = { target: "_blank", rel: "noopener noreferrer" } as const;

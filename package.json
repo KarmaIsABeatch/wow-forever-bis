@@ -12,6 +12,7 @@
     "wcl-guild-spike": "node --env-file-if-exists=.env --import tsx scripts/wcl-guild-spike.ts",
     "typecheck": "tsc --noEmit && tsc --noEmit -p web",
     "sync": "node --env-file-if-exists=.env --import tsx sync/index.ts",
+    "rebuild": "tsx sync/index.ts --offline",
     "build": "vite build",
     "dev": "vite",
     "preview": "vite preview"

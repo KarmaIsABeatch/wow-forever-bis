@@ -138,6 +138,8 @@ export interface Summary {
   raiders: RaiderSummary[];
   required: Requirement[];
   consumables: Record<string, ConsumableInfo>;
+  /** Consumable key -> boss pulls where a raider had or used it (counted pulls only). */
+  usage: Record<string, number>;
 }
 
 export interface PullRaider {

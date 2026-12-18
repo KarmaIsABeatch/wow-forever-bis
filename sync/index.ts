@@ -57,20 +57,31 @@ async function writeJson(file: string, data: unknown, pretty = true) {
   await writeFile(file, (pretty ? JSON.stringify(data, null, 1) : JSON.stringify(data)) + "\n");
 }
 
-/** Who is in the guild, from Blizzard's roster. Null when it can't be read (then nobody is left out). */
+/** Guild members as the site last knew them (from the current summary.json), or null. */
+async function previousMembers(): Promise<Set<string> | null> {
+  const prev = await readJson<{ raiders?: { key: string; member: boolean }[] } | null>(path.join(OUT, "summary.json"), null);
+  const keys = prev?.raiders?.filter((r) => r.member).map((r) => r.key) ?? [];
+  return keys.length ? new Set(keys) : null;
+}
+
+/**
+ * Who is in the guild, from Blizzard's roster. When it can't be read, the members the site last knew;
+ * null (nobody left out) only when there is no previous list either.
+ */
 async function guildMembers(slug: string, errors: string[]): Promise<Set<string> | null> {
   let api: BlizzardClient;
   try {
     api = BlizzardClient.fromEnv();
   } catch {
-    console.log("Blizzard API: no key, every player in the guild's logs is shown");
-    return null;
+    console.log("Blizzard API: no key, using the members the site last knew");
+    return previousMembers();
   }
   const res = await api.guildRoster(`/data/wow/guild/${encodeURIComponent(slug)}`);
   const members: Json[] = (res.data as Json)?.members ?? [];
   if (!res.ok || !members.length) {
-    errors.push(`Blizzard guild roster failed (HTTP ${res.status}): every player in the guild's logs is shown`);
-    return null;
+    const prev = await previousMembers();
+    errors.push(`Blizzard guild roster failed (HTTP ${res.status}): ${prev ? "using the members the site last knew" : "every player in the guild's logs is shown"}`);
+    return prev;
   }
   const keys = new Set<string>();
   for (const m of members) {
@@ -80,6 +91,41 @@ async function guildMembers(slug: string, errors: string[]): Promise<Set<string>
   }
   console.log(`Guild roster: ${keys.size} members`);
   return keys;
+}
+
+/**
+ * `npm run rebuild`: rebuilds the site data from the cached reports without calling any API, e.g. after
+ * changing config/consumables.json. Guild members are taken from the current site data.
+ */
+async function rebuildOffline() {
+  const cfg = await readJson<GuildConfig>(path.join(ROOT, "config/guild.json"), null as never);
+  const zoneNames = (await readJson<{ names: Record<string, L10n> }>(path.join(ROOT, "config/raids.json"), { names: {} })).names;
+  const consumables = new Consumables(await readJson<ConsumablesConfig>(path.join(ROOT, "config/consumables.json"), null as never));
+  const members = await previousMembers();
+  const reports: CachedReport[] = [];
+  for (const f of await readdir(REPORTS).catch(() => [])) {
+    const r = await readJson<CachedReport | null>(path.join(REPORTS, f), null);
+    if (r) reports.push(r);
+  }
+  const out = build(reports, {
+    site: WCL_SITE,
+    zones: await readJson<WclZone[]>(path.join(CACHE, "zones.json"), []),
+    zoneNames,
+    members,
+    membersOnly: cfg.membersOnly,
+    include: cfg.include,
+    exclude: cfg.exclude,
+    consumables,
+  });
+  await writeSite(out);
+  console.log(`Rebuilt from ${reports.length} cached reports: ${out.summary.raiders.length} raiders`);
+}
+
+async function writeSite(out: ReturnType<typeof build>) {
+  for (const dir of ["nights", "raiders"]) await rm(path.join(OUT, dir), { recursive: true, force: true });
+  for (const n of out.nights) await writeJson(path.join(OUT, "nights", `${n.code}.json`), n, false);
+  for (const r of out.raiders) await writeJson(path.join(OUT, "raiders", `${r.key}.json`), r, false);
+  await writeJson(path.join(OUT, "summary.json"), out.summary, false);
 }
 
 async function main() {
@@ -181,10 +227,7 @@ async function main() {
     exclude: cfg.exclude,
     consumables,
   });
-  for (const dir of ["nights", "raiders"]) await rm(path.join(OUT, dir), { recursive: true, force: true });
-  for (const n of out.nights) await writeJson(path.join(OUT, "nights", `${n.code}.json`), n, false);
-  for (const r of out.raiders) await writeJson(path.join(OUT, "raiders", `${r.key}.json`), r, false);
-  await writeJson(path.join(OUT, "summary.json"), out.summary, false);
+  await writeSite(out);
 
   const rl = await wcl.rateLimit();
   const ok = !errors.some((e) => /failed|not found/i.test(e));
@@ -201,7 +244,7 @@ async function main() {
   console.log(`Site data: ${out.summary.raiders.length} raiders, ${out.summary.nights.length} raid nights, ${wcl.requestCount} requests${errors.length ? `\nProblems:\n- ${errors.join("\n- ")}` : ""}`);
 }
 
-main().catch((err) => {
+(process.argv.includes("--offline") ? rebuildOffline() : main()).catch((err) => {
   console.error(err);
   process.exitCode = 1;
 });
