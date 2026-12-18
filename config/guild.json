@@ -1,11 +1,12 @@
 {
-  "_help": "Main settings. guildSlug comes from the API (guild 'Minuit' -> 'minuit'). raiderRanks: guild rank numbers that count as raiders (0 = Guild Master). extraRaiders / excludeRaiders: character slugs ('name-surname', lowercase) to add or remove by hand. specOverrides: force a spec, e.g. { \"thrall-exemple\": \"shaman-restoration\" }.",
-  "region": "eu",
+  "_help": "Main settings. warcraftLogs: the guild's page on forever.warcraftlogs.com. since: first day of logs to read (YYYY-MM-DD). keepWeeks: how many weeks of raids the site shows. blizzardGuildSlug: the guild in Blizzard's API ('Minuit' -> 'minuit'), only used to know who is in the guild. membersOnly: true leaves out players who are not in the guild (pugs). include / exclude: players to add or remove by hand, written 'name-surname' in lowercase without accents, e.g. 'kalyth-valewind'.",
   "guildName": "Minuit",
-  "guildSlug": "minuit",
-  "raiderRanks": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-  "minLevel": 60,
-  "extraRaiders": [],
-  "excludeRaiders": [],
-  "specOverrides": {}
+  "region": "eu",
+  "warcraftLogs": "https://forever.warcraftlogs.com/guild/eu/normal/minuit",
+  "since": "2026-12-09",
+  "keepWeeks": 26,
+  "blizzardGuildSlug": "minuit",
+  "membersOnly": true,
+  "include": [],
+  "exclude": []
 }

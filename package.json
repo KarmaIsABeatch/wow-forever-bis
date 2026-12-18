@@ -3,17 +3,14 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Raid gear & BiS website for a WoW Forever guild (EN/FR)",
+  "description": "Raid performance site for a WoW Forever guild: parses, progress, consumables (EN/FR)",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "spike": "node --env-file-if-exists=.env --import tsx scripts/spike.ts",
     "wcl-spike": "node --env-file-if-exists=.env --import tsx scripts/wcl-spike.ts",
     "wcl-guild-spike": "node --env-file-if-exists=.env --import tsx scripts/wcl-guild-spike.ts",
     "typecheck": "tsc --noEmit && tsc --noEmit -p web",
-    "import-atlasloot": "tsx scripts/import-atlasloot.ts",
-    "bis-ids": "tsx scripts/bis-ids.ts",
     "sync": "node --env-file-if-exists=.env --import tsx sync/index.ts",
     "build": "vite build",
     "dev": "vite",

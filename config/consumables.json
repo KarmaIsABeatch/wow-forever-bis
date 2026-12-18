@@ -1,0 +1,120 @@
+{
+  "_help": "What counts as a consumable. Each group lists spell ids (from Warcraft Logs, e.g. wowhead.com/classic/spell=17628) with the name shown on the site, and name patterns that catch the rest (new WoW Forever items, other ranks). 'required' is what the consumables score checks on every boss pull: a flask or an elixir, food, and a weapon oil or stone. 'pulls': includeWipes = also count wipes, minSeconds = ignore pulls shorter than this. 'ignore' lists buffs that look like consumables but are not (e.g. the XP food buff).",
+  "required": ["flaskOrElixir", "food", "weapon"],
+  "pulls": { "includeWipes": true, "minSeconds": 20 },
+  "ignore": [1243969],
+  "flask": {
+    "ids": {
+      "17626": "Flask of the Titans",
+      "17627": "Flask of Distilled Wisdom",
+      "17628": "Flask of Supreme Power",
+      "17629": "Flask of Chromatic Resistance"
+    },
+    "match": ["^Flask of"]
+  },
+  "elixir": {
+    "ids": {
+      "17538": "Elixir of the Mongoose",
+      "11405": "Elixir of Giants",
+      "17539": "Greater Arcane Elixir",
+      "11474": "Elixir of Shadow Power",
+      "26276": "Elixir of Greater Firepower",
+      "21920": "Elixir of Frost Power",
+      "7844": "Elixir of Firepower",
+      "17537": "Elixir of Brute Force",
+      "11334": "Elixir of Greater Agility",
+      "11328": "Elixir of Agility",
+      "11348": "Elixir of Superior Defense",
+      "11349": "Elixir of Greater Defense",
+      "3593": "Elixir of Fortitude",
+      "11390": "Arcane Elixir",
+      "17535": "Elixir of the Sages",
+      "24363": "Mageblood Potion",
+      "24361": "Major Troll's Blood Potion",
+      "11371": "Gift of Arthas"
+    },
+    "match": ["Elixir"]
+  },
+  "food": {
+    "ids": {
+      "18194": "Nightfin Soup",
+      "18192": "Grilled Squid",
+      "22730": "Runn Tum Tuber Surprise",
+      "25661": "Dirge's Kickin' Chimaerok Chops",
+      "18125": "Blessed Sunfruit",
+      "18141": "Blessed Sunfruit Juice"
+    },
+    "match": ["^Well Fed$"]
+  },
+  "potion": {
+    "ids": {
+      "17531": "Major Mana Potion",
+      "17530": "Superior Mana Potion",
+      "17534": "Major Healing Potion",
+      "17528": "Mighty Rage Potion",
+      "6613": "Great Rage Potion",
+      "17540": "Greater Stoneshield Potion",
+      "6615": "Free Action Potion",
+      "24364": "Living Action Potion",
+      "3169": "Limited Invulnerability Potion",
+      "22729": "Major Rejuvenation Potion",
+      "11359": "Restorative Potion",
+      "17543": "Greater Fire Protection Potion",
+      "17544": "Greater Frost Protection Potion",
+      "17545": "Greater Holy Protection Potion",
+      "17546": "Greater Nature Protection Potion",
+      "17548": "Greater Shadow Protection Potion",
+      "17549": "Greater Arcane Protection Potion",
+      "9512": "Thistle Tea"
+    },
+    "match": ["Potion"]
+  },
+  "rune": {
+    "ids": { "16666": "Demonic Rune", "27869": "Dark Rune" },
+    "match": ["^(Demonic|Dark) Rune$"]
+  },
+  "explosive": {
+    "ids": {
+      "13241": "Goblin Sapper Charge",
+      "23063": "Dense Dynamite",
+      "19769": "Thorium Grenade",
+      "4068": "Iron Grenade"
+    },
+    "match": ["Sapper Charge", "Dynamite", "Grenade"]
+  },
+  "buff": {
+    "ids": {
+      "16329": "Juju Might",
+      "16323": "Juju Power",
+      "17038": "Winterfall Firewater",
+      "22789": "Gordok Green Grog",
+      "25804": "Rumsey Rum Black Label",
+      "10669": "Ground Scorpok Assay",
+      "10667": "R.O.I.D.S.",
+      "10668": "Lung Juice Cocktail",
+      "10692": "Cerebral Cortex Compound",
+      "10693": "Gizzard Gum",
+      "24382": "Spirit of Zanza",
+      "24383": "Swiftness of Zanza",
+      "24417": "Sheen of Zanza"
+    },
+    "match": ["^Juju "]
+  },
+  "weapon": {
+    "_help": "Any temporary weapon enchant counts (oils, stones, poisons, shaman weapons). These ids only give names.",
+    "ids": {
+      "2623": "Minor Wizard Oil",
+      "2624": "Minor Mana Oil",
+      "2625": "Lesser Mana Oil",
+      "2626": "Lesser Wizard Oil",
+      "2627": "Wizard Oil",
+      "2628": "Brilliant Wizard Oil",
+      "2629": "Brilliant Mana Oil",
+      "2685": "Blessed Wizard Oil",
+      "2684": "Consecrated Sharpening Stone",
+      "1643": "Dense Sharpening Stone",
+      "1703": "Dense Weightstone",
+      "2506": "Elemental Sharpening Stone"
+    }
+  }
+}

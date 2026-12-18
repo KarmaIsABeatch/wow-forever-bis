@@ -73,7 +73,10 @@ async function main() {
   report("Key works", `Points: ${lastPoints.pointsSpentThisHour.toFixed(1)} spent of ${lastPoints.limitPerHour} per hour, reset in ${lastPoints.pointsResetIn} s`);
 
   const guildCfg = JSON.parse(await readFile(path.join(ROOT, "config/guild.json"), "utf8"));
-  const roster: Json[] = JSON.parse(await readFile(path.join(ROOT, "web/public/data/roster.json"), "utf8"));
+  // Raiders seen by the site (for name checks); empty when the site has no data yet
+  const roster: Json[] = await readFile(path.join(ROOT, "web/public/data/summary.json"), "utf8")
+    .then((t) => (JSON.parse(t).raiders ?? []).map((r: Json) => ({ name: String(r.name).split(" ")[0], surname: String(r.name).split(" ").slice(1).join(" ") })))
+    .catch(() => []);
   const rosterNames = new Map<string, Json[]>();
   for (const c of roster) rosterNames.set(fold(c.name), [...(rosterNames.get(fold(c.name)) ?? []), c]);
   const rosterSurnames = new Set(roster.map((c) => fold(c.surname)));

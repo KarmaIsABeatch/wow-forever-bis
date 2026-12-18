@@ -1,9 +1,0 @@
-{
-  "_help": "Officer corrections on top of config/loot-atlasloot.json (imported from the AtlasLoot Forever Edition addon). Match raids and bosses by 'id'. You can: rename (name.en / name.fr, e.g. French names), add item IDs to a boss ('items'), hide wrong ones ('removeItems'), or add a whole new boss. 'tokens' maps a tier token item ID to the items each class can get: { \"<tokenId>\": { \"<classId>\": [<itemId>, ...] } }. Class ids: 1 Warrior, 2 Paladin, 3 Hunter, 4 Rogue, 5 Priest, 7 Shaman, 8 Mage, 9 Warlock, 11 Druid.",
-  "raids": [
-    { "id": "barrow-deeps", "name": { "en": "Barrow Deeps", "fr": "Profondeurs des Tertres" }, "bosses": [] },
-    { "id": "hyjal-summit", "name": { "en": "Hyjal Summit", "fr": "Sommet d'Hyjal" }, "bosses": [] },
-    { "id": "onyxia-s-lair", "name": { "en": "Onyxia's Lair", "fr": "Repaire d'Onyxia" }, "bosses": [] }
-  ],
-  "tokens": {}
-}
