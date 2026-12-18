@@ -763,15 +763,6 @@
    "isBis": false
   },
   {
-   "itemId": 278550,
-   "slot": "back",
-   "gain": 5.6,
-   "replaces": [
-    18389
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 22149,
    "slot": "neck",
    "gain": 5.6,
@@ -779,8 +770,17 @@
     279833
    ],
    "isBis": false
+  },
+  {
+   "itemId": 278550,
+   "slot": "back",
+   "gain": 5.6,
+   "replaces": [
+    18389
+   ],
+   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T17:53:50.850Z",
+ "updatedAt": "2026-12-18T17:56:12.634Z",
  "stale": false
 }
