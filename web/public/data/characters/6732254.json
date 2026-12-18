@@ -252,8 +252,8 @@
   "updated": "2026-12-16"
  },
  "bisCompletion": 6,
- "avgItemLevel": 63,
- "itemLevelKnown": 1,
+ "avgItemLevel": 62.5,
+ "itemLevelKnown": 15,
  "wishlist": [
   {
    "itemId": 278219,
@@ -697,6 +697,15 @@
    "isBis": false
   },
   {
+   "itemId": 15063,
+   "slot": "hands",
+   "gain": 15.2,
+   "replaces": [
+    226883
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278314,
    "slot": "chest",
    "gain": 14.9,
@@ -785,17 +794,8 @@
     2099
    ],
    "isBis": false
-  },
-  {
-   "itemId": 20369,
-   "slot": "hands",
-   "gain": 10.6,
-   "replaces": [
-    226883
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

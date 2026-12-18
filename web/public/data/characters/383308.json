@@ -283,8 +283,8 @@
   "updated": "2026-12-16"
  },
  "bisCompletion": 0,
- "avgItemLevel": 64,
- "itemLevelKnown": 2,
+ "avgItemLevel": 61.6,
+ "itemLevelKnown": 15,
  "wishlist": [
   {
    "itemId": 278208,
@@ -807,6 +807,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

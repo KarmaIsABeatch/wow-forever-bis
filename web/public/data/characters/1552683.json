@@ -275,8 +275,8 @@
   "updated": "2026-12-16"
  },
  "bisCompletion": 6,
- "avgItemLevel": 64,
- "itemLevelKnown": 4,
+ "avgItemLevel": 61.5,
+ "itemLevelKnown": 17,
  "wishlist": [
   {
    "itemId": 278551,
@@ -420,6 +420,15 @@
    "isBis": false
   },
   {
+   "itemId": 252561,
+   "slot": "head",
+   "gain": 28.8,
+   "replaces": [
+    226981
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278296,
    "slot": "chest",
    "gain": 24.8,
@@ -528,6 +537,15 @@
    "isBis": false
   },
   {
+   "itemId": 252486,
+   "slot": "legs",
+   "gain": 11.5,
+   "replaces": [
+    226980
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 276744,
    "slot": "trinket",
    "gain": 11,
@@ -600,6 +618,15 @@
    "isBis": false
   },
   {
+   "itemId": 13969,
+   "slot": "wrist",
+   "gain": 7.7,
+   "replaces": [
+    226977
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 13965,
    "slot": "trinket",
    "gain": 7,
@@ -614,6 +641,15 @@
    "gain": 7,
    "replaces": [
     13209
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18386,
+   "slot": "legs",
+   "gain": 6.5,
+   "replaces": [
+    226980
    ],
    "isBis": false
   },
@@ -726,6 +762,15 @@
    "isBis": false
   },
   {
+   "itemId": 13954,
+   "slot": "feet",
+   "gain": 2.3,
+   "replaces": [
+    226983
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 22383,
    "slot": "weapons",
    "gain": 2.2,
@@ -760,54 +805,8 @@
     226981
    ],
    "isBis": false
-  },
-  {
-   "itemId": 278555,
-   "slot": "weapons",
-   "gain": 1.4,
-   "replaces": [
-    276404
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278614,
-   "slot": "weapons",
-   "gain": 1.1,
-   "replaces": [
-    276404,
-    13205
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278921,
-   "slot": "finger",
-   "gain": 1.1,
-   "replaces": [
-    275738
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278208,
-   "slot": "trinket",
-   "gain": 1,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278939,
-   "slot": "trinket",
-   "gain": 1,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

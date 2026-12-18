@@ -267,8 +267,8 @@
   "updated": "2026-12-16"
  },
  "bisCompletion": 0,
- "avgItemLevel": 29,
- "itemLevelKnown": 2,
+ "avgItemLevel": 52.1,
+ "itemLevelKnown": 9,
  "wishlist": [
   {
    "itemId": 280990,
@@ -575,20 +575,20 @@
    "isBis": false
   },
   {
-   "itemId": 278962,
-   "slot": "back",
-   "gain": 26.3,
-   "replaces": [
-    18689
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 275984,
    "slot": "finger",
    "gain": 26.3,
    "replaces": [
     11991
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278962,
+   "slot": "back",
+   "gain": 26.3,
+   "replaces": [
+    18689
    ],
    "isBis": false
   },
@@ -701,20 +701,20 @@
    "isBis": false
   },
   {
-   "itemId": 278215,
-   "slot": "back",
-   "gain": 21.2,
-   "replaces": [
-    18689
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 272105,
    "slot": "shoulder",
    "gain": 21.2,
    "replaces": [
     14503
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278215,
+   "slot": "back",
+   "gain": 21.2,
+   "replaces": [
+    18689
    ],
    "isBis": false
   },
@@ -791,6 +791,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

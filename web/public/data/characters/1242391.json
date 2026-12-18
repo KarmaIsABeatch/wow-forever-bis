@@ -249,8 +249,8 @@
   }
  ],
  "bisCompletion": 0,
- "avgItemLevel": 54,
- "itemLevelKnown": 3,
+ "avgItemLevel": 57,
+ "itemLevelKnown": 12,
  "wishlist": [
   {
    "itemId": 278661,
@@ -485,6 +485,15 @@
    "isBis": false
   },
   {
+   "itemId": 252606,
+   "slot": "legs",
+   "gain": 49,
+   "replaces": [
+    11802
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278297,
    "slot": "shoulder",
    "gain": 48.9,
@@ -526,6 +535,15 @@
    "gain": 37.7,
    "replaces": [
     16725
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 252484,
+   "slot": "chest",
+   "gain": 37.2,
+   "replaces": [
+    250540
    ],
    "isBis": false
   },
@@ -771,26 +789,8 @@
     13376
    ],
    "isBis": false
-  },
-  {
-   "itemId": 13498,
-   "slot": "legs",
-   "gain": 18,
-   "replaces": [
-    11802
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 226992,
-   "slot": "chest",
-   "gain": 17.5,
-   "replaces": [
-    250540
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

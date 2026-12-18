@@ -161,9 +161,9 @@
  "bis": [
   {
    "slot": "head",
-   "itemId": 280998,
-   "score": 48,
-   "owned": false,
+   "itemId": 22267,
+   "score": 50,
+   "owned": true,
    "curated": false
   },
   {
@@ -272,9 +272,9 @@
    "curated": false
   }
  ],
- "bisCompletion": 13,
- "avgItemLevel": 65.6,
- "itemLevelKnown": 5,
+ "bisCompletion": 19,
+ "avgItemLevel": 63.7,
+ "itemLevelKnown": 15,
  "wishlist": [
   {
    "itemId": 278229,
@@ -395,15 +395,6 @@
    "isBis": true
   },
   {
-   "itemId": 280998,
-   "slot": "head",
-   "gain": -2,
-   "replaces": [
-    22267
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278664,
    "slot": "weapons",
    "gain": 66.1,
@@ -473,6 +464,15 @@
    "gain": 13.6,
    "replaces": [
     226779
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280057,
+   "slot": "chest",
+   "gain": 13.3,
+   "replaces": [
+    22409
    ],
    "isBis": false
   },
@@ -693,6 +693,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

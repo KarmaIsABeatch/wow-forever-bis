@@ -195,8 +195,8 @@
   },
   {
    "slot": "legs",
-   "itemId": 278443,
-   "score": 55.8,
+   "itemId": 252486,
+   "score": 57.1,
    "owned": false,
    "curated": false
   },
@@ -251,8 +251,8 @@
   }
  ],
  "bisCompletion": 6,
- "avgItemLevel": 56.3,
- "itemLevelKnown": 3,
+ "avgItemLevel": 59.1,
+ "itemLevelKnown": 15,
  "wishlist": [
   {
    "itemId": 278229,
@@ -273,9 +273,9 @@
    "isBis": true
   },
   {
-   "itemId": 278443,
+   "itemId": 252486,
    "slot": "legs",
-   "gain": 32.5,
+   "gain": 33.8,
    "replaces": [
     16668
    ],
@@ -408,6 +408,15 @@
    "isBis": false
   },
   {
+   "itemId": 278443,
+   "slot": "legs",
+   "gain": 32.5,
+   "replaces": [
+    16668
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 227003,
    "slot": "shoulder",
    "gain": 31.3,
@@ -431,6 +440,15 @@
    "gain": 26.6,
    "replaces": [
     16668
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 22267,
+   "slot": "head",
+   "gain": 25.6,
+   "replaces": [
+    16667
    ],
    "isBis": false
   },
@@ -494,6 +512,15 @@
    "gain": 17.5,
    "replaces": [
     13161
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280057,
+   "slot": "chest",
+   "gain": 16.5,
+   "replaces": [
+    16666
    ],
    "isBis": false
   },
@@ -766,35 +793,8 @@
     13860
    ],
    "isBis": false
-  },
-  {
-   "itemId": 278914,
-   "slot": "head",
-   "gain": 6.2,
-   "replaces": [
-    16667
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 22403,
-   "slot": "neck",
-   "gain": 5.9,
-   "replaces": [
-    18289
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 280945,
-   "slot": "feet",
-   "gain": 5.8,
-   "replaces": [
-    16670
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

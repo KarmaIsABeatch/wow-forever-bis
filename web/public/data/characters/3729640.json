@@ -270,8 +270,8 @@
   }
  ],
  "bisCompletion": 12,
- "avgItemLevel": 64,
- "itemLevelKnown": 6,
+ "avgItemLevel": 61.8,
+ "itemLevelKnown": 17,
  "wishlist": [
   {
    "itemId": 278551,
@@ -609,6 +609,15 @@
    "isBis": false
   },
   {
+   "itemId": 13346,
+   "slot": "chest",
+   "gain": 1.4,
+   "replaces": [
+    226783
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278208,
    "slot": "trinket",
    "gain": 1,
@@ -645,6 +654,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

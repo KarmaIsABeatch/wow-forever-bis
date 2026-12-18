@@ -128,8 +128,8 @@
  "bis": [
   {
    "slot": "head",
-   "itemId": 280998,
-   "score": 48,
+   "itemId": 22267,
+   "score": 50,
    "owned": false,
    "curated": false
   },
@@ -240,8 +240,8 @@
   }
  ],
  "bisCompletion": 6,
- "avgItemLevel": 62.3,
- "itemLevelKnown": 7,
+ "avgItemLevel": 62.4,
+ "itemLevelKnown": 16,
  "wishlist": [
   {
    "itemId": 278229,
@@ -370,9 +370,9 @@
    "isBis": true
   },
   {
-   "itemId": 280998,
+   "itemId": 22267,
    "slot": "head",
-   "gain": 0.5,
+   "gain": 2.5,
    "replaces": [
     278247
    ],
@@ -420,6 +420,15 @@
    "gain": 29.4,
    "replaces": [
     16694
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280057,
+   "slot": "chest",
+   "gain": 29,
+   "replaces": [
+    13346
    ],
    "isBis": false
   },
@@ -773,17 +782,8 @@
     275711
    ],
    "isBis": false
-  },
-  {
-   "itemId": 11623,
-   "slot": "back",
-   "gain": 9.1,
-   "replaces": [
-    275711
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

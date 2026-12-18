@@ -260,8 +260,8 @@
   }
  ],
  "bisCompletion": 12,
- "avgItemLevel": 61.5,
- "itemLevelKnown": 6,
+ "avgItemLevel": 59.8,
+ "itemLevelKnown": 16,
  "wishlist": [
   {
    "itemId": 278311,
@@ -534,6 +534,15 @@
    "isBis": false
   },
   {
+   "itemId": 12927,
+   "slot": "shoulder",
+   "gain": 32.9,
+   "replaces": [
+    13166
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 13098,
    "slot": "finger",
    "gain": 32,
@@ -793,17 +802,8 @@
     9533
    ],
    "isBis": false
-  },
-  {
-   "itemId": 226871,
-   "slot": "feet",
-   "gain": 10.4,
-   "replaces": [
-    16711
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }

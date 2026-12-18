@@ -220,9 +220,9 @@
   },
   {
    "slot": "legs",
-   "itemId": 278443,
-   "score": 55.8,
-   "owned": false,
+   "itemId": 252486,
+   "score": 57.1,
+   "owned": true,
    "curated": false
   },
   {
@@ -275,9 +275,9 @@
    "curated": false
   }
  ],
- "bisCompletion": 25,
- "avgItemLevel": 65.2,
- "itemLevelKnown": 5,
+ "bisCompletion": 31,
+ "avgItemLevel": 62.8,
+ "itemLevelKnown": 17,
  "wishlist": [
   {
    "itemId": 278229,
@@ -376,15 +376,6 @@
    "gain": 6.1,
    "replaces": [
     227002
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278443,
-   "slot": "legs",
-   "gain": -1.3,
-   "replaces": [
-    252486
    ],
    "isBis": true
   },
@@ -598,6 +589,15 @@
    "isBis": false
   },
   {
+   "itemId": 22267,
+   "slot": "head",
+   "gain": 4.3,
+   "replaces": [
+    227002
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 279489,
    "slot": "waist",
    "gain": 4.1,
@@ -787,6 +787,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:25:49.037Z",
+ "updatedAt": "2026-12-18T18:29:12.910Z",
  "stale": false
 }
