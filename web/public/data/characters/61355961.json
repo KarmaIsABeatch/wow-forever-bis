@@ -91,8 +91,8 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 11122,
-   "score": 0
+   "itemId": 272439,
+   "score": 21
   },
   {
    "slot": "trinket_2",
@@ -223,7 +223,7 @@
    "slot": "trinket_2",
    "itemId": 272439,
    "score": 21,
-   "owned": false,
+   "owned": true,
    "curated": true
   },
   {
@@ -240,8 +240,8 @@
   "url": "https://www.icy-veins.com/wow-forever/discipline-priest-healer-pve-gear-best-in-slot",
   "updated": "2026-12-12"
  },
- "bisCompletion": 0,
- "avgItemLevel": 56.9,
+ "bisCompletion": 6,
+ "avgItemLevel": 58,
  "itemLevelKnown": 14,
  "wishlist": [
   {
@@ -300,15 +300,6 @@
    "isBis": true
   },
   {
-   "itemId": 272439,
-   "slot": "trinket",
-   "gain": 21,
-   "replaces": [
-    11122
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 280914,
    "slot": "feet",
    "gain": 20,
@@ -338,9 +329,9 @@
   {
    "itemId": 18371,
    "slot": "trinket",
-   "gain": 5.4,
+   "gain": -5.6,
    "replaces": [
-    11122
+    19990
    ],
    "isBis": true
   },
@@ -516,24 +507,6 @@
    "isBis": false
   },
   {
-   "itemId": 272438,
-   "slot": "trinket",
-   "gain": 18,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 11819,
-   "slot": "trinket",
-   "gain": 15,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278434,
    "slot": "wrist",
    "gain": 14.7,
@@ -597,29 +570,11 @@
    "isBis": false
   },
   {
-   "itemId": 276744,
-   "slot": "trinket",
-   "gain": 11,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 272407,
    "slot": "finger",
    "gain": 10.9,
    "replaces": [
     286428
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 270276,
-   "slot": "trinket",
-   "gain": 10.8,
-   "replaces": [
-    11122
    ],
    "isBis": false
   },
@@ -723,24 +678,6 @@
    "isBis": false
   },
   {
-   "itemId": 11832,
-   "slot": "trinket",
-   "gain": 7.2,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 17064,
-   "slot": "trinket",
-   "gain": 7.2,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 272393,
    "slot": "waist",
    "gain": 7.1,
@@ -775,8 +712,71 @@
     10829
    ],
    "isBis": false
+  },
+  {
+   "itemId": 12626,
+   "slot": "wrist",
+   "gain": 5.5,
+   "replaces": [
+    16697
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280921,
+   "slot": "feet",
+   "gain": 5.5,
+   "replaces": [
+    16691
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13346,
+   "slot": "chest",
+   "gain": 5.1,
+   "replaces": [
+    10065
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 22405,
+   "slot": "shoulder",
+   "gain": 4.4,
+   "replaces": [
+    19507
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13178,
+   "slot": "finger",
+   "gain": 4.3,
+   "replaces": [
+    286428
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278441,
+   "slot": "shoulder",
+   "gain": 4.3,
+   "replaces": [
+    19507
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 11819,
+   "slot": "trinket",
+   "gain": 4,
+   "replaces": [
+    19990
+   ],
+   "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:29:12.910Z",
+ "updatedAt": "2026-12-18T18:40:21.280Z",
  "stale": false
 }
