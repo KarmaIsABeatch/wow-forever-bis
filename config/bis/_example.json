@@ -1,10 +1,27 @@
 {
-  "_help": "Optional curated BiS list for one spec. Copy this file to config/bis/<spec-key>.json (e.g. shaman-restoration.json). For each slot, list item IDs from best to worst. When a list exists it decides the order; the score fills the gaps. Slots: head, neck, shoulder, back, chest, wrist, hands, waist, legs, feet, finger, trinket, weapons, ranged.",
-  "spec": "shaman-restoration",
+  "_help": "BiS list for one spec, usually copied from the Icy Veins WoW Forever guide. Copy this file to config/bis/<spec-key>.json (spec keys are in stat-weights.json, e.g. shaman-enhancement.json). In slots, write the item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, gun, wand, thrown, libram, idol or totem. Slots you leave empty get the best item by stat score. names = item ID -> name, shown until the game data knows the item. source = where the list comes from (the site links to it).",
+  "spec": "shaman-enhancement",
+  "source": {
+    "name": "Icy Veins",
+    "list": "Full Raid Best in Slot",
+    "url": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-gear-best-in-slot",
+    "updated": "2026-12-18"
+  },
   "slots": {
     "head": [],
+    "neck": [],
+    "shoulder": [],
+    "back": [],
+    "chest": [],
+    "wrist": [],
+    "hands": [],
+    "waist": [],
+    "legs": [],
+    "feet": [],
     "finger": [],
     "trinket": [],
-    "weapons": []
-  }
+    "weapons": [],
+    "ranged": []
+  },
+  "names": {}
 }

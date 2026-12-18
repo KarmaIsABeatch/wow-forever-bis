@@ -2,7 +2,8 @@
 --
 -- Runs by itself a few seconds after every login (or by hand with /bisexport):
 --   1. reads the raid loot lists from AtlasLoot Forever Edition if it is installed
---      (kept up to date by the CurseForge app), else uses the built-in list in ItemIDs.lua;
+--      (kept up to date by the CurseForge app), else uses the built-in list in ItemIDs.lua,
+--      plus the items of the website's BiS lists (BisIDs.lua);
 --   2. asks the game client for the stats of every item in those lists;
 --   3. saves everything in WTF\Account\<ACCOUNT>\SavedVariables\MinuitBisExport.lua
 --      (written by the game when you log out or /reload).
@@ -75,7 +76,7 @@ local function tooltipLines(id)
     return lines
 end
 
--- Raid loot lists: AtlasLoot Forever Edition when available, else ItemIDs.lua.
+-- Raid loot lists: AtlasLoot Forever Edition when available, else ItemIDs.lua; plus the BiS list items.
 local function collect()
     local ids, seen = {}, {}
     local function add(id)
@@ -118,6 +119,7 @@ local function collect()
         end
     end
     for _, id in ipairs(MinuitBisExport_IDS or {}) do add(id) end
+    for _, id in ipairs(MinuitBisExport_BIS_IDS or {}) do add(id) end
     return ids, loot
 end
 

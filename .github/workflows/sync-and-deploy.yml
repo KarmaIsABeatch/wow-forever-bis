@@ -58,6 +58,8 @@ jobs:
       - name: Build the website
         run: |
           npm run build
+          # The addon also reads the items of the BiS lists in config/bis
+          npm run bis-ids
           (cd addon && zip -qr ../dist/MinuitBisExport.zip MinuitBisExport)
           # PC uploader (tools/uploader) with the addon inside, for the officer who owns the repository
           mkdir -p /tmp/pkg/MinuitBisUploader

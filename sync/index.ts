@@ -3,7 +3,7 @@
  *
  *   token -> guild roster -> each raider's profile, equipment, specializations, media
  *   -> item catalog (equipment payloads first, static item API when it answers, manual items)
- *   -> BiS / wishlist / loot rankings -> web/public/data/*.json
+ *   -> BiS (guide lists in config/bis, else the stat score) / wishlist / loot rankings -> web/public/data/*.json
  *
  * Errors never wipe data: a character that fails keeps its last good file, marked stale.
  * Run: npm run sync   (needs BLIZZARD_CLIENT_ID / BLIZZARD_CLIENT_SECRET)
@@ -13,11 +13,12 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { BlizzardClient } from "./blizzard.js";
 import { itemFromPayload, l10n, mergeItem, stubFromAtlasLoot } from "./catalog.js";
+import { addGuideStubs, guideItemIds, readGuides } from "./guides.js";
 import { readAddonExport, type AddonExport } from "./addon-import.js";
 import type { LootConfig } from "./atlasloot.js";
 import {
   bisCompletion, computeBis, computeWishlist, makeScorer, upgradeFor, weightOf,
-  type BonusTable, type CharContext, type CuratedBis,
+  type BonusTable, type CharContext,
 } from "./upgrades.js";
 import { capsFor, chooseSpec, readTalents, weightsFor } from "./specs.js";
 import { CLASSES, equipSlotOf, slotGroupOf } from "../shared/gamedata.js";
@@ -131,12 +132,8 @@ async function main() {
   for (const w of addonExport?.lootWarnings ?? []) errors.push(`Loot lists from the in-game export: ${w}`);
   const sourcesCfg = await readJson<{ items: Record<string, ItemSource> }>(path.join(ROOT, "config/item-sources.json"), { items: {} });
   const bonusCfg = await readJson<{ bonus: BonusTable; manualItems: Partial<CatalogItem>[] }>(path.join(ROOT, "config/item-bonus.json"), { bonus: {}, manualItems: [] });
-  const curated: Record<string, CuratedBis> = {};
-  for (const f of await readdir(path.join(ROOT, "config/bis")).catch(() => [] as string[])) {
-    if (!f.endsWith(".json") || f.startsWith("_")) continue;
-    const b = await readJson<{ spec?: string; slots: CuratedBis }>(path.join(ROOT, "config/bis", f), { slots: {} });
-    curated[b.spec ?? f.replace(/\.json$/, "")] = b.slots ?? {};
-  }
+  // BiS lists from guides (config/bis/<spec>.json, e.g. Icy Veins)
+  const guides = await readGuides(path.join(ROOT, "config/bis"), errors);
 
   const prevMeta = await readJson<Meta | null>(path.join(OUT, "meta.json"), null);
   const catalog = new Map<number, CatalogItem>(
@@ -239,11 +236,11 @@ async function main() {
     console.log(`Addon export: ${addonExport.items.size} items (${addonExport.locale}), loot lists from ${lootSource}`);
   }
 
-  // Items we must know about: loot tables, tokens' class items, curated BiS
+  // Items we must know about: loot tables, tokens' class items, guide BiS lists
   const wanted = new Set<number>();
   for (const raid of loot.raids) for (const b of raid.bosses) for (const id of b.items) wanted.add(id);
   for (const map of Object.values(loot.tokens)) for (const ids of Object.values(map)) for (const id of ids) wanted.add(id);
-  for (const spec of Object.values(curated)) for (const ids of Object.values(spec)) for (const id of ids ?? []) wanted.add(id);
+  for (const g of Object.values(guides)) for (const id of guideItemIds(g)) wanted.add(id);
 
   // ---- Catalog: static item API (item level, unknown items) and icons -------
   const now = Date.now();
@@ -265,7 +262,7 @@ async function main() {
     delete staticMisses[id];
     const d = r.data as Json;
     const old = catalog.get(id);
-    if (!old || old.origin === "manual" || old.origin === "static" || old.origin === "atlasloot") {
+    if (!old || old.origin === "manual" || old.origin === "static" || old.origin === "atlasloot" || old.origin === "guide") {
       const fresh = itemFromPayload({ ...d.preview_item, item: { id } }, "static", { itemLevel: d.level });
       catalog.set(id, mergeItem(old, fresh));
     } else {
@@ -292,11 +289,13 @@ async function main() {
   for (const [id, info] of Object.entries(loot.items ?? {})) {
     const n = Number(id);
     const existing = catalog.get(n);
-    if (existing && existing.origin !== "atlasloot") continue;
+    if (existing && existing.origin !== "atlasloot" && existing.origin !== "guide") continue;
     const stub = stubFromAtlasLoot(n, info);
     if (stub) catalog.set(n, { ...stub, icon: existing?.icon });
   }
-  const needStubIcon = [...catalog.values()].filter((i) => i.origin === "atlasloot" && !i.icon);
+  // ...and from the guide BiS lists: name only, the slot is where the list puts it
+  addGuideStubs(guides, catalog, errors);
+  const needStubIcon = [...catalog.values()].filter((i) => (i.origin === "atlasloot" || i.origin === "guide") && !i.icon);
   await pool(needStubIcon, 4, async (item) => {
     const r = await api.itemMedia(item.id);
     const icon = (r.data as Json)?.assets?.find((a: Json) => a.key === "icon")?.value;
@@ -361,15 +360,16 @@ async function main() {
     const { weights, applied } = weightsFor(spec, talents);
     const caps = capsFor(spec, weights, equippedItems, talents);
 
+    // The spec's guide list decides the BiS; its items are fine whatever their armor type
+    const guide = guides[specKey];
     const ctx: CharContext = {
       classId, level: p.level ?? 60, specKey, weights, bonus: bonusCfg.bonus ?? {}, equipped: equippedItems,
-      caps: caps.states, shield: !!spec?.shield,
+      caps: caps.states, shield: !!spec?.shield, offTypeOk: guideItemIds(guide),
     };
     contexts.set(p.id, ctx);
     const score = makeScorer(ctx);
-    const bis = computeBis(ctx, poolItems, curated[specKey], score);
-    const bisIds = new Set(bis.map((b) => b.itemId).filter((x): x is number => x !== null));
-    const wishlist = computeWishlist(ctx, poolItems, bisIds, score);
+    const bis = computeBis(ctx, poolItems, guide?.slots, score, (id) => catalog.get(id));
+    const wishlist = computeWishlist(ctx, poolItems, bis, score);
 
     const equipped: EquippedItem[] = (Object.entries(equippedItems) as [EquipSlot, CatalogItem][]).map(([slot, it]) => ({
       slot, itemId: it.id, score: score(it, slot === "off_hand"), ...(enchants[slot] ? { enchant: enchants[slot] } : {}),
@@ -382,7 +382,7 @@ async function main() {
       specName: spec?.name ?? { en: "?", fr: "?" }, specSource, talentPoints,
       ...(caps.status.length ? { caps: caps.status } : {}),
       ...(applied.length ? { talentAdjust: applied } : {}),
-      avatar: f.avatar, equipped, bis, bisCompletion: bisCompletion(bis),
+      avatar: f.avatar, equipped, bis, ...(guide?.source ? { bisSource: guide.source } : {}), bisCompletion: bisCompletion(bis),
       avgItemLevel: ilvls.length ? Math.round((ilvls.reduce((a, b) => a + b, 0) / ilvls.length) * 10) / 10 : null,
       itemLevelKnown: ilvls.length, wishlist, updatedAt: startedAt, stale: false,
     });
@@ -400,31 +400,36 @@ async function main() {
   }
 
   // ---- Loot rankings ------------------------------------------------------
+  // BiS items each character doesn't wear yet; unknown gains (null) rank after known ones
+  const missingBis = new Map(characters.map((c) => [c.id, new Set(c.bis.filter((b) => b.itemId !== null && !b.owned).map((b) => b.itemId!))]));
+  const byGain = (a: number | null, b: number | null) => Math.sign((b ?? -Infinity) - (a ?? -Infinity)) || 0;
   const lootOut: LootRaid[] = loot.raids.map((raid) => ({
     id: raid.id, name: raid.name, size: raid.size,
     bosses: raid.bosses.map((b) => ({
       id: b.id, name: b.name,
       items: b.items.map((id) => {
         const token = loot.tokens[String(id)];
-        const candidates: { characterId: number; gain: number; isBis: boolean; resolvedItemId: number }[] = [];
+        const candidates: LootRaid["bosses"][number]["items"][number]["candidates"] = [];
         for (const ch of characters) {
           const ctx = contexts.get(ch.id);
           if (!ctx) continue; // stale characters: skip rather than rank on old gear
           // A token can turn into several pieces (one per spec set): rank the best one for this character
           const options = (token ? token[String(ch.classId)] ?? [] : [id])
             .map((x) => catalog.get(x)).filter((x): x is CatalogItem => !!x);
-          let best: { item: CatalogItem; gain: number } | null = null;
+          let best: { item: CatalogItem; gain: number | null; isBis: boolean } | null = null;
           for (const item of options) {
-            if (item.statsUnknown) continue;
-            const u = upgradeFor(ctx, item);
-            if (u && (!best || u.gain > best.gain)) best = { item, gain: u.gain };
+            // In their BiS list and not worn yet: a candidate even when we can't score the item
+            const isBis = missingBis.get(ch.id)?.has(item.id) ?? false;
+            const gain = item.statsUnknown ? null : upgradeFor(ctx, item)?.gain ?? null;
+            if (!isBis && (gain === null || gain <= 0)) continue;
+            if (!best || Number(isBis) > Number(best.isBis) || (isBis === best.isBis && byGain(gain, best.gain) < 0)) {
+              best = { item, gain, isBis };
+            }
           }
-          if (!best || best.gain <= 0) continue;
-          const item = best.item;
-          const u = { gain: best.gain };
-          candidates.push({ characterId: ch.id, gain: u.gain, isBis: ch.bis.some((x) => x.itemId === item.id), resolvedItemId: item.id });
+          if (!best) continue;
+          candidates.push({ characterId: ch.id, gain: best.gain, isBis: best.isBis, resolvedItemId: best.item.id });
         }
-        candidates.sort((a, b) => Number(b.isBis) - Number(a.isBis) || b.gain - a.gain);
+        candidates.sort((a, b) => Number(b.isBis) - Number(a.isBis) || byGain(a.gain, b.gain));
         return { itemId: id, ...(token ? { tokenFor: token } : {}), candidates };
       }),
     })),

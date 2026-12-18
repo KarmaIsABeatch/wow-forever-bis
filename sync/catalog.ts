@@ -2,7 +2,7 @@
  * Turns Blizzard item payloads (from /equipment or static /data/wow/item preview_item)
  * into our CatalogItem records.
  */
-import type { CatalogItem, L10n, Quality } from "../shared/types.js";
+import type { CatalogItem, L10n, Quality, SlotGroup } from "../shared/types.js";
 
 type Json = any; // Raw Blizzard payloads
 
@@ -31,6 +31,26 @@ const WEAPON_SUB: Record<string, number> = {
   Axe: 0, Bow: 2, Gun: 3, Mace: 4, Polearm: 6, Sword: 7, Staff: 10, "Fist Weapon": 13, Dagger: 15, Thrown: 16, Crossbow: 18, Wand: 19,
 };
 const TWO_HAND_SUB: Record<string, number> = { Axe: 1, Mace: 5, Sword: 8 };
+
+const GUIDE_SLOT_TYPE: Partial<Record<SlotGroup, string>> = {
+  head: "HEAD", neck: "NECK", shoulder: "SHOULDER", back: "CLOAK", chest: "CHEST", wrist: "WRIST", hands: "HAND",
+  waist: "WAIST", legs: "LEGS", feet: "FEET", finger: "FINGER", trinket: "TRINKET", ranged: "RANGED",
+};
+
+/**
+ * Name-only record for an item of a guide's BiS list (config/bis) that no other source knows yet.
+ * It can be shown (name, icon) but not scored. The slot comes from where the list puts it:
+ * weapons = [main hand, off hand] or a single two-hander. Quality is a guess (raid lists are epics).
+ */
+export function stubFromGuide(id: number, name: string, group: SlotGroup, index: number, count: number): CatalogItem {
+  let inventoryType = GUIDE_SLOT_TYPE[group] ?? "";
+  if (group === "weapons") inventoryType = index > 0 ? "WEAPONOFFHAND" : count > 1 ? "WEAPON" : "TWOHWEAPON";
+  return {
+    id, name: { en: name, fr: name }, quality: "EPIC", inventoryType,
+    itemClass: group === "weapons" || group === "ranged" ? 2 : 4, itemSubclass: 0, subclassName: { en: "", fr: "" },
+    stats: {}, origin: "guide", statsUnknown: true, updatedAt: new Date().toISOString(),
+  };
+}
 
 /**
  * Stub record from AtlasLoot's "name / 'Slot, Type' / quality" when Blizzard's API has no data.
@@ -77,11 +97,13 @@ const RATING_PER_PCT = 10;
 const pct = (key: string) => (m: RegExpMatchArray) => ({ [key]: Math.round(parseFloat(m[1]) * RATING_PER_PCT) });
 const EQUIP_PATTERNS: [RegExp, (m: RegExpMatchArray) => Record<string, number>][] = [
   [/damage and healing done by magical spells and effects by up to (\d+)/i, (m) => ({ SPELL_POWER: +m[1] })],
+  [/Increases spell damage and healing by up to (\d+)/i, (m) => ({ SPELL_POWER: +m[1] })],
   [/healing done by spells and effects by up to (\d+)/i, (m) => ({ SPELL_HEALING_DONE: +m[1] })],
   [/damage done by (Fire|Frost|Shadow|Arcane|Nature|Holy) spells and effects by up to (\d+)/i, (m) => ({ [`SPELL_DAMAGE_${m[1].toUpperCase()}`]: +m[2] })],
   [/critical strike with spells by ([\d.]+)%/i, pct("CRIT_RATING")],
   [/chance to hit with spells by ([\d.]+)%/i, pct("HIT_RATING")],
   [/chance to get a critical strike by ([\d.]+)%/i, pct("CRIT_RATING")],
+  [/chance to get a critical strike with (?:melee|ranged)(?: and ranged)? attacks by ([\d.]+)%/i, pct("CRIT_RATING")],
   [/chance to hit by ([\d.]+)%/i, pct("HIT_RATING")],
   [/chance to be Dodged or Parried by ([\d.]+)%/i, pct("EXPERTISE_RATING")],
   [/\+(\d+) ranged Attack Power/i, (m) => ({ RANGED_ATTACK_POWER: +m[1] })],

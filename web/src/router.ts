@@ -1,4 +1,4 @@
-/** Tiny hash router: #/ , #/character/123 , #/loot , #/about. Works on any static host. */
+/** Tiny hash router: #/ , #/character/123 , #/loot. Works on any static host. */
 import { useEffect, useState } from "react";
 
 export function useRoute(): string[] {

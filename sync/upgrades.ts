@@ -7,8 +7,10 @@
  *                hit / expertise / defense past the spec's cap count `after` × their weight
  *   rings/trinkets: replace the weaker one (or the one sharing a unique/limit category)
  *   weapons: 2H vs main-hand + off-hand; shield tanks keep a one-hand weapon and a shield
- * Armor pieces are the class's own armor type (plate for warriors and paladins...), except items that
- * top players of the spec wear (Warcraft Logs); tanks also weigh the armor value (ARMOR).
+ * Armor pieces are the class's own armor type (plate for warriors and paladins...), except items of the
+ * spec's guide list or that top players of the spec wear; tanks also weigh the armor value (ARMOR).
+ * BiS          = the spec's guide list (config/bis, e.g. Icy Veins) when there is one; the score fills
+ *                the slots it leaves empty, and picks everything for specs without a list.
  */
 import type {
   BisSlot, CapGroup, CatalogItem, EquipSlot, SlotGroup, UpgradeEntry,
@@ -218,8 +220,26 @@ export function upgradeFor(ctx: CharContext, item: CatalogItem, score: Scorer = 
   return { gain: round(best.gain), replaces: best.replaces, slot: group };
 }
 
-/** Pick BiS items per slot from the pool, honouring a curated list when there is one. */
-export function computeBis(ctx: CharContext, pool: CatalogItem[], curated: CuratedBis = {}, score: Scorer = makeScorer(ctx)): BisSlot[] {
+/** Slot group of a concrete equipment slot. */
+export function groupOfSlot(slot: EquipSlot): SlotGroup {
+  if (slot === "finger_1" || slot === "finger_2") return "finger";
+  if (slot === "trinket_1" || slot === "trinket_2") return "trinket";
+  if (slot === "main_hand" || slot === "off_hand") return "weapons";
+  return slot;
+}
+
+/**
+ * Pick BiS items per slot. The spec's guide list (config/bis) wins: its items are taken as they are,
+ * even when we don't know their stats yet (`lookup` finds them in the whole catalog). Slots the guide
+ * leaves empty, and specs without a guide list, get the best-scoring item of the pool.
+ */
+export function computeBis(
+  ctx: CharContext,
+  pool: CatalogItem[],
+  guide: CuratedBis = {},
+  score: Scorer = makeScorer(ctx),
+  lookup: (id: number) => CatalogItem | undefined = (id) => pool.find((i) => i.id === id),
+): BisSlot[] {
   const eligible = pool.filter((i) => isEligible(ctx, i));
   const byGroup = new Map<SlotGroup, CatalogItem[]>();
   for (const it of eligible) {
@@ -231,65 +251,61 @@ export function computeBis(ctx: CharContext, pool: CatalogItem[], curated: Curat
   // Best score first; on a tie, what the character already wears (no sidegrades)
   const byScore = (asOffHand = false) => (a: CatalogItem, b: CatalogItem) =>
     score(b, asOffHand) - score(a, asOffHand) || Number(eqIds.has(b.id)) - Number(eqIds.has(a.id));
-  const ranked = (g: SlotGroup): { list: CatalogItem[]; curatedIds: Set<number> } => {
-    const items = byGroup.get(g) ?? [];
-    const sorted = [...items].sort(byScore());
-    const list = curated[g] ?? [];
-    const curatedItems = list.map((id) => items.find((i) => i.id === id)).filter((x): x is CatalogItem => !!x);
-    const ids = new Set(curatedItems.map((i) => i.id));
-    return { list: [...curatedItems, ...sorted.filter((i) => !ids.has(i.id))], curatedIds: ids };
-  };
+  const ranked = (g: SlotGroup): CatalogItem[] => [...(byGroup.get(g) ?? [])].sort(byScore());
+  const fromGuide = (g: SlotGroup): CatalogItem[] =>
+    (guide[g] ?? []).map((id) => lookup(id)).filter((x): x is CatalogItem => !!x);
+
   const out: BisSlot[] = [];
-  const push = (slot: EquipSlot, it: CatalogItem | undefined, curatedIds: Set<number>) =>
+  const push = (slot: EquipSlot, it: CatalogItem | undefined, curated: boolean) =>
     out.push({
-      slot, itemId: it?.id ?? null, score: it ? score(it, slot === "off_hand") : 0,
-      owned: !!it && eqIds.has(it.id), curated: !!it && curatedIds.has(it.id),
+      slot, itemId: it?.id ?? null, score: it && !it.statsUnknown ? score(it, slot === "off_hand") : 0,
+      owned: !!it && eqIds.has(it.id), curated: !!it && curated,
     });
 
   for (const [g, slot] of Object.entries(SIMPLE_SLOT) as [SlotGroup, EquipSlot][]) {
-    if (g === "ranged") continue;
-    const r = ranked(g);
-    push(slot, r.list[0], r.curatedIds);
+    const pick = fromGuide(g)[0];
+    push(slot, pick ?? ranked(g)[0], !!pick);
   }
 
   for (const g of ["finger", "trinket"] as const) {
+    const listed = fromGuide(g);
     const r = ranked(g);
-    const first = r.list[0];
-    const second = first ? r.list.find((i) => i !== first && !sameUniqueGroup(first, i)) : undefined;
-    push(`${g}_1`, first, r.curatedIds);
-    push(`${g}_2`, second, r.curatedIds);
+    const first = listed[0] ?? r[0];
+    const second = listed[1] ?? (first ? r.find((i) => i !== first && !sameUniqueGroup(first, i)) : undefined);
+    push(`${g}_1`, first, !!listed[0]);
+    push(`${g}_2`, second, !!listed[1]);
   }
 
-  // Weapons: best 2H vs best main-hand + best off-hand
+  // Weapons: the guide's main hand (+ off hand), else best 2H vs best main hand + best off hand
   const w = ranked("weapons");
   const dual = canDualWield(ctx.classId) && !ctx.shield;
-  const twoH = w.list.filter((i) => isTwoHand(i.inventoryType));
-  const mains = w.list.filter((i) => i.inventoryType === "WEAPON" || i.inventoryType === "WEAPONMAINHAND");
+  const mains = w.filter((i) => i.inventoryType === "WEAPON" || i.inventoryType === "WEAPONMAINHAND");
   const offs = (mainId?: number) =>
-    w.list.filter((i) =>
+    w.filter((i) =>
       (isOffHandOnly(i.inventoryType) && (i.inventoryType !== "WEAPONOFFHAND" || dual)) ||
       (dual && i.inventoryType === "WEAPON" && (i.id !== mainId || !i.uniqueEquipped)),
-    );
-  const curatedFirst = (curated.weapons?.length ?? 0) > 0 ? w.list[0] : undefined;
-  let mhPick: CatalogItem | undefined;
-  let ohPick: CatalogItem | undefined;
-  if (curatedFirst) {
-    mhPick = curatedFirst;
-    ohPick = isTwoHand(curatedFirst.inventoryType) ? undefined : offs(curatedFirst.id).find((i) => i !== curatedFirst);
+    ).sort(byScore(true));
+  const listed = fromGuide("weapons");
+  if (listed.length) {
+    const [mh, oh] = listed;
+    push("main_hand", mh, true);
+    if (!isTwoHand(mh.inventoryType)) {
+      const fill = oh ? undefined : offs(mh.id).find((i) => i !== mh);
+      push("off_hand", oh ?? fill, !!oh);
+    }
   } else {
-    const best2H = twoH[0];
+    const best2H = w.find((i) => isTwoHand(i.inventoryType));
     const bestMain = mains[0];
     // The catalog holds one record per item, so we never suggest two copies of the same weapon
-    const ohOther = offs(bestMain?.id).filter((i) => i !== bestMain).sort(byScore(true))[0];
+    const ohOther = offs(bestMain?.id).find((i) => i !== bestMain);
     const pair = score(bestMain) + score(ohOther, true);
-    if (best2H && score(best2H) >= pair) mhPick = best2H;
-    else { mhPick = bestMain; ohPick = ohOther; }
+    if (best2H && score(best2H) >= pair) {
+      push("main_hand", best2H, false);
+    } else {
+      push("main_hand", bestMain, false);
+      push("off_hand", ohOther, false);
+    }
   }
-  push("main_hand", mhPick, w.curatedIds);
-  if (!mhPick || !isTwoHand(mhPick.inventoryType)) push("off_hand", ohPick, w.curatedIds);
-
-  const rr = ranked("ranged");
-  push("ranged", rr.list[0], rr.curatedIds);
   return out;
 }
 
@@ -300,15 +316,37 @@ export function bisCompletion(bis: BisSlot[]): number {
 }
 
 /** Ranked list of upgrades from the pool. */
-export function computeWishlist(ctx: CharContext, pool: CatalogItem[], bisIds: Set<number>, score: Scorer = makeScorer(ctx), limit = 60): UpgradeEntry[] {
+/**
+ * Wishlist: the BiS items the character lacks first, then every other upgrade, each by gain.
+ * Guide BiS items count even when our score rates them lower than what is worn, and those whose
+ * stats we don't know yet are listed without a gain.
+ */
+export function computeWishlist(
+  ctx: CharContext,
+  pool: CatalogItem[],
+  bis: BisSlot[],
+  score: Scorer = makeScorer(ctx),
+  limit = 60,
+): UpgradeEntry[] {
+  const worn = new Set(Object.values(ctx.equipped).map((i) => i?.id));
+  const bisIds = new Set(bis.map((b) => b.itemId).filter((x): x is number => x !== null));
   const out: UpgradeEntry[] = [];
+  const listed = new Set<number>();
   for (const it of pool) {
-    if (!isEligible(ctx, it)) continue;
+    if (worn.has(it.id) || !isEligible(ctx, it)) continue;
+    const isBis = bisIds.has(it.id);
     const u = upgradeFor(ctx, it, score);
-    if (!u || u.gain <= 0.5) continue;
-    out.push({ itemId: it.id, slot: u.slot, gain: u.gain, replaces: u.replaces, isBis: bisIds.has(it.id) });
+    if (!u || (!isBis && u.gain <= 0.5)) continue;
+    out.push({ itemId: it.id, slot: u.slot, gain: u.gain, replaces: u.replaces, isBis });
+    listed.add(it.id);
   }
-  out.sort((a, b) => b.gain - a.gain);
+  for (const b of bis) {
+    if (b.itemId === null || b.owned || listed.has(b.itemId)) continue;
+    out.push({ itemId: b.itemId, slot: groupOfSlot(b.slot), gain: null, replaces: [], isBis: true });
+    listed.add(b.itemId);
+  }
+  // BiS first, then bigger gain first; unknown gains (null) after known ones
+  out.sort((a, b) => Number(b.isBis) - Number(a.isBis) || Math.sign((b.gain ?? -Infinity) - (a.gain ?? -Infinity)) || 0);
   return out.slice(0, limit);
 }
 

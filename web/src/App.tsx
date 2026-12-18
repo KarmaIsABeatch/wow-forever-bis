@@ -7,7 +7,8 @@ import { TimeAgo } from "./components";
 import { Roster } from "./pages/Roster";
 import { Character } from "./pages/Character";
 import { Loot } from "./pages/Loot";
-import { About } from "./pages/About";
+
+const REPO = "https://github.com/KarmaIsABeatch/wow-forever-bis";
 
 export function App() {
   const { t, lang, setLang } = useI18n();
@@ -21,9 +22,8 @@ export function App() {
   const nav = [
     { key: "", label: t("nav.roster") },
     { key: "loot", label: t("nav.loot") },
-    { key: "about", label: t("nav.about") },
   ];
-  const active = page === "character" ? "" : page;
+  const active = page === "loot" ? "loot" : "";
 
   return (
     <div className="mx-auto flex min-h-screen max-w-6xl flex-col px-3 sm:px-6">
@@ -58,10 +58,9 @@ export function App() {
       </header>
 
       <main className="flex-1 py-6">
-        {page === "" && <Roster />}
+        {(page === "" || !["character", "loot"].includes(page)) && <Roster />}
         {page === "character" && route[1] && <Character id={route[1]} />}
         {page === "loot" && <Loot raidId={route[1]} />}
-        {page === "about" && <About />}
       </main>
 
       <footer className="border-t border-line py-4 text-xs text-muted">
@@ -70,7 +69,13 @@ export function App() {
             {t("common.updated")} <TimeAgo iso={meta.generatedAt} />
           </p>
         ) : null}
-        <p>{t("about.disclaimer")}</p>
+        <p className="mb-1">
+          {t("footer.bisLists")}: <a className="hover:text-gold" href="https://www.icy-veins.com/wow-forever/" target="_blank" rel="noopener noreferrer">Icy Veins</a>
+          {" · "}{t("footer.lootTables")}: <a className="hover:text-gold" href="https://www.curseforge.com/wow/addons/atlasloot-forever-edition" target="_blank" rel="noopener noreferrer">AtlasLoot Forever Edition</a> (GPLv2)
+          {" · "}{t("footer.itemData")}: Blizzard API
+          {" · "}<a className="hover:text-gold" href={REPO} target="_blank" rel="noopener noreferrer">{t("footer.source")}</a>
+        </p>
+        <p>{t("footer.disclaimer")}</p>
       </footer>
     </div>
   );

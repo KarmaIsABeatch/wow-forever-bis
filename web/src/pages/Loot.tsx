@@ -83,7 +83,7 @@ function LootRow({ row, people }: { row: LootItemRanking; people: Map<number, Ro
         {row.tokenFor ? <div className="mt-0.5 text-xs text-muted">{t("loot.token")}</div> : null}
       </div>
       <div className="flex flex-wrap gap-1.5">
-        {item?.statsUnknown ? (
+        {item?.statsUnknown && row.candidates.length === 0 ? (
           <span className="text-sm italic text-muted" title={t("loot.noStatsHint")}>{t("loot.noStats")}</span>
         ) : row.candidates.length === 0 ? (
           <span className="text-sm text-muted">{t("loot.nobody")}</span>
@@ -95,12 +95,12 @@ function LootRow({ row, people }: { row: LootItemRanking; people: Map<number, Ro
             <a
               key={c.characterId}
               href={href("character", c.characterId)}
-              title={resolved ? `${t("loot.tokenFor")} ${pick(resolved.name)}` : undefined}
+              title={[resolved ? `${t("loot.tokenFor")} ${pick(resolved.name)}` : "", c.gain === null ? t("loot.bisNoGain") : ""].filter(Boolean).join(" · ") || undefined}
               className="inline-flex items-center gap-1.5 rounded border border-line bg-black/30 px-2 py-1 text-sm hover:border-gold-dim"
             >
               {c.isBis ? <span className="text-gold">★</span> : null}
               <span style={{ color: classColor(p?.classId ?? 0) }}>{p?.name ?? `#${c.characterId}`}</span>
-              <span className="tabular-nums text-xs text-[#1eff00]">+{Math.round(c.gain)}</span>
+              {c.gain !== null && c.gain > 0 ? <span className="tabular-nums text-xs text-[#1eff00]">+{Math.round(c.gain)}</span> : null}
             </a>
           );
         })}

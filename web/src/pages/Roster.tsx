@@ -113,7 +113,11 @@ export function Roster() {
                 {r.topUpgrades.map((u) => (
                   <span key={u.itemId} className="flex items-center gap-1">
                     <ItemLink item={items?.[u.itemId]} id={u.itemId} size={24} showName={false} />
-                    <span className="text-xs text-[#1eff00]">+{Math.round(u.gain)}</span>
+                    {u.gain !== null && u.gain > 0 ? (
+                      <span className="text-xs text-[#1eff00]">+{Math.round(u.gain)}</span>
+                    ) : u.isBis ? (
+                      <span className="text-xs text-gold">★</span>
+                    ) : null}
                   </span>
                 ))}
               </span>

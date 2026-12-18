@@ -11,7 +11,7 @@ import {
 const FILTERS = ["all", "raid", "dungeon", "crafted", "reputation", "other"] as const;
 
 export function Character({ id }: { id: string }) {
-  const { t, pick } = useI18n();
+  const { t, pick, lang } = useI18n();
   const { data: c, error } = useData<CharacterData>(`characters/${id}.json`);
   const { data: items } = useItems();
   const { data: loot } = useData<LootRaid[]>("loot.json");
@@ -42,6 +42,10 @@ export function Character({ id }: { id: string }) {
   const slots = EQUIP_SLOTS.filter((s) => eqBySlot.has(s) || bisBySlot.get(s)?.itemId);
   const specHint = { talents: t("char.specFromTalents"), override: t("char.specOverride"), default: t("char.specDefault") }[c.specSource];
   const slotGroups = [...new Set(c.wishlist.map((w) => w.slot))];
+  const src = c.bisSource;
+  const srcDate = src?.updated
+    ? new Date(`${src.updated}T12:00:00Z`).toLocaleDateString(lang === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "short", year: "numeric" })
+    : "";
 
   return (
     <section className="space-y-6">
@@ -101,7 +105,19 @@ export function Character({ id }: { id: string }) {
       </header>
 
       <div className="panel overflow-hidden">
-        <h2 className="border-b border-line px-4 py-3 font-display text-lg font-semibold text-gold">{t("char.gearTitle")}</h2>
+        <div className="border-b border-line px-4 py-3">
+          <h2 className="font-display text-lg font-semibold text-gold">{t("char.gearTitle")}</h2>
+          {src ? (
+            <p className="text-xs text-muted">
+              <a href={src.url} target="_blank" rel="noopener noreferrer" className="text-gold-dim hover:text-gold hover:underline">
+                {t("char.bisSourceLine", { source: src.name, list: src.list ?? "", date: srcDate })} ↗
+              </a>{" "}
+              {t("char.bisLegend")}
+            </p>
+          ) : (
+            <p className="text-xs text-muted">{t("char.bisNoGuide")}</p>
+          )}
+        </div>
         <div className="hidden grid-cols-[8rem_1fr_1fr] gap-3 border-b border-line/60 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-muted sm:grid">
           <span />
           <span>{t("char.equipped")}</span>
@@ -125,9 +141,9 @@ export function Character({ id }: { id: string }) {
                   <span className="text-sm text-[#1eff00]" title={t("char.owned")}>✓ {t("char.owned")}</span>
                 ) : (
                   <>
-                    <ItemLink item={b?.itemId ? items[b.itemId] : undefined} id={b?.itemId ?? undefined} score={b?.score} specName={specName} />
-                    {b?.itemId ? <span className="shrink-0 text-xs tabular-nums text-muted">{b.score}</span> : null}
-                    {b?.curated ? <span className="text-xs text-gold" title={t("char.curated")}>★</span> : null}
+                    <ItemLink item={b?.itemId ? items[b.itemId] : undefined} id={b?.itemId ?? undefined} score={b?.itemId && !items[b.itemId]?.statsUnknown ? b.score : undefined} specName={specName} />
+                    {b?.itemId && !items[b.itemId]?.statsUnknown ? <span className="shrink-0 text-xs tabular-nums text-muted">{b.score}</span> : null}
+                    {b?.curated ? <span className="text-xs text-gold" title={t("char.curated", { source: src?.name ?? "" })}>★</span> : null}
                   </>
                 )}
               </span>
@@ -180,7 +196,11 @@ export function Character({ id }: { id: string }) {
                     <ItemLink item={it} id={w.itemId} specName={specName} />
                     {w.isBis ? <span className="text-xs font-bold text-gold" title={t("common.bisLong")}>BiS</span> : null}
                   </span>
-                  <span className="text-right font-semibold tabular-nums text-[#1eff00]">+{w.gain}</span>
+                  {w.gain === null ? (
+                    <span className="text-right text-xs text-muted" title={t("char.gainUnknown")}>?</span>
+                  ) : (
+                    <span className="text-right font-semibold tabular-nums text-[#1eff00]">{w.gain > 0 ? `+${w.gain}` : ""}</span>
+                  )}
                   <span />
                   <span className="col-span-2 text-xs text-muted">
                     {t(`slot.${w.slot}`)} · {sourceLabel(it?.sources)}

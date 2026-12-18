@@ -21,16 +21,19 @@ export interface TalentInfo {
   found: boolean;
   /** English names of the talents the character has. */
   names: Set<string>;
-  /** Hit % the talents give, read from their texts ("Increases your chance to hit ... by 3%"). */
-  hitPct: number;
+  /**
+   * Hit % the talents give, read from their texts ("Improves your chance to hit by 3%"): `any` when the text
+   * names no attack type, `spell` for "... to hit with (Shadow) spells", `physical` for melee or ranged only.
+   */
+  hit: { any: number; spell: number; physical: number };
   /** Talent texts that mention hit, to check the reading (written to meta.json). */
   hitTexts: string[];
 }
 
-const HIT_RE = /\b(?:increases|improves) your chance to hit(?: with [^.%]*?)? by (\d+(?:\.\d+)?)%/i;
+const HIT_RE = /\b(?:increases|improves) your chance to hit( with [^.%]*?)? by (\d+(?:\.\d+)?)%/i;
 
 export function readTalents(group: Json): TalentInfo {
-  const info: TalentInfo = { found: false, names: new Set(), hitPct: 0, hitTexts: [] };
+  const info: TalentInfo = { found: false, names: new Set(), hit: { any: 0, spell: 0, physical: 0 }, hitTexts: [] };
   for (const spec of group?.specializations ?? []) {
     for (const t of spec?.talents ?? []) {
       info.found = true;
@@ -41,7 +44,10 @@ export function readTalents(group: Json): TalentInfo {
       if (!desc || !/\bhit\b/i.test(desc)) continue;
       info.hitTexts.push(`${name}: ${desc}`.replace(/\s+/g, " ").slice(0, 200));
       const m = desc.match(HIT_RE);
-      if (m) info.hitPct += Number(m[1]);
+      if (m) {
+        const what = (m[1] ?? "").toLowerCase();
+        info.hit[!what ? "any" : what.includes("spell") ? "spell" : "physical"] += Number(m[2]);
+      }
     }
   }
   return info;
@@ -122,9 +128,12 @@ export function capsFor(
     if (!rule) continue;
     const group = g as CapGroup;
     const gear = Object.values(equipped).reduce((n, it) => n + capAmount(it, group), 0);
-    // Hit from talents: read from the talents when they mention it, otherwise the guide's usual value
-    const fromTalents = group === "HIT" && talents.hitPct > 0;
-    const talent = fromTalents ? talents.hitPct : rule.talent ?? 0;
+    // Hit from talents: read from the character's talents (spell hit only counts for casters,
+    // melee/ranged hit only for the others); the guide's usual value when the talents can't be read
+    const fromTalents = group === "HIT" && talents.found;
+    const talent = group !== "HIT" ? rule.talent ?? 0
+      : fromTalents ? talents.hit.any + (rule.spell ? talents.hit.spell : talents.hit.physical)
+      : rule.talent ?? 0;
     const current = CAP_BASE[group] + talent + gear;
     states.push({ group, cap: rule.cap, after: rule.after, current, perUnit: capUnitWeight(weights, group) });
     status.push({

@@ -48,9 +48,9 @@ export interface CatalogItem {
   limitCategory?: string;
   icon?: string;
   sources?: ItemSource[];
-  /** Where the stats came from. */
-  origin: "equipment" | "addon" | "static" | "manual" | "atlasloot";
-  /** True when we only know the name/slot (from AtlasLoot): it can't be scored yet. */
+  /** Where the stats came from ("guide": only the name, from a BiS list in config/bis). */
+  origin: "equipment" | "addon" | "static" | "manual" | "atlasloot" | "guide";
+  /** True when we only know the name/slot (from AtlasLoot or a guide's BiS list): it can't be scored yet. */
   statsUnknown?: boolean;
   /** ISO time the record was last refreshed from the API. */
   updatedAt: string;
@@ -76,8 +76,8 @@ export interface EquippedItem {
 export interface UpgradeEntry {
   itemId: number;
   slot: SlotGroup;
-  /** score(candidate) - score(what it replaces). */
-  gain: number;
+  /** score(candidate) - score(what it replaces); null for a guide BiS item whose stats we don't know yet. */
+  gain: number | null;
   /** Item id(s) it would replace. */
   replaces: number[];
   isBis: boolean;
@@ -89,8 +89,19 @@ export interface BisSlot {
   score: number;
   /** True when the equipped item is (one of) the BiS item(s) for this slot. */
   owned: boolean;
-  /** True when this pick came from a curated list in config/bis rather than the score. */
+  /** True when this pick came from the spec's guide list (config/bis) rather than the score. */
   curated: boolean;
+}
+
+/** Where a spec's BiS list comes from (config/bis/<spec>.json). */
+export interface BisSource {
+  /** Site name, e.g. "Icy Veins". */
+  name: string;
+  /** List name on the page, e.g. "Full Raid Best in Slot". */
+  list?: string;
+  url: string;
+  /** Date the guide was last updated (YYYY-MM-DD). */
+  updated?: string;
 }
 
 export interface CharacterData {
@@ -114,6 +125,8 @@ export interface CharacterData {
   avatar?: string;
   equipped: EquippedItem[];
   bis: BisSlot[];
+  /** Guide the BiS list comes from; absent when the BiS is computed from the stat score. */
+  bisSource?: BisSource;
   /** 0..100: share of BiS slots already filled with the BiS item. */
   bisCompletion: number;
   /** Average item level of equipped items whose level is known. */
@@ -149,7 +162,8 @@ export interface LootItemRanking {
   itemId: number;
   /** Tier token: class id -> items it can be exchanged for. */
   tokenFor?: Record<string, number[]>;
-  candidates: { characterId: number; gain: number; isBis: boolean; resolvedItemId: number }[];
+  /** gain is null for a guide BiS item whose stats we don't know yet. */
+  candidates: { characterId: number; gain: number | null; isBis: boolean; resolvedItemId: number }[];
 }
 
 export interface LootBoss {
@@ -171,8 +185,12 @@ export type CapGroup = "HIT" | "EXPERTISE" | "DEFENSE";
 /** Past `cap`, the stat counts `after` x its weight. `talent` = % the usual talents add when they can't be read. */
 export interface CapRule {
   cap: number;
+  /** Share of the weight the stat keeps past the cap (0..1). */
   after: number;
+  /** Hit % that talents usually give, used when the character's talents can't be read. */
   talent?: number;
+  /** Spell hit (casters): talents that raise spell hit count. Without it, talents that only raise spell hit are ignored. */
+  spell?: boolean;
 }
 
 export interface SpecWeights {

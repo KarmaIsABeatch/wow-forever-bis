@@ -67,7 +67,7 @@ Don't scrape the Armory site, Wowhead or any other site unless its terms allow i
 1. Roster: class/spec, average item level, BiS completion %, top 3 upgrades, last updated.
 2. Character: equipped gear vs proposed BiS, side by side per slot, plus the wishlist.
 3. Loot: raid → boss → items → who benefits most (what our loot master opens during raids).
-4. About: how scores work, stat weights per spec, data freshness, "fan site, not affiliated with Blizzard".
+4. About: how scores work, stat weights per spec, data freshness, "fan site, not affiliated with Blizzard". *(Removed 18 Dec 2026 at the owner's request: credits and the disclaimer are in the footer.)*
 Dark WoW-style theme, item quality colours, icons, works on phones.
 
 ## Phase 2 (ask me before starting)
