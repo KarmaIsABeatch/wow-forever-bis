@@ -59,6 +59,11 @@ jobs:
         run: |
           npm run build
           (cd addon && zip -qr ../dist/MinuitBisExport.zip MinuitBisExport)
+          # PC uploader (tools/uploader) with the addon inside, for the officer who owns the repository
+          mkdir -p /tmp/pkg/MinuitBisUploader
+          cp tools/uploader/* /tmp/pkg/MinuitBisUploader/
+          cp -r addon/MinuitBisExport /tmp/pkg/MinuitBisUploader/
+          (cd /tmp/pkg && zip -qr "$GITHUB_WORKSPACE/dist/MinuitBisUploader.zip" MinuitBisUploader)
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

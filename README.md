@@ -114,7 +114,14 @@ Blizzard's web API has none of the new Forever raid items, so their stats come f
 
 **Then, every time you play:** the addon runs by itself about 20 seconds after you log in and says *Raid item data updated* in chat (`/bisexport` still runs it by hand). The game writes the file when you log out.
 
-**Send the file to the site** when AtlasLoot gets new loot: on GitHub, open the `imports` folder → **Add file** → **Upload files** → drop `WTF\Account\<YOUR ACCOUNT>\SavedVariables\MinuitBisExport.lua` → **Commit changes**. The site rebuilds within a few minutes. The file holds no character, account or realm name.
+**Send the file to the site.** Two ways:
+- **Automatic (recommended, for the officer who owns this repository):** download [MinuitBisUploader.zip](https://karmaisabeatch.github.io/wow-forever-bis/MinuitBisUploader.zip), unzip it, double-click `Install.bat` and follow its 4 steps (it also installs or updates the addon). From then on, a few minutes after you log out of WoW, the file goes to GitHub by itself whenever it holds something new. No window, no admin rights.
+  - The GitHub key it asks for can only write to this repository, and Windows stores it encrypted for your Windows user only.
+  - Log: `%LOCALAPPDATA%\MinuitBisUploader\log.txt`. Remove it with `Uninstall.bat`.
+  - The key expires after a year. GitHub e-mails you before: make a new key and run `Install.bat` again.
+- **By hand:** on GitHub, open the `imports` folder → **Add file** → **Upload files** → drop `WTF\Account\<YOUR ACCOUNT>\SavedVariables\MinuitBisExport.lua` → **Commit changes**. Do it when AtlasLoot gets new loot.
+
+Either way the site rebuilds within a few minutes. The file holds no character, account or realm name: the addon keeps only the tooltip lines the site reads.
 
 Gear worn by guild members still wins when both exist, because it comes in French and English. AtlasLoot's names are English, so an export from a French client still gives both names. The site's **About** page shows when the last export was made and where the loot lists came from.
 

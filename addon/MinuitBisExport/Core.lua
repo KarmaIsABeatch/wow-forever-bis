@@ -45,7 +45,20 @@ local function Request(id)
     if C_Item and C_Item.RequestLoadItemDataByID then C_Item.RequestLoadItemDataByID(id) else GetInfo(id) end
 end
 
--- Tooltip text, without the lines other addons add (owner names, icons, colours).
+-- Tooltip lines the website reads (English and French clients). Every other line is dropped,
+-- so text other addons add to tooltips (character names, notes, icons) is never exported.
+local KEEP_PREFIX = {
+    "Equip:", "Use:", "Chance on hit:", "Classes", "Unique",
+    "Équipé", "Utiliser", "Chances quand vous touchez",
+}
+local function wanted(l)
+    if l:find("|", 1, true) then return false end -- colour, icon, link or name codes
+    for _, p in ipairs(KEEP_PREFIX) do
+        if l:sub(1, #p) == p then return true end
+    end
+    return l:find("Speed %d") ~= nil or l:find("Vitesse %d") ~= nil -- weapon speed
+end
+
 local function tooltipLines(id)
     tip:ClearLines()
     tip:SetOwner(WorldFrame, "ANCHOR_NONE")
@@ -56,10 +69,8 @@ local function tooltipLines(id)
         local right = _G["MinuitBisExportTipTextRight" .. i]
         local l = left and left:GetText()
         local r = right and right:IsShown() and right:GetText()
-        if l and l ~= "" and not l:find("|A:", 1, true) and not l:find("|T", 1, true) and not l:find("|c", 1, true) then
-            if r and r ~= "" and not r:find("|", 1, true) then l = l .. "\t" .. r end
-            lines[#lines + 1] = l
-        end
+        if l and r and r ~= "" then l = l .. "\t" .. r end
+        if l and l ~= "" and wanted(l) then lines[#lines + 1] = l end
     end
     return lines
 end

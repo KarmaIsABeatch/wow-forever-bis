@@ -23,12 +23,13 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 - Specializations: `specialization_groups[].specializations[].spent_points` per tree; we pick the max.
 
 - Item probe (18 Dec): new Forever raid items (278xxx–281xxx) 404 in every static namespace and item search. Their stats come from the in-game addon export (`addon/MinuitBisExport` → `imports/MinuitBisExport.lua`, parsed by `sync/addon-import.ts`) or from gear worn in the guild (we scan all level-60 members). Static misses are retried daily (`STATIC_RETRY_DAYS`).
-- Addon v2 runs by itself 20 s after login and also saves AtlasLoot's raid lists (`AtlasLootForeverJournal.RAIDS`/`RAID_LOOT`, `AtlasLootForeverJournalTier1`) as `db.loot`. The sync uses those lists (via `sync/atlasloot.ts` `buildLoot`, shared with the importer) instead of `config/loot-atlasloot.json` when present; `config/loot.json` corrections still apply on top.
+- Addon v2 keeps only the tooltip lines the sync reads (Equip/Use/Chance on hit, Classes, Unique, weapon Speed; EN + FR), so other addons' text (character names) never reaches the public repo. It runs by itself 20 s after login and also saves AtlasLoot's raid lists (`AtlasLootForeverJournal.RAIDS`/`RAID_LOOT`, `AtlasLootForeverJournalTier1`) as `db.loot`. The sync uses those lists (via `sync/atlasloot.ts` `buildLoot`, shared with the importer) instead of `config/loot-atlasloot.json` when present; `config/loot.json` corrections still apply on top.
 - Forever stat types include ratings (`CRIT_RATING`, `HIT_RATING`, `DODGE_RATING`, `PARRY_RATING`, `EXPERTISE_RATING`, `DEFENSE_SKILL_RATING`), `SPELL_POWER`, `EXTRA_ARMOR`.
 
 ## Layout
 - `sync/` writer (Node): `blizzard.ts` (API), `catalog.ts` (payload → CatalogItem), `upgrades.ts` (pure scoring/BiS), `index.ts` (orchestration).
 - `shared/` types + game rules used by both sides. `web/` Vite + React + Tailwind reader. `config/` officer-editable JSON.
+- `tools/uploader/`: Windows uploader (PowerShell 5.1, no admin) that PUTs `imports/MinuitBisExport.lua` through the Contents API when the export changes (fingerprint = sorted lines without scan times). Scheduled task every 15 min + at logon via `conhost.exe --headless` (no window; VBScript is being retired). Token = fine-grained PAT (Contents write, this repo only), DPAPI-encrypted. It refuses v1 exports, unfinished scans, cut files and any `|x` formatting code. `.ps1` files must stay UTF-8 **with BOM** (PS 5.1 reads BOM-less files as ANSI); `.bat` files CRLF. The workflow zips it with the addon as `dist/MinuitBisUploader.zip`.
 - Output: `web/public/data/` (committed by the workflow), cache: `data/catalog.json`, `data/static-misses.json`.
 - Deploy: `.github/workflows/sync-and-deploy.yml` (every 3 h + manual + on push) → GitHub Pages.
 
