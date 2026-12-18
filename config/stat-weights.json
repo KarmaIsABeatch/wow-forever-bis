@@ -1,0 +1,584 @@
+{
+  "_help": "Stat weights per spec. Item score = sum(stat x weight). Values are PROVISIONAL guesses from public Classic stat priorities: adjust them as the guild learns WoW Forever. Units: 1 point = the value of 1 spell power (casters/healers) or 1 attack power (physical). '_PCT' stats are per 1%. WEAPON_DPS / RANGED_DPS multiply the weapon's damage per second. Spec keys are '<class>-<spec name in English>' in lowercase with dashes. WoW Forever items use ratings: CRIT_RATING / HIT_RATING / DODGE_RATING / PARRY_RATING / EXPERTISE_RATING are per rating point (10 rating = 1%, 5 block rating = 1% block, as shown in game). SPELL_POWER boosts both damage and healing.",
+  "provisional": true,
+  "note": {
+    "en": "Provisional weights, based on public Classic stat priorities. Officers will refine them for WoW Forever.",
+    "fr": "Pondérations provisoires, basées sur les priorités de stats publiques de Classic. Les officiers les affineront pour WoW Forever."
+  },
+  "specs": {
+    "warrior-arms": {
+      "classId": 1,
+      "name": {
+        "en": "Arms",
+        "fr": "Armes"
+      },
+      "weights": {
+        "STRENGTH": 2,
+        "AGILITY": 1.2,
+        "ATTACK_POWER": 1,
+        "CRIT_PCT": 25,
+        "HIT_PCT": 20,
+        "STAMINA": 0.2,
+        "WEAPON_DPS": 12,
+        "RANGED_DPS": 1,
+        "CRIT_RATING": 2.5,
+        "HIT_RATING": 2.0,
+        "EXPERTISE_RATING": 1.6,
+        "HASTE_RATING": 2.0
+      }
+    },
+    "warrior-fury": {
+      "classId": 1,
+      "name": {
+        "en": "Fury",
+        "fr": "Fureur"
+      },
+      "weights": {
+        "STRENGTH": 2,
+        "AGILITY": 1.2,
+        "ATTACK_POWER": 1,
+        "CRIT_PCT": 25,
+        "HIT_PCT": 22,
+        "STAMINA": 0.2,
+        "WEAPON_DPS": 12,
+        "RANGED_DPS": 1,
+        "CRIT_RATING": 2.5,
+        "HIT_RATING": 2.2,
+        "EXPERTISE_RATING": 1.76,
+        "HASTE_RATING": 2.0
+      }
+    },
+    "warrior-protection": {
+      "classId": 1,
+      "name": {
+        "en": "Protection",
+        "fr": "Protection"
+      },
+      "weights": {
+        "STAMINA": 1.5,
+        "DEFENSE": 1.5,
+        "ARMOR": 0.1,
+        "DODGE_PCT": 12,
+        "PARRY_PCT": 12,
+        "BLOCK_PCT": 6,
+        "BLOCK_VALUE": 0.5,
+        "STRENGTH": 0.8,
+        "AGILITY": 1,
+        "HIT_PCT": 8,
+        "WEAPON_DPS": 2,
+        "RANGED_DPS": 0.5,
+        "HIT_RATING": 0.8,
+        "DODGE_RATING": 1.2,
+        "PARRY_RATING": 1.2,
+        "BLOCK_RATING": 1.2,
+        "DEFENSE_SKILL_RATING": 1.5,
+        "EXPERTISE_RATING": 0.64,
+        "EXTRA_ARMOR": 0.1,
+        "HEALTH_REGEN": 0.3
+      }
+    },
+    "paladin-holy": {
+      "classId": 2,
+      "name": {
+        "en": "Holy",
+        "fr": "Sacré"
+      },
+      "weights": {
+        "SPELL_HEALING_DONE": 1,
+        "INTELLECT": 0.9,
+        "SPIRIT": 0.1,
+        "MANA_REGENERATION": 2,
+        "SPELL_CRIT_PCT": 12,
+        "STAMINA": 0.1,
+        "CRIT_RATING": 1.2,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.96
+      }
+    },
+    "paladin-protection": {
+      "classId": 2,
+      "name": {
+        "en": "Protection",
+        "fr": "Protection"
+      },
+      "weights": {
+        "STAMINA": 1.5,
+        "DEFENSE": 1.5,
+        "ARMOR": 0.1,
+        "DODGE_PCT": 12,
+        "PARRY_PCT": 12,
+        "BLOCK_PCT": 6,
+        "BLOCK_VALUE": 0.5,
+        "STRENGTH": 0.8,
+        "AGILITY": 1,
+        "HIT_PCT": 8,
+        "WEAPON_DPS": 2,
+        "SPELL_DAMAGE_DONE": 0.4,
+        "SPELL_DAMAGE_HOLY": 0.4,
+        "INTELLECT": 0.3,
+        "HIT_RATING": 0.8,
+        "DODGE_RATING": 1.2,
+        "PARRY_RATING": 1.2,
+        "BLOCK_RATING": 1.2,
+        "DEFENSE_SKILL_RATING": 1.5,
+        "EXPERTISE_RATING": 0.64,
+        "SPELL_POWER": 0.4,
+        "EXTRA_ARMOR": 0.1,
+        "HEALTH_REGEN": 0.3
+      }
+    },
+    "paladin-retribution": {
+      "classId": 2,
+      "name": {
+        "en": "Retribution",
+        "fr": "Vindicte"
+      },
+      "weights": {
+        "STRENGTH": 2,
+        "AGILITY": 1,
+        "ATTACK_POWER": 1,
+        "CRIT_PCT": 20,
+        "HIT_PCT": 18,
+        "STAMINA": 0.2,
+        "WEAPON_DPS": 12,
+        "INTELLECT": 0.3,
+        "SPELL_DAMAGE_DONE": 0.3,
+        "SPELL_DAMAGE_HOLY": 0.3,
+        "CRIT_RATING": 2.0,
+        "HIT_RATING": 1.8,
+        "EXPERTISE_RATING": 1.44,
+        "SPELL_POWER": 0.3,
+        "HASTE_RATING": 1.6
+      }
+    },
+    "hunter-beast-mastery": {
+      "classId": 3,
+      "name": {
+        "en": "Beast Mastery",
+        "fr": "Maîtrise des bêtes"
+      },
+      "weights": {
+        "AGILITY": 2,
+        "RANGED_ATTACK_POWER": 1,
+        "ATTACK_POWER": 0.9,
+        "CRIT_PCT": 25,
+        "HIT_PCT": 25,
+        "INTELLECT": 0.3,
+        "STAMINA": 0.2,
+        "RANGED_DPS": 15,
+        "WEAPON_DPS": 0.5,
+        "CRIT_RATING": 2.5,
+        "HIT_RATING": 2.5,
+        "EXPERTISE_RATING": 2.0,
+        "HASTE_RATING": 2.0
+      }
+    },
+    "hunter-marksmanship": {
+      "classId": 3,
+      "name": {
+        "en": "Marksmanship",
+        "fr": "Précision"
+      },
+      "weights": {
+        "AGILITY": 2,
+        "RANGED_ATTACK_POWER": 1,
+        "ATTACK_POWER": 0.9,
+        "CRIT_PCT": 25,
+        "HIT_PCT": 25,
+        "INTELLECT": 0.3,
+        "STAMINA": 0.2,
+        "RANGED_DPS": 15,
+        "WEAPON_DPS": 0.5,
+        "CRIT_RATING": 2.5,
+        "HIT_RATING": 2.5,
+        "EXPERTISE_RATING": 2.0,
+        "HASTE_RATING": 2.0
+      }
+    },
+    "hunter-survival": {
+      "classId": 3,
+      "name": {
+        "en": "Survival",
+        "fr": "Survie"
+      },
+      "weights": {
+        "AGILITY": 2.2,
+        "RANGED_ATTACK_POWER": 1,
+        "ATTACK_POWER": 0.9,
+        "CRIT_PCT": 25,
+        "HIT_PCT": 25,
+        "INTELLECT": 0.3,
+        "STAMINA": 0.2,
+        "RANGED_DPS": 15,
+        "WEAPON_DPS": 0.5,
+        "CRIT_RATING": 2.5,
+        "HIT_RATING": 2.5,
+        "EXPERTISE_RATING": 2.0,
+        "HASTE_RATING": 2.0
+      }
+    },
+    "rogue-assassination": {
+      "classId": 4,
+      "name": {
+        "en": "Assassination",
+        "fr": "Assassinat"
+      },
+      "weights": {
+        "STRENGTH": 1,
+        "AGILITY": 1.8,
+        "ATTACK_POWER": 1,
+        "CRIT_PCT": 22,
+        "HIT_PCT": 25,
+        "STAMINA": 0.2,
+        "WEAPON_DPS": 12,
+        "RANGED_DPS": 0.5,
+        "CRIT_RATING": 2.2,
+        "HIT_RATING": 2.5,
+        "EXPERTISE_RATING": 2.0,
+        "HASTE_RATING": 1.76
+      }
+    },
+    "rogue-combat": {
+      "classId": 4,
+      "name": {
+        "en": "Combat",
+        "fr": "Combat"
+      },
+      "weights": {
+        "STRENGTH": 1,
+        "AGILITY": 1.8,
+        "ATTACK_POWER": 1,
+        "CRIT_PCT": 22,
+        "HIT_PCT": 25,
+        "STAMINA": 0.2,
+        "WEAPON_DPS": 13,
+        "RANGED_DPS": 0.5,
+        "CRIT_RATING": 2.2,
+        "HIT_RATING": 2.5,
+        "EXPERTISE_RATING": 2.0,
+        "HASTE_RATING": 1.76
+      }
+    },
+    "rogue-subtlety": {
+      "classId": 4,
+      "name": {
+        "en": "Subtlety",
+        "fr": "Finesse"
+      },
+      "weights": {
+        "STRENGTH": 1,
+        "AGILITY": 1.8,
+        "ATTACK_POWER": 1,
+        "CRIT_PCT": 22,
+        "HIT_PCT": 25,
+        "STAMINA": 0.2,
+        "WEAPON_DPS": 12,
+        "RANGED_DPS": 0.5,
+        "CRIT_RATING": 2.2,
+        "HIT_RATING": 2.5,
+        "EXPERTISE_RATING": 2.0,
+        "HASTE_RATING": 1.76
+      }
+    },
+    "priest-discipline": {
+      "classId": 5,
+      "name": {
+        "en": "Discipline",
+        "fr": "Discipline"
+      },
+      "weights": {
+        "SPELL_HEALING_DONE": 1,
+        "INTELLECT": 0.8,
+        "SPIRIT": 0.6,
+        "MANA_REGENERATION": 2.5,
+        "SPELL_CRIT_PCT": 10,
+        "STAMINA": 0.1,
+        "CRIT_RATING": 1.0,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.8
+      }
+    },
+    "priest-holy": {
+      "classId": 5,
+      "name": {
+        "en": "Holy",
+        "fr": "Sacré"
+      },
+      "weights": {
+        "SPELL_HEALING_DONE": 1,
+        "INTELLECT": 0.8,
+        "SPIRIT": 0.7,
+        "MANA_REGENERATION": 2.5,
+        "SPELL_CRIT_PCT": 10,
+        "STAMINA": 0.1,
+        "CRIT_RATING": 1.0,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.8
+      }
+    },
+    "priest-shadow": {
+      "classId": 5,
+      "name": {
+        "en": "Shadow",
+        "fr": "Ombre"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_SHADOW": 1,
+        "SPELL_HIT_PCT": 14,
+        "SPELL_CRIT_PCT": 6,
+        "INTELLECT": 0.3,
+        "STAMINA": 0.2,
+        "SPIRIT": 0.2,
+        "CRIT_RATING": 0.6,
+        "HIT_RATING": 1.4,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.48
+      }
+    },
+    "shaman-elemental": {
+      "classId": 7,
+      "name": {
+        "en": "Elemental",
+        "fr": "Élémentaire"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_NATURE": 1,
+        "SPELL_DAMAGE_FIRE": 0.3,
+        "SPELL_HIT_PCT": 12,
+        "SPELL_CRIT_PCT": 12,
+        "INTELLECT": 0.4,
+        "STAMINA": 0.2,
+        "MANA_REGENERATION": 1,
+        "CRIT_RATING": 1.2,
+        "HIT_RATING": 1.2,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.96
+      }
+    },
+    "shaman-enhancement": {
+      "classId": 7,
+      "name": {
+        "en": "Enhancement",
+        "fr": "Amélioration"
+      },
+      "weights": {
+        "STRENGTH": 2,
+        "AGILITY": 1,
+        "ATTACK_POWER": 1,
+        "CRIT_PCT": 20,
+        "HIT_PCT": 18,
+        "STAMINA": 0.2,
+        "WEAPON_DPS": 14,
+        "INTELLECT": 0.3,
+        "CRIT_RATING": 2.0,
+        "HIT_RATING": 1.8,
+        "EXPERTISE_RATING": 1.44,
+        "HASTE_RATING": 1.6
+      }
+    },
+    "shaman-restoration": {
+      "classId": 7,
+      "name": {
+        "en": "Restoration",
+        "fr": "Restauration"
+      },
+      "weights": {
+        "SPELL_HEALING_DONE": 1,
+        "INTELLECT": 0.8,
+        "SPIRIT": 0.1,
+        "MANA_REGENERATION": 2.5,
+        "SPELL_CRIT_PCT": 10,
+        "STAMINA": 0.1,
+        "CRIT_RATING": 1.0,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.8
+      }
+    },
+    "mage-arcane": {
+      "classId": 8,
+      "name": {
+        "en": "Arcane",
+        "fr": "Arcanes"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_ARCANE": 1,
+        "SPELL_DAMAGE_FROST": 0.3,
+        "SPELL_HIT_PCT": 14,
+        "SPELL_CRIT_PCT": 10,
+        "INTELLECT": 0.5,
+        "STAMINA": 0.2,
+        "SPIRIT": 0.2,
+        "CRIT_RATING": 1.0,
+        "HIT_RATING": 1.4,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.8
+      }
+    },
+    "mage-fire": {
+      "classId": 8,
+      "name": {
+        "en": "Fire",
+        "fr": "Feu"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_FIRE": 1,
+        "SPELL_HIT_PCT": 14,
+        "SPELL_CRIT_PCT": 12,
+        "INTELLECT": 0.4,
+        "STAMINA": 0.2,
+        "SPIRIT": 0.1,
+        "CRIT_RATING": 1.2,
+        "HIT_RATING": 1.4,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.96
+      }
+    },
+    "mage-frost": {
+      "classId": 8,
+      "name": {
+        "en": "Frost",
+        "fr": "Givre"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_FROST": 1,
+        "SPELL_HIT_PCT": 14,
+        "SPELL_CRIT_PCT": 9,
+        "INTELLECT": 0.4,
+        "STAMINA": 0.2,
+        "SPIRIT": 0.1,
+        "CRIT_RATING": 0.9,
+        "HIT_RATING": 1.4,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.72
+      }
+    },
+    "warlock-affliction": {
+      "classId": 9,
+      "name": {
+        "en": "Affliction",
+        "fr": "Affliction"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_SHADOW": 1,
+        "SPELL_HIT_PCT": 14,
+        "SPELL_CRIT_PCT": 6,
+        "INTELLECT": 0.3,
+        "STAMINA": 0.3,
+        "CRIT_RATING": 0.6,
+        "HIT_RATING": 1.4,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.48
+      }
+    },
+    "warlock-demonology": {
+      "classId": 9,
+      "name": {
+        "en": "Demonology",
+        "fr": "Démonologie"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_SHADOW": 1,
+        "SPELL_HIT_PCT": 14,
+        "SPELL_CRIT_PCT": 8,
+        "INTELLECT": 0.3,
+        "STAMINA": 0.4,
+        "CRIT_RATING": 0.8,
+        "HIT_RATING": 1.4,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.64
+      }
+    },
+    "warlock-destruction": {
+      "classId": 9,
+      "name": {
+        "en": "Destruction",
+        "fr": "Destruction"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_SHADOW": 1,
+        "SPELL_DAMAGE_FIRE": 0.4,
+        "SPELL_HIT_PCT": 14,
+        "SPELL_CRIT_PCT": 9,
+        "INTELLECT": 0.3,
+        "STAMINA": 0.3,
+        "CRIT_RATING": 0.9,
+        "HIT_RATING": 1.4,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.72
+      }
+    },
+    "druid-balance": {
+      "classId": 11,
+      "name": {
+        "en": "Balance",
+        "fr": "Équilibre"
+      },
+      "weights": {
+        "SPELL_DAMAGE_DONE": 1,
+        "SPELL_DAMAGE_ARCANE": 0.6,
+        "SPELL_DAMAGE_NATURE": 0.6,
+        "SPELL_HIT_PCT": 12,
+        "SPELL_CRIT_PCT": 11,
+        "INTELLECT": 0.4,
+        "STAMINA": 0.2,
+        "MANA_REGENERATION": 1,
+        "CRIT_RATING": 1.1,
+        "HIT_RATING": 1.2,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.88
+      }
+    },
+    "druid-feral-combat": {
+      "classId": 11,
+      "name": {
+        "en": "Feral Combat",
+        "fr": "Combat farouche"
+      },
+      "weights": {
+        "STRENGTH": 2.4,
+        "AGILITY": 2,
+        "ATTACK_POWER": 1,
+        "CRIT_PCT": 22,
+        "HIT_PCT": 20,
+        "STAMINA": 0.8,
+        "ARMOR": 0.05,
+        "DEFENSE": 0.5,
+        "DODGE_PCT": 5,
+        "CRIT_RATING": 2.2,
+        "HIT_RATING": 2.0,
+        "DODGE_RATING": 0.5,
+        "DEFENSE_SKILL_RATING": 0.5,
+        "EXPERTISE_RATING": 1.6,
+        "EXTRA_ARMOR": 0.05,
+        "HEALTH_REGEN": 0.3,
+        "HASTE_RATING": 1.76
+      }
+    },
+    "druid-restoration": {
+      "classId": 11,
+      "name": {
+        "en": "Restoration",
+        "fr": "Restauration"
+      },
+      "weights": {
+        "SPELL_HEALING_DONE": 1,
+        "INTELLECT": 0.7,
+        "SPIRIT": 0.6,
+        "MANA_REGENERATION": 2.5,
+        "SPELL_CRIT_PCT": 7,
+        "STAMINA": 0.1,
+        "CRIT_RATING": 0.7,
+        "SPELL_POWER": 1,
+        "HASTE_RATING": 0.56
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+# Minuit – raid gear & BiS website (WoW Forever)
+
+A free website for our raid team, in **French and English**. It shows:
+
+- **Roster**: each raider's spec, item level, BiS completion % and top 3 upgrades.
+- **Character**: equipped gear next to the proposed best-in-slot, plus a ranked wishlist.
+- **Loot**: for every raid boss and item, which raiders gain the most (for the loot master).
+- **About**: how scores work, stat weights, data freshness.
+
+Gear comes from Blizzard's official API and refreshes by itself every 3 hours. Everything runs on free GitHub services.
+
+> Fan site, not affiliated with Blizzard Entertainment.
+
+---
+
+## 1. One-time setup
+
+You only do this once. Everything happens on the GitHub website; nothing needs installing.
+
+### 1.1 Create the Blizzard API client
+1. Go to <https://develop.battle.net/access/clients> and log in with your Battle.net account.
+2. Click **Create Client**. Give it any name (e.g. "Minuit website"). Leave **Redirect URLs** empty. Tick that you agree to the terms. Click **Save**.
+3. Keep the page open: you need the **Client ID** and **Client Secret** in the next step. Never share them or paste them anywhere else.
+
+### 1.2 Add the two secrets to GitHub
+1. Open the repository → **Settings** → **Secrets and variables** → **Actions**.
+2. Click **New repository secret**. Name: `BLIZZARD_CLIENT_ID`. Secret: paste the Client ID. Click **Add secret**.
+3. Again: Name `BLIZZARD_CLIENT_SECRET`, paste the Client Secret, **Add secret**.
+
+### 1.3 Make the repository public
+GitHub Pages hosting is free only for public repositories. Your secrets stay hidden.
+1. **Settings** → **General** → scroll to the bottom (**Danger Zone**) → **Change visibility** → **Make public** → confirm.
+
+### 1.4 Turn on GitHub Pages
+1. **Settings** → **Pages**.
+2. Under **Build and deployment** → **Source**, choose **GitHub Actions**.
+
+### 1.5 Publish the site for the first time
+1. Open the **Actions** tab → click **Sync & deploy** on the left → **Run workflow** → green **Run workflow** button.
+2. Wait 2–3 minutes until it shows a green tick.
+3. Your site is at **https://karmaisabeatch.github.io/wow-forever-bis/** (also shown in **Settings → Pages**).
+
+---
+
+## 2. Everyday use
+
+### Force a refresh now
+**Actions** → **Sync & deploy** → **Run workflow** → **Run workflow**. Otherwise it runs by itself every 3 hours.
+
+> A character's gear only updates in Blizzard's data **after they log out**. Characters show up only from level 10.
+
+### Edit a settings file (no software needed)
+1. In the repository, open the `config` folder and click the file.
+2. Click the **pencil icon** (Edit) at the top right of the file.
+3. Make your change. Keep the quotes, commas and brackets exactly as they are.
+4. Click **Commit changes…** → **Commit changes**.
+5. The site rebuilds by itself within a few minutes. If you broke the file format, the run in the **Actions** tab turns red: open the file again and fix the comma/bracket.
+
+Tip: paste the file into <https://jsonlint.com> to check it before committing.
+
+---
+
+## 3. The settings files
+
+All files are in the `config` folder. Each has a `_help` line explaining it.
+
+### `guild.json`: who is a raider
+| Setting | What it does |
+|---|---|
+| `raiderRanks` | Guild rank numbers that count as raiders. `0` is the Guild Master, `1` the next rank down, etc. Example: `[0, 1, 2, 3, 4]` |
+| `minLevel` | Ignore characters below this level (default 60). |
+| `extraRaiders` | Add characters by hand, as `"name-surname"` in lowercase with accents: `["thrall-exemple"]` |
+| `excludeRaiders` | Remove characters (alts, retired raiders), same format. |
+| `specOverrides` | Force a spec when the guess from talents is wrong: `{ "thrall-exemple": "shaman-restoration" }` |
+
+Spec names you can use are the keys in `stat-weights.json` (e.g. `warrior-protection`, `druid-feral-combat`, `priest-holy`).
+
+### `stat-weights.json`: how much each stat is worth per spec
+- Item score = sum of (stat × weight). Bigger weight = the stat matters more.
+- The starting values are **provisional** (based on public Classic stat priorities) and the site says so. When the guild agrees on better values, change them here and set `"provisional": false`.
+- Stat names: `STRENGTH`, `AGILITY`, `STAMINA`, `INTELLECT`, `SPIRIT`, `ATTACK_POWER`, `RANGED_ATTACK_POWER`, `SPELL_DAMAGE_DONE`, `SPELL_HEALING_DONE`, `MANA_REGENERATION` (mp5), `CRIT_PCT`, `HIT_PCT`, `SPELL_CRIT_PCT`, `SPELL_HIT_PCT`, `SPELL_DAMAGE_FIRE` (and `_FROST`, `_SHADOW`, `_ARCANE`, `_NATURE`, `_HOLY`), `DEFENSE`, `DODGE_PCT`, `PARRY_PCT`, `BLOCK_PCT`, `BLOCK_VALUE`, `ARMOR`, `WEAPON_DPS`, `RANGED_DPS`.
+- The **About** page lists stats seen on items that have no weight yet.
+
+### `bis/<spec>.json`: curated BiS lists (optional)
+Copy `bis/_example.json` to e.g. `bis/shaman-restoration.json` (on GitHub: open `_example.json`, copy its content, go back to the `bis` folder → **Add file** → **Create new file**). For each slot list item IDs from best to worst. A list decides the order; the score fills the gaps.
+
+Find an item ID: it's the number in the item's Armory link, or in the site's loot page tooltip.
+
+### `loot.json`: correct the raid loot tables
+Boss loot is imported from the **AtlasLoot Forever Edition** addon (file `loot-atlasloot.json`, don't edit it). Corrections go in `loot.json`:
+- rename raids/bosses (e.g. French names): `{ "id": "hyjal-summit", "name": { "en": "Hyjal Summit", "fr": "Sommet d'Hyjal" } }`
+- add items to a boss: `"bosses": [ { "id": "onyxia", "items": [12345] } ]`
+- hide a wrong item: `"bosses": [ { "id": "onyxia", "removeItems": [12345] } ]`
+
+### `item-bonus.json`: procs, Use: effects, set bonuses
+Plain stats are scored automatically; special effects aren't. Give an item extra points: `"bonus": { "272439": { "all": 15 } }` or per spec `{ "shaman-restoration": 25 }`.
+
+### `item-sources.json`: dungeon / crafted / reputation items
+Lets the wishlist filter non-raid items: `"items": { "18510": { "type": "dungeon", "note": "Dire Maul" } }`.
+
+### Texts of the site
+All interface texts are in `i18n/fr.json` and `i18n/en.json` (same keys in both files).
+
+---
+
+## 4. Raid item stats: the in-game export (officers)
+Blizzard's web API has none of the new Forever raid items, so their stats come from a small addon that reads them in game.
+
+1. Download **MinuitBisExport.zip** from the site's **About** page (or from the `addon` folder here).
+2. Unzip it into `World of Warcraft\_forever_\Interface\AddOns` (you get a `MinuitBisExport` folder). Restart the game and enable the addon on the character screen.
+3. In game type `/bisexport` and wait for the **Done** message (about a minute).
+4. Log out (or `/reload`) so the game writes the file.
+5. On GitHub, open the `imports` folder → **Add file** → **Upload files** → drop `WTF\Account\<YOUR ACCOUNT>\SavedVariables\MinuitBisExport.lua` → **Commit changes**.
+6. The site rebuilds within a few minutes. Redo this when new raid loot is added (after an AtlasLoot update).
+
+Gear worn by guild members still wins when both exist, because it comes in French and English. If the export was made on a French client, English item names come from AtlasLoot.
+
+## 5. When the AtlasLoot addon gets an update
+New loot (e.g. the 3 Barrow Deeps bosses not known yet) arrives with addon updates. A developer (or Claude) runs:
+
+```
+npm run import-atlasloot -- <path to the unzipped AtlasLoot_Forever_Edition folder>
+```
+
+and commits the new `config/loot-atlasloot.json` and `addon/MinuitBisExport/ItemIDs.lua` (officers then redo the in-game export). Until then, officers can add items in `loot.json`.
+
+---
+
+## 6. Troubleshooting
+| Problem | What to do |
+|---|---|
+| A raider is missing | Check their guild rank is in `raiderRanks`, they're level 60, and they logged out at least once since. Or add them to `extraRaiders`. |
+| "Outdated" badge on a character | Blizzard didn't answer for this character on the last refresh (some EU characters return errors). The site shows the last good data; it usually fixes itself. |
+| Gear is old | The player must log out for Blizzard to update it, then wait for the next refresh (or force one). |
+| An item shows as `#12345` | Blizzard's item API doesn't know it yet. Add it to `manualItems` in `item-bonus.json` (see its `_help`). |
+| The Actions run is red | Click it, then the red step, to read the error. "Missing BLIZZARD_CLIENT_ID" = secrets not set (section 1.2). A JSON error = a typo in a config file. |
+
+## 7. Custom domain (later)
+**Settings → Pages → Custom domain**, then follow GitHub's instructions for your domain provider.
+
+---
+
+## For developers
+- `npm run sync` – fetch from Blizzard, write `web/public/data/*.json` (needs a `.env` or env vars; see `.env.example`)
+- `npm run dev` – local website on <http://localhost:5173>
+- `npm run spike` – raw API test into `samples/`
+- `npm run typecheck`, `npm run build`
+- All Blizzard calls live in `sync/blizzard.ts`. API facts: `CLAUDE.md`. Brief: `docs/BRIEF.md`.
+
+## Licence and credits
+GPL-2.0-or-later (see `LICENSE`), because the raid loot tables come from [AtlasLoot Forever Edition](https://www.curseforge.com/wow/addons/atlasloot-forever-edition) by Freezz (GPLv2); its credits are in `docs/ATLASLOOT-CREDITS.txt`. Item data and icons © Blizzard Entertainment, via the official API.

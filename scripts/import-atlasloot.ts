@@ -1,0 +1,142 @@
+/**
+ * Imports raid loot tables from the AtlasLoot Forever Edition addon (by Freezz, GPLv2,
+ * https://www.curseforge.com/wow/addons/atlasloot-forever-edition) into config/loot-atlasloot.json.
+ *
+ * Usage: npm run import-atlasloot -- <path to the unzipped AtlasLoot_Forever_Edition folder>
+ *
+ * Reads Data/Bridge.lua (FJ.RAIDS / FJ.RAID_LOOT) and Data/Sets_Tier1.lua (tier token -> class pieces).
+ * Officers' own additions stay in config/loot.json, which the sync merges on top of this file.
+ */
+import { readFile, writeFile } from "node:fs/promises";
+import path from "node:path";
+
+const dir = process.argv[2];
+if (!dir) {
+  console.error("Usage: npm run import-atlasloot -- <AtlasLoot_Forever_Edition folder>");
+  process.exit(1);
+}
+const ROOT = path.resolve(import.meta.dirname, "..");
+const slug = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+const CLASS_IDS: Record<string, number> = {
+  WARRIOR: 1, PALADIN: 2, HUNTER: 3, ROGUE: 4, PRIEST: 5, SHAMAN: 7, MAGE: 8, WARLOCK: 9, DRUID: 11,
+};
+// From Data/Sets.lua: token group -> classes, token piece word -> index in the Tier 1 `raid` list
+const GROUP: Record<string, string[]> = {
+  Warden: ["HUNTER", "DRUID", "MAGE"],
+  Sentinel: ["ROGUE", "PRIEST", "PALADIN"],
+  Harbinger: ["WARRIOR", "SHAMAN", "WARLOCK"],
+};
+const PIECE: Record<string, number> = {
+  Helm: 0, Crown: 0, Circlet: 0, Pauldrons: 1, Spaulders: 1, Mantle: 1, Shoulders: 1,
+  Chestguard: 2, Breastplate: 2, Vestments: 2, Gloves: 3, Gauntlets: 3, Handguards: 3,
+  Legguards: 4, Leggings: 4, Legplates: 4, Boots: 5, Sabatons: 5, Treads: 5,
+};
+// Rows we don't import: not gear
+const SKIP_SLOTS = new Set(["", "Quest Item", "Bag"]);
+
+/** Return the text between the `{` that follows `marker` and its matching `}`. */
+function block(src: string, marker: string): string {
+  const start = src.indexOf(marker);
+  if (start < 0) throw new Error(`Can't find ${marker}`);
+  const open = src.indexOf("{", start);
+  let depth = 0;
+  for (let i = open; i < src.length; i++) {
+    if (src[i] === "{") depth++;
+    else if (src[i] === "}" && --depth === 0) return src.slice(open + 1, i);
+  }
+  throw new Error(`Unbalanced braces after ${marker}`);
+}
+const stripComments = (s: string) => s.replace(/--[^\n]*/g, "");
+
+async function main() {
+  const bridge = stripComments(await readFile(path.join(dir, "Data/Bridge.lua"), "utf8"));
+  const tier1 = stripComments(await readFile(path.join(dir, "Data/Sets_Tier1.lua"), "utf8"));
+
+  // Raid order, sizes and boss order
+  const raidsSrc = block(bridge, "FJ.RAIDS =");
+  const raidDefs = [...raidsSrc.matchAll(/name\s*=\s*"([^"]+)",\s*size\s*=\s*(\d+)[^]*?bosses\s*=\s*\{([^}]*)\}/g)].map((m) => ({
+    name: m[1], size: Number(m[2]), bosses: [...m[3].matchAll(/"([^"]+)"/g)].map((b) => b[1]),
+  }));
+
+  // Loot per raid/boss
+  const lootSrc = block(bridge, "FJ.RAID_LOOT =");
+  const tokens: Record<string, Record<string, number[]>> = {};
+  const tokenNames: Record<number, string> = {};
+  const itemInfo: Record<number, { name: string; slot: string; quality: number }> = {};
+  const raids = raidDefs.map((r) => {
+    let raidSrc = "";
+    try { raidSrc = block(lootSrc, `["${r.name}"]`); } catch { /* raid without loot yet */ }
+    return {
+      id: slug(r.name),
+      name: { en: r.name, fr: r.name },
+      size: r.size,
+      bosses: r.bosses.map((b) => {
+        let bossSrc = "";
+        try { bossSrc = block(raidSrc, `["${b.replace(/"/g, '\\"')}"]`); } catch { /* boss loot not known yet */ }
+        const items: number[] = [];
+        for (const m of bossSrc.matchAll(/\{\s*(\d+)\s*,\s*"((?:[^"\\]|\\.)*)"\s*,\s*"([^"]*)"\s*,\s*(\d+)\s*\}/g)) {
+          const [, id, name, slot, q] = m;
+          if (SKIP_SLOTS.has(slot)) continue;
+          items.push(Number(id));
+          itemInfo[Number(id)] = { name: name.replace(/\\"/g, '"'), slot, quality: Number(q) };
+          if (slot === "Tier Token") tokenNames[Number(id)] = name;
+        }
+        return { id: slug(b), name: { en: b, fr: b }, items };
+      }),
+    };
+  });
+
+  // Tier tokens -> class pieces
+  const sets = [...tier1.matchAll(/class\s*=\s*"(\w+)"[^]*?raid\s*=\s*\{([^}]*)\}/g)].map((m) => ({
+    classId: CLASS_IDS[m[1]], raid: m[2].split(",").map((x) => Number(x.trim())).filter(Boolean),
+  }));
+  for (const [id, name] of Object.entries(tokenNames)) {
+    const m = name.match(/^Corrupted (\w+) of the (\w+)$/);
+    const piece = m ? PIECE[m[1]] : undefined;
+    const classes = m ? GROUP[m[2]] : undefined;
+    if (piece === undefined || !classes) {
+      console.warn(`Unknown token format: ${name} (${id})`);
+      continue;
+    }
+    const map: Record<string, number[]> = {};
+    for (const cls of classes) {
+      const cid = CLASS_IDS[cls];
+      const ids = sets.filter((s) => s.classId === cid).map((s) => s.raid[piece]).filter(Boolean);
+      if (ids.length) map[String(cid)] = ids;
+    }
+    tokens[id] = map;
+  }
+
+  const out = {
+    _help: "GENERATED by scripts/import-atlasloot.ts from AtlasLoot Forever Edition (by Freezz, GPLv2). Don't edit by hand: put corrections in config/loot.json, which is merged on top.",
+    _source: "AtlasLoot Forever Edition by Freezz (GPLv2) - https://www.curseforge.com/wow/addons/atlasloot-forever-edition",
+    importedAt: new Date().toISOString(),
+    raids,
+    tokens,
+    /** Name, "slot, type" and quality as listed in the addon: used to show items Blizzard's API doesn't know. */
+    items: itemInfo,
+  };
+  await writeFile(path.join(ROOT, "config/loot-atlasloot.json"), JSON.stringify(out, null, 2) + "\n");
+
+  // Item list for the in-game export addon: raid loot + tier set pieces
+  const ids = new Set<number>(Object.keys(itemInfo).map(Number));
+  for (const map of Object.values(tokens)) for (const list of Object.values(map)) list.forEach((x) => ids.add(x));
+  const sorted = [...ids].sort((a, b) => a - b);
+  const lua = [
+    "-- GENERATED by scripts/import-atlasloot.ts: raid loot and tier set pieces to export.",
+    "MinuitBisExport_IDS = {",
+    ...Array.from({ length: Math.ceil(sorted.length / 12) }, (_, i) => "    " + sorted.slice(i * 12, i * 12 + 12).join(", ") + ","),
+    "}",
+    "",
+  ].join("\n");
+  await writeFile(path.join(ROOT, "addon/MinuitBisExport/ItemIDs.lua"), lua);
+  const n = raids.reduce((a, r) => a + r.bosses.reduce((b, x) => b + x.items.length, 0), 0);
+  console.log(`Imported ${raids.length} raids, ${raids.reduce((a, r) => a + r.bosses.length, 0)} bosses, ${n} items, ${Object.keys(tokens).length} tier tokens.`);
+  for (const r of raids) for (const b of r.bosses) if (!b.items.length) console.log(`  no loot yet: ${r.name.en} / ${b.name.en}`);
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

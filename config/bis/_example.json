@@ -1,0 +1,10 @@
+{
+  "_help": "Optional curated BiS list for one spec. Copy this file to config/bis/<spec-key>.json (e.g. shaman-restoration.json). For each slot, list item IDs from best to worst. When a list exists it decides the order; the score fills the gaps. Slots: head, neck, shoulder, back, chest, wrist, hands, waist, legs, feet, finger, trinket, weapons, ranged.",
+  "spec": "shaman-restoration",
+  "slots": {
+    "head": [],
+    "finger": [],
+    "trinket": [],
+    "weapons": []
+  }
+}

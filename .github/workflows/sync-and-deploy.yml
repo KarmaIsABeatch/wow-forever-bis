@@ -1,0 +1,83 @@
+# Refreshes the data from Blizzard and publishes the site on GitHub Pages.
+# Runs every 3 hours, on every code/config change, and from the "Run workflow" button
+# (Actions tab -> "Sync & deploy" -> Run workflow).
+name: Sync & deploy
+
+on:
+  schedule:
+    - cron: "17 */3 * * *" # every 3 hours (UTC), at minute 17 to avoid the busy top of the hour
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "web/public/data/**"
+      - "samples/**"
+      - "**.md"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sync-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Sync from the Blizzard API
+        id: sync
+        # If Blizzard is down we still deploy the last good data
+        continue-on-error: true
+        run: npm run sync
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+
+      - name: Save the new data in the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data web/public/data
+          if ! git diff --cached --quiet; then
+            git commit -m "Data refresh $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+
+      - name: Build the website
+        run: |
+          npm run build
+          (cd addon && zip -qr ../dist/MinuitBisExport.zip MinuitBisExport)
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Fail the run if the sync failed (after deploying the last good data)
+        if: steps.sync.outcome == 'failure'
+        run: |
+          echo "::error::The Blizzard sync failed. The site shows the last good data. Open the 'Sync from the Blizzard API' step for details."
+          exit 1
+
+  deploy:
+    needs: sync
+    if: always() && needs.sync.result != 'cancelled'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

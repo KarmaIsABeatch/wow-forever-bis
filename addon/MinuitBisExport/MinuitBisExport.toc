@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Minuit BiS Export
+## Notes: Exports raid item stats for the Minuit guild website. Type /bisexport, then log out.
+## Author: Minuit
+## Version: 1.0.0
+## SavedVariables: MinuitBisExportDB
+
+ItemIDs.lua
+Core.lua

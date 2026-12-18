@@ -1,0 +1,46 @@
+# CLAUDE.md
+
+Raid gear & BiS website for a **WoW Forever** guild (EU). Full brief: `docs/BRIEF.md`.
+**Privacy:** never commit the owner's character name, email or account details; the repo is public.
+The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n/fr.json`; game names (items, bosses, specs) are stored in both languages by the sync.
+
+## Key API facts (community-tested Dec 2026, verify with the API spike workflow)
+- WoW Forever = separate Classic+ game, level cap 60, **no realms**: characters are `{name}-{surname}` (lowercase, accents kept, URL-encoded), unique per region. Profiles have `surname` + `ruleset`, no `realm`, no `active_spec`.
+- Token: client credentials at `https://oauth.battle.net/token`, sent as `Authorization: Bearer` (query-string tokens rejected).
+- Host `https://eu.api.blizzard.com`; namespaces `profile-forever-eu`, `dynamic-forever-eu`, `static-forever-eu`.
+- Omit `locale` to get every locale in one response (`name: { en_GB, fr_FR, ... }`); that is how we get EN + FR in one call.
+- Character: `/profile/wow/character/{slug}` + `/equipment`, `/specializations`, `/character-media`, `/encounters`.
+- Guild: `/data/wow/guild/{slug}` + `/roster` in the **profile** namespace; read the path from a member profile's `guild.key.href`.
+- `/data/wow/item/{id}` (static) misses ~half of items: the `/equipment` payload is the primary source of item stats. **A 404 must never break the sync.**
+- Characters appear only from level 10 and after logout; some EU characters 404.
+- Limits: 36,000 req/h, 100 req/s. Throttle (we use 25/s) and retry 429/5xx with backoff.
+
+## Findings from the spike (18 Dec 2026; samples are run artifacts, not committed)
+- `/equipment` has stats, armor, weapon dps, enchants, Equip:/Use: text, unique flags, all locales. **No item level** (static `level` gives it when the item exists).
+- Static item API knew 6/19 equipped items (old Classic IDs missing; new Forever IDs present). Item media worked 19/19.
+- `journal-instance/index` returns 0 instances: boss loot comes from AtlasLoot Forever Edition (GPLv2) via `npm run import-atlasloot`, plus officer corrections in `config/loot.json`.
+- Guild "Minuit" (slug `minuit`), roster gives rank numbers 0–9, class id, level, slug.
+- Specializations: `specialization_groups[].specializations[].spent_points` per tree; we pick the max.
+
+- Item probe (18 Dec): new Forever raid items (278xxx–281xxx) 404 in every static namespace and item search. Their stats come from the in-game addon export (`addon/MinuitBisExport` → `imports/MinuitBisExport.lua`, parsed by `sync/addon-import.ts`) or from gear worn in the guild (we scan all level-60 members).
+- Forever stat types include ratings (`CRIT_RATING`, `HIT_RATING`, `DODGE_RATING`, `PARRY_RATING`, `EXPERTISE_RATING`, `DEFENSE_SKILL_RATING`), `SPELL_POWER`, `EXTRA_ARMOR`.
+
+## Layout
+- `sync/` writer (Node): `blizzard.ts` (API), `catalog.ts` (payload → CatalogItem), `upgrades.ts` (pure scoring/BiS), `index.ts` (orchestration).
+- `shared/` types + game rules used by both sides. `web/` Vite + React + Tailwind reader. `config/` officer-editable JSON.
+- Output: `web/public/data/` (committed by the workflow), cache: `data/catalog.json`, `data/static-misses.json`.
+- Deploy: `.github/workflows/sync-and-deploy.yml` (every 3 h + manual + on push) → GitHub Pages.
+
+## Code rules
+- **All Blizzard HTTP calls go through `sync/blizzard.ts`.** Nowhere else.
+- No secret may reach the browser: the frontend only reads generated JSON.
+- Secrets: `BLIZZARD_CLIENT_ID`, `BLIZZARD_CLIENT_SECRET` (GitHub Actions secrets / gitignored `.env`).
+- Don't scrape the Armory, Wowhead or other sites.
+- The guild's maintainers aren't developers: keep config in plain JSON files with comments in the README.
+
+## Commands
+- `npm run sync` — full sync (reads `.env` if present).
+- `npm run dev` / `npm run build` — website.
+- `npm run import-atlasloot -- <addon folder>` — regenerate `config/loot-atlasloot.json`.
+- `npm run spike` — API test (TEST_CHAR_NAME/SURNAME env); writes raw JSON + `samples/SUMMARY.md` (gitignored).
+- `npm run typecheck` — both sync and web.
