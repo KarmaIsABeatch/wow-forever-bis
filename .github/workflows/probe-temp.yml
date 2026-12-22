@@ -1,0 +1,21 @@
+# Temporary: raw answers about caster weapons (item facts only)
+name: Probe (temporary)
+on:
+  push:
+    branches: ["claude/project-thread-kekhno"]
+    paths: [".github/workflows/probe-temp.yml", "scripts/probe-temp.ts"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx tsx scripts/probe-temp.ts
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
