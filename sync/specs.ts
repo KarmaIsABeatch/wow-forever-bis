@@ -10,39 +10,25 @@
 import { l10n } from "./catalog.js";
 import { capAmount, capUnitWeight, type CapState, type Weights } from "./upgrades.js";
 import { CAP_BASE, CLASSES } from "../shared/gamedata.js";
-import type { CapGroup, CapStatus, CatalogItem, EquipSlot, SpecWeights, WeightsFile } from "../shared/types.js";
+import type { CapGroup, CapStatus, CatalogItem, EquipSlot, SpecWeights, TalentInfo, WeightsFile } from "../shared/types.js";
 
 type Json = any; // Raw Blizzard payloads
 
 const slugify = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-export interface TalentInfo {
-  /** False when the payload has no talent list (the guides' usual values are used then). */
-  found: boolean;
-  /** English names of the talents the character has. */
-  names: Set<string>;
-  /**
-   * Hit % the talents give, read from their texts ("Improves your chance to hit by 3%"): `any` when the text
-   * names no attack type, `spell` for "... to hit with (Shadow) spells", `physical` for melee or ranged only.
-   */
-  hit: { any: number; spell: number; physical: number };
-  /** Talent texts that mention hit, to check the reading (written to meta.json). */
-  hitTexts: string[];
-}
-
 const HIT_RE = /\b(?:increases|improves) your chance to hit( with [^.%]*?)? by (\d+(?:\.\d+)?)%/i;
 
+/** What a specialization group of the API says about the character's talents. */
 export function readTalents(group: Json): TalentInfo {
-  const info: TalentInfo = { found: false, names: new Set(), hit: { any: 0, spell: 0, physical: 0 }, hitTexts: [] };
+  const info: TalentInfo = { found: false, names: [], hit: { any: 0, spell: 0, physical: 0 } };
   for (const spec of group?.specializations ?? []) {
     for (const t of spec?.talents ?? []) {
       info.found = true;
       const name = l10n(t?.talent?.name ?? t?.name).en;
       const rank = Number(t?.talent_rank ?? t?.rank ?? 1);
-      if (name && rank > 0) info.names.add(name);
+      if (name && rank > 0 && !info.names.includes(name)) info.names.push(name);
       const desc = l10n(t?.spell_tooltip?.description ?? t?.description ?? t?.tooltip?.description).en;
       if (!desc || !/\bhit\b/i.test(desc)) continue;
-      info.hitTexts.push(`${name}: ${desc}`.replace(/\s+/g, " ").slice(0, 200));
       const m = desc.match(HIT_RE);
       if (m) {
         const what = (m[1] ?? "").toLowerCase();
@@ -106,7 +92,7 @@ export function chooseSpec(opts: {
 export function weightsFor(spec: SpecWeights | undefined, talents: TalentInfo): { weights: Weights; applied: string[] } {
   const weights: Weights = { ...(spec?.weights ?? {}) };
   const applied: string[] = [];
-  const have = new Set([...talents.names].map((n) => n.toLowerCase()));
+  const have = new Set(talents.names.map((n) => n.toLowerCase()));
   for (const [talent, extra] of Object.entries(spec?.talentWeights ?? {})) {
     if (!have.has(talent.toLowerCase())) continue;
     Object.assign(weights, extra);

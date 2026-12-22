@@ -257,10 +257,7 @@ export function computeBis(
 
   const out: BisSlot[] = [];
   const push = (slot: EquipSlot, it: CatalogItem | undefined, curated: boolean) =>
-    out.push({
-      slot, itemId: it?.id ?? null, score: it && !it.statsUnknown ? score(it, slot === "off_hand") : 0,
-      owned: !!it && eqIds.has(it.id), curated: !!it && curated,
-    });
+    out.push({ slot, itemId: it?.id ?? null, worn: !!it && eqIds.has(it.id), curated: !!it && curated });
 
   for (const [g, slot] of Object.entries(SIMPLE_SLOT) as [SlotGroup, EquipSlot][]) {
     const pick = fromGuide(g)[0];
@@ -310,45 +307,46 @@ export function computeBis(
   return out;
 }
 
-export function bisCompletion(bis: BisSlot[]): number {
-  const filled = bis.filter((b) => b.itemId !== null);
-  if (!filled.length) return 0;
-  return Math.round((filled.filter((b) => b.owned).length / filled.length) * 100);
+/** Order of candidates and wishes: BiS first, then the biggest gain. An unknown gain ranks as zero. */
+export function byPriority(a: { bis: boolean; gain: number | null }, b: { bis: boolean; gain: number | null }): number {
+  return Number(b.bis) - Number(a.bis) || (b.gain ?? 0) - (a.gain ?? 0);
 }
 
-/** Ranked list of upgrades from the pool. */
 /**
- * Wishlist: the BiS items the character lacks first, then every other upgrade, each by gain.
- * Guide BiS items count even when our score rates them lower than what is worn, and those whose
- * stats we don't know yet are listed without a gain.
+ * Everything worth getting: the BiS items the character doesn't wear, then the best upgrades of each
+ * slot. Guide BiS items count even when our score rates them lower than what is worn, and those whose
+ * stats we don't know yet are listed without a gain. `share` turns a score difference into the gain shown.
  */
 export function computeWishlist(
   ctx: CharContext,
   pool: CatalogItem[],
   bis: BisSlot[],
+  lookup: (id: number) => CatalogItem | undefined,
+  share: (gain: number) => number | null,
+  perSlot = 8,
   score: Scorer = makeScorer(ctx),
-  limit = 60,
 ): UpgradeEntry[] {
   const worn = new Set(Object.values(ctx.equipped).map((i) => i?.id));
-  const bisIds = new Set(bis.map((b) => b.itemId).filter((x): x is number => x !== null));
+  const missing = new Set(bis.filter((b) => !b.worn && b.itemId !== null).map((b) => b.itemId!));
   const out: UpgradeEntry[] = [];
-  const listed = new Set<number>();
-  for (const it of pool) {
-    if (worn.has(it.id) || !isEligible(ctx, it)) continue;
-    const isBis = bisIds.has(it.id);
+  for (const id of missing) {
+    const it = lookup(id);
+    if (!it) continue;
     const u = upgradeFor(ctx, it, score);
-    if (!u || (!isBis && u.gain <= 0.5)) continue;
-    out.push({ itemId: it.id, slot: u.slot, gain: u.gain, replaces: u.replaces, isBis });
-    listed.add(it.id);
+    const slot = u?.slot ?? groupOfSlot(bis.find((b) => b.itemId === id)!.slot);
+    out.push({ itemId: id, slot, gain: u && !it.statsUnknown ? share(u.gain) : null, replaces: u?.replaces ?? [], isBis: true });
   }
-  for (const b of bis) {
-    if (b.itemId === null || b.owned || listed.has(b.itemId)) continue;
-    out.push({ itemId: b.itemId, slot: groupOfSlot(b.slot), gain: null, replaces: [], isBis: true });
-    listed.add(b.itemId);
+  const others = new Map<SlotGroup, UpgradeEntry[]>();
+  for (const it of pool) {
+    if (worn.has(it.id) || missing.has(it.id) || !isEligible(ctx, it)) continue;
+    const u = upgradeFor(ctx, it, score);
+    const gain = u && u.gain > 0 ? share(u.gain) : null;
+    if (!u || !gain) continue;
+    if (!others.has(u.slot)) others.set(u.slot, []);
+    others.get(u.slot)!.push({ itemId: it.id, slot: u.slot, gain, replaces: u.replaces, isBis: false });
   }
-  // BiS first, then bigger gain first; unknown gains (null) after known ones
-  out.sort((a, b) => Number(b.isBis) - Number(a.isBis) || Math.sign((b.gain ?? -Infinity) - (a.gain ?? -Infinity)) || 0);
-  return out.slice(0, limit);
+  for (const list of others.values()) out.push(...list.sort((a, b) => b.gain! - a.gain!).slice(0, perSlot));
+  return out.sort((a, b) => byPriority({ bis: a.isBis, gain: a.gain }, { bis: b.isBis, gain: b.gain }));
 }
 
 const round = (n: number) => Math.round(n * 10) / 10;

@@ -1990,7 +1990,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
+  "updatedAt": "2026-12-22T17:42:22.091Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133773.jpg"
  },
  {
@@ -2117,7 +2117,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
+  "updatedAt": "2026-12-22T17:42:22.092Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg"
  },
  {
@@ -4677,7 +4677,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
+  "updatedAt": "2026-12-22T17:42:22.091Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg"
  },
  {
@@ -6404,6 +6404,25 @@
   "itemLevel": 70
  },
  {
+  "id": 17078,
+  "name": {
+   "en": "Sapphiron Drape",
+   "fr": "Sapphiron Drape"
+  },
+  "quality": "EPIC",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 17687,
   "name": {
    "en": "Master Hunter's Rifle",
@@ -6775,6 +6794,25 @@
    }
   ],
   "itemLevel": 65
+ },
+ {
+  "id": 18205,
+  "name": {
+   "en": "Eskhandar's Collar",
+   "fr": "Eskhandar's Collar"
+  },
+  "quality": "EPIC",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 18289,
@@ -8412,6 +8450,25 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134430.jpg"
  },
  {
+  "id": 18813,
+  "name": {
+   "en": "Ring of Binding",
+   "fr": "Ring of Binding"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 19047,
   "name": {
    "en": "Wisdom of the Timbermaw",
@@ -9407,6 +9464,25 @@
   "armor": 47,
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
+ },
+ {
+  "id": 21563,
+  "name": {
+   "en": "Don Rodrigo's Band",
+   "fr": "Don Rodrigo's Band"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "guide",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.092Z"
  },
  {
   "id": 22149,
@@ -14115,6 +14191,63 @@
   "itemLevel": 60
  },
  {
+  "id": 228162,
+  "name": {
+   "en": "Deceit",
+   "fr": "Deceit"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dagger"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 228165,
+  "name": {
+   "en": "Dragonslayer's Javelin",
+   "fr": "Dragonslayer's Javelin"
+  },
+  "quality": "EPIC",
+  "inventoryType": "THROWN",
+  "itemClass": 2,
+  "itemSubclass": 16,
+  "subclassName": {
+   "en": "Thrown",
+   "fr": "Thrown"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 228166,
+  "name": {
+   "en": "Key to the Kingdom",
+   "fr": "Key to the Kingdom"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 10,
+  "subclassName": {
+   "en": "Staff",
+   "fr": "Staff"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 249396,
   "name": {
    "en": "Mystic Mushroom",
@@ -14831,6 +14964,25 @@
   ],
   "itemLevel": 16,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg"
+ },
+ {
+  "id": 266153,
+  "name": {
+   "en": "Taldramir, the Whispering Wood",
+   "fr": "Taldramir, the Whispering Wood"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "guide",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 270081,
@@ -16057,6 +16209,25 @@
   "statsUnknown": true,
   "updatedAt": "2026-12-18T18:29:48.962Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+ },
+ {
+  "id": 272604,
+  "name": {
+   "en": "Premier High Warlord's Greatsword",
+   "fr": "Premier High Warlord's Greatsword"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "guide",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.092Z"
  },
  {
   "id": 272611,
@@ -18270,6 +18441,44 @@
   ]
  },
  {
+  "id": 278222,
+  "name": {
+   "en": "Beastbreaker",
+   "fr": "Beastbreaker"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Mace"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278223,
+  "name": {
+   "en": "Fang of the Forlorn",
+   "fr": "Fang of the Forlorn"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dagger"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278224,
   "name": {
    "en": "Yjn'raathma, Sword of the Still Wind",
@@ -20027,6 +20236,25 @@
   ]
  },
  {
+  "id": 278298,
+  "name": {
+   "en": "Skywarden Pendant",
+   "fr": "Skywarden Pendant"
+  },
+  "quality": "EPIC",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278299,
   "name": {
    "en": "Robe of Veiled Stars",
@@ -20969,16 +21197,17 @@
   "quality": "EPIC",
   "inventoryType": "WRIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mail"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
+  "itemLevel": 68
  },
  {
   "id": 278322,
@@ -20989,17 +21218,17 @@
   "quality": "EPIC",
   "inventoryType": "WRIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plate"
   },
-  "itemLevel": 68,
   "stats": {},
-  "origin": "logs",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.962Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699246.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699246.jpg",
+  "itemLevel": 68
  },
  {
   "id": 278323,
@@ -21016,10 +21245,11 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
+  "itemLevel": 68
  },
  {
   "id": 278389,
@@ -21110,16 +21340,17 @@
   "quality": "EPIC",
   "inventoryType": "WAIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mail"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132512.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132512.jpg",
+  "itemLevel": 70
  },
  {
   "id": 278393,
@@ -21130,17 +21361,17 @@
   "quality": "EPIC",
   "inventoryType": "WAIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plate"
   },
-  "itemLevel": 70,
   "stats": {},
-  "origin": "logs",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.962Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
+  "itemLevel": 70
  },
  {
   "id": 278394,
@@ -21278,16 +21509,17 @@
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Cloth"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132940.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132940.jpg",
+  "itemLevel": 70
  },
  {
   "id": 278408,
@@ -21298,16 +21530,36 @@
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134600.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134600.jpg",
+  "itemLevel": 72
+ },
+ {
+  "id": 278409,
+  "name": {
+   "en": "Ashleaf Treads",
+   "fr": "Ashleaf Treads"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278410,
@@ -21353,6 +21605,25 @@
     "fr": "Equip: +30 Attack Power against Beasts."
    }
   ]
+ },
+ {
+  "id": 278411,
+  "name": {
+   "en": "Legplates of Predatory Instinct",
+   "fr": "Legplates of Predatory Instinct"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278412,
@@ -21898,6 +22169,25 @@
    }
   ],
   "uniqueEquipped": true
+ },
+ {
+  "id": 278427,
+  "name": {
+   "en": "Worldspine Maul",
+   "fr": "Worldspine Maul"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 5,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Mace"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278428,
@@ -22527,17 +22817,17 @@
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mail"
   },
-  "itemLevel": 72,
   "stats": {},
-  "origin": "logs",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.962Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132546.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132546.jpg",
+  "itemLevel": 72
  },
  {
   "id": 278445,
@@ -22575,16 +22865,36 @@
   "quality": "EPIC",
   "inventoryType": "CLOAK",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
    "en": "",
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133761.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133761.jpg",
+  "itemLevel": 70
+ },
+ {
+  "id": 278447,
+  "name": {
+   "en": "Sacred Glade Talwar",
+   "fr": "Sacred Glade Talwar"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 7,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Sword"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278448,
@@ -22595,16 +22905,17 @@
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Cloth"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134596.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134596.jpg",
+  "itemLevel": 72
  },
  {
   "id": 278449,
@@ -22743,6 +23054,25 @@
   ]
  },
  {
+  "id": 278452,
+  "name": {
+   "en": "Warplate of Burden",
+   "fr": "Warplate of Burden"
+  },
+  "quality": "EPIC",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278453,
   "name": {
    "en": "Whisperchain Amulet",
@@ -22785,6 +23115,25 @@
     "fr": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects."
    }
   ]
+ },
+ {
+  "id": 278454,
+  "name": {
+   "en": "Astralthorn Dagger",
+   "fr": "Astralthorn Dagger"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dagger"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278455,
@@ -22871,6 +23220,82 @@
     "fr": "Equip: Increases healing done by up to 24 and damage done by up to 8 for all magical spells and effects."
    }
   ]
+ },
+ {
+  "id": 278457,
+  "name": {
+   "en": "Starsong Circlet",
+   "fr": "Starsong Circlet"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278458,
+  "name": {
+   "en": "Bracers of Natural Order",
+   "fr": "Bracers of Natural Order"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278459,
+  "name": {
+   "en": "Direclaw Greaves",
+   "fr": "Direclaw Greaves"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278460,
+  "name": {
+   "en": "Idol of the Wild Court",
+   "fr": "Idol of the Wild Court"
+  },
+  "quality": "EPIC",
+  "inventoryType": "RELIC",
+  "itemClass": 4,
+  "itemSubclass": 8,
+  "subclassName": {
+   "en": "Idol",
+   "fr": "Idol"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278461,
@@ -23137,6 +23562,25 @@
   ]
  },
  {
+  "id": 278476,
+  "name": {
+   "en": "Bark of the Scale",
+   "fr": "Bark of the Scale"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278477,
   "name": {
    "en": "Sorlandris, Branch of a Thousand Shapes",
@@ -23180,6 +23624,25 @@
     "fr": "Equip: Increased Feral Combat +1."
    }
   ]
+ },
+ {
+  "id": 278478,
+  "name": {
+   "en": "Temerabor, Greatsword of Reckoning",
+   "fr": "Temerabor, Greatsword of Reckoning"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 8,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Sword"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278480,
@@ -23229,16 +23692,55 @@
   "quality": "EPIC",
   "inventoryType": "SHOULDER",
   "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133827.jpg",
+  "itemLevel": 72
+ },
+ {
+  "id": 278486,
+  "name": {
+   "en": "Mortal King Legguards",
+   "fr": "Mortal King Legguards"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278487,
+  "name": {
+   "en": "Wild God's Favor",
+   "fr": "Wild God's Favor"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
    "en": "",
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133827.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278488,
@@ -23249,16 +23751,17 @@
   "quality": "EPIC",
   "inventoryType": "HEAD",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813852.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813852.jpg",
+  "itemLevel": 75
  },
  {
   "id": 278495,
@@ -23275,10 +23778,11 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133277.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133277.jpg",
+  "itemLevel": 72
  },
  {
   "id": 278496,
@@ -23334,16 +23838,17 @@
   "quality": "EPIC",
   "inventoryType": "WAIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699527.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699527.jpg",
+  "itemLevel": 75
  },
  {
   "id": 278498,
@@ -23360,10 +23865,30 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133373.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133373.jpg",
+  "itemLevel": 75
+ },
+ {
+  "id": 278499,
+  "name": {
+   "en": "Kindred Bands",
+   "fr": "Kindred Bands"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278500,
@@ -23409,6 +23934,44 @@
     "fr": "Equip: Increases damage done by Holy spells and effects by up to 24."
    }
   ]
+ },
+ {
+  "id": 278501,
+  "name": {
+   "en": "Blackthorne Boots",
+   "fr": "Blackthorne Boots"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278502,
+  "name": {
+   "en": "Stillwind's Bindings",
+   "fr": "Stillwind's Bindings"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278503,
@@ -23496,16 +24059,17 @@
   "quality": "EPIC",
   "inventoryType": "WRIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Cloth"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
+  "itemLevel": 75
  },
  {
   "id": 278506,
@@ -23522,10 +24086,11 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134413.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134413.jpg",
+  "itemLevel": 75
  },
  {
   "id": 278507,
@@ -23536,16 +24101,17 @@
   "quality": "EPIC",
   "inventoryType": "WRIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plate"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132614.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132614.jpg",
+  "itemLevel": 75
  },
  {
   "id": 278508,
@@ -23890,16 +24456,17 @@
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
+  "itemLevel": 70
  },
  {
   "id": 278524,
@@ -23995,6 +24562,25 @@
   ]
  },
  {
+  "id": 278537,
+  "name": {
+   "en": "Great-Horn Gauntlets",
+   "fr": "Great-Horn Gauntlets"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278538,
   "name": {
    "en": "Oath of Elune",
@@ -24046,16 +24632,36 @@
   "quality": "EPIC",
   "inventoryType": "CLOAK",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
    "en": "",
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672594.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672594.jpg",
+  "itemLevel": 68
+ },
+ {
+  "id": 278540,
+  "name": {
+   "en": "Starlight Throwing Knives",
+   "fr": "Starlight Throwing Knives"
+  },
+  "quality": "EPIC",
+  "inventoryType": "THROWN",
+  "itemClass": 2,
+  "itemSubclass": 16,
+  "subclassName": {
+   "en": "Thrown",
+   "fr": "Thrown"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278541,
@@ -24152,6 +24758,25 @@
   ]
  },
  {
+  "id": 278544,
+  "name": {
+   "en": "Wildfang Chainmail",
+   "fr": "Wildfang Chainmail"
+  },
+  "quality": "EPIC",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278545,
   "name": {
    "en": "Dawnbloom Bracers",
@@ -24232,12 +24857,12 @@
    "en": "",
    "fr": ""
   },
-  "itemLevel": 70,
   "stats": {},
-  "origin": "logs",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.962Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133370.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133370.jpg",
+  "itemLevel": 70
  },
  {
   "id": 278548,
@@ -24280,6 +24905,25 @@
     "fr": "Equip: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects."
    }
   ]
+ },
+ {
+  "id": 278549,
+  "name": {
+   "en": "Bracers of Royal Authority",
+   "fr": "Bracers of Royal Authority"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278550,
@@ -24380,17 +25024,17 @@
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
-  "itemLevel": 68,
   "stats": {},
-  "origin": "logs",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.962Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7734215.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7734215.jpg",
+  "itemLevel": 68
  },
  {
   "id": 278553,
@@ -24491,6 +25135,25 @@
    }
   ],
   "uniqueEquipped": true
+ },
+ {
+  "id": 278556,
+  "name": {
+   "en": "Sayaadstep Sandals",
+   "fr": "Sayaadstep Sandals"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278607,
@@ -25117,18 +25780,19 @@
    "fr": "Sorrow's Reflection"
   },
   "quality": "EPIC",
-  "inventoryType": "RANGED",
+  "inventoryType": "RANGEDRIGHT",
   "itemClass": 2,
-  "itemSubclass": 0,
+  "itemSubclass": 19,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Wand",
+   "fr": "Wand"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816757.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816757.jpg",
+  "itemLevel": 70
  },
  {
   "id": 278668,
@@ -25215,6 +25879,63 @@
   ]
  },
  {
+  "id": 278670,
+  "name": {
+   "en": "Edge of Obsession",
+   "fr": "Edge of Obsession"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dagger"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278671,
+  "name": {
+   "en": "Parallax",
+   "fr": "Parallax"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 10,
+  "subclassName": {
+   "en": "Staff",
+   "fr": "Staff"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278685,
+  "name": {
+   "en": "Armplates of Dominion",
+   "fr": "Armplates of Dominion"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278913,
   "name": {
    "en": "Umbrinoth's Heart",
@@ -25229,10 +25950,11 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134338.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134338.jpg",
+  "itemLevel": 72
  },
  {
   "id": 278914,
@@ -25273,6 +25995,25 @@
     "fr": "Equip: Increases healing done by up to 55 and damage done by up to 18 for all magical spells and effects."
    }
   ]
+ },
+ {
+  "id": 278916,
+  "name": {
+   "en": "Waistguard of Hidden Splendor",
+   "fr": "Waistguard of Hidden Splendor"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278918,
@@ -25443,6 +26184,25 @@
   "uniqueEquipped": true
  },
  {
+  "id": 278926,
+  "name": {
+   "en": "Fallen World Girdle",
+   "fr": "Fallen World Girdle"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278927,
   "name": {
    "en": "Purified Loop",
@@ -25477,6 +26237,44 @@
   "itemLevel": 68
  },
  {
+  "id": 278928,
+  "name": {
+   "en": "Manaflow Bracers",
+   "fr": "Manaflow Bracers"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278929,
+  "name": {
+   "en": "Moonmist Mask",
+   "fr": "Moonmist Mask"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278930,
   "name": {
    "en": "Stillwater Striders",
@@ -25485,16 +26283,17 @@
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132569.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132569.jpg",
+  "itemLevel": 68
  },
  {
   "id": 278931,
@@ -25717,6 +26516,25 @@
   ]
  },
  {
+  "id": 278936,
+  "name": {
+   "en": "Mask of the Dreadmother",
+   "fr": "Mask of the Dreadmother"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278938,
   "name": {
    "en": "Venomclasp Gauntlets",
@@ -25818,10 +26636,30 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
+  "itemLevel": 70
+ },
+ {
+  "id": 278941,
+  "name": {
+   "en": "Songwood Grasps",
+   "fr": "Songwood Grasps"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278942,
@@ -25883,10 +26721,11 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
+  "itemLevel": 70
  },
  {
   "id": 278946,
@@ -25903,10 +26742,11 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg",
+  "itemLevel": 72
  },
  {
   "id": 278947,
@@ -25947,6 +26787,44 @@
     "fr": "Equip: Increases healing done by up to 53 and damage done by up to 18 for all magical spells and effects."
    }
   ]
+ },
+ {
+  "id": 278948,
+  "name": {
+   "en": "Destructive Bindings",
+   "fr": "Destructive Bindings"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "guide",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.092Z"
+ },
+ {
+  "id": 278951,
+  "name": {
+   "en": "Darklash Girdle",
+   "fr": "Darklash Girdle"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278958,
@@ -25992,6 +26870,25 @@
     "fr": "Equip: Reduces chance to be Dodged or Parried by 1.0%."
    }
   ]
+ },
+ {
+  "id": 278959,
+  "name": {
+   "en": "Skyhowl Spaulder",
+   "fr": "Skyhowl Spaulder"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278960,
@@ -26139,6 +27036,63 @@
   "requiredLevel": 60
  },
  {
+  "id": 278964,
+  "name": {
+   "en": "Darlissa's Embrace",
+   "fr": "Darlissa's Embrace"
+  },
+  "quality": "EPIC",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278965,
+  "name": {
+   "en": "Lover's Guile",
+   "fr": "Lover's Guile"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278966,
+  "name": {
+   "en": "Footpads of Secret Trysts",
+   "fr": "Footpads of Secret Trysts"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 278967,
   "name": {
    "en": "Kilt of Eternal Devotion",
@@ -26147,16 +27101,74 @@
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mail"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134660.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134660.jpg",
+  "itemLevel": 70
+ },
+ {
+  "id": 278968,
+  "name": {
+   "en": "Mantle of Desire",
+   "fr": "Mantle of Desire"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278969,
+  "name": {
+   "en": "Idol of Primal Attraction",
+   "fr": "Idol of Primal Attraction"
+  },
+  "quality": "EPIC",
+  "inventoryType": "RELIC",
+  "itemClass": 4,
+  "itemSubclass": 8,
+  "subclassName": {
+   "en": "Idol",
+   "fr": "Idol"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278970,
+  "name": {
+   "en": "Legwraps of Gathering Flame",
+   "fr": "Legwraps of Gathering Flame"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278971,
@@ -26173,10 +27185,30 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132954.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132954.jpg",
+  "itemLevel": 70
+ },
+ {
+  "id": 278973,
+  "name": {
+   "en": "Warhide Vest",
+   "fr": "Warhide Vest"
+  },
+  "quality": "EPIC",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278977,
@@ -26193,10 +27225,11 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699543.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699543.jpg",
+  "itemLevel": 72
  },
  {
   "id": 278981,
@@ -26213,10 +27246,49 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
+  "itemLevel": 72
+ },
+ {
+  "id": 278986,
+  "name": {
+   "en": "Defiance Waistcord",
+   "fr": "Defiance Waistcord"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 278988,
+  "name": {
+   "en": "Legionmaster's Handgrips",
+   "fr": "Legionmaster's Handgrips"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 278992,
@@ -26537,6 +27609,120 @@
   ]
  },
  {
+  "id": 279034,
+  "name": {
+   "en": "Corrupted Gloves of the Warden",
+   "fr": "Corrupted Gloves of the Warden"
+  },
+  "quality": "EPIC",
+  "inventoryType": "NON_EQUIP",
+  "itemClass": 15,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": false,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 279035,
+  "name": {
+   "en": "Corrupted Gloves of the Sentinel",
+   "fr": "Corrupted Gloves of the Sentinel"
+  },
+  "quality": "EPIC",
+  "inventoryType": "NON_EQUIP",
+  "itemClass": 15,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": false,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 279036,
+  "name": {
+   "en": "Corrupted Gloves of the Harbinger",
+   "fr": "Corrupted Gloves of the Harbinger"
+  },
+  "quality": "EPIC",
+  "inventoryType": "NON_EQUIP",
+  "itemClass": 15,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": false,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 279037,
+  "name": {
+   "en": "Corrupted Leggings of the Warden",
+   "fr": "Corrupted Leggings of the Warden"
+  },
+  "quality": "EPIC",
+  "inventoryType": "NON_EQUIP",
+  "itemClass": 15,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": false,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 279038,
+  "name": {
+   "en": "Corrupted Leggings of the Sentinel",
+   "fr": "Corrupted Leggings of the Sentinel"
+  },
+  "quality": "EPIC",
+  "inventoryType": "NON_EQUIP",
+  "itemClass": 15,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": false,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 279039,
+  "name": {
+   "en": "Corrupted Leggings of the Harbinger",
+   "fr": "Corrupted Leggings of the Harbinger"
+  },
+  "quality": "EPIC",
+  "inventoryType": "NON_EQUIP",
+  "itemClass": 15,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": false,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 279040,
   "name": {
    "en": "Corrupted Boots of the Warden",
@@ -26636,6 +27822,25 @@
   ]
  },
  {
+  "id": 279047,
+  "name": {
+   "en": "Black Court Bindings",
+   "fr": "Black Court Bindings"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 279246,
   "name": {
    "en": "Torch of Light",
@@ -26703,6 +27908,25 @@
   "requiredLevel": 60,
   "armor": 2468,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7956963.jpg"
+ },
+ {
+  "id": 279482,
+  "name": {
+   "en": "Mantle of Malignant Ascension",
+   "fr": "Mantle of Malignant Ascension"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 279484,
@@ -26837,6 +28061,44 @@
   ]
  },
  {
+  "id": 279487,
+  "name": {
+   "en": "Shoulders of the First Priestess",
+   "fr": "Shoulders of the First Priestess"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 279488,
+  "name": {
+   "en": "Nightsaber Leggings",
+   "fr": "Nightsaber Leggings"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 279489,
   "name": {
    "en": "Starcaller Cord",
@@ -26879,6 +28141,25 @@
     "fr": "Equip: Your spells pierce 3 Magical Resistance."
    }
   ]
+ },
+ {
+  "id": 279490,
+  "name": {
+   "en": "Vanguard Greathelm",
+   "fr": "Vanguard Greathelm"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 279491,
@@ -26930,17 +28211,17 @@
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mail"
   },
-  "itemLevel": 68,
   "stats": {},
-  "origin": "logs",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.962Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
+  "itemLevel": 68
  },
  {
   "id": 279493,
@@ -27034,16 +28315,17 @@
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Cloth"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134612.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134612.jpg",
+  "itemLevel": 75
  },
  {
   "id": 279496,
@@ -27145,10 +28427,30 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133292.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133292.jpg",
+  "itemLevel": 75
+ },
+ {
+  "id": 279499,
+  "name": {
+   "en": "Paradox Band",
+   "fr": "Paradox Band"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 279503,
@@ -27165,9 +28467,9 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
+  "updatedAt": "2026-12-22T17:42:22.091Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg"
  },
  {
@@ -27235,7 +28537,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
+  "updatedAt": "2026-12-22T17:42:22.091Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133406.jpg"
  },
  {
@@ -27704,7 +29006,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
+  "updatedAt": "2026-12-22T17:42:22.091Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133718.jpg"
  },
  {
@@ -27784,6 +29086,25 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132742.jpg"
  },
  {
+  "id": 280205,
+  "name": {
+   "en": "Cloak of Wild Majesty",
+   "fr": "Cloak of Wild Majesty"
+  },
+  "quality": "EPIC",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 280206,
   "name": {
    "en": "Abysswalker Greathammer",
@@ -27828,6 +29149,101 @@
   ]
  },
  {
+  "id": 280207,
+  "name": {
+   "en": "Amalgamation Splitter",
+   "fr": "Amalgamation Splitter"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Axe",
+   "fr": "Axe"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 280208,
+  "name": {
+   "en": "Bracers of the Unmade King",
+   "fr": "Bracers of the Unmade King"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 280209,
+  "name": {
+   "en": "Gloves of Stolen Divinity",
+   "fr": "Gloves of Stolen Divinity"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 280210,
+  "name": {
+   "en": "Ritualforged Breastplate",
+   "fr": "Ritualforged Breastplate"
+  },
+  "quality": "EPIC",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
+  "id": 280211,
+  "name": {
+   "en": "Bracers of Borrowed Power",
+   "fr": "Bracers of Borrowed Power"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 280212,
   "name": {
    "en": "Band of Fallen Ambition",
@@ -27842,10 +29258,11 @@
    "fr": ""
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133427.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133427.jpg",
+  "itemLevel": 72
  },
  {
   "id": 280213,
@@ -27945,6 +29362,25 @@
   ]
  },
  {
+  "id": 280451,
+  "name": {
+   "en": "Manaflare Gloves",
+   "fr": "Manaflare Gloves"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 280452,
   "name": {
    "en": "Manaflare Boots",
@@ -27986,6 +29422,25 @@
     "boss": "tracker-stillwind"
    }
   ]
+ },
+ {
+  "id": 280453,
+  "name": {
+   "en": "Manaflare Pants",
+   "fr": "Manaflare Pants"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  },
  {
   "id": 280454,
@@ -28073,15 +29528,15 @@
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
+  "updatedAt": "2026-12-22T17:42:22.091Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583592.jpg"
  },
  {
@@ -28093,16 +29548,17 @@
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583590.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583590.jpg",
+  "itemLevel": 70
  },
  {
   "id": 280876,
@@ -28385,6 +29841,25 @@
   ]
  },
  {
+  "id": 280886,
+  "name": {
+   "en": "Demonheart Leggings",
+   "fr": "Demonheart Leggings"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 280887,
   "name": {
    "en": "Demonheart Skullcap",
@@ -28436,6 +29911,26 @@
     "boss": "onyxia"
    }
   ]
+ },
+ {
+  "id": 280888,
+  "name": {
+   "en": "Demonheart Gloves",
+   "fr": "Demonheart Gloves"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 70
  },
  {
   "id": 280889,
@@ -28662,6 +30157,26 @@
   ]
  },
  {
+  "id": 280899,
+  "name": {
+   "en": "Gauntlets of Glory",
+   "fr": "Gauntlets of Glory"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 70
+ },
+ {
   "id": 280900,
   "name": {
    "en": "Greaves of Glory",
@@ -28703,6 +30218,26 @@
     "boss": "tracker-stillwind"
    }
   ]
+ },
+ {
+  "id": 280901,
+  "name": {
+   "en": "Legplates of Glory",
+   "fr": "Legplates of Glory"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 72
  },
  {
   "id": 280902,
@@ -28845,6 +30380,26 @@
   ]
  },
  {
+  "id": 280905,
+  "name": {
+   "en": "Handguards of Glory",
+   "fr": "Handguards of Glory"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 70
+ },
+ {
   "id": 280906,
   "name": {
    "en": "Sabatons of Glory",
@@ -28891,6 +30446,26 @@
     "boss": "tracker-stillwind"
    }
   ]
+ },
+ {
+  "id": 280907,
+  "name": {
+   "en": "Legguards of Glory",
+   "fr": "Legguards of Glory"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 72
  },
  {
   "id": 280908,
@@ -29096,16 +30671,17 @@
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Cloth"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699044.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699044.jpg",
+  "itemLevel": 70
  },
  {
   "id": 280914,
@@ -29284,6 +30860,26 @@
   ]
  },
  {
+  "id": 280920,
+  "name": {
+   "en": "Gloves of Conviction",
+   "fr": "Gloves of Conviction"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 70
+ },
+ {
   "id": 280921,
   "name": {
    "en": "Treads of Conviction",
@@ -29437,16 +31033,17 @@
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plate"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699055.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699055.jpg",
+  "itemLevel": 70
  },
  {
   "id": 280926,
@@ -29496,6 +31093,26 @@
     "boss": "tracker-stillwind"
    }
   ]
+ },
+ {
+  "id": 280927,
+  "name": {
+   "en": "Justice Leggings",
+   "fr": "Justice Leggings"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 72
  },
  {
   "id": 280928,
@@ -29877,6 +31494,26 @@
   "itemLevel": 70
  },
  {
+  "id": 280938,
+  "name": {
+   "en": "Justice Handguards",
+   "fr": "Justice Handguards"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plate"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 70
+ },
+ {
   "id": 280939,
   "name": {
    "en": "Justice Sabatons",
@@ -29938,16 +31575,17 @@
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plate"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699057.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699057.jpg",
+  "itemLevel": 72
  },
  {
   "id": 280941,
@@ -30241,6 +31879,26 @@
   ]
  },
  {
+  "id": 280952,
+  "name": {
+   "en": "Spiritcaller Grips",
+   "fr": "Spiritcaller Grips"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 70
+ },
+ {
   "id": 280953,
   "name": {
    "en": "Spiritcaller Treads",
@@ -30288,6 +31946,26 @@
     "boss": "tracker-stillwind"
    }
   ]
+ },
+ {
+  "id": 280954,
+  "name": {
+   "en": "Spiritcaller Leggings",
+   "fr": "Spiritcaller Leggings"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mail"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 72
  },
  {
   "id": 280955,
@@ -30630,6 +32308,25 @@
   ]
  },
  {
+  "id": 280965,
+  "name": {
+   "en": "Grovekeeper Handguards",
+   "fr": "Grovekeeper Handguards"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
+ },
+ {
   "id": 280967,
   "name": {
    "en": "Grovekeeper Boots",
@@ -30672,6 +32369,26 @@
     "boss": "tracker-stillwind"
    }
   ]
+ },
+ {
+  "id": 280971,
+  "name": {
+   "en": "Grovekeeper Legguards",
+   "fr": "Grovekeeper Legguards"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Leather"
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "itemLevel": 72
  },
  {
   "id": 280974,
@@ -30967,15 +32684,15 @@
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
+  "updatedAt": "2026-12-22T17:42:22.091Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699562.jpg"
  },
  {
@@ -31035,16 +32752,17 @@
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Leather"
   },
   "stats": {},
-  "origin": "guide",
+  "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-18T18:29:48.964Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699545.jpg"
+  "updatedAt": "2026-12-22T17:42:22.091Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699545.jpg",
+  "itemLevel": 70
  },
  {
   "id": 280992,
@@ -31616,5 +33334,24 @@
    "dps": 20.7
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135653.jpg"
+ },
+ {
+  "id": 291869,
+  "name": {
+   "en": "Wild God's Blessing",
+   "fr": "Wild God's Blessing"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "origin": "atlasloot",
+  "statsUnknown": true,
+  "updatedAt": "2026-12-22T17:42:22.091Z"
  }
 ]

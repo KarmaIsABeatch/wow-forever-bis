@@ -1,6 +1,6 @@
 /**
- * Data shapes shared by the sync script (writer) and the website (reader).
- * Everything the website shows comes from JSON files of these shapes in public/data/.
+ * Data shapes shared by the sync (writer) and the website (reader).
+ * Everything the website shows comes from JSON files of these shapes in web/public/data/.
  */
 
 /** A text in both site languages. */
@@ -10,6 +10,19 @@ export interface L10n {
 }
 
 export type Quality = "POOR" | "COMMON" | "UNCOMMON" | "RARE" | "EPIC" | "LEGENDARY" | "ARTIFACT" | "HEIRLOOM";
+export type Role = "tank" | "healer" | "dps";
+
+/** Slot groups used for BiS and upgrades. */
+export type SlotGroup =
+  | "head" | "neck" | "shoulder" | "back" | "chest" | "wrist" | "hands" | "waist" | "legs" | "feet"
+  | "finger" | "trinket" | "weapons" | "ranged";
+
+/** Concrete equipment slot (as in the character equipment payload, lowercased). */
+export type EquipSlot =
+  | "head" | "neck" | "shoulder" | "back" | "chest" | "wrist" | "hands" | "waist" | "legs" | "feet"
+  | "finger_1" | "finger_2" | "trinket_1" | "trinket_2" | "main_hand" | "off_hand" | "ranged";
+
+// ---- Items ---------------------------------------------------------------
 
 /** Where an item comes from: the raid loot lists and config/item-sources.json. */
 export interface ItemSource {
@@ -22,7 +35,8 @@ export interface ItemSource {
   note?: string | L10n;
 }
 
-export interface CatalogItem {
+/** An item as the website knows it (items.json). */
+export interface Item {
   id: number;
   name: L10n;
   quality: Quality;
@@ -48,38 +62,65 @@ export interface CatalogItem {
   limitCategory?: string;
   icon?: string;
   sources?: ItemSource[];
+  /** True when we only know the name and slot: it can't be scored yet. */
+  statsUnknown?: boolean;
+}
+
+/** An item in the sync's own catalog (data/catalog.json). */
+export interface CatalogItem extends Item {
   /**
    * Where the stats came from. "guide": only the name, from a BiS list in config/bis;
    * "logs": only name, quality and item level, from gear in Warcraft Logs rankings.
    */
   origin: "equipment" | "addon" | "static" | "manual" | "atlasloot" | "guide" | "logs";
-  /** True when we only know the name/slot (from AtlasLoot or a guide's BiS list): it can't be scored yet. */
-  statsUnknown?: boolean;
   /** ISO time the record was last refreshed from the API. */
   updatedAt: string;
 }
 
-/** Slot groups used for BiS and upgrades. */
-export type SlotGroup =
-  | "head" | "neck" | "shoulder" | "back" | "chest" | "wrist" | "hands" | "waist" | "legs" | "feet"
-  | "finger" | "trinket" | "weapons" | "ranged";
+// ---- Raiders -------------------------------------------------------------
 
-/** Concrete equipment slot (as in the character equipment payload, lowercased). */
-export type EquipSlot =
-  | "head" | "neck" | "shoulder" | "back" | "chest" | "wrist" | "hands" | "waist" | "legs" | "feet"
-  | "finger_1" | "finger_2" | "trinket_1" | "trinket_2" | "main_hand" | "off_hand" | "ranged";
+/** What the talents say, as the sync reads them. */
+export interface TalentInfo {
+  /** False when the payload has no talent list (the guides' usual values are used then). */
+  found: boolean;
+  /** English names of the talents the character has. */
+  names: string[];
+  /**
+   * Hit % the talents give, read from their texts ("Improves your chance to hit by 3%"): `any` when the text
+   * names no attack type, `spell` for "... to hit with (Shadow) spells", `physical` for melee or ranged only.
+   */
+  hit: { any: number; spell: number; physical: number };
+}
 
-export interface EquippedItem {
+/** What Blizzard answered about one raider, before any computing (data/raiders.json). */
+export interface RaiderInput {
+  id: number;
+  slug: string;
+  name: string;
+  surname: string;
+  level: number;
+  rank: number;
+  classId: number;
+  talentPoints: { name: L10n; points: number }[];
+  talents: TalentInfo;
+  gear: WornItem[];
+  avatar?: string;
+  /** ISO time of the last successful read. */
+  updatedAt: string;
+  /** True when the latest read failed and this is what we knew before. */
+  stale: boolean;
+}
+
+export interface WornItem {
   slot: EquipSlot;
   itemId: number;
   enchant?: L10n;
-  score: number;
 }
 
 export interface UpgradeEntry {
   itemId: number;
   slot: SlotGroup;
-  /** score(candidate) - score(what it replaces); null for a guide BiS item whose stats we don't know yet. */
+  /** How much better the whole gear gets, in %; null when the item's stats aren't known yet. */
   gain: number | null;
   /** Item id(s) it would replace. */
   replaces: number[];
@@ -89,10 +130,9 @@ export interface UpgradeEntry {
 export interface BisSlot {
   slot: EquipSlot;
   itemId: number | null;
-  score: number;
-  /** True when the equipped item is (one of) the BiS item(s) for this slot. */
-  owned: boolean;
-  /** True when this pick came from the spec's guide list (config/bis) rather than the score. */
+  /** True when it is worn (in either slot for rings and trinkets). */
+  worn: boolean;
+  /** True when this pick comes from the spec's guide list rather than from the score. */
   curated: boolean;
 }
 
@@ -107,6 +147,23 @@ export interface BisSource {
   updated?: string;
 }
 
+/** Stats with a cap: HIT and EXPERTISE in %, DEFENSE in defense skill (base 300 at level 60). */
+export type CapGroup = "HIT" | "EXPERTISE" | "DEFENSE";
+
+/** Where a character stands against one cap (shown on the character page). */
+export interface CapStatus {
+  group: CapGroup;
+  /** Total now: base + talents + gear, in % (defense: skill). */
+  value: number;
+  cap: number;
+  /** Part that comes from gear. */
+  gear: number;
+  /** Part that comes from talents (read from the talents, or the guide's usual value). */
+  talent: number;
+  talentSource?: "talents" | "guide";
+}
+
+/** characters/<id>.json */
 export interface CharacterData {
   id: number;
   slug: string;
@@ -115,10 +172,8 @@ export interface CharacterData {
   level: number;
   rank: number;
   classId: number;
-  className: L10n;
-  /** Key into stat weights, e.g. "shaman-restoration". */
+  /** Key into the stat weights and BiS lists, e.g. "shaman-restoration". */
   specKey: string;
-  specName: L10n;
   specSource: "talents" | "override" | "default";
   talentPoints: { name: L10n; points: number }[];
   /** Hit / expertise / defense against their caps, for specs that have caps. */
@@ -126,21 +181,81 @@ export interface CharacterData {
   /** Talents that changed the weights (English names, e.g. "Careful Aim"). */
   talentAdjust?: string[];
   avatar?: string;
-  equipped: EquippedItem[];
+  gear: WornItem[];
   bis: BisSlot[];
-  /** Guide the BiS list comes from; absent when the BiS is computed from the stat score. */
-  bisSource?: BisSource;
-  /** 0..100: share of BiS slots already filled with the BiS item. */
-  bisCompletion: number;
-  /** Average item level of equipped items whose level is known. */
-  avgItemLevel: number | null;
-  itemLevelKnown: number;
+  /** Average item level of worn items whose level is known. */
+  ilvl: number | null;
+  /** BiS pieces first, then the best upgrades of each slot. */
   wishlist: UpgradeEntry[];
-  /** ISO time of the last successful fetch for this character. */
   updatedAt: string;
-  /** True when the latest sync failed for this character and older data is shown. */
   stale: boolean;
-  staleReason?: string;
+}
+
+/** roster.json */
+export interface RosterEntry {
+  id: number;
+  name: string;
+  surname: string;
+  classId: number;
+  specKey: string;
+  role: Role;
+  rank: number;
+  ilvl: number | null;
+  bisWorn: number;
+  bisTotal: number;
+  /** Up to three items to aim for: BiS first, then the biggest gains. */
+  next: number[];
+  /** Epic or BiS pieces first seen on them in the last 14 days. */
+  recent: number;
+  updatedAt: string;
+  stale: boolean;
+  avatar?: string;
+}
+
+// ---- Loot ----------------------------------------------------------------
+
+/** loot.json: what each boss drops. Who wants it is in demand.json. */
+export interface LootRaid {
+  id: string;
+  name: L10n;
+  size: number;
+  bosses: LootBoss[];
+}
+export interface LootBoss {
+  id: string;
+  name: L10n;
+  items: LootEntry[];
+}
+export interface LootEntry {
+  itemId: number;
+  /** Tier token: class id -> the pieces it can become. */
+  tokenFor?: Record<string, number[]>;
+}
+
+/** One raider who would wear the item. */
+export interface Candidate {
+  /** Character id. */
+  c: number;
+  gain: number | null;
+  bis: boolean;
+  /** For a tier token: the piece this raider would take. */
+  piece?: number;
+  replaces: number[];
+}
+
+/** demand.json: item id -> who wants it (BiS first, then gain) and who wears it already. */
+export type DemandFile = Record<string, { want: Candidate[]; worn: number[] }>;
+
+// ---- BiS lists -----------------------------------------------------------
+
+/** bis.json: spec key -> its lists, the main one first (none for a spec without a guide). */
+export type BisFile = Record<string, SpecBis>;
+export interface SpecBis {
+  classId: number;
+  name: L10n;
+  role: Role;
+  source?: BisSource;
+  lists: { name: L10n; slots: { slot: EquipSlot; itemId: number }[] }[];
 }
 
 /** One spec's top players (Warcraft Logs rankings): how many of them wear each item, per slot. */
@@ -155,7 +270,7 @@ export interface TopGearSpec {
   slots: Partial<Record<SlotGroup, { id: number; n: number }[]>>;
 }
 
-/** web/public/data/top-gear.json */
+/** top-gear.json */
 export interface TopGearFile {
   generatedAt: string;
   source: { name: string; url: string };
@@ -163,47 +278,57 @@ export interface TopGearFile {
   specs: Record<string, TopGearSpec>;
 }
 
-export interface RosterEntry {
-  id: number;
-  slug: string;
-  name: string;
-  surname: string;
-  classId: number;
-  className: L10n;
-  specKey: string;
-  specName: L10n;
-  rank: number;
-  avgItemLevel: number | null;
-  bisCompletion: number;
-  topUpgrades: UpgradeEntry[];
-  updatedAt: string;
-  stale: boolean;
-  avatar?: string;
+// ---- News ----------------------------------------------------------------
+
+/** news.json: gear first seen on a raider after the first day, newest first, and the guild's progress per day. */
+export interface NewsFile {
+  /** ISO time of the first reading: everything worn then is not news. */
+  since: string;
+  items: NewsItem[];
+  days: DayPoint[];
+}
+export interface NewsItem {
+  /** Character id. */
+  c: number;
+  item: number;
+  /** ISO time it was first seen. */
+  at: string;
+  bis: boolean;
+}
+export interface DayPoint {
+  /** YYYY-MM-DD */
+  d: string;
+  ilvl: number | null;
+  /** BiS pieces worn, out of all the raiders' BiS slots. */
+  bis: number;
+  total: number;
+  raiders: number;
 }
 
-export interface LootItemRanking {
-  itemId: number;
-  /** Tier token: class id -> items it can be exchanged for. */
-  tokenFor?: Record<string, number[]>;
-  /** gain is null for a guide BiS item whose stats we don't know yet. */
-  candidates: { characterId: number; gain: number | null; isBis: boolean; resolvedItemId: number }[];
+/** meta.json */
+export interface Meta {
+  guild: { name: string; slug: string; memberCount?: number };
+  region: string;
+  generatedAt: string;
+  /** Last time Blizzard answered. */
+  lastSuccessAt: string;
+  raiderCount: number;
+  staleCount: number;
+  /** For the maintainers. Never names a player. */
+  errors: string[];
+  catalogSize: number;
+  /** Stat types seen on items that no spec weighs. */
+  unweightedStats: string[];
+  /**
+   * Last in-game export (imports/MinuitBisExport.lua). lootSource: "export" = raid loot lists the addon
+   * read from AtlasLoot; "importer" = config/loot-atlasloot.json.
+   */
+  addonExport?: { items: number; locale: string; at?: string; lootSource?: "export" | "importer" };
+  /** Warcraft Logs top players' gear: specs known, specs refreshed and queries made this run, points left this hour. */
+  topGear?: { specs: number; refreshed: number; queries: number; pointsLeft: number | null };
 }
 
-export interface LootBoss {
-  id: string;
-  name: L10n;
-  items: LootItemRanking[];
-}
-
-export interface LootRaid {
-  id: string;
-  name: L10n;
-  size: number;
-  bosses: LootBoss[];
-}
-
-/** Stats with a cap: HIT and EXPERTISE in %, DEFENSE in defense skill (base 300 at level 60). */
-export type CapGroup = "HIT" | "EXPERTISE" | "DEFENSE";
+// ---- Stat weights (config/stat-weights.json, sync only) --------------------
 
 /** Past `cap`, the stat counts `after` x its weight. `talent` = % the usual talents add when they can't be read. */
 export interface CapRule {
@@ -219,7 +344,7 @@ export interface CapRule {
 export interface SpecWeights {
   classId: number;
   name: L10n;
-  role?: "dps" | "tank" | "healer";
+  role?: Role;
   /** Talent tree slug when it differs from the key (Feral Combat is split into cat and bear). */
   tree?: string;
   /** Guide the weights follow. */
@@ -240,39 +365,4 @@ export interface WeightsFile {
   provisional: boolean;
   note?: L10n;
   specs: Record<string, SpecWeights>;
-}
-
-/** Where a character stands against one cap (shown on the character page). */
-export interface CapStatus {
-  group: CapGroup;
-  /** Total now: base + talents + gear, in % (defense: skill). */
-  value: number;
-  cap: number;
-  /** Part that comes from gear. */
-  gear: number;
-  /** Part that comes from talents (read from the talents, or the guide's usual value). */
-  talent: number;
-  talentSource?: "talents" | "guide";
-}
-
-export interface Meta {
-  guild: { name: string; slug: string; memberCount?: number };
-  region: string;
-  generatedAt: string;
-  lastSuccessAt: string;
-  raiderCount: number;
-  staleCount: number;
-  errors: string[];
-  catalogSize: number;
-  /** Stat types seen on items that have no weight anywhere (shown on About page). */
-  unweightedStats: string[];
-  /**
-   * Last in-game export (imports/MinuitBisExport.lua). lootSource: "export" = raid loot lists the addon
-   * read from AtlasLoot; "importer" = config/loot-atlasloot.json.
-   */
-  addonExport?: { items: number; locale: string; at?: string; lootSource?: "export" | "importer" };
-  /** How many raiders' talents could be read, and the talent texts that mention hit (to check the hit cap reading). */
-  talentCheck?: { read: number; hitTexts: string[] };
-  /** Warcraft Logs top players' gear: specs known, specs refreshed and queries made this run, points left this hour. */
-  topGear?: { specs: number; refreshed: number; queries: number; pointsLeft: number | null };
 }

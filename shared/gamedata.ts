@@ -2,29 +2,19 @@
  * Static game rules (level-60 Classic-style) used to decide who can equip what.
  * WoW Forever may change some of these: adjust here if needed.
  */
-import type { CapGroup, EquipSlot, SlotGroup } from "./types.js";
+import type { CapGroup, EquipSlot, L10n, SlotGroup } from "./types.js";
 
-export const CLASSES: Record<number, { slug: string; color: string }> = {
-  1: { slug: "warrior", color: "#C69B6D" },
-  2: { slug: "paladin", color: "#F48CBA" },
-  3: { slug: "hunter", color: "#AAD372" },
-  4: { slug: "rogue", color: "#FFF468" },
-  5: { slug: "priest", color: "#FFFFFF" },
-  7: { slug: "shaman", color: "#0070DD" },
-  8: { slug: "mage", color: "#3FC7EB" },
-  9: { slug: "warlock", color: "#8788EE" },
-  11: { slug: "druid", color: "#FF7C0A" },
-};
-
-export const QUALITY_COLORS: Record<string, string> = {
-  POOR: "#9d9d9d",
-  COMMON: "#ffffff",
-  UNCOMMON: "#1eff00",
-  RARE: "#0070dd",
-  EPIC: "#a335ee",
-  LEGENDARY: "#ff8000",
-  ARTIFACT: "#e6cc80",
-  HEIRLOOM: "#00ccff",
+/** The nine classes, by Blizzard id. Their colours are in shared/colors.ts. */
+export const CLASSES: Record<number, { slug: string; name: L10n }> = {
+  1: { slug: "warrior", name: { en: "Warrior", fr: "Guerrier" } },
+  2: { slug: "paladin", name: { en: "Paladin", fr: "Paladin" } },
+  3: { slug: "hunter", name: { en: "Hunter", fr: "Chasseur" } },
+  4: { slug: "rogue", name: { en: "Rogue", fr: "Voleur" } },
+  5: { slug: "priest", name: { en: "Priest", fr: "Prêtre" } },
+  7: { slug: "shaman", name: { en: "Shaman", fr: "Chaman" } },
+  8: { slug: "mage", name: { en: "Mage", fr: "Mage" } },
+  9: { slug: "warlock", name: { en: "Warlock", fr: "Démoniste" } },
+  11: { slug: "druid", name: { en: "Druid", fr: "Druide" } },
 };
 
 // Armor subclasses (item class 4)

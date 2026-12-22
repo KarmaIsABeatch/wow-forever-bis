@@ -5,14 +5,12 @@
   "memberCount": 164
  },
  "region": "eu",
- "generatedAt": "2026-12-18T18:29:12.910Z",
+ "generatedAt": "2026-12-22T17:42:22.027Z",
  "lastSuccessAt": "2026-12-18T18:29:12.910Z",
  "raiderCount": 51,
  "staleCount": 0,
- "errors": [
-  "sanglier-lehardi: profile HTTP 404, equipment HTTP 404 (no earlier data)"
- ],
- "catalogSize": 1054,
+ "errors": [],
+ "catalogSize": 1143,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -48,25 +46,6 @@
   "locale": "enUS",
   "lootSource": "importer",
   "at": "2026-12-18T16:19:30.000Z"
- },
- "talentCheck": {
-  "read": 51,
-  "hitTexts": [
-   "Divine Precision: Improves your chance to hit with Holy spells by 4%, and reduces the duration of Silence effects on you by 10%.",
-   "Insect Swarm: The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 308 Nature damage over 14 sec.",
-   "Insect Swarm: The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 686 Nature damage over 16 sec.",
-   "Maelstrom Weapon: Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a 31% chance (based on weapon speed) to reduce the cast time and Mana cost of yo",
-   "Maelstrom Weapon: Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 60% chance (based on weapon speed) to reduce the cast time and Mana cost of yo",
-   "Nature's Reach: Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%.",
-   "Precision: Improves your chance to hit by 3%.",
-   "Precision: Improves your chance to hit with all spells by 6%.",
-   "Shadow Focus: Improves your chance to hit with Shadow spells by 3%.",
-   "Shadow Focus: Improves your chance to hit with Shadow spells by 5%.",
-   "Suppression: Improves your chance to hit by 1% and reduces all threat you generate by 4%.",
-   "Suppression: Improves your chance to hit by 5% and reduces all threat you generate by 20%.",
-   "Tidal Focus: Reduces the Mana cost of your healing spells by 1% and improves your chance to hit by 1%.",
-   "Tidal Focus: Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%."
-  ]
  },
  "topGear": {
   "specs": 28,

@@ -1,0 +1,6554 @@
+[
+ {
+  "id": 10144149,
+  "slug": "safiras-morningstar",
+  "name": "Safiras",
+  "surname": "Morningstar",
+  "level": 60,
+  "rank": 2,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Balance",
+     "fr": "Equilibre"
+    },
+    "points": 38
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 13
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 4,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 22267
+   },
+   {
+    "slot": "neck",
+    "itemId": 22149
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226778
+   },
+   {
+    "slot": "chest",
+    "itemId": 22409,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226772
+   },
+   {
+    "slot": "legs",
+    "itemId": 226779,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226774,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226775,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 226777,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 12543
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272406
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272438
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 19812
+   },
+   {
+    "slot": "back",
+    "itemId": 272411,
+    "enchant": {
+     "en": "Enchanted: Armor +60",
+     "fr": "Enchanté : Armure +60"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 278209,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 279912
+   },
+   {
+    "slot": "ranged",
+    "itemId": 272430
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/149/10144149-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 10485005,
+  "slug": "kefka-nightshade",
+  "name": "Kefka",
+  "surname": "Nightshade",
+  "level": 60,
+  "rank": 6,
+  "classId": 4,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Assassination",
+     "fr": "Assassinat"
+    },
+    "points": 16
+   },
+   {
+    "name": {
+     "en": "Combat",
+     "fr": "Combat"
+    },
+    "points": 35
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 13404
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 16708
+   },
+   {
+    "slot": "chest",
+    "itemId": 16721
+   },
+   {
+    "slot": "waist",
+    "itemId": 272395
+   },
+   {
+    "slot": "legs",
+    "itemId": 15062
+   },
+   {
+    "slot": "feet",
+    "itemId": 16711
+   },
+   {
+    "slot": "wrist",
+    "itemId": 16710
+   },
+   {
+    "slot": "hands",
+    "itemId": 15063
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 22255
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 17713
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 11815
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13965
+   },
+   {
+    "slot": "back",
+    "itemId": 272414
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13286,
+    "enchant": {
+     "en": "Sharpened +8",
+     "fr": "Arme aiguisée +8"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 18737,
+    "enchant": {
+     "en": "Sharpened +8",
+     "fr": "Arme aiguisée +8"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 18680
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/13/10485005-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 10934663,
+  "slug": "tinder-mage",
+  "name": "Tinder",
+  "surname": "Mage",
+  "level": 60,
+  "rank": 5,
+  "classId": 8,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Arcane",
+     "fr": "Arcane"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Fire",
+     "fr": "Feu"
+    },
+    "points": 16
+   },
+   {
+    "name": {
+     "en": "Frost",
+     "fr": "Givre"
+    },
+    "points": 3
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 6,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 280455
+   },
+   {
+    "slot": "neck",
+    "itemId": 22403,
+    "enchant": {
+     "en": "Enchanted: +6 Spell Power",
+     "fr": "Enchanté : +6 à la puissance des sorts"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 280454
+   },
+   {
+    "slot": "chest",
+    "itemId": 14152,
+    "enchant": {
+     "en": "Enchanted: Intellect +8",
+     "fr": "Enchanté : Intelligence +8"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226934
+   },
+   {
+    "slot": "legs",
+    "itemId": 226933,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226931,
+    "enchant": {
+     "en": "Enchanted: Speed Increase",
+     "fr": "Enchanté : Vitesse augmentée"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226929,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 226930,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272406
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12543
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 22268
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13968
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 22383,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 18316
+   },
+   {
+    "slot": "ranged",
+    "itemId": 13938
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/135/10934663-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 1242391,
+  "slug": "pendragon-lightblade",
+  "name": "Pendragon",
+  "surname": "Lightblade",
+  "level": 60,
+  "rank": 6,
+  "classId": 2,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 12
+   },
+   {
+    "name": {
+     "en": "Protection",
+     "fr": "Protection"
+    },
+    "points": 8
+   },
+   {
+    "name": {
+     "en": "Retribution",
+     "fr": "Vindicte"
+    },
+    "points": 31
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 13404
+   },
+   {
+    "slot": "neck",
+    "itemId": 17044
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 10281
+   },
+   {
+    "slot": "chest",
+    "itemId": 250540
+   },
+   {
+    "slot": "waist",
+    "itemId": 13142
+   },
+   {
+    "slot": "legs",
+    "itemId": 11802
+   },
+   {
+    "slot": "feet",
+    "itemId": 16725
+   },
+   {
+    "slot": "wrist",
+    "itemId": 13400
+   },
+   {
+    "slot": "hands",
+    "itemId": 16737
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 20505
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 273800
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 20512
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 276337
+   },
+   {
+    "slot": "back",
+    "itemId": 13376
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 276403
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/23/1242391-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 12995893,
+  "slug": "deneant-ben",
+  "name": "Deneant",
+  "surname": "Ben",
+  "level": 60,
+  "rank": 6,
+  "classId": 8,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Arcane",
+     "fr": "Arcane"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Fire",
+     "fr": "Feu"
+    },
+    "points": 16
+   },
+   {
+    "name": {
+     "en": "Frost",
+     "fr": "Givre"
+    },
+    "points": 3
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 6,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 280455,
+    "enchant": {
+     "en": "Enchanted: Healing and Spell Damage +8",
+     "fr": "Enchanté : Soins et dégâts des sorts +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 20037
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226936
+   },
+   {
+    "slot": "chest",
+    "itemId": 276394
+   },
+   {
+    "slot": "waist",
+    "itemId": 226934
+   },
+   {
+    "slot": "legs",
+    "itemId": 226933,
+    "enchant": {
+     "en": "Enchanted: Healing and Spell Damage +8",
+     "fr": "Enchanté : Soins et dégâts des sorts +8"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226931,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226929,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 226930,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 12543
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272406
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 276744
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 270276
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 20035,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 18316,
+    "enchant": {
+     "en": "Enchanted: +6 Intellect and +5 Spirit",
+     "fr": "Enchanté : +6 à l’Intelligence et +5 à l’Esprit"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 13938
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/12995893-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 14158830,
+  "slug": "orlâhn-gentry",
+  "name": "Orlâhn",
+  "surname": "Gentry",
+  "level": 60,
+  "rank": 8,
+  "classId": 5,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Discipline",
+     "fr": "Discipline"
+    },
+    "points": 15
+   },
+   {
+    "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 3
+   },
+   {
+    "name": {
+     "en": "Shadow Magic",
+     "fr": "Magie de l'ombre"
+    },
+    "points": 33
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 5,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 280072
+   },
+   {
+    "slot": "neck",
+    "itemId": 279833
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 11624
+   },
+   {
+    "slot": "chest",
+    "itemId": 18385
+   },
+   {
+    "slot": "waist",
+    "itemId": 226954
+   },
+   {
+    "slot": "legs",
+    "itemId": 13170
+   },
+   {
+    "slot": "feet",
+    "itemId": 18102
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226953
+   },
+   {
+    "slot": "hands",
+    "itemId": 226958
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272406
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 7553
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13968
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 19990
+   },
+   {
+    "slot": "back",
+    "itemId": 18389
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 18353
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22408
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/238/14158830-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 1441804,
+  "slug": "yun-sham",
+  "name": "Yun",
+  "surname": "Sham",
+  "level": 60,
+  "rank": 6,
+  "classId": 7,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Elemental Combat",
+     "fr": "Combat élémentaire"
+    },
+    "points": 17
+   },
+   {
+    "name": {
+     "en": "Enhancement",
+     "fr": "Amélioration"
+    },
+    "points": 23
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 11
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 5,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 16667
+   },
+   {
+    "slot": "neck",
+    "itemId": 22403,
+    "enchant": {
+     "en": "Enchanted: +6 Spell Power",
+     "fr": "Enchanté : +6 à la puissance des sorts"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 227003
+   },
+   {
+    "slot": "chest",
+    "itemId": 276739
+   },
+   {
+    "slot": "waist",
+    "itemId": 227018
+   },
+   {
+    "slot": "legs",
+    "itemId": 227005,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 227007,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 227001,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 227022
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 22433
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12543
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272438
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 17904
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 278668,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 19321
+   },
+   {
+    "slot": "ranged",
+    "itemId": 23199
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/12/1441804-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 14864180,
+  "slug": "yoshlx-forever",
+  "name": "Yoshlx",
+  "surname": "Forever",
+  "level": 60,
+  "rank": 8,
+  "classId": 4,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Assassination",
+     "fr": "Assassinat"
+    },
+    "points": 16
+   },
+   {
+    "name": {
+     "en": "Combat",
+     "fr": "Combat"
+    },
+    "points": 35
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 19984
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411,
+    "enchant": {
+     "en": "Enchanted: Agility +5",
+     "fr": "Enchanté : Agilité +5"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 12927
+   },
+   {
+    "slot": "chest",
+    "itemId": 15064,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 16713
+   },
+   {
+    "slot": "legs",
+    "itemId": 15065,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 252531,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 16710,
+    "enchant": {
+     "en": "Enchanted: +9 Agility",
+     "fr": "Enchanté : +9 à l’Agilité"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 16712,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 280015
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12548
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 280032
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13965
+   },
+   {
+    "slot": "back",
+    "itemId": 272414,
+    "enchant": {
+     "en": "Enchanted: +5 Agility",
+     "fr": "Enchanté : +5 à l’Agilité"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 12940,
+    "enchant": {
+     "en": "Enchanted: Fiery Weapon",
+     "fr": "Enchanté : Arme flamboyante"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 12939,
+    "enchant": {
+     "en": "Enchanted: Fiery Weapon",
+     "fr": "Enchanté : Arme flamboyante"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 17687
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/52/14864180-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 1552683,
+  "slug": "kazponk-ironlight",
+  "name": "Kazponk",
+  "surname": "Ironlight",
+  "level": 60,
+  "rank": 6,
+  "classId": 2,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 31
+   },
+   {
+    "name": {
+     "en": "Protection",
+     "fr": "Protection"
+    },
+    "points": 7
+   },
+   {
+    "name": {
+     "en": "Retribution",
+     "fr": "Vindicte"
+    },
+    "points": 13
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 226981
+   },
+   {
+    "slot": "neck",
+    "itemId": 18723,
+    "enchant": {
+     "en": "Enchanted: Healing Spells +11, Damage Spells +4",
+     "fr": "Enchanté : Sorts de soins +11, sorts de dégâts +4"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 278425
+   },
+   {
+    "slot": "chest",
+    "itemId": 226984
+   },
+   {
+    "slot": "waist",
+    "itemId": 226978
+   },
+   {
+    "slot": "legs",
+    "itemId": 226980,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226983,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226977
+   },
+   {
+    "slot": "hands",
+    "itemId": 226982,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 275738
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 16058
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13209
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 20512
+   },
+   {
+    "slot": "back",
+    "itemId": 272413
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 276404,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 13205
+   },
+   {
+    "slot": "ranged",
+    "itemId": 272436
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/43/1552683-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 15740127,
+  "slug": "john-thraka",
+  "name": "John",
+  "surname": "Thraka",
+  "level": 60,
+  "rank": 6,
+  "classId": 9,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Affliction",
+     "fr": "Affliction"
+    },
+    "points": 35
+   },
+   {
+    "name": {
+     "en": "Demonology",
+     "fr": "Démonologie"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Destruction",
+     "fr": "Destruction"
+    },
+    "points": 5
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 5,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 18727
+   },
+   {
+    "slot": "neck",
+    "itemId": 279833
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 14112
+   },
+   {
+    "slot": "chest",
+    "itemId": 14136,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272393
+   },
+   {
+    "slot": "legs",
+    "itemId": 13170
+   },
+   {
+    "slot": "feet",
+    "itemId": 18735
+   },
+   {
+    "slot": "wrist",
+    "itemId": 16703,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 18407,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 1980
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12543
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272438
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 18467
+   },
+   {
+    "slot": "back",
+    "itemId": 11623,
+    "enchant": {
+     "en": "Enchanted: +5 All Resistances",
+     "fr": "Enchanté : +5 à toutes les résistances"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13964,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 22253
+   },
+   {
+    "slot": "ranged",
+    "itemId": 13938
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/223/15740127-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 1597425,
+  "slug": "annastasya-melli",
+  "name": "Annastasya",
+  "surname": "Melli",
+  "level": 60,
+  "rank": 5,
+  "classId": 3,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Beast Mastery",
+     "fr": "Maîtrise des bêtes"
+    },
+    "points": 5
+   },
+   {
+    "name": {
+     "en": "Marksmanship",
+     "fr": "Précision"
+    },
+    "points": 41
+   },
+   {
+    "name": {
+     "en": "Survival",
+     "fr": "Survie"
+    },
+    "points": 5
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [
+    "Careful Aim"
+   ],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 18421
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411,
+    "enchant": {
+     "en": "Enchanted: Agility +5",
+     "fr": "Enchanté : Agilité +5"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 16708
+   },
+   {
+    "slot": "chest",
+    "itemId": 252483,
+    "enchant": {
+     "en": "Enchanted: All Stats +3",
+     "fr": "Enchanté : Toutes les caractéristiques +3"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272397
+   },
+   {
+    "slot": "legs",
+    "itemId": 276746
+   },
+   {
+    "slot": "feet",
+    "itemId": 14616,
+    "enchant": {
+     "en": "Enchanted: Agility +5",
+     "fr": "Enchanté : Agilité +5"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226885,
+    "enchant": {
+     "en": "Enchanted: +9 Agility",
+     "fr": "Enchanté : +9 à l’Agilité"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 13963,
+    "enchant": {
+     "en": "Enchanted: Agility +7",
+     "fr": "Enchanté : Agilité +7"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 17713
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272408
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13965
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 11122
+   },
+   {
+    "slot": "back",
+    "itemId": 13340,
+    "enchant": {
+     "en": "Enchanted: Agility +3",
+     "fr": "Enchanté : Agilité +3"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 278614
+   },
+   {
+    "slot": "ranged",
+    "itemId": 278666,
+    "enchant": {
+     "en": "Enchanted: Scope (+7 Damage)",
+     "fr": "Enchanté : Lunette (+7 points de dégâts)"
+    }
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/241/1597425-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 1647678,
+  "slug": "grym-nir",
+  "name": "Grym",
+  "surname": "Nir",
+  "level": 60,
+  "rank": 5,
+  "classId": 8,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Arcane",
+     "fr": "Arcane"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Fire",
+     "fr": "Feu"
+    },
+    "points": 16
+   },
+   {
+    "name": {
+     "en": "Frost",
+     "fr": "Givre"
+    },
+    "points": 3
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 6,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 22267
+   },
+   {
+    "slot": "neck",
+    "itemId": 22403,
+    "enchant": {
+     "en": "Enchanted: +6 Spell Power",
+     "fr": "Enchanté : +6 à la puissance des sorts"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226936
+   },
+   {
+    "slot": "chest",
+    "itemId": 14152,
+    "enchant": {
+     "en": "Enchanted: Intellect +8",
+     "fr": "Enchanté : Intelligence +8"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226934
+   },
+   {
+    "slot": "legs",
+    "itemId": 226933,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226931,
+    "enchant": {
+     "en": "Enchanted: Minor Speed Increase",
+     "fr": "Enchanté : Augmentation mineure de vitesse"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226929,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 226930,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272406
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12543
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 22268
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 270276
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13964,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 221344
+   },
+   {
+    "slot": "ranged",
+    "itemId": 13938
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/62/1647678-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 16488960,
+  "slug": "lado-rino",
+  "name": "Lado",
+  "surname": "Rino",
+  "level": 60,
+  "rank": 8,
+  "classId": 3,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Beast Mastery",
+     "fr": "Maîtrise des bêtes"
+    },
+    "points": 35
+   },
+   {
+    "name": {
+     "en": "Marksmanship",
+     "fr": "Précision"
+    },
+    "points": 16
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [
+    "Careful Aim"
+   ],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 16677
+   },
+   {
+    "slot": "neck",
+    "itemId": 22150
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 275737
+   },
+   {
+    "slot": "chest",
+    "itemId": 16674
+   },
+   {
+    "slot": "waist",
+    "itemId": 226888
+   },
+   {
+    "slot": "legs",
+    "itemId": 16678
+   },
+   {
+    "slot": "feet",
+    "itemId": 16675,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226885
+   },
+   {
+    "slot": "hands",
+    "itemId": 226883
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 9533
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272408
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 19992
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13965
+   },
+   {
+    "slot": "back",
+    "itemId": 272414
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 18725
+   },
+   {
+    "slot": "ranged",
+    "itemId": 19107
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/0/16488960-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 1667784,
+  "slug": "høøts-man",
+  "name": "Høøts",
+  "surname": "Man",
+  "level": 60,
+  "rank": 6,
+  "classId": 3,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Beast Mastery",
+     "fr": "Maîtrise des bêtes"
+    },
+    "points": 7
+   },
+   {
+    "name": {
+     "en": "Marksmanship",
+     "fr": "Précision"
+    },
+    "points": 39
+   },
+   {
+    "name": {
+     "en": "Survival",
+     "fr": "Survie"
+    },
+    "points": 5
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [
+    "Careful Aim"
+   ],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 252605
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 18686
+   },
+   {
+    "slot": "chest",
+    "itemId": 252483,
+    "enchant": {
+     "en": "Enchanted: All Stats +3",
+     "fr": "Enchanté : Toutes les caractéristiques +3"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272397
+   },
+   {
+    "slot": "legs",
+    "itemId": 15062
+   },
+   {
+    "slot": "feet",
+    "itemId": 278919
+   },
+   {
+    "slot": "wrist",
+    "itemId": 13211
+   },
+   {
+    "slot": "hands",
+    "itemId": 15063,
+    "enchant": {
+     "en": "Enchanted: Agility +10",
+     "fr": "Enchanté : Agilité +10"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 280015
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272408
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13965
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13209
+   },
+   {
+    "slot": "back",
+    "itemId": 13340
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 279910,
+    "enchant": {
+     "en": "Enchanted: Agility +25",
+     "fr": "Enchanté : Agilité +25"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 19107,
+    "enchant": {
+     "en": "Enchanted: Scope (+7 Damage)",
+     "fr": "Enchanté : Lunette (+7 points de dégâts)"
+    }
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/1667784-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 177545668,
+  "slug": "mich-touquette",
+  "name": "Mich",
+  "surname": "Touquette",
+  "level": 60,
+  "rank": 1,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Balance",
+     "fr": "Equilibre"
+    },
+    "points": 9
+   },
+   {
+    "name": {
+     "en": "Feral Combat",
+     "fr": "Combat farouche"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 10
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 4,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 287019
+   },
+   {
+    "slot": "neck",
+    "itemId": 13091
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 14503
+   },
+   {
+    "slot": "chest",
+    "itemId": 13378
+   },
+   {
+    "slot": "waist",
+    "itemId": 13118
+   },
+   {
+    "slot": "legs",
+    "itemId": 18298
+   },
+   {
+    "slot": "feet",
+    "itemId": 10146
+   },
+   {
+    "slot": "wrist",
+    "itemId": 18726
+   },
+   {
+    "slot": "hands",
+    "itemId": 18744
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 276396
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 11991
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 12846
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 10455
+   },
+   {
+    "slot": "back",
+    "itemId": 18689
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 250615
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22397
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/196/177545668-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 17976082,
+  "slug": "artemis-eskiss",
+  "name": "Artemis",
+  "surname": "Eskiss",
+  "level": 60,
+  "rank": 4,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Feral Combat",
+     "fr": "Combat farouche"
+    },
+    "points": 34
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 17
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 270117
+   },
+   {
+    "slot": "neck",
+    "itemId": 275736
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 279879
+   },
+   {
+    "slot": "chest",
+    "itemId": 280016
+   },
+   {
+    "slot": "waist",
+    "itemId": 226797
+   },
+   {
+    "slot": "legs",
+    "itemId": 270115,
+    "enchant": {
+     "en": "Enchanted: Spell Power +4 and Armor +24",
+     "fr": "Enchanté : Puissance des sorts +24 et Armure +4"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 18716
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226796
+   },
+   {
+    "slot": "hands",
+    "itemId": 226802,
+    "enchant": {
+     "en": "Enchanted: Lotus Claw",
+     "fr": "Enchanté : Griffe du lotus"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 9538
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 276899
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 11122
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 270276
+   },
+   {
+    "slot": "back",
+    "itemId": 272415
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 279910
+   },
+   {
+    "slot": "ranged",
+    "itemId": 263411
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/18/17976082-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 18495659,
+  "slug": "rada-gasst",
+  "name": "Rada",
+  "surname": "Gasst",
+  "level": 60,
+  "rank": 6,
+  "classId": 5,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Discipline",
+     "fr": "Discipline"
+    },
+    "points": 18
+   },
+   {
+    "name": {
+     "en": "Shadow Magic",
+     "fr": "Magie de l'ombre"
+    },
+    "points": 33
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 3,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 14111
+   },
+   {
+    "slot": "neck",
+    "itemId": 279833
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 14112
+   },
+   {
+    "slot": "chest",
+    "itemId": 14106,
+    "enchant": {
+     "en": "Enchanted: Spell Power +4 and Armor +24",
+     "fr": "Enchanté : Puissance des sorts +24 et Armure +4"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 254073
+   },
+   {
+    "slot": "legs",
+    "itemId": 14107,
+    "enchant": {
+     "en": "Enchanted: Spell Power +4 and Armor +24",
+     "fr": "Enchanté : Puissance des sorts +24 et Armure +4"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 254113,
+    "enchant": {
+     "en": "Enchanted: Spell Power +4 and Armor +24",
+     "fr": "Enchanté : Puissance des sorts +24 et Armure +4"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 254061
+   },
+   {
+    "slot": "hands",
+    "itemId": 21318,
+    "enchant": {
+     "en": "Enchanted: Spell Power +4 and Armor +24",
+     "fr": "Enchanté : Puissance des sorts +24 et Armure +4"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 17768
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 270081
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 270276
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 17774
+   },
+   {
+    "slot": "back",
+    "itemId": 13860
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 274998
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 270112
+   },
+   {
+    "slot": "ranged",
+    "itemId": 20082
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/171/18495659-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 19246938,
+  "slug": "ciaoxan-ouaiouai",
+  "name": "Ciaoxan",
+  "surname": "Ouaiouai",
+  "level": 60,
+  "rank": 8,
+  "classId": 4,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Assassination",
+     "fr": "Assassinat"
+    },
+    "points": 12
+   },
+   {
+    "name": {
+     "en": "Combat",
+     "fr": "Combat"
+    },
+    "points": 8
+   },
+   {
+    "name": {
+     "en": "Subtlety",
+     "fr": "Finesse"
+    },
+    "points": 31
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 16707
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 12927
+   },
+   {
+    "slot": "chest",
+    "itemId": 252483
+   },
+   {
+    "slot": "waist",
+    "itemId": 16713
+   },
+   {
+    "slot": "legs",
+    "itemId": 15062
+   },
+   {
+    "slot": "feet",
+    "itemId": 16711
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226830
+   },
+   {
+    "slot": "hands",
+    "itemId": 15063,
+    "enchant": {
+     "en": "Enchanted: Stamina +5 and Armor +40",
+     "fr": "Enchanté : Endurance +5 et Armure +40"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 9533
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272408
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 19289
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 274445
+   },
+   {
+    "slot": "back",
+    "itemId": 13203
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 10837
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 18737
+   },
+   {
+    "slot": "ranged",
+    "itemId": 287071
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/90/19246938-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 20273096,
+  "slug": "assyphy-lys",
+  "name": "Assyphy",
+  "surname": "Lys",
+  "level": 60,
+  "rank": 5,
+  "classId": 9,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Affliction",
+     "fr": "Affliction"
+    },
+    "points": 35
+   },
+   {
+    "name": {
+     "en": "Demonology",
+     "fr": "Démonologie"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Destruction",
+     "fr": "Destruction"
+    },
+    "points": 5
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 5,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 278615
+   },
+   {
+    "slot": "neck",
+    "itemId": 18728
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 18720
+   },
+   {
+    "slot": "chest",
+    "itemId": 20530
+   },
+   {
+    "slot": "waist",
+    "itemId": 272393
+   },
+   {
+    "slot": "legs",
+    "itemId": 16699
+   },
+   {
+    "slot": "feet",
+    "itemId": 11822
+   },
+   {
+    "slot": "wrist",
+    "itemId": 16703
+   },
+   {
+    "slot": "hands",
+    "itemId": 16705
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 22433
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12543
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13544
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 20534
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13964
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 22253
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22408
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/20273096-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 2205664,
+  "slug": "thörgrim-forgefeu",
+  "name": "Thörgrim",
+  "surname": "Forgefeu",
+  "level": 60,
+  "rank": 6,
+  "classId": 7,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Elemental Combat",
+     "fr": "Combat élémentaire"
+    },
+    "points": 17
+   },
+   {
+    "name": {
+     "en": "Enhancement",
+     "fr": "Amélioration"
+    },
+    "points": 34
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 227021
+   },
+   {
+    "slot": "neck",
+    "itemId": 22150
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 227019
+   },
+   {
+    "slot": "chest",
+    "itemId": 227024,
+    "enchant": {
+     "en": "Enchanted: Attack Power +8 and Armor +32",
+     "fr": "Enchanté : Puissance d’attaque +8 et Armure +32"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 227018
+   },
+   {
+    "slot": "legs",
+    "itemId": 252606,
+    "enchant": {
+     "en": "Enchanted: Attack Power +8 and Armor +32",
+     "fr": "Enchanté : Puissance d’attaque +8 et Armure +32"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 14616,
+    "enchant": {
+     "en": "Enchanted: Agility +5",
+     "fr": "Enchanté : Agilité +5"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 227017,
+    "enchant": {
+     "en": "Enchanted: Strength +9",
+     "fr": "Enchanté : Force +9"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 227022,
+    "enchant": {
+     "en": "Enchanted: Strength +10",
+     "fr": "Enchanté : Force +10"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 19325
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272406
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 22321
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13965
+   },
+   {
+    "slot": "back",
+    "itemId": 272411,
+    "enchant": {
+     "en": "Enchanted: Agility +3",
+     "fr": "Enchanté : Agilité +3"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 19323,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 272432
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/224/2205664-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 2253256,
+  "slug": "grimnir-barbeflamme",
+  "name": "Grimnir",
+  "surname": "Barbeflamme",
+  "level": 60,
+  "rank": 6,
+  "classId": 7,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Elemental Combat",
+     "fr": "Combat élémentaire"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Enhancement",
+     "fr": "Amélioration"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 8
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 5,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 227002
+   },
+   {
+    "slot": "neck",
+    "itemId": 278546
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 227003
+   },
+   {
+    "slot": "chest",
+    "itemId": 280057,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 227008
+   },
+   {
+    "slot": "legs",
+    "itemId": 252486,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 227007,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 227001,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 227006,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272406
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12543
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272438
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 18471
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13964,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 22253
+   },
+   {
+    "slot": "ranged",
+    "itemId": 23199
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/200/2253256-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 2276882,
+  "slug": "moa-afk",
+  "name": "Moa",
+  "surname": "Afk",
+  "level": 60,
+  "rank": 3,
+  "classId": 5,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Discipline",
+     "fr": "Discipline"
+    },
+    "points": 15
+   },
+   {
+    "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 3
+   },
+   {
+    "name": {
+     "en": "Shadow Magic",
+     "fr": "Magie de l'ombre"
+    },
+    "points": 33
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 5,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 22267,
+    "enchant": {
+     "en": "Enchanted: Healing and Spell Damage +8",
+     "fr": "Enchanté : Soins et dégâts des sorts +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 22403,
+    "enchant": {
+     "en": "Enchanted: +6 Spell Power",
+     "fr": "Enchanté : +6 à la puissance des sorts"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226955,
+    "enchant": {
+     "en": "Enchanted: +5 Fire Resistance",
+     "fr": "Enchanté : +5 à la résistance au Feu"
+    }
+   },
+   {
+    "slot": "chest",
+    "itemId": 14136,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226954
+   },
+   {
+    "slot": "legs",
+    "itemId": 226956,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226959,
+    "enchant": {
+     "en": "Enchanted: Speed Increase",
+     "fr": "Enchanté : Vitesse augmentée"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226953,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 226958,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272406
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 22433
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 278304
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 272438
+   },
+   {
+    "slot": "back",
+    "itemId": 272411,
+    "enchant": {
+     "en": "Enchanted: +12 Fire Resistance",
+     "fr": "Enchanté : +12 à la résistance au feu"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13937,
+    "enchant": {
+     "en": "Enchanted: +65 Spell Power",
+     "fr": "Enchanté : +65 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22408
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/18/2276882-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 2299408,
+  "slug": "louis-forever",
+  "name": "Louis",
+  "surname": "Forever",
+  "level": 60,
+  "rank": 6,
+  "classId": 2,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Protection",
+     "fr": "Protection"
+    },
+    "points": 35
+   },
+   {
+    "name": {
+     "en": "Retribution",
+     "fr": "Vindicte"
+    },
+    "points": 16
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 280937,
+    "enchant": {
+     "en": "Enchanted: HP +150",
+     "fr": "Enchanté : PV +150"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 275736,
+    "enchant": {
+     "en": "Enchanted: Defense +5",
+     "fr": "Enchanté : Défense +5"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226987,
+    "enchant": {
+     "en": "Enchanted: +5 Fire Resistance",
+     "fr": "Enchanté : +5 à la résistance au Feu"
+    }
+   },
+   {
+    "slot": "chest",
+    "itemId": 226992,
+    "enchant": {
+     "en": "Enchanted: All Stats +4",
+     "fr": "Enchanté : Toutes les caractéristiques +4"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226971
+   },
+   {
+    "slot": "legs",
+    "itemId": 226988,
+    "enchant": {
+     "en": "Enchanted: HP +150",
+     "fr": "Enchanté : PV +150"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226991,
+    "enchant": {
+     "en": "Enchanted: Defense +4 and Stamina +10",
+     "fr": "Enchanté : Défense +4 et endurance +10"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226985,
+    "enchant": {
+     "en": "Enchanted: Stamina +9",
+     "fr": "Enchanté : Endurance +9"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 226990,
+    "enchant": {
+     "en": "Enchanted: Defense +4 and Stamina +10",
+     "fr": "Enchanté : Défense +4 et endurance +10"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 278927
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 279512
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 19812
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 22321
+   },
+   {
+    "slot": "back",
+    "itemId": 272415,
+    "enchant": {
+     "en": "Enchanted: Armor +70",
+     "fr": "Enchanté : Armure +70"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 22383,
+    "enchant": {
+     "en": "Enchanted: Fiery Weapon",
+     "fr": "Enchanté : Arme flamboyante"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 1168,
+    "enchant": {
+     "en": "Enchanted: Thorium Spike (20-30)",
+     "fr": "Enchanté : Pointe en thorium (20-30)"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 272434
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/16/2299408-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 2468366,
+  "slug": "miiss-click",
+  "name": "Miiss",
+  "surname": "Click",
+  "level": 60,
+  "rank": 0,
+  "classId": 9,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Affliction",
+     "fr": "Affliction"
+    },
+    "points": 35
+   },
+   {
+    "name": {
+     "en": "Demonology",
+     "fr": "Démonologie"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Destruction",
+     "fr": "Destruction"
+    },
+    "points": 5
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 5,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 22267,
+    "enchant": {
+     "en": "Enchanted: Healing and Spell Damage +8",
+     "fr": "Enchanté : Soins et dégâts des sorts +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 18691,
+    "enchant": {
+     "en": "Enchanted: +6 Spell Power",
+     "fr": "Enchanté : +6 à la puissance des sorts"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 18681
+   },
+   {
+    "slot": "chest",
+    "itemId": 14153,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272393
+   },
+   {
+    "slot": "legs",
+    "itemId": 278389
+   },
+   {
+    "slot": "feet",
+    "itemId": 11822,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 254123,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 13253,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 12543
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 22433
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272438
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13968
+   },
+   {
+    "slot": "back",
+    "itemId": 272411,
+    "enchant": {
+     "en": "Enchanted: Armor +70",
+     "fr": "Enchanté : Armure +70"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 287034,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 22329,
+    "enchant": {
+     "en": "Enchanted: +6 Intellect and +5 Spirit",
+     "fr": "Enchanté : +6 à l’Intelligence et +5 à l’Esprit"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 18301
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/14/2468366-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 2877906,
+  "slug": "einrad-vanpelt",
+  "name": "Einrad",
+  "surname": "Vanpelt",
+  "level": 60,
+  "rank": 3,
+  "classId": 3,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Beast Mastery",
+     "fr": "Maîtrise des bêtes"
+    },
+    "points": 31
+   },
+   {
+    "name": {
+     "en": "Marksmanship",
+     "fr": "Précision"
+    },
+    "points": 20
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [
+    "Careful Aim"
+   ],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 252605,
+    "enchant": {
+     "en": "Enchanted: Agility +8",
+     "fr": "Enchanté : Agilité +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 18404,
+    "enchant": {
+     "en": "Enchanted: Agility +5",
+     "fr": "Enchanté : Agilité +5"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 18686
+   },
+   {
+    "slot": "chest",
+    "itemId": 252483,
+    "enchant": {
+     "en": "Enchanted: All Stats +3",
+     "fr": "Enchanté : Toutes les caractéristiques +3"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 278256
+   },
+   {
+    "slot": "legs",
+    "itemId": 15062,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 16675,
+    "enchant": {
+     "en": "Enchanted: Speed Increase",
+     "fr": "Enchanté : Vitesse augmentée"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226885,
+    "enchant": {
+     "en": "Enchanted: +9 Agility",
+     "fr": "Enchanté : +9 à l’Agilité"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 15063,
+    "enchant": {
+     "en": "Enchanted: Agility +10",
+     "fr": "Enchanté : Agilité +10"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 19325
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272408
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 22321
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13965
+   },
+   {
+    "slot": "back",
+    "itemId": 13340,
+    "enchant": {
+     "en": "Enchanted: +5 Agility",
+     "fr": "Enchanté : +5 à l’Agilité"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 278614,
+    "enchant": {
+     "en": "Enchanted: Agility +25",
+     "fr": "Enchanté : Agilité +25"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 278219,
+    "enchant": {
+     "en": "Enchanted: Scope (+7 Damage)",
+     "fr": "Enchanté : Lunette (+7 points de dégâts)"
+    }
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/210/2877906-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 2938045,
+  "slug": "léo-nus",
+  "name": "Léo",
+  "surname": "Nus",
+  "level": 60,
+  "rank": 6,
+  "classId": 2,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 31
+   },
+   {
+    "name": {
+     "en": "Protection",
+     "fr": "Protection"
+    },
+    "points": 7
+   },
+   {
+    "name": {
+     "en": "Retribution",
+     "fr": "Vindicte"
+    },
+    "points": 13
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 10833
+   },
+   {
+    "slot": "neck",
+    "itemId": 18723
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 16689
+   },
+   {
+    "slot": "chest",
+    "itemId": 280027
+   },
+   {
+    "slot": "waist",
+    "itemId": 11783
+   },
+   {
+    "slot": "legs",
+    "itemId": 14522
+   },
+   {
+    "slot": "feet",
+    "itemId": 18507
+   },
+   {
+    "slot": "wrist",
+    "itemId": 12626
+   },
+   {
+    "slot": "hands",
+    "itemId": 18527
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 16058
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 13345
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13968
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 11819
+   },
+   {
+    "slot": "back",
+    "itemId": 272413
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 18717
+   },
+   {
+    "slot": "ranged",
+    "itemId": 272436
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/189/2938045-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 3112611,
+  "slug": "skulld-tank",
+  "name": "Skulld",
+  "surname": "Tank",
+  "level": 60,
+  "rank": 6,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Feral Combat",
+     "fr": "Combat farouche"
+    },
+    "points": 41
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 10
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 287019
+   },
+   {
+    "slot": "neck",
+    "itemId": 11755
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 276741
+   },
+   {
+    "slot": "chest",
+    "itemId": 287020,
+    "enchant": {
+     "en": "Enchanted: Stamina +5 and Armor +40",
+     "fr": "Enchanté : Endurance +5 et Armure +40"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226797
+   },
+   {
+    "slot": "legs",
+    "itemId": 11821
+   },
+   {
+    "slot": "feet",
+    "itemId": 8256
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226796
+   },
+   {
+    "slot": "hands",
+    "itemId": 226802
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 13373
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 11669
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 276743
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13966
+   },
+   {
+    "slot": "back",
+    "itemId": 12967
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 11809
+   },
+   {
+    "slot": "ranged",
+    "itemId": 23198
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/163/3112611-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 36572135,
+  "slug": "gank-half",
+  "name": "Gank",
+  "surname": "Half",
+  "level": 60,
+  "rank": 3,
+  "classId": 4,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Assassination",
+     "fr": "Assassinat"
+    },
+    "points": 21
+   },
+   {
+    "name": {
+     "en": "Combat",
+     "fr": "Combat"
+    },
+    "points": 30
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 12587
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411,
+    "enchant": {
+     "en": "Enchanted: Agility +5",
+     "fr": "Enchanté : Agilité +5"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 12927
+   },
+   {
+    "slot": "chest",
+    "itemId": 252483,
+    "enchant": {
+     "en": "Enchanted: All Stats +3",
+     "fr": "Enchanté : Toutes les caractéristiques +3"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272395
+   },
+   {
+    "slot": "legs",
+    "itemId": 15062,
+    "enchant": {
+     "en": "Enchanted: Attack Power +8 and Armor +32",
+     "fr": "Enchanté : Puissance d’attaque +8 et Armure +32"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 12553,
+    "enchant": {
+     "en": "Enchanted: Attack Power +8 and Armor +32",
+     "fr": "Enchanté : Puissance d’attaque +8 et Armure +32"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226830,
+    "enchant": {
+     "en": "Enchanted: +9 Agility",
+     "fr": "Enchanté : +9 à l’Agilité"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 15063,
+    "enchant": {
+     "en": "Enchanted: Agility +10",
+     "fr": "Enchanté : Agilité +10"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 19325
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272408
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 22321
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13209
+   },
+   {
+    "slot": "back",
+    "itemId": 13340,
+    "enchant": {
+     "en": "Enchanted: +5 Agility",
+     "fr": "Enchanté : +5 à l’Agilité"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 17075,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 13368,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 13380
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/231/36572135-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 3729640,
+  "slug": "tza-eirmani",
+  "name": "Tza",
+  "surname": "Eirmani",
+  "level": 60,
+  "rank": 6,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Balance",
+     "fr": "Equilibre"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 40
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 226786
+   },
+   {
+    "slot": "neck",
+    "itemId": 10829,
+    "enchant": {
+     "en": "Enchanted: Healing Spells +11, Damage Spells +4",
+     "fr": "Enchanté : Sorts de soins +11, sorts de dégâts +4"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226785
+   },
+   {
+    "slot": "chest",
+    "itemId": 226783,
+    "enchant": {
+     "en": "Enchanted: All Stats +3",
+     "fr": "Enchanté : Toutes les caractéristiques +3"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272398
+   },
+   {
+    "slot": "legs",
+    "itemId": 226787
+   },
+   {
+    "slot": "feet",
+    "itemId": 226781,
+    "enchant": {
+     "en": "Enchanted: Speed Increase",
+     "fr": "Enchanté : Vitesse augmentée"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226782,
+    "enchant": {
+     "en": "Enchanted: Spirit +9",
+     "fr": "Enchanté : Esprit +9"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 226784,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 275974
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 275740
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 19288
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 272439
+   },
+   {
+    "slot": "back",
+    "itemId": 18350
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 18491,
+    "enchant": {
+     "en": "Enchanted: Insight",
+     "fr": "Enchanté : Clairvoyance"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 15805,
+    "enchant": {
+     "en": "Enchanted: +6 Intellect and +5 Spirit",
+     "fr": "Enchanté : +6 à l’Intelligence et +5 à l’Esprit"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 272429
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/232/3729640-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 383308,
+  "slug": "xéna-lechat",
+  "name": "Xéna",
+  "surname": "Lechat",
+  "level": 60,
+  "rank": 3,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Balance",
+     "fr": "Equilibre"
+    },
+    "points": 9
+   },
+   {
+    "name": {
+     "en": "Feral Combat",
+     "fr": "Combat farouche"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 10
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 4,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 13404
+   },
+   {
+    "slot": "neck",
+    "itemId": 13177
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226798
+   },
+   {
+    "slot": "chest",
+    "itemId": 13378,
+    "enchant": {
+     "en": "Enchanted: Stamina +5 and Armor +40",
+     "fr": "Enchanté : Endurance +5 et Armure +40"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226797
+   },
+   {
+    "slot": "legs",
+    "itemId": 226799,
+    "enchant": {
+     "en": "Enchanted: Stamina +5 and Armor +40",
+     "fr": "Enchanté : Endurance +5 et Armure +40"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226803,
+    "enchant": {
+     "en": "Enchanted: Stamina +5 and Armor +40",
+     "fr": "Enchanté : Endurance +5 et Armure +40"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226796
+   },
+   {
+    "slot": "hands",
+    "itemId": 226802,
+    "enchant": {
+     "en": "Enchanted: Stamina +5 and Armor +40",
+     "fr": "Enchanté : Endurance +5 et Armure +40"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 13373
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 275971
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272437
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13209
+   },
+   {
+    "slot": "back",
+    "itemId": 272415
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 279910
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22397
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/76/383308-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 420049,
+  "slug": "hitomi-tayuun",
+  "name": "Hitomi",
+  "surname": "Tayuun",
+  "level": 60,
+  "rank": 6,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Balance",
+     "fr": "Equilibre"
+    },
+    "points": 38
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 13
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 4,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 278247
+   },
+   {
+    "slot": "neck",
+    "itemId": 13960
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226785
+   },
+   {
+    "slot": "chest",
+    "itemId": 13346
+   },
+   {
+    "slot": "waist",
+    "itemId": 226780
+   },
+   {
+    "slot": "legs",
+    "itemId": 16694
+   },
+   {
+    "slot": "feet",
+    "itemId": 226781
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226782
+   },
+   {
+    "slot": "hands",
+    "itemId": 278430
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 275740
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272407
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13171
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 270276
+   },
+   {
+    "slot": "back",
+    "itemId": 275711
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13161
+   },
+   {
+    "slot": "ranged",
+    "itemId": 272429
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/209/420049-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 4358550,
+  "slug": "fungal-swarm",
+  "name": "Fungal",
+  "surname": "Swarm",
+  "level": 60,
+  "rank": 6,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Balance",
+     "fr": "Equilibre"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 40
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 252561,
+    "enchant": {
+     "en": "Enchanted: Spirit +8",
+     "fr": "Enchanté : Esprit +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 10829,
+    "enchant": {
+     "en": "Enchanted: Healing Spells +11, Damage Spells +4",
+     "fr": "Enchanté : Sorts de soins +11, sorts de dégâts +4"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 16718
+   },
+   {
+    "slot": "chest",
+    "itemId": 13346,
+    "enchant": {
+     "en": "Enchanted: All Stats +3",
+     "fr": "Enchanté : Toutes les caractéristiques +3"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272398
+   },
+   {
+    "slot": "legs",
+    "itemId": 16694,
+    "enchant": {
+     "en": "Enchanted: Spirit +8",
+     "fr": "Enchanté : Esprit +8"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 16715,
+    "enchant": {
+     "en": "Enchanted: Speed Increase",
+     "fr": "Enchanté : Vitesse augmentée"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 13208,
+    "enchant": {
+     "en": "Enchanted: Spirit +9",
+     "fr": "Enchanté : Esprit +9"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 16717,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272407
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 275740
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 19288
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 272439
+   },
+   {
+    "slot": "back",
+    "itemId": 18510
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13360,
+    "enchant": {
+     "en": "Enchanted: Insight",
+     "fr": "Enchanté : Clairvoyance"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 15805,
+    "enchant": {
+     "en": "Enchanted: +6 Intellect and +5 Spirit",
+     "fr": "Enchanté : +6 à l’Intelligence et +5 à l’Esprit"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 249396
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/150/4358550-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 458920,
+  "slug": "bismillah-célétenèbre",
+  "name": "Bismillah",
+  "surname": "Célétenèbre",
+  "level": 60,
+  "rank": 6,
+  "classId": 7,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Enhancement",
+     "fr": "Amélioration"
+    },
+    "points": 10
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 41
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 252561,
+    "enchant": {
+     "en": "Enchanted: Intellect +8",
+     "fr": "Enchanté : Intelligence +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 18723,
+    "enchant": {
+     "en": "Enchanted: Healing Spells +11, Damage Spells +4",
+     "fr": "Enchanté : Sorts de soins +11, sorts de dégâts +4"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 22405
+   },
+   {
+    "slot": "chest",
+    "itemId": 280013,
+    "enchant": {
+     "en": "Enchanted: All Stats +4",
+     "fr": "Enchanté : Toutes les caractéristiques +4"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 14553
+   },
+   {
+    "slot": "legs",
+    "itemId": 18386,
+    "enchant": {
+     "en": "Enchanted: Intellect +8",
+     "fr": "Enchanté : Intelligence +8"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 13954,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 13969,
+    "enchant": {
+     "en": "Enchanted: Healing Spells +24",
+     "fr": "Enchanté : Sorts de soins +24"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 18527,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272407
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 16058
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272439
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 19812
+   },
+   {
+    "slot": "back",
+    "itemId": 18510
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13360,
+    "enchant": {
+     "en": "Enchanted: Insight",
+     "fr": "Enchanté : Clairvoyance"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 15805,
+    "enchant": {
+     "en": "Enchanted: +6 Intellect and +5 Spirit",
+     "fr": "Enchanté : +6 à l’Intelligence et +5 à l’Esprit"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 23200
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/168/458920-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 4914340,
+  "slug": "daekness-naintrépide",
+  "name": "Daekness",
+  "surname": "Naintrépide",
+  "level": 60,
+  "rank": 3,
+  "classId": 2,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 12
+   },
+   {
+    "name": {
+     "en": "Protection",
+     "fr": "Protection"
+    },
+    "points": 8
+   },
+   {
+    "name": {
+     "en": "Retribution",
+     "fr": "Vindicte"
+    },
+    "points": 31
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 278432
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226969
+   },
+   {
+    "slot": "chest",
+    "itemId": 13168
+   },
+   {
+    "slot": "waist",
+    "itemId": 226971
+   },
+   {
+    "slot": "legs",
+    "itemId": 226972
+   },
+   {
+    "slot": "feet",
+    "itemId": 226974,
+    "enchant": {
+     "en": "Enchanted: Mithril Spurs",
+     "fr": "Enchanté : Eperons en mithril"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226970
+   },
+   {
+    "slot": "hands",
+    "itemId": 226975
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272406
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 20505
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 11815
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13213
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 278661,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 272435
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/164/4914340-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 538629,
+  "slug": "akta-genor",
+  "name": "Akta",
+  "surname": "Genor",
+  "level": 60,
+  "rank": 3,
+  "classId": 8,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Arcane",
+     "fr": "Arcane"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Fire",
+     "fr": "Feu"
+    },
+    "points": 16
+   },
+   {
+    "name": {
+     "en": "Frost",
+     "fr": "Givre"
+    },
+    "points": 3
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 6,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 22267,
+    "enchant": {
+     "en": "Enchanted: Healing and Spell Damage +8",
+     "fr": "Enchanté : Soins et dégâts des sorts +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 22403,
+    "enchant": {
+     "en": "Enchanted: +6 Spell Power",
+     "fr": "Enchanté : +6 à la puissance des sorts"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 11624
+   },
+   {
+    "slot": "chest",
+    "itemId": 14152,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272393
+   },
+   {
+    "slot": "legs",
+    "itemId": 13170,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 11822,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226929,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 226930,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 22433
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272406
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 22268
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 272438
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 276632,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 22253,
+    "enchant": {
+     "en": "Enchanted: +6 Intellect and +5 Spirit",
+     "fr": "Enchanté : +6 à l’Intelligence et +5 à l’Esprit"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 13938
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/5/538629-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 5528398,
+  "slug": "vizmond-stonetotem",
+  "name": "Vizmond",
+  "surname": "Stonetotem",
+  "level": 60,
+  "rank": 8,
+  "classId": 7,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Elemental Combat",
+     "fr": "Combat élémentaire"
+    },
+    "points": 17
+   },
+   {
+    "name": {
+     "en": "Enhancement",
+     "fr": "Amélioration"
+    },
+    "points": 33
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 1
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 1,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 227021
+   },
+   {
+    "slot": "neck",
+    "itemId": 22150
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 227019,
+    "enchant": {
+     "en": "Enchanted: +5 Fire Resistance",
+     "fr": "Enchanté : +5 à la résistance au Feu"
+    }
+   },
+   {
+    "slot": "chest",
+    "itemId": 227024,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 227018
+   },
+   {
+    "slot": "legs",
+    "itemId": 252606,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 14616,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 227017
+   },
+   {
+    "slot": "hands",
+    "itemId": 227022,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 19325
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272406
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13965
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13209
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 19323,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22395
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/78/5528398-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 58302386,
+  "slug": "modéstie-deux",
+  "name": "Modéstie",
+  "surname": "Deux",
+  "level": 60,
+  "rank": 6,
+  "classId": 1,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Arms",
+     "fr": "Armes"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Fury",
+     "fr": "Fureur"
+    },
+    "points": 18
+   },
+   {
+    "name": {
+     "en": "Protection",
+     "fr": "Protection"
+    },
+    "points": 1
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 20521
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 13166
+   },
+   {
+    "slot": "chest",
+    "itemId": 252484
+   },
+   {
+    "slot": "waist",
+    "itemId": 272403
+   },
+   {
+    "slot": "legs",
+    "itemId": 15062
+   },
+   {
+    "slot": "feet",
+    "itemId": 16711
+   },
+   {
+    "slot": "wrist",
+    "itemId": 12936
+   },
+   {
+    "slot": "hands",
+    "itemId": 15063
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 9533
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 17713
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 19289
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13209
+   },
+   {
+    "slot": "back",
+    "itemId": 18204
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 12583
+   },
+   {
+    "slot": "ranged",
+    "itemId": 280020
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/178/58302386-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 601228,
+  "slug": "clemzo-duskwalker",
+  "name": "Clemzo",
+  "surname": "Duskwalker",
+  "level": 60,
+  "rank": 6,
+  "classId": 4,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Assassination",
+     "fr": "Assassinat"
+    },
+    "points": 21
+   },
+   {
+    "name": {
+     "en": "Combat",
+     "fr": "Combat"
+    },
+    "points": 30
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 287019
+   },
+   {
+    "slot": "neck",
+    "itemId": 22150
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 276741
+   },
+   {
+    "slot": "chest",
+    "itemId": 287020,
+    "enchant": {
+     "en": "Enchanted: Spell Power +4 and Armor +24",
+     "fr": "Enchanté : Puissance des sorts +24 et Armure +4"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226832
+   },
+   {
+    "slot": "legs",
+    "itemId": 276746
+   },
+   {
+    "slot": "feet",
+    "itemId": 287021
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226830
+   },
+   {
+    "slot": "hands",
+    "itemId": 226828
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 9533
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12548
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 260205
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 260308
+   },
+   {
+    "slot": "back",
+    "itemId": 272414
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 17705,
+    "enchant": {
+     "en": "Deadly Poison IV (213 |4Charge:Charges;)",
+     "fr": "Poison mortel IV (213 |4charge:charges;)"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 22322,
+    "enchant": {
+     "en": "Instant Poison VI (237 |4Charge:Charges;)",
+     "fr": "Poison instantané VI (237 |4charge:charges;)"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 277254
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/140/601228-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 61355961,
+  "slug": "syrtiossa-delamuerta",
+  "name": "Syrtiossa",
+  "surname": "Delamuerta",
+  "level": 60,
+  "rank": 8,
+  "classId": 5,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Discipline",
+     "fr": "Discipline"
+    },
+    "points": 31
+   },
+   {
+    "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 20
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 18727
+   },
+   {
+    "slot": "neck",
+    "itemId": 10829
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 19507
+   },
+   {
+    "slot": "chest",
+    "itemId": 10065
+   },
+   {
+    "slot": "waist",
+    "itemId": 16696
+   },
+   {
+    "slot": "legs",
+    "itemId": 16694
+   },
+   {
+    "slot": "feet",
+    "itemId": 16691
+   },
+   {
+    "slot": "wrist",
+    "itemId": 16697
+   },
+   {
+    "slot": "hands",
+    "itemId": 16692
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 286428
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 16058
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 11122
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 19990
+   },
+   {
+    "slot": "back",
+    "itemId": 11623
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13360
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 11262
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22408
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/61355961-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 6732254,
+  "slug": "hatis-hatis",
+  "name": "Hatis",
+  "surname": "Hatis",
+  "level": 60,
+  "rank": 8,
+  "classId": 3,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Beast Mastery",
+     "fr": "Maîtrise des bêtes"
+    },
+    "points": 31
+   },
+   {
+    "name": {
+     "en": "Marksmanship",
+     "fr": "Précision"
+    },
+    "points": 20
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [
+    "Careful Aim"
+   ],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 16677
+   },
+   {
+    "slot": "neck",
+    "itemId": 22150
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226884
+   },
+   {
+    "slot": "chest",
+    "itemId": 16674
+   },
+   {
+    "slot": "waist",
+    "itemId": 226888
+   },
+   {
+    "slot": "legs",
+    "itemId": 226882
+   },
+   {
+    "slot": "feet",
+    "itemId": 226881
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226885
+   },
+   {
+    "slot": "hands",
+    "itemId": 226883
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 13098
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 18103
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 280071
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13965
+   },
+   {
+    "slot": "back",
+    "itemId": 272414
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 279910
+   },
+   {
+    "slot": "ranged",
+    "itemId": 2099,
+    "enchant": {
+     "en": "Enchanted: Scope (+3 Damage)",
+     "fr": "Enchanté : Lunette (+3 points de dégâts)"
+    }
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/222/6732254-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 6736842,
+  "slug": "sir-runeforlife",
+  "name": "Sir",
+  "surname": "Runeforlife",
+  "level": 60,
+  "rank": 3,
+  "classId": 1,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Arms",
+     "fr": "Armes"
+    },
+    "points": 5
+   },
+   {
+    "name": {
+     "en": "Fury",
+     "fr": "Fureur"
+    },
+    "points": 15
+   },
+   {
+    "name": {
+     "en": "Protection",
+     "fr": "Protection"
+    },
+    "points": 31
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 226869,
+    "enchant": {
+     "en": "Enchanted: Stamina +8",
+     "fr": "Enchanté : Endurance +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 275736,
+    "enchant": {
+     "en": "Enchanted: Defense +5",
+     "fr": "Enchanté : Défense +5"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 226867,
+    "enchant": {
+     "en": "Enchanted: +5 All Resistances",
+     "fr": "Enchanté : +5 à toutes les résistances"
+    }
+   },
+   {
+    "slot": "chest",
+    "itemId": 226862,
+    "enchant": {
+     "en": "Enchanted: All Stats +3",
+     "fr": "Enchanté : Toutes les caractéristiques +3"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 226866
+   },
+   {
+    "slot": "legs",
+    "itemId": 13498,
+    "enchant": {
+     "en": "Enchanted: Stamina +8",
+     "fr": "Enchanté : Endurance +8"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 226871,
+    "enchant": {
+     "en": "Enchanted: Stamina +7",
+     "fr": "Enchanté : Endurance +7"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 278445
+   },
+   {
+    "slot": "hands",
+    "itemId": 226870,
+    "enchant": {
+     "en": "Enchanted: Agility +10",
+     "fr": "Enchanté : Agilité +10"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272409
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 280015
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272437
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 270275
+   },
+   {
+    "slot": "back",
+    "itemId": 272414,
+    "enchant": {
+     "en": "Enchanted: +5 Agility",
+     "fr": "Enchanté : +5 à l’Agilité"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 2163,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 13529,
+    "enchant": {
+     "en": "Enchanted: Thorium Spike (20-30)",
+     "fr": "Enchanté : Pointe en thorium (20-30)"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 278260
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/202/6736842-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 675615,
+  "slug": "ëanistra-rilquarion",
+  "name": "Ëanistra",
+  "surname": "Rilquarion",
+  "level": 60,
+  "rank": 6,
+  "classId": 2,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Protection",
+     "fr": "Protection"
+    },
+    "points": 35
+   },
+   {
+    "name": {
+     "en": "Retribution",
+     "fr": "Vindicte"
+    },
+    "points": 16
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 250599
+   },
+   {
+    "slot": "neck",
+    "itemId": 275736,
+    "enchant": {
+     "en": "Enchanted: Defense +5",
+     "fr": "Enchanté : Défense +5"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 250578
+   },
+   {
+    "slot": "chest",
+    "itemId": 14624,
+    "enchant": {
+     "en": "Enchanted: Stamina +8",
+     "fr": "Enchanté : Endurance +8"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 250573
+   },
+   {
+    "slot": "legs",
+    "itemId": 14623
+   },
+   {
+    "slot": "feet",
+    "itemId": 14621,
+    "enchant": {
+     "en": "Enchanted: Stamina +7",
+     "fr": "Enchanté : Endurance +7"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 250583,
+    "enchant": {
+     "en": "Enchanted: Defense +9",
+     "fr": "Enchanté : Défense +9"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 14622
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 275971
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272409
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 20512
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 272440
+   },
+   {
+    "slot": "back",
+    "itemId": 272411,
+    "enchant": {
+     "en": "Enchanted: Armor +60",
+     "fr": "Enchanté : Armure +60"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 22332,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 1168,
+    "enchant": {
+     "en": "Enchanted: Stamina +9",
+     "fr": "Enchanté : Endurance +9"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22400
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/31/675615-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 6760398,
+  "slug": "delnarisse-lanyctalope",
+  "name": "Delnarisse",
+  "surname": "Lanyctalope",
+  "level": 60,
+  "rank": 5,
+  "classId": 4,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Assassination",
+     "fr": "Assassinat"
+    },
+    "points": 16
+   },
+   {
+    "name": {
+     "en": "Combat",
+     "fr": "Combat"
+    },
+    "points": 35
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 3,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 16707
+   },
+   {
+    "slot": "neck",
+    "itemId": 15411,
+    "enchant": {
+     "en": "Enchanted: Agility +5",
+     "fr": "Enchanté : Agilité +5"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 16708,
+    "enchant": {
+     "en": "Enchanted: +5 Shadow Resistance",
+     "fr": "Enchanté : +5 à la résistance à l'Ombre"
+    }
+   },
+   {
+    "slot": "chest",
+    "itemId": 16721,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272395
+   },
+   {
+    "slot": "legs",
+    "itemId": 15062,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 16711,
+    "enchant": {
+     "en": "Enchanted: Speed Increase",
+     "fr": "Enchanté : Vitesse augmentée"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 16710,
+    "enchant": {
+     "en": "Enchanted: +9 Agility",
+     "fr": "Enchanté : +9 à l’Agilité"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 15063,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272408
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 19325
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 18465
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13965
+   },
+   {
+    "slot": "back",
+    "itemId": 278962,
+    "enchant": {
+     "en": "Enchanted: +5 Agility",
+     "fr": "Enchanté : +5 à l’Agilité"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 12940,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 12939,
+    "enchant": {
+     "en": "Enchanted: Crusader",
+     "fr": "Enchanté : Croisé"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 19107
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/206/6760398-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 6858091,
+  "slug": "thebeuz-oui",
+  "name": "Thebeuz",
+  "surname": "Oui",
+  "level": 60,
+  "rank": 5,
+  "classId": 9,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Affliction",
+     "fr": "Affliction"
+    },
+    "points": 35
+   },
+   {
+    "name": {
+     "en": "Demonology",
+     "fr": "Démonologie"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Destruction",
+     "fr": "Destruction"
+    },
+    "points": 5
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 5,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 22267,
+    "enchant": {
+     "en": "Enchanted: Healing and Spell Damage +8",
+     "fr": "Enchanté : Soins et dégâts des sorts +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 22403,
+    "enchant": {
+     "en": "Enchanted: +6 Spell Power",
+     "fr": "Enchanté : +6 à la puissance des sorts"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 14112
+   },
+   {
+    "slot": "chest",
+    "itemId": 14153,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272393
+   },
+   {
+    "slot": "legs",
+    "itemId": 13170,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 11822,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 18497,
+    "enchant": {
+     "en": "Enchanted: +16 Spell Power",
+     "fr": "Enchanté : +16 à la Puissance des sorts"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 18407,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 12543
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 22433
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13968
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 272438
+   },
+   {
+    "slot": "back",
+    "itemId": 272411,
+    "enchant": {
+     "en": "Enchanted: +12 Fire Resistance",
+     "fr": "Enchanté : +12 à la résistance au feu"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 287034,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 18316,
+    "enchant": {
+     "en": "Enchanted: +6 Intellect and +5 Spirit",
+     "fr": "Enchanté : +6 à l’Intelligence et +5 à l’Esprit"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22408
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/107/6858091-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 6887342,
+  "slug": "schisis-couettedefeu",
+  "name": "Schisis",
+  "surname": "Couettedefeu",
+  "level": 60,
+  "rank": 3,
+  "classId": 5,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Discipline",
+     "fr": "Discipline"
+    },
+    "points": 18
+   },
+   {
+    "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 33
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 280918
+   },
+   {
+    "slot": "neck",
+    "itemId": 18723,
+    "enchant": {
+     "en": "Enchanted: Healing Spells +11, Damage Spells +4",
+     "fr": "Enchanté : Sorts de soins +11, sorts de dégâts +4"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 16695
+   },
+   {
+    "slot": "chest",
+    "itemId": 9623,
+    "enchant": {
+     "en": "Enchanted: Stamina +8",
+     "fr": "Enchanté : Endurance +8"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 16696
+   },
+   {
+    "slot": "legs",
+    "itemId": 13206
+   },
+   {
+    "slot": "feet",
+    "itemId": 22247,
+    "enchant": {
+     "en": "Enchanted: Stamina +5",
+     "fr": "Enchanté : Endurance +5"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 16697,
+    "enchant": {
+     "en": "Enchanted: Spirit +5",
+     "fr": "Enchanté : Esprit +5"
+    }
+   },
+   {
+    "slot": "hands",
+    "itemId": 16692
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 286428
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 13178
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 272439
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 11832
+   },
+   {
+    "slot": "back",
+    "itemId": 12608,
+    "enchant": {
+     "en": "Enchanted: Armor +60",
+     "fr": "Enchanté : Armure +60"
+    }
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13249,
+    "enchant": {
+     "en": "Enchanted: Insight",
+     "fr": "Enchanté : Clairvoyance"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22408
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/174/6887342-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 7185609,
+  "slug": "phènrix-tractotigre",
+  "name": "Phènrix",
+  "surname": "Tractotigre",
+  "level": 60,
+  "rank": 6,
+  "classId": 3,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Beast Mastery",
+     "fr": "Maîtrise des bêtes"
+    },
+    "points": 5
+   },
+   {
+    "name": {
+     "en": "Marksmanship",
+     "fr": "Précision"
+    },
+    "points": 41
+   },
+   {
+    "name": {
+     "en": "Survival",
+     "fr": "Survie"
+    },
+    "points": 5
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [
+    "Careful Aim"
+   ],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 252605,
+    "enchant": {
+     "en": "Enchanted: Agility +8",
+     "fr": "Enchanté : Agilité +8"
+    }
+   },
+   {
+    "slot": "neck",
+    "itemId": 270095
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 12082
+   },
+   {
+    "slot": "chest",
+    "itemId": 252483
+   },
+   {
+    "slot": "waist",
+    "itemId": 272397
+   },
+   {
+    "slot": "legs",
+    "itemId": 15062,
+    "enchant": {
+     "en": "Enchanted: Agility +8",
+     "fr": "Enchanté : Agilité +8"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 11627,
+    "enchant": {
+     "en": "Enchanted: Attack Power +10 and Armor +40",
+     "fr": "Enchanté : Puissance d’attaque +10 et Armure +40"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226885
+   },
+   {
+    "slot": "hands",
+    "itemId": 15063
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 9533
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 275831
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13965
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 18473
+   },
+   {
+    "slot": "back",
+    "itemId": 278962
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 279910
+   },
+   {
+    "slot": "ranged",
+    "itemId": 12651,
+    "enchant": {
+     "en": "Enchanted: Scope (+7 Damage)",
+     "fr": "Enchanté : Lunette (+7 points de dégâts)"
+    }
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/201/7185609-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 7578449,
+  "slug": "kalyth-valewind",
+  "name": "Kalyth",
+  "surname": "Valewind",
+  "level": 60,
+  "rank": 8,
+  "classId": 1,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Arms",
+     "fr": "Armes"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Fury",
+     "fr": "Fureur"
+    },
+    "points": 19
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 22411
+   },
+   {
+    "slot": "neck",
+    "itemId": 275736
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 272741
+   },
+   {
+    "slot": "chest",
+    "itemId": 272739,
+    "enchant": {
+     "en": "Enchanted: Stamina +8",
+     "fr": "Enchanté : Endurance +8"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 272791
+   },
+   {
+    "slot": "legs",
+    "itemId": 280024
+   },
+   {
+    "slot": "feet",
+    "itemId": 16734,
+    "enchant": {
+     "en": "Enchanted: Mithril Spurs",
+     "fr": "Enchanté : Eperons en mithril"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 12936
+   },
+   {
+    "slot": "hands",
+    "itemId": 13162
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 19325
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 272408
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13965
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13209
+   },
+   {
+    "slot": "back",
+    "itemId": 272414
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 19323
+   },
+   {
+    "slot": "ranged",
+    "itemId": 18738
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/81/7578449-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 8266037,
+  "slug": "kyôko-naluna",
+  "name": "Kyôko",
+  "surname": "Naluna",
+  "level": 60,
+  "rank": 6,
+  "classId": 7,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Elemental Combat",
+     "fr": "Combat élémentaire"
+    },
+    "points": 31
+   },
+   {
+    "name": {
+     "en": "Enhancement",
+     "fr": "Amélioration"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 9
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 5,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 16667
+   },
+   {
+    "slot": "neck",
+    "itemId": 18289
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 16669
+   },
+   {
+    "slot": "chest",
+    "itemId": 16666
+   },
+   {
+    "slot": "waist",
+    "itemId": 227008
+   },
+   {
+    "slot": "legs",
+    "itemId": 16668
+   },
+   {
+    "slot": "feet",
+    "itemId": 16670
+   },
+   {
+    "slot": "wrist",
+    "itemId": 227001
+   },
+   {
+    "slot": "hands",
+    "itemId": 227006
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272406
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 13345
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 270276
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 20503
+   },
+   {
+    "slot": "back",
+    "itemId": 13860
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13161,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22395
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/8266037-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 8708666,
+  "slug": "lynnae-doombringer",
+  "name": "Lynnae",
+  "surname": "Doombringer",
+  "level": 60,
+  "rank": 6,
+  "classId": 9,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Affliction",
+     "fr": "Affliction"
+    },
+    "points": 2
+   },
+   {
+    "name": {
+     "en": "Demonology",
+     "fr": "Démonologie"
+    },
+    "points": 31
+   },
+   {
+    "name": {
+     "en": "Destruction",
+     "fr": "Destruction"
+    },
+    "points": 18
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 0,
+    "spell": 1,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 22267
+   },
+   {
+    "slot": "neck",
+    "itemId": 22403,
+    "enchant": {
+     "en": "Enchanted: +6 Spell Power",
+     "fr": "Enchanté : +6 à la puissance des sorts"
+    }
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 22412
+   },
+   {
+    "slot": "chest",
+    "itemId": 14136,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "waist",
+    "itemId": 278659
+   },
+   {
+    "slot": "legs",
+    "itemId": 12965,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "feet",
+    "itemId": 18102,
+    "enchant": {
+     "en": "Enchanted: Stamina +7",
+     "fr": "Enchanté : Endurance +7"
+    }
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226907
+   },
+   {
+    "slot": "hands",
+    "itemId": 226911,
+    "enchant": {
+     "en": "Enchanted: Spell Power +6 and Armor +40",
+     "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 12543
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 22433
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 20534
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13968
+   },
+   {
+    "slot": "back",
+    "itemId": 272411
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13964,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
+   },
+   {
+    "slot": "off_hand",
+    "itemId": 18762
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22408
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/58/8708666-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 88659326,
+  "slug": "ohom-ohoo",
+  "name": "Ohom",
+  "surname": "Ohoo",
+  "level": 60,
+  "rank": 8,
+  "classId": 11,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Balance",
+     "fr": "Equilibre"
+    },
+    "points": 9
+   },
+   {
+    "name": {
+     "en": "Feral Combat",
+     "fr": "Combat farouche"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 10
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 4,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 12587
+   },
+   {
+    "slot": "neck",
+    "itemId": 19491
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 12927
+   },
+   {
+    "slot": "chest",
+    "itemId": 252484
+   },
+   {
+    "slot": "waist",
+    "itemId": 272396
+   },
+   {
+    "slot": "legs",
+    "itemId": 15065
+   },
+   {
+    "slot": "feet",
+    "itemId": 16711
+   },
+   {
+    "slot": "wrist",
+    "itemId": 226788
+   },
+   {
+    "slot": "hands",
+    "itemId": 16712,
+    "enchant": {
+     "en": "Enchanted: Lotus Claw",
+     "fr": "Enchanté : Griffe du lotus"
+    }
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 272408
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 19325
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 11819
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 13965
+   },
+   {
+    "slot": "back",
+    "itemId": 13340
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 19323,
+    "enchant": {
+     "en": "Enchanted: Agility +25",
+     "fr": "Enchanté : Agilité +25"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22397
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/126/88659326-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ },
+ {
+  "id": 904798,
+  "slug": "xprit-fury",
+  "name": "Xprit",
+  "surname": "Fury",
+  "level": 60,
+  "rank": 6,
+  "classId": 7,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Elemental Combat",
+     "fr": "Combat élémentaire"
+    },
+    "points": 11
+   },
+   {
+    "name": {
+     "en": "Enhancement",
+     "fr": "Amélioration"
+    },
+    "points": 29
+   },
+   {
+    "name": {
+     "en": "Restoration",
+     "fr": "Restauration"
+    },
+    "points": 11
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [],
+   "hit": {
+    "any": 5,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 12587
+   },
+   {
+    "slot": "neck",
+    "itemId": 12929
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 13257
+   },
+   {
+    "slot": "chest",
+    "itemId": 276739
+   },
+   {
+    "slot": "waist",
+    "itemId": 13252
+   },
+   {
+    "slot": "legs",
+    "itemId": 14638
+   },
+   {
+    "slot": "feet",
+    "itemId": 10846
+   },
+   {
+    "slot": "wrist",
+    "itemId": 274599
+   },
+   {
+    "slot": "hands",
+    "itemId": 20369
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 12543
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 10780
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 13213
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 270275
+   },
+   {
+    "slot": "back",
+    "itemId": 18734
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 274270,
+    "enchant": {
+     "en": "Windfury 4",
+     "fr": "Furie-des-vents 4"
+    }
+   },
+   {
+    "slot": "ranged",
+    "itemId": 22395
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/94/904798-avatar.jpg",
+  "updatedAt": "2026-12-18T18:29:12.910Z",
+  "stale": false
+ }
+]
