@@ -4,7 +4,7 @@ import { nightRows } from "../../../shared/recap";
 import { useData } from "../data";
 import { useI18n } from "../i18n";
 import { href } from "../router";
-import { Empty, ext, LoadError, Loading, Meter, PageTitle, Parse, RaiderName, SortHeader, Tip } from "../components";
+import { Empty, ext, LoadError, Loading, Meter, PageTitle, Parse, RaiderName, SortHeader, Tip } from "../ui";
 import { bossName, compare, fmtDate, fmtDuration, fmtTime, zoneOf } from "../lib";
 import { Legend } from "./Parses";
 
@@ -33,7 +33,7 @@ export function Nights({ summary }: { summary: Summary }) {
             {summary.nights.map((n) => {
               const zone = zoneOf(summary, n.zone);
               return (
-                <tr key={n.code} className="border-b border-rule/60 hover:bg-dusk/60">
+                <tr key={n.code} className="border-b border-rule/60 hover:bg-panel/60">
                   <td className="px-2 py-2.5">
                     <a href={href("nights", n.code)} className="font-medium text-moonlight hover:underline">{fmtDate(n.start, lang)}</a>
                     <span className="ml-2 text-[13px] text-haze">{fmtTime(n.start, lang)}</span>
@@ -119,7 +119,7 @@ export function Night({ code, summary }: { code: string; summary: Summary }) {
                   key={p.id}
                   href={`${night.url}#fight=${p.id}`}
                   {...ext}
-                  className={`rounded-full px-2 py-0.5 text-[13px] tabular-nums ring-1 hover:bg-dusk-2 ${p.kill ? "text-moonwell ring-moonwell/40" : "text-haze ring-rule"}`}
+                  className={`rounded-full px-2 py-0.5 text-[13px] tabular-nums ring-1 hover:bg-panel-2 ${p.kill ? "text-moonwell ring-moonwell/40" : "text-haze ring-rule"}`}
                   title={p.kill ? t("nights.killIn", { t: fmtDuration(p.duration) }) : t("nights.wipeAt", { pct: p.bossPct ?? "?", t: fmtDuration(p.duration) })}
                 >
                   {p.kill ? `✓ ${fmtDuration(p.duration)}` : `${p.bossPct ?? "?"}%`}
@@ -155,7 +155,7 @@ export function Night({ code, summary }: { code: string; summary: Summary }) {
               </thead>
               <tbody>
                 {parseRows.map((x) => (
-                  <tr key={x.raider.key} className="border-b border-rule/60 hover:bg-dusk/60">
+                  <tr key={x.raider.key} className="border-b border-rule/60 hover:bg-panel/60">
                     <td className="sticky left-0 z-10 max-w-[200px] bg-night px-2 py-2"><RaiderName raider={x.raider} /></td>
                     <td className="px-2 py-2 text-right text-[1.1rem]"><Parse value={x.avg} /></td>
                     {kills.map((p) => {
@@ -165,7 +165,7 @@ export function Night({ code, summary }: { code: string; summary: Summary }) {
                           {d && typeof d.parse === "number" ? (
                             <Tip content={<span>{pick(bossName(summary, p.boss))}: <Parse value={d.parse} /> · {Math.round(d.amount ?? 0)} {d.metric}{d.ilvl ? ` · ilvl ${d.ilvl}` : ""}{d.death ? <><br />{t("nights.diedAt", { t: fmtDuration(d.death.t) })}{d.death.by ? ` (${d.death.by})` : ""}</> : null}</span>}>
                               <Parse value={d.parse} />
-                              {d.death ? <span className="ml-0.5 text-[11px] text-[#ef9a9a]" aria-label={t("nights.died")}>†</span> : null}
+                              {d.death ? <span className="ml-0.5 text-[11px] text-loss" aria-label={t("nights.died")}>†</span> : null}
                             </Tip>
                           ) : (
                             <span className="text-haze/40">·</span>
@@ -200,14 +200,14 @@ export function Night({ code, summary }: { code: string; summary: Summary }) {
             </thead>
             <tbody>
               {consRows.map((x) => (
-                <tr key={x.raider.key} className="border-b border-rule/60 hover:bg-dusk/60">
+                <tr key={x.raider.key} className="border-b border-rule/60 hover:bg-panel/60">
                   <td className="sticky left-0 z-10 max-w-[220px] bg-night px-2 py-2"><RaiderName raider={x.raider} /></td>
                   <td className="px-2 py-2 text-[14px]"><Meter value={x.score} /></td>
                   {summary.required.map((req) => {
                     const n = x.met[req] ?? 0;
                     const low = x.counted > 0 && n / x.counted < 0.7;
                     return (
-                      <td key={req} className={`px-2 py-2 text-right tabular-nums ${low ? "text-[#ef9a9a]" : ""}`}>
+                      <td key={req} className={`px-2 py-2 text-right tabular-nums ${low ? "text-loss" : ""}`}>
                         {x.counted ? <>{n}<span className={low ? "" : "text-haze"}>/{x.counted}</span></> : <span className="text-haze/60">–</span>}
                       </td>
                     );

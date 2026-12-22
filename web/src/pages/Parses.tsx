@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import type { Role, Summary } from "../../../shared/types";
 import { useI18n } from "../i18n";
-import { Empty, PageTitle, Parse, RaiderName, Segmented, SortHeader, Tip } from "../components";
+import { Empty, PageTitle, Parse, RaiderName, Segmented, SortHeader, Tip } from "../ui";
 import { compare, fmtDate, fmtNumber, parseColor, perfAvg, ROLES } from "../lib";
 
 type Stat = "best" | "median" | "last";
@@ -71,7 +71,7 @@ export function Parses({ summary }: { summary: Summary }) {
             </thead>
             <tbody>
               {rows.map((r) => (
-                <tr key={r.key} className="border-b border-rule/60 hover:bg-dusk/60">
+                <tr key={r.key} className="border-b border-rule/60 hover:bg-panel/60">
                   <td className="sticky left-0 z-10 max-w-[200px] bg-night px-2 py-2"><RaiderName raider={r} /></td>
                   <td className="px-2 py-2 text-right text-[1.15rem]"><Parse value={perfAvg(r, ids, stat)} /></td>
                   {bosses.map((b) => {

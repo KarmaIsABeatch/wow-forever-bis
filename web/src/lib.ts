@@ -4,34 +4,7 @@ import type { Lang } from "./i18n";
 
 export { weekDelta } from "../../shared/recap";
 
-/** WoW class colours, by Warcraft Logs class name. Shaman blue is lightened so names stay readable at night. */
-const CLASS_COLORS: Record<string, string> = {
-  Warrior: "#C69B6D",
-  Paladin: "#F48CBA",
-  Hunter: "#AAD372",
-  Rogue: "#FFF468",
-  Priest: "#FFFFFF",
-  Shaman: "#3D95F5",
-  Mage: "#3FC7EB",
-  Warlock: "#8788EE",
-  Druid: "#FF7C0A",
-};
-export const classColor = (cls: string) => CLASS_COLORS[cls] ?? "#c9cfe6";
-
-/**
- * Warcraft Logs' parse colours, as every raider knows them: grey < 25, green < 50, blue < 75,
- * purple < 95, orange < 99, pink 99, gold 100. Grey, blue and purple are lighter than on the site
- * so the numbers keep a readable contrast on the night background; the number itself is the value.
- */
-export function parseColor(p: number): string {
-  if (p >= 100) return "#e5cc80";
-  if (p >= 99) return "#e268a8";
-  if (p >= 95) return "#ff8000";
-  if (p >= 75) return "#b768ff";
-  if (p >= 50) return "#3d95f5";
-  if (p >= 25) return "#1eff00";
-  return "#9aa1bd";
-}
+export { classColor, parseColor } from "../../shared/colors";
 
 export const ROLES: Role[] = ["tank", "healer", "dps"];
 

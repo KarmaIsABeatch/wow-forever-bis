@@ -1,23 +1,25 @@
 @import "tailwindcss";
 
 /*
- * Minuit = midnight. The page is a night sky (indigo, not black), text is moonlight, and the only
- * ornament is the moon: BiS completion is drawn as a moon phase. Items keep WoW's quality colours
- * and characters their class colours, so the interface itself stays quiet: no boxed cards, hairline
- * rules, sentence-case labels. Moonwell teal marks what you can click.
+ * Minuit = midnight. Deep indigo night, panels a step lighter, moonlight text, and moonwell teal for
+ * what you can click or what is good. Parses keep Warcraft Logs' colours and names their class colours,
+ * so the interface itself stays quiet. Values are mirrored in shared/colors.ts (a test keeps them equal,
+ * and checks every text colour reads at 4.5:1 or more on night, panel and panel-2).
  */
 @theme {
-  --color-night: #10142b;
-  --color-dusk: #171c3a;
-  --color-dusk-2: #1f2550;
+  --color-night: #0c1024;
+  --color-panel: #141a36;
+  --color-panel-2: #1c2349;
   --color-rule: #2a3160;
   --color-moonlight: #e6eaf7;
-  --color-haze: #98a1c6;
+  --color-haze: #a3abcf;
   --color-moonwell: #74dccd;
   --color-moon: #f3e8c2;
   --color-gain: #6be38b;
-  --font-display: "Marcellus", "Palatino Linotype", Palatino, Georgia, serif;
-  --font-sans: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  --color-loss: #ef9a9a;
+  --color-warn: #e8c25a;
+  --font-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Fira Sans", "Segoe UI", system-ui, sans-serif;
 }
 
 html {
@@ -27,20 +29,20 @@ html {
 }
 body {
   min-height: 100vh;
-  /* One soft moonglow behind the header; the rest of the sky stays flat */
-  background:
-    radial-gradient(56rem 28rem at 88% -12%, rgb(243 232 194 / 0.075), transparent 62%),
-    var(--color-night);
-  font-size: 1.0625rem;
+  background: var(--color-night);
+  font-size: 1rem;
   line-height: 1.5;
-  /* Alegreya's figures are old-style by default: numbers in tables read better lining */
-  font-feature-settings: "lnum" 1;
+}
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 :focus-visible {
   outline: 2px solid var(--color-moonwell);
   outline-offset: 2px;
-  border-radius: 3px;
+  border-radius: 4px;
 }
 ::selection { background: rgb(116 220 205 / 0.3); }
 
@@ -52,32 +54,24 @@ body {
   }
 }
 
-/* Item icons: a black inner edge and a quality-coloured frame, like the game's bags */
-.icon-frame {
-  border: 1px solid;
-  box-shadow: inset 0 0 0 1px #000;
-  border-radius: 3px;
-}
-
-/* The game's tooltip: near-opaque night with a silver edge */
+/* Tooltips: near-opaque night with a light edge */
 .tooltip {
   background: rgb(9 12 28 / 0.97);
   border: 1px solid #6d7699;
-  border-radius: 4px;
+  border-radius: 8px;
   box-shadow: 0 10px 30px rgb(0 0 0 / 0.55);
 }
 
-/* The one moment of motion: the hero moon rises into its phase when a character page opens */
-@keyframes moonrise {
-  from { opacity: 0; transform: translateY(6px) scale(0.96); }
-  to { opacity: 1; transform: none; }
-}
-.moonrise { animation: moonrise 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-
-/* Horizontal scrollers (boss list on phones) without a visible scrollbar */
+/* Horizontal scrollers without a visible scrollbar */
 .scroll-x {
   overflow-x: auto;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
 .scroll-x::-webkit-scrollbar { display: none; }
+
+/* <details> sections: our own chevron instead of the browser's marker */
+details > summary { list-style: none; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] > summary .chevron { transform: rotate(90deg); }
+.chevron { transition: transform 150ms ease-out; }

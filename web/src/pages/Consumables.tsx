@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import type { ConsumableKind, Role, Summary } from "../../../shared/types";
 import { useI18n } from "../i18n";
-import { Meter, PageTitle, RaiderName, Segmented, SortHeader } from "../components";
+import { Meter, PageTitle, RaiderName, Segmented, SortHeader } from "../ui";
 import { compare, ROLES } from "../lib";
 
 type Key = "name" | "score" | "flaskOrElixir" | "food" | "weapon" | "potions" | "extras" | "pulls";
@@ -71,11 +71,11 @@ export function Consumables({ summary }: { summary: Summary }) {
           </thead>
           <tbody>
             {rows.map((r) => (
-              <tr key={r.key} className="border-b border-rule/60 hover:bg-dusk/60">
+              <tr key={r.key} className="border-b border-rule/60 hover:bg-panel/60">
                 <td className="sticky left-0 z-10 max-w-[220px] bg-night px-2 py-2"><RaiderName raider={r} /></td>
                 <td className="px-2 py-2"><Meter value={r.consumables.score} /></td>
                 {req.map((q) => (
-                  <td key={q} className={`px-2 py-2 text-right tabular-nums ${(r.consumables[q] ?? 100) < 70 ? "text-[#ef9a9a]" : ""}`}>
+                  <td key={q} className={`px-2 py-2 text-right tabular-nums ${(r.consumables[q] ?? 100) < 70 ? "text-loss" : ""}`}>
                     {r.consumables[q] ?? "–"}%
                   </td>
                 ))}
@@ -103,7 +103,7 @@ export function Consumables({ summary }: { summary: Summary }) {
                     <li key={x.key} className="grid grid-cols-[1fr_auto] items-center gap-x-3 text-[15px]">
                       <span className="truncate">{x.name}</span>
                       <span className="text-right text-haze tabular-nums">{x.n}</span>
-                      <span className="col-span-2 h-1 overflow-hidden rounded-full bg-dusk-2" aria-hidden>
+                      <span className="col-span-2 h-1 overflow-hidden rounded-full bg-panel-2" aria-hidden>
                         <span className="block h-full rounded-full bg-moonwell/70" style={{ width: `${(100 * x.n) / max}%` }} />
                       </span>
                     </li>

@@ -3,8 +3,8 @@ import type { RaiderSummary, Role, Summary } from "../../../shared/types";
 import { useI18n } from "../i18n";
 import { href } from "../router";
 import {
-  Delta, Empty, Meter, PageTitle, Parse, RaiderName, Segmented, SortHeader, Sparkline, StatTile, Tip,
-} from "../components";
+  Delta, Empty, Meter, PageTitle, Parse, RaiderName, Segmented, SortHeader, Sparkline, Kpi, Tip,
+} from "../ui";
 import { bossesOf, compare, fmtDate, perfAvg, ROLES, weekDelta, zoneOf } from "../lib";
 
 type Key = "name" | "best" | "median" | "trend" | "kills" | "ilvl" | "cons" | "nights" | "deaths";
@@ -53,19 +53,11 @@ export function Overview({ summary }: { summary: Summary }) {
           </a>
         </h2>
         <div className="grid grid-cols-2 gap-x-8 gap-y-5 sm:grid-cols-4">
-          <StatTile label={t("overview.kills")} sub={t("overview.pulls", { n: last.pulls })}>
-            {last.kills}
-            <span className="text-[1rem] text-haze"> / {lastZone?.bosses.length ?? "?"}</span>
-          </StatTile>
-          <StatTile label={t("overview.avgParse")} sub={t("overview.avgParseSub")}>
-            <Parse value={last.avgParse} />
-          </StatTile>
-          <StatTile label={t("overview.consumables")} sub={t("overview.consumablesSub")}>
-            {last.consumables === null ? "–" : `${last.consumables}%`}
-          </StatTile>
-          <StatTile label={t("overview.deaths")} sub={t("overview.raiders", { n: last.raiders })}>
-            {last.deathsOnKills}
-          </StatTile>
+          <Kpi label={t("overview.kills")} sub={t("overview.pulls", { n: last.pulls })} value={<>{last.kills}
+            <span className="text-[1rem] text-haze"> / {lastZone?.bosses.length ?? "?"}</span></>} />
+          <Kpi label={t("overview.avgParse")} sub={t("overview.avgParseSub")} value={<><Parse value={last.avgParse} /></>} />
+          <Kpi label={t("overview.consumables")} sub={t("overview.consumablesSub")} value={<>{last.consumables === null ? "–" : `${last.consumables}%`}</>} />
+          <Kpi label={t("overview.deaths")} sub={t("overview.raiders", { n: last.raiders })} value={<>{last.deathsOnKills}</>} />
         </div>
       </section>
 
@@ -103,7 +95,7 @@ export function Overview({ summary }: { summary: Summary }) {
             </thead>
             <tbody>
               {rows.map(({ r, best, median }, i) => (
-                <tr key={r.key} className="border-b border-rule/60 hover:bg-dusk/60">
+                <tr key={r.key} className="border-b border-rule/60 hover:bg-panel/60">
                   <td className="hidden px-2 py-2 text-[13px] text-haze tabular-nums sm:table-cell">{i + 1}</td>
                   <td className="sticky left-0 z-10 max-w-[220px] bg-night px-2 py-2"><RaiderName raider={r} /></td>
                   <td className="px-2 py-2 text-right text-[1.15rem]"><Parse value={best} /></td>

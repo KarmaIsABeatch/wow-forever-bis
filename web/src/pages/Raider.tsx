@@ -4,7 +4,7 @@ import { raidWeek, raidWeekStart } from "../../../shared/weeks";
 import { useData } from "../data";
 import { useI18n } from "../i18n";
 import { href } from "../router";
-import { Empty, Floating, LoadError, Loading, Meter, Parse, RoleIcon, specLabel, StatTile } from "../components";
+import { Empty, Floating, LoadError, Loading, Meter, Parse, RoleIcon, specLabel, Kpi } from "../ui";
 import { bossesOf, bossName, classColor, fmtDate, fmtDay, fmtNumber, fmtWeek, perfAvg, zoneOf } from "../lib";
 import { Legend } from "./Parses";
 
@@ -52,13 +52,11 @@ export function Raider({ id, summary }: { id: string; summary: Summary }) {
       </div>
 
       <div className="mb-10 grid grid-cols-2 gap-x-8 gap-y-5 sm:grid-cols-5">
-        <StatTile label={t("col.bestAvg")} sub={t("raider.allRaids")}><Parse value={perfAvg(raider, all, "best")} /></StatTile>
-        <StatTile label={t("col.medianAvg")} sub={t("raider.allRaids")}><Parse value={perfAvg(raider, all, "median")} /></StatTile>
-        <StatTile label={t("col.kills")} sub={t("raider.bosses", { n: Object.keys(raider.bosses).length })}>{raider.kills}</StatTile>
-        <StatTile label={t("col.consumables")} sub={t("raider.pulls", { n: raider.consumables.pulls })}>
-          {raider.consumables.score === null ? "–" : `${raider.consumables.score}%`}
-        </StatTile>
-        <StatTile label={t("col.deaths")} sub={t("raider.firstDeaths", { n: raider.deaths.first })}>{raider.deaths.onKills}</StatTile>
+        <Kpi label={t("col.bestAvg")} sub={t("raider.allRaids")} value={<><Parse value={perfAvg(raider, all, "best")} /></>} />
+        <Kpi label={t("col.medianAvg")} sub={t("raider.allRaids")} value={<><Parse value={perfAvg(raider, all, "median")} /></>} />
+        <Kpi label={t("col.kills")} sub={t("raider.bosses", { n: Object.keys(raider.bosses).length })} value={<>{raider.kills}</>} />
+        <Kpi label={t("col.consumables")} sub={t("raider.pulls", { n: raider.consumables.pulls })} value={<>{raider.consumables.score === null ? "–" : `${raider.consumables.score}%`}</>} />
+        <Kpi label={t("col.deaths")} sub={t("raider.firstDeaths", { n: raider.deaths.first })} value={<>{raider.deaths.onKills}</>} />
       </div>
 
       <section aria-labelledby="progress" className="mb-12">
@@ -145,14 +143,14 @@ export function Raider({ id, summary }: { id: string; summary: Summary }) {
             </thead>
             <tbody>
               {detail.nights.map((n) => (
-                <tr key={n.code} className="border-b border-rule/60 hover:bg-dusk/60">
+                <tr key={n.code} className="border-b border-rule/60 hover:bg-panel/60">
                   <td className="px-2 py-2"><a href={href("nights", n.code)} className="hover:underline">{fmtDate(n.date, lang)}</a></td>
                   <td className="px-2 py-2">{pick(zoneOf(summary, n.zone)?.name) || "?"}</td>
                   <td className="hidden px-2 py-2 text-right tabular-nums sm:table-cell">{n.kills}</td>
                   <td className="px-2 py-2 text-right"><Parse value={n.avgParse} /></td>
                   <td className="px-2 py-2 text-[14px]"><Meter value={n.score} /></td>
                   {summary.required.map((r) => (
-                    <td key={r} className={`hidden px-2 py-2 text-right tabular-nums md:table-cell ${(n.met[r] ?? 100) < 70 ? "text-[#ef9a9a]" : ""}`}>{n.score === null ? "–" : `${n.met[r] ?? 0}%`}</td>
+                    <td key={r} className={`hidden px-2 py-2 text-right tabular-nums md:table-cell ${(n.met[r] ?? 100) < 70 ? "text-loss" : ""}`}>{n.score === null ? "–" : `${n.met[r] ?? 0}%`}</td>
                   ))}
                   <td className="hidden px-2 py-2 text-right tabular-nums sm:table-cell">{n.potions}</td>
                   <td className="hidden px-2 py-2 text-right tabular-nums sm:table-cell">{n.deaths}</td>

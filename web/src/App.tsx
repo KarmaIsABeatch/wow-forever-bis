@@ -3,7 +3,7 @@ import { useI18n, type Lang } from "./i18n";
 import { href, useRoute } from "./router";
 import { useData } from "./data";
 import type { Meta, Summary } from "../../shared/types";
-import { ext, LoadError, Loading, Moon, TimeAgo } from "./components";
+import { ext, LoadError, Loading, Moon, TimeAgo } from "./ui";
 import { Overview } from "./pages/Overview";
 import { Parses } from "./pages/Parses";
 import { Consumables } from "./pages/Consumables";
