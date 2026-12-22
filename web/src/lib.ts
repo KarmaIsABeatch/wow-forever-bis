@@ -2,6 +2,8 @@
 import type { RaiderSummary, Role, Summary, Zone } from "../../shared/types";
 import type { Lang } from "./i18n";
 
+export { weekDelta } from "../../shared/recap";
+
 /** WoW class colours, by Warcraft Logs class name. Shaman blue is lightened so names stay readable at night. */
 const CLASS_COLORS: Record<string, string> = {
   Warrior: "#C69B6D",
@@ -62,13 +64,6 @@ export function perfAvg(r: RaiderSummary, bosses: number[], stat: "best" | "medi
   const xs = bosses.map((b) => r.bosses[b]?.[stat]).filter((x): x is number => typeof x === "number");
   const m = mean(xs);
   return m === null ? null : Math.round(m * 10) / 10;
-}
-
-/** Change of the weekly average parse: latest raid week against the one before. */
-export function weekDelta(r: RaiderSummary): number | null {
-  const w = r.weeks;
-  if (w.length < 2) return null;
-  return Math.round((w[w.length - 1].avg - w[w.length - 2].avg) * 10) / 10;
 }
 
 export function bossName(summary: Summary, id: number) {

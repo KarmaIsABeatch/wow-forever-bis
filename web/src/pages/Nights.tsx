@@ -1,10 +1,11 @@
 import { useMemo, useState } from "react";
 import type { NightDetail, Requirement, Summary } from "../../../shared/types";
+import { nightRows } from "../../../shared/recap";
 import { useData } from "../data";
 import { useI18n } from "../i18n";
 import { href } from "../router";
 import { Empty, ext, LoadError, Loading, Meter, PageTitle, Parse, RaiderName, SortHeader, Tip } from "../components";
-import { bossName, compare, fmtDate, fmtDuration, fmtTime, mean, zoneOf } from "../lib";
+import { bossName, compare, fmtDate, fmtDuration, fmtTime, zoneOf } from "../lib";
 import { Legend } from "./Parses";
 
 /** Every raid night in the logs, newest first. */
@@ -68,30 +69,7 @@ export function Night({ code, summary }: { code: string; summary: Summary }) {
   const [sortC, setSortC] = useState<Sort>({ key: "score", dir: 1 });
 
   const kills = night?.pulls.filter((p) => p.kill) ?? [];
-  const rows = useMemo(() => {
-    if (!night) return [];
-    return night.raiders.map((r) => {
-      const mine = night.pulls.map((p) => ({ p, d: p.raiders[r.key] })).filter((x) => x.d);
-      const counted = mine.filter((x) => x.p.counted && (Object.keys(x.d!.used).length || x.d!.missing.length));
-      const parses = mine.filter((x) => x.p.kill && typeof x.d!.parse === "number").map((x) => x.d!.parse!);
-      const met: Partial<Record<Requirement, number>> = {};
-      for (const req of summary.required) met[req] = counted.filter((x) => !x.d!.missing.includes(req)).length;
-      const scores = counted.map((x) => (100 * (summary.required.length - x.d!.missing.length)) / (summary.required.length || 1));
-      const potions = counted.reduce((s, x) => s + Object.entries(x.d!.used).filter(([k]) => summary.consumables[k]?.kind === "potion").reduce((a, [, n]) => a + n, 0), 0);
-      const deaths = mine.filter((x) => x.d!.death);
-      return {
-        r,
-        byBoss: new Map(mine.filter((x) => x.p.kill).map((x) => [x.p.id, x.d!])),
-        avg: parses.length ? Math.round(mean(parses)! * 10) / 10 : null,
-        score: scores.length ? Math.round(mean(scores)!) : null,
-        counted: counted.length,
-        met,
-        potions,
-        deaths: deaths.length,
-        firsts: deaths.filter((x) => x.d!.death!.first).length,
-      };
-    });
-  }, [night, summary.required, summary.consumables]);
+  const rows = useMemo(() => (night ? nightRows(night, summary.required, summary.consumables) : []), [night, summary.required, summary.consumables]);
   type Row = (typeof rows)[number];
   const sorted = (s: Sort, value: (x: Row) => string | number | null) =>
     [...rows].sort((a, b) => compare(a, b, value, s.key === "name" ? (s.dir === -1 ? 1 : -1) : s.dir));
@@ -107,12 +85,12 @@ export function Night({ code, summary }: { code: string; summary: Summary }) {
     else groups.push({ boss: p.boss, pulls: [p] });
   }
   const parseRows = sorted(sortP, (x) => {
-    if (sortP.key === "name") return x.r.name;
+    if (sortP.key === "name") return x.raider.name;
     if (sortP.key === "avg") return x.avg;
-    return x.byBoss.get(Number(sortP.key))?.parse ?? null;
+    return x.byPull.get(Number(sortP.key))?.parse ?? null;
   });
   const consRows = sorted(sortC, (x) => {
-    if (sortC.key === "name") return x.r.name;
+    if (sortC.key === "name") return x.raider.name;
     if (sortC.key === "score" || sortC.key === "potions" || sortC.key === "deaths") return x[sortC.key];
     return x.counted ? (x.met[sortC.key as Requirement] ?? 0) / x.counted : null;
   });
@@ -177,11 +155,11 @@ export function Night({ code, summary }: { code: string; summary: Summary }) {
               </thead>
               <tbody>
                 {parseRows.map((x) => (
-                  <tr key={x.r.key} className="border-b border-rule/60 hover:bg-dusk/60">
-                    <td className="sticky left-0 z-10 max-w-[200px] bg-night px-2 py-2"><RaiderName raider={x.r} /></td>
+                  <tr key={x.raider.key} className="border-b border-rule/60 hover:bg-dusk/60">
+                    <td className="sticky left-0 z-10 max-w-[200px] bg-night px-2 py-2"><RaiderName raider={x.raider} /></td>
                     <td className="px-2 py-2 text-right text-[1.1rem]"><Parse value={x.avg} /></td>
                     {kills.map((p) => {
-                      const d = x.byBoss.get(p.id);
+                      const d = x.byPull.get(p.id);
                       return (
                         <td key={p.id} className="px-1.5 py-2">
                           {d && typeof d.parse === "number" ? (
@@ -222,8 +200,8 @@ export function Night({ code, summary }: { code: string; summary: Summary }) {
             </thead>
             <tbody>
               {consRows.map((x) => (
-                <tr key={x.r.key} className="border-b border-rule/60 hover:bg-dusk/60">
-                  <td className="sticky left-0 z-10 max-w-[220px] bg-night px-2 py-2"><RaiderName raider={x.r} /></td>
+                <tr key={x.raider.key} className="border-b border-rule/60 hover:bg-dusk/60">
+                  <td className="sticky left-0 z-10 max-w-[220px] bg-night px-2 py-2"><RaiderName raider={x.raider} /></td>
                   <td className="px-2 py-2 text-[14px]"><Meter value={x.score} /></td>
                   {summary.required.map((req) => {
                     const n = x.met[req] ?? 0;
