@@ -5,8 +5,9 @@ import { useI18n } from "../i18n";
 import { useMe } from "../me";
 import { href } from "../router";
 import { useSite } from "../site";
-import { BisMark, Empty, ItemCard, ItemIcon, ItemLink, ItemMini, PageTitle, RaiderLink, rankedByLevel, Rich, Sources, useItemKind, useSpecName, useTitle, Worth } from "../ui";
+import { BisMark, Empty, ItemCard, ItemIcon, ItemLink, ItemMini, PageTitle, RaiderLink, Rich, Sources, Stale, useItemKind, useSpecName, useTitle, Worth } from "../ui";
 import { classColor, qualityColor } from "../../../shared/colors";
+import { rankedByLevel, statsMissing } from "../../../shared/demand";
 import { CLASSES } from "../../../shared/gamedata";
 import { listedBy, topShares } from "../../../shared/lists";
 import type { Candidate, Item, TopGearFile } from "../../../shared/types";
@@ -34,7 +35,7 @@ export function ItemPage({ id }: { id: number }) {
 
 function Sheet({ item }: { item: Item }) {
   const { t, pick } = useI18n();
-  const { loot, demand } = useSite();
+  const { loot, demand, items } = useSite();
   const kind = useItemKind();
   useTitle(pick(item.name));
   const drops = useMemo(() => loot.flatMap((r) => r.bosses.flatMap((b) => b.items)), [loot]);
@@ -60,7 +61,7 @@ function Sheet({ item }: { item: Item }) {
           </Part>
         </div>
         <div className="space-y-12 lg:col-start-2 lg:row-span-2 lg:row-start-1">
-          <Ranking item={item} want={want} />
+          <Ranking item={item} want={want} unknown={statsMissing({ itemId: item.id, tokenFor }, items)} />
           {worn.length ? <WornBy ids={worn} /> : null}
         </div>
         <div className="space-y-8 lg:col-start-1 lg:row-start-2">
@@ -90,7 +91,8 @@ function TokenNote({ id }: { id: number }) {
 
 // ---- Who should get it ----------------------------------------------------------------
 
-function Ranking({ item, want }: { item: Item; want: Candidate[] }) {
+/** `unknown`: some of its stats aren't known, so an empty list doesn't mean that nobody needs it. */
+function Ranking({ item, want, unknown }: { item: Item; want: Candidate[]; unknown: boolean }) {
   const { t } = useI18n();
   const { raiders, items } = useSite();
   const [me] = useMe();
@@ -110,7 +112,7 @@ function Ranking({ item, want }: { item: Item; want: Candidate[] }) {
             <button type="button" className="button button-quiet mt-4" onClick={() => setAll(true)}>{t("list.all", { n: want.length })}</button>
           )}
         </>
-      ) : <p className="mt-2 text-haze">{t("item.nobody")}</p>}
+      ) : <p data-no-stats={unknown || undefined} className="mt-2 max-w-prose text-haze">{t(unknown ? "item.noStats" : "item.nobody")}</p>}
     </section>
   );
 }
@@ -127,6 +129,7 @@ function Row({ itemId, want, place, mine }: { itemId: number; want: Candidate; p
         {specName(r.specKey, r.classId)}
         {want.piece ? <span className="block">{t("item.takes", { item: pick(items[want.piece]?.name) })}</span> : null}
         {r.recent ? <span className="block">{t("item.recent", { n: r.recent })}</span> : null}
+        <Stale raider={r} />
       </RaiderLink>
       <span className="hidden items-center gap-2 text-[0.9375rem] text-haze xl:flex">
         {want.replaces.length ? <>{t("up.replaces")} {want.replaces.map((id) => <ItemMini key={id} id={id} size={32} />)}</> : null}
@@ -184,18 +187,18 @@ function Elsewhere({ item }: { item: Item }) {
   const shares = top ? topShares(item.id, top).slice(0, 8) : [];
   const spec = (key: string, list?: string) => {
     const name = specName(key, bis[key].classId);
-    return <a href={href("bis", key)} className="font-medium underline-offset-4 hover:underline" style={{ color: classColor(bis[key].classId) }}>{list ? t("item.otherList", { spec: name, list }) : name}</a>;
+    return <a href={href("bis", key)} className="flex min-h-11 items-center font-medium underline-offset-4 hover:underline lg:min-h-8" style={{ color: classColor(bis[key].classId) }}>{list ? t("item.otherList", { spec: name, list }) : name}</a>;
   };
   return (
     <>
       {lists.length ? (
         <Part title={t("item.lists")}>
-          <ul>{lists.map((l) => <li key={l.spec} className="py-1">{spec(l.spec, l.list && pick(l.list))}</li>)}</ul>
+          <ul>{lists.map((l) => <li key={l.spec}>{spec(l.spec, l.list && pick(l.list))}</li>)}</ul>
         </Part>
       ) : null}
       {shares.length ? (
         <Part title={t("item.top")} note={t("item.topNote")}>
-          <ul>{shares.filter((s) => bis[s.spec]).map((s) => <li key={s.spec} className="flex justify-between gap-4 py-1">{spec(s.spec)}<span>{pct(s.share)}</span></li>)}</ul>
+          <ul>{shares.filter((s) => bis[s.spec]).map((s) => <li key={s.spec} className="flex items-center justify-between gap-4">{spec(s.spec)}<span>{pct(s.share)}</span></li>)}</ul>
         </Part>
       ) : null}
     </>

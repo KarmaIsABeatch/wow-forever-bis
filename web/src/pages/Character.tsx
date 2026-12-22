@@ -54,10 +54,11 @@ function Header({ raider, data }: { raider: RosterEntry; data: CharacterData | n
     <header className="flex flex-col gap-x-12 gap-y-6 lg:flex-row lg:items-start lg:justify-between">
       <div className="flex items-start gap-4 sm:gap-5">
         <Avatar raider={raider} size={76} />
-        <div>
+        <div className="min-w-0">
           <h1 className="text-title" style={{ color: classColor(raider.classId) }}>{fullName(raider)}</h1>
           <p className="mt-1">{specName(raider.specKey, raider.classId)}{raider.ilvl ? `, ${t("me.level", { n: raider.ilvl })}` : ""}</p>
           {talents.length ? <p className="text-[0.9375rem] text-haze">{t("char.talents", { list: talents.map((p) => `${pick(p.name)} ${p.points}`).join(", ") })}</p> : null}
+          {data?.otherSpecGear ? <p data-other-spec className="mt-1 max-w-prose text-[0.9375rem] text-warn">{t("char.otherSpecGear")}</p> : null}
           {raider.stale ? <p className="mt-1 text-[0.9375rem] text-warn">{t("char.stale")} <TimeAgo iso={raider.updatedAt} /></p> : null}
           <ThisIsMe id={raider.id} />
         </div>

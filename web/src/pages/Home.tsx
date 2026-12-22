@@ -195,8 +195,8 @@ function News() {
           <h3 className="mb-1 text-haze">{date(list[0].at, { weekday: "long", day: "numeric", month: "long" })}</h3>
           <ul className="grid gap-x-14 lg:grid-cols-2">
             {list.map((n) => (
-              <li key={`${n.c}-${n.item}`} className="flex items-center justify-between gap-3 border-t border-rule/75 py-2">
-                <ItemLink id={n.item}><RaiderLink raider={raiders.get(n.c)!} /></ItemLink>
+              <li key={`${n.c}-${n.item}`} className="flex items-center justify-between gap-3 border-t border-rule/75 py-2 max-lg:pb-0">
+                <ItemLink id={n.item}><RaiderLink raider={raiders.get(n.c)!} className="max-lg:min-h-11" /></ItemLink>
                 {n.bis ? <BisMark /> : null}
               </li>
             ))}

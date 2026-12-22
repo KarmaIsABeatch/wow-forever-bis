@@ -43,7 +43,7 @@ test("every slot, stat and source of the data has a name", () => {
   for (const i of items) {
     const group = slotGroupOf(i.inventoryType);
     if (group) need(group === "weapons" || group === "ranged" ? `kind.${i.inventoryType}` : `slot.${group}`);
-    if (group && i.itemClass === 2 && i.subclassName.en) need(`weapon.${i.itemSubclass}`);
+    if (group && i.itemClass === 2 && i.subclassName.en && i.inventoryType !== "THROWN") need(`weapon.${i.itemSubclass}`);
     for (const s of i.sources ?? []) need(`source.${s.type}`);
     for (const stat of Object.keys(i.stats)) {
       const [what, foe] = stat.replace(/^BONUS_STAT_/, "").split("_VS_");

@@ -17,8 +17,13 @@ export function Floating({ anchor, children, onClose }: { anchor: Element | null
     setPos({ left, top });
   }, [anchor]);
   useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("scroll", onClose, { once: true, passive: true });
-    return () => window.removeEventListener("scroll", onClose);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("scroll", onClose);
+      window.removeEventListener("keydown", onKey);
+    };
   }, [onClose]);
   return createPortal(
     <div

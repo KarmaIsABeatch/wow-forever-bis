@@ -31,8 +31,14 @@ test("words of two languages don't mix into one match", () => {
 
 test("names that start with the search come first, then words that do, then the rest", () => {
   assert.deepEqual(ids("king"), ["7", "raid/king", "1"]);
-  assert.deepEqual(ids("wild"), ["3", "raid/king", "1"]);
+  assert.deepEqual(ids("belt"), ["3"]);
   assert.deepEqual(ids("heart"), ["3"]);
+});
+
+test("a boss, a raider or a spec isn't lost among the items: one of its words is enough to come first", () => {
+  assert.deepEqual(ids("wild"), ["raid/king", "3", "1"]);
+  assert.deepEqual(ids("fixture"), ["7"]);
+  assert.deepEqual(ids("ild"), ["raid/king", "3", "1"]);
 });
 
 test("an empty search finds nothing, a long one stops at the limit", () => {

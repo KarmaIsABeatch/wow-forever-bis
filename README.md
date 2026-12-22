@@ -27,7 +27,9 @@ Gear comes from Blizzard's official API every 3 hours. A character changes there
 3. Make your change. Keep the quotes, commas and brackets exactly as they are.
 4. **Commit changes…** → **Commit changes**. The site rebuilds within a few minutes.
 
-If the run in the **Actions** tab turns red, a comma or bracket is missing: paste the file into <https://jsonlint.com> to find it. The site keeps showing the last good version meanwhile.
+If the run in the **Actions** tab turns red, a comma or bracket is missing: the message names the file and the line, and <https://jsonlint.com> finds it too. The site keeps showing the last good version meanwhile.
+
+A green run can still have something to tell you: open it and look for the yellow **To check** notes (a slot name that doesn't exist, a drop nobody describes, a raider in the gear of another spec...).
 
 ---
 
@@ -56,7 +58,7 @@ One file per spec, copied from the **Icy Veins** WoW Forever guides (`source` ha
 ### `loot.json`: what the bosses drop
 Boss loot comes from the **AtlasLoot Forever Edition** addon (`loot-atlasloot.json`, don't edit that one). `loot.json` corrects and completes it:
 - rename a raid or a boss: `{ "id": "hyjal-summit", "name": { "en": "Hyjal Summit", "fr": "Sommet d'Hyjal" } }`
-- add an item to a boss: `{ "id": "onyxia", "items": [12345] }`, and hide a wrong one: `"removeItems": [12345]`
+- add an item to a boss: `{ "id": "onyxia", "items": [12345] }`, and hide a wrong one: `"removeItems": [12345]`. If the site doesn't know the item yet, also describe it under `items` at the end of the file: `"12345": { "name": "Its English name", "slot": "Head, Plate" }`.
 - `tokens`: which pieces each class gets for a tier token.
 
 ### `item-sources.json`: items that no boss drops
@@ -80,6 +82,8 @@ Extra points for one item: `"272439": { "all": 15 }`, or per spec `{ "shaman-res
 ## 3. New loot and item stats: the in-game export
 Blizzard's web API doesn't know the new raid items. Their stats come from the gear our raiders wear, and from a small addon that reads them in game together with AtlasLoot's boss lists. Without it the site still works, but items nobody wears yet say "stats not known yet".
 
+**The spell power of weapons only comes from the addon**: Blizzard leaves it out, even for the weapons our raiders wear. Until an export has it, casters and healers see "gain unknown" for weapons.
+
 **Automatic, for the officer who owns this repository (once):** download [MinuitBisUploader.zip](https://karmaisabeatch.github.io/wow-forever-bis/MinuitBisUploader.zip), unzip it, double-click `Install.bat`, follow its 4 steps. It installs the addon too. From then on, a few minutes after you log out of WoW, the site gets what is new. No window, no admin rights.
 - Keep **AtlasLoot Forever Edition** installed and up to date (the CurseForge app does it).
 - The GitHub key it asks for can only write to this repository, and Windows keeps it encrypted for your user only. It expires after a year: GitHub e-mails you, then make a new one and run `Install.bat` again.
@@ -99,6 +103,9 @@ The file holds no character, account or realm name.
 | Old gear | The player has to log out, then wait for the next refresh or start one. |
 | Wrong spec | `specOverrides` in `guild.json`. |
 | "Stats not known yet" | Nobody in the guild wears it and the export doesn't have it: send a fresh export (section 3). |
+| "Gain unknown" on a weapon | Its spell power, or that of the weapon it replaces, isn't known: send a fresh export (section 3). |
+| "The gear is for another spec than the talents" | They healed in their other gear, or respecced. If they really play the other spec, set it in `specOverrides`. |
+| The run says the roster has only some of our raiders | Blizzard sent half a guild: nothing was changed, the next run tries again. If many people really left, delete `data/raiders.json` and run again. |
 | A boss or an item is missing | Update AtlasLoot, log in, log out. Or add it in `loot.json`. |
 | A BiS list is out of date | Section 2, `bis/<spec>.json`. |
 | The Actions run is red | Click it, then the red step. "Missing BLIZZARD_CLIENT_ID" = the secrets are gone (section 5). A JSON error = a typo in a settings file. |

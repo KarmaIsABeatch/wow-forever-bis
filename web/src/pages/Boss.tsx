@@ -1,13 +1,15 @@
 /** One boss: its items, the most wanted first, and who gains the most from each. */
 import { useMemo } from "react";
+import { useData } from "../data";
 import { useI18n } from "../i18n";
 import { useMe } from "../me";
 import { go, href } from "../router";
 import { findBoss, useSite } from "../site";
-import { Avatar, Empty, fullName, IconChevron, ItemLink, Moon, PageTitle, rankedByLevel, Rich, useItemKind, Worth } from "../ui";
+import { Avatar, Empty, fullName, IconChevron, ItemLink, Moon, PageTitle, Rich, Stale, useItemKind, useSpecName, Worth } from "../ui";
 import { classColor } from "../../../shared/colors";
-import { bossDemand } from "../../../shared/demand";
-import type { Candidate, LootRaid } from "../../../shared/types";
+import { bossDemand, rankedByLevel, sortLoot } from "../../../shared/demand";
+import { topShares } from "../../../shared/lists";
+import type { Candidate, LootRaid, TopGearFile } from "../../../shared/types";
 
 /** Raiders shown under each item; the item's page has them all. */
 const SHOWN = 3;
@@ -30,10 +32,7 @@ export function Boss({ raidId, bossId }: { raidId: string; bossId: string }) {
   const at = raid.bosses.indexOf(boss);
   const s = stats.get(`${raid.id}/${boss.id}`)!;
   const want = (id: number) => demand[id]?.want ?? [];
-  const bis = (id: number) => want(id).filter((w) => w.bis).length;
-  const ids = boss.items.map((e) => e.itemId);
-  const wanted = ids.filter((id) => want(id).length).sort((a, b) => bis(b) - bis(a) || (want(b)[0].gain ?? 0) - (want(a)[0].gain ?? 0));
-  const rest = ids.filter((id) => !want(id).length);
+  const { wanted, unknown, nobody } = sortLoot(boss.items, demand, items);
   return (
     <div data-page="boss" className="page pt-6 lg:pt-10">
       <PageTitle title={pick(boss.name)}>
@@ -43,24 +42,29 @@ export function Boss({ raidId, bossId }: { raidId: string; bossId: string }) {
       <JumpTo raidId={raid.id} bossId={boss.id} />
       <div className="grid items-start gap-x-12 lg:grid-cols-[minmax(0,1fr)_15rem]">
         <div>
-          <p className="max-w-prose text-haze"><Rich text={t("boss.how")} parts={{ moon: <Moon value={100} size={14} className="mx-0.5 inline-block align-[-0.1em]" /> }} /></p>
+          <p className="max-w-prose text-haze">
+            <Rich text={t("boss.how")} parts={{ moon: <Moon value={100} size={14} className="mx-0.5 inline-block align-[-0.1em]" /> }} />
+            {wanted.some((id) => rankedByLevel(id, want(id), items)) ? ` ${t("worth.how")}` : ""}
+          </p>
           <ul className="rows mt-3">
             {wanted.map((id) => (
               <li key={id} className="grid gap-x-8 gap-y-2 py-4 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
-                <ItemLink id={id} size={48} className="self-start">
-                  {items[id] ? kind(items[id]) : null}
-                  {rankedByLevel(id, want(id), items) ? <span className="block">{t("worth.how")}</span> : null}
-                </ItemLink>
+                <ItemLink id={id} size={48} className="self-start">{items[id] ? kind(items[id]) : null}</ItemLink>
                 <Who itemId={id} want={want(id)} />
               </li>
             ))}
           </ul>
-          {rest.length ? (
+          {unknown.length ? (
+            <section data-group="unknown" className="mt-8">
+              <h2 className="text-sub">{t("boss.noStats")}</h2>
+              <p className="max-w-prose text-haze">{t("boss.noStatsWhy")}</p>
+              <Unranked ids={unknown} seen />
+            </section>
+          ) : null}
+          {nobody.length ? (
             <section className="mt-8">
               <h2 className="text-sub">{t("boss.nobody")}</h2>
-              <ul className="mt-2 grid gap-x-8 sm:grid-cols-2">
-                {rest.map((id) => <li key={id} className="py-2"><ItemLink id={id} size={36}>{items[id] ? kind(items[id]) : null}</ItemLink></li>)}
-              </ul>
+              <Unranked ids={nobody} />
             </section>
           ) : null}
         </div>
@@ -68,6 +72,31 @@ export function Boss({ raidId, bossId }: { raidId: string; bossId: string }) {
       </div>
       <Neighbours raid={raid} at={at} />
     </div>
+  );
+}
+
+/** Items without a ranking. `seen`: with the specs whose top players wear them already. */
+function Unranked({ ids, seen = false }: { ids: number[]; seen?: boolean }) {
+  const { t, pct } = useI18n();
+  const { items, bis } = useSite();
+  const kind = useItemKind();
+  const specName = useSpecName();
+  const { data: top } = useData<TopGearFile>("top-gear.json");
+  const specs = (id: number) => (seen && top ? topShares(id, top).filter((s) => s.share && bis[s.spec]).slice(0, 3) : []);
+  return (
+    <ul className="mt-2 grid gap-x-8 sm:grid-cols-2">
+      {ids.map((id) => {
+        const list = specs(id).map((s) => `${specName(s.spec, bis[s.spec].classId)} ${pct(s.share)}`).join(", ");
+        return (
+          <li key={id} className="py-2">
+            <ItemLink id={id} size={36}>
+              {items[id] ? kind(items[id]) : null}
+              {list ? <span className="block">{t("boss.seenOn", { list })}</span> : null}
+            </ItemLink>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -86,10 +115,13 @@ function Who({ itemId, want }: { itemId: number; want: Candidate[] }) {
         {shown.map(({ w, place }) => {
           const r = raiders.get(w.c);
           return r ? (
-            <li key={w.c} className={`-mx-2 grid min-h-8 grid-cols-[1.25rem_1.75rem_minmax(0,1fr)_auto_4rem] items-center gap-x-2 rounded px-2 ${w.c === me ? "bg-panel" : ""}`}>
+            <li key={w.c} className={`-mx-2 grid grid-cols-[1.25rem_1.75rem_minmax(0,1fr)_auto_4rem] items-center gap-x-2 rounded px-2 ${w.c === me ? "bg-panel" : ""}`}>
               <span className="text-haze">{place}</span>
               <Avatar raider={r} size={26} />
-              <a href={href("character", r.id)} className="truncate font-medium underline-offset-4 hover:underline" style={{ color: classColor(r.classId) }}>{fullName(r)}</a>
+              <a href={href("character", r.id)} className="flex min-h-11 flex-col justify-center font-medium leading-tight underline-offset-4 hover:underline lg:min-h-8" style={{ color: classColor(r.classId) }}>
+                <span>{fullName(r)}</span>
+                <Stale raider={r} className="text-[0.8125rem] font-normal" />
+              </a>
               <span>{w.bis ? <><Moon value={100} size={14} /><span className="sr-only">{t("bis.short")}</span></> : null}</span>
               <span className="text-right"><Worth want={w} itemId={itemId} short /></span>
             </li>
@@ -97,7 +129,7 @@ function Who({ itemId, want }: { itemId: number; want: Candidate[] }) {
         })}
       </ol>
       {more > 0 ? (
-        <a href={href("item", itemId)} className="link ml-7 inline-flex min-h-9 items-center text-[0.9375rem] text-haze" aria-label={t("boss.ranking", { item: pick(items[itemId]?.name) })}>
+        <a href={href("item", itemId)} className="link ml-7 inline-flex min-h-11 items-center text-[0.9375rem] text-haze lg:min-h-9" aria-label={t("boss.ranking", { item: pick(items[itemId]?.name) })}>
           {t("boss.more", { n: more })}
         </a>
       ) : null}

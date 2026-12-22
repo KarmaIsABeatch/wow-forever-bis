@@ -4,7 +4,7 @@ import { useI18n } from "../i18n";
 import { href } from "../router";
 import { useSite } from "../site";
 import { Bar, ItemMini, PageTitle } from "../ui";
-import { bossDemand } from "../../../shared/demand";
+import { bossDemand, raidBis } from "../../../shared/demand";
 import type { LootBoss } from "../../../shared/types";
 
 /** Items shown beside each boss, the most wanted ones: the column in the list is this wide. */
@@ -29,7 +29,7 @@ export function Loot({ raidId }: { raidId?: string }) {
         <section key={raid.id} className="mt-10">
           {chosen ? null : <h2 className="text-heading">{pick(raid.name)}</h2>}
           <p className="text-haze">
-            {t("loot.bosses", { n: raid.bosses.length })}, {t("bis.pieces", { n: raid.bosses.reduce((sum, b) => sum + stats.get(`${raid.id}/${b.id}`)!.bis, 0) })}
+            {t("loot.bosses", { n: raid.bosses.length })}, {t("bis.pieces", { n: raidBis(raid, demand) })}
           </p>
           <ol className="rows mt-2">
             {raid.bosses.map((boss, i) => {

@@ -9,8 +9,8 @@ import { href, setQuery, useRoute } from "../../router";
 import { findBoss, useSite } from "../../site";
 import { BisMark, Gain, IconClose, ItemIcon, ItemLink, ItemMini, Moon, Sources, useDate, useMedia, useStatName } from "../../ui";
 import { qualityColor } from "../../../../shared/colors";
-import { statDiff, topFor } from "../../../../shared/compare";
-import { targetsFor } from "../../../../shared/demand";
+import { othersFor, statDiff, topFor } from "../../../../shared/compare";
+import { needsOneHander, targetsFor } from "../../../../shared/demand";
 import { groupOfSlot } from "../../../../shared/gamedata";
 import type { CharacterData, EquipSlot, Item, TopGearFile } from "../../../../shared/types";
 
@@ -111,15 +111,18 @@ function SlotRow({ character, slot, open, onOpen }: { character: CharacterData; 
 }
 
 function SlotDetail({ character, slot }: { character: CharacterData; slot: EquipSlot }) {
-  const { t, pick, pct } = useI18n();
+  const { t, pick, pct, lang } = useI18n();
   const { items, bis } = useSite();
   const { worn, item, done, target, wish } = useSlot(character, slot);
   const { data: top } = useData<TopGearFile>("top-gear.json");
-  const group = groupOfSlot(slot);
   const spec = top?.specs[character.specKey];
   const best = topFor(slot, spec, items).slice(0, 4);
-  const others = character.wishlist.filter((w) => w.slot === group && w.itemId !== target?.itemId && fits(items[w.itemId], slot)).slice(0, 4);
+  const others = othersFor(slot, character, items, target?.itemId ?? undefined).slice(0, 4);
   const targetItem = target ? items[target.itemId!] : undefined;
+  const replaced = (wish?.replaces ?? []).map((id) => items[id]).filter(Boolean);
+  // The other ring, or both weapons for a two-hander
+  const elsewhere = replaced.some((i) => i.id !== worn?.itemId);
+  const dark = wish?.gain === null && targetItem ? [...replaced, targetItem].find((i) => i.spellPowerUnknown) : undefined;
   const guide = pick(bis[character.specKey]?.name);
   return (
     <div data-slot-detail={slot} className="space-y-6">
@@ -132,8 +135,12 @@ function SlotDetail({ character, slot }: { character: CharacterData; slot: Equip
         <Block title={<BisMark>{t("bis.long")}</BisMark>}>
           <ItemLink id={targetItem.id}><Sources item={targetItem} /></ItemLink>
           {target.curated ? null : <p className="mt-2 text-[0.9375rem] text-haze">{t("gear.ourPick", { spec: guide })}</p>}
-          <p className="mt-2"><Gain value={wish?.gain ?? null} item={targetItem} />{(wish?.gain ?? 0) > 0 ? <span className="text-haze"> {t("gain.whole")}</span> : null}</p>
-          <Diff from={(wish?.replaces ?? []).map((id) => items[id]).filter(Boolean)} to={targetItem} />
+          {elsewhere ? <p className="mt-2 text-[0.9375rem] text-haze">{t("gear.inPlaceOf", { item: new Intl.ListFormat(lang).format(replaced.map((i) => pick(i.name))) })}</p> : null}
+          <p className="mt-2">
+            {dark ? <span className="text-haze">{t("gear.noSpellPower", { item: pick(dark.name) })}</span> : <Gain value={wish?.gain ?? null} offHand={!!wish && needsOneHander(wish, targetItem)} />}
+            {(wish?.gain ?? 0) > 0 ? <span className="text-haze"> {t("gain.whole")}</span> : null}
+          </p>
+          <Diff from={replaced} to={targetItem} />
         </Block>
       ) : null}
       {others.length ? (
@@ -142,7 +149,7 @@ function SlotDetail({ character, slot }: { character: CharacterData; slot: Equip
             {others.map((w) => (
               <li key={w.itemId} className="flex items-center justify-between gap-3">
                 <ItemLink id={w.itemId} size={36}><Sources item={items[w.itemId]} short /></ItemLink>
-                {w.isBis ? <BisMark /> : <Gain value={w.gain} item={items[w.itemId]} />}
+                {w.isBis ? <BisMark /> : <Gain value={w.gain} offHand={needsOneHander(w, items[w.itemId])} />}
               </li>
             ))}
           </ul>
@@ -162,14 +169,6 @@ function SlotDetail({ character, slot }: { character: CharacterData; slot: Equip
       ) : null}
     </div>
   );
-}
-
-/** Each hand gets the weapons it can hold. */
-function fits(item: Item | undefined, slot: EquipSlot): boolean {
-  const type = item?.inventoryType ?? "";
-  if (slot === "off_hand") return ["WEAPON", "WEAPONOFFHAND", "SHIELD", "HOLDABLE"].includes(type);
-  if (slot === "main_hand") return ["WEAPON", "WEAPONMAINHAND", "TWOHWEAPON"].includes(type);
-  return true;
 }
 
 function Block({ title, children }: { title: ReactNode; children: ReactNode }) {
@@ -211,11 +210,11 @@ function Targets({ character }: { character: CharacterData }) {
             const found = findBoss(loot, x.raid, x.boss);
             return found ? (
               <li key={`${x.raid}/${x.boss}`} className="flex items-center justify-between gap-3 py-2.5">
-                <a href={href("loot", x.raid, x.boss)} className="group min-w-0 leading-snug">
+                <a href={href("loot", x.raid, x.boss)} className="tap group min-w-0 leading-snug">
                   <span className="block font-medium underline-offset-4 group-hover:underline">{pick(found.boss.name)}</span>
                   <span className="block text-[0.875rem] text-haze">{pick(found.raid.name)}</span>
                 </a>
-                <span className="flex shrink-0 gap-1.5">{x.bis.slice(0, 4).map((id) => <ItemMini key={id} id={id} size={34} />)}</span>
+                <span className="flex shrink-0 gap-2.5">{x.bis.slice(0, 4).map((id) => <ItemMini key={id} id={id} size={34} />)}</span>
               </li>
             ) : null;
           })}

@@ -4,6 +4,7 @@ import { useI18n } from "../i18n";
 import { href } from "../router";
 import { findBoss, useSite } from "../site";
 import { qualityColor } from "../../../shared/colors";
+import { needsOneHander } from "../../../shared/demand";
 import { CLASSES, slotGroupOf } from "../../../shared/gamedata";
 import type { Candidate, Item, ItemSource } from "../../../shared/types";
 import { Gain } from "./bits";
@@ -31,7 +32,8 @@ export function useItemKind() {
     const group = slotGroupOf(item.inventoryType);
     if (!group) return t("kind.token");
     const slot = group === "weapons" || group === "ranged" ? t(`kind.${item.inventoryType}`) : t(`slot.${group}`);
-    const known = item.itemClass === 2 ? !!item.subclassName.en : item.itemSubclass > 0 && item.itemSubclass !== 6 && item.inventoryType !== "CLOAK";
+    // A thrown weapon's kind says it all
+    const known = item.itemClass === 2 ? !!item.subclassName.en && item.inventoryType !== "THROWN" : item.itemSubclass > 0 && item.itemSubclass !== 6 && item.inventoryType !== "CLOAK";
     return known ? `${slot}, ${t(`${item.itemClass === 2 ? "weapon" : "armor"}.${item.itemSubclass}`)}` : slot;
   };
 }
@@ -105,7 +107,7 @@ export function ItemCard({ item, bare = false }: { item: Item; bare?: boolean })
       {item.itemLevel ? <div className="text-haze">{t("item.level", { n: item.itemLevel })}</div> : null}
       {bare ? null : <div>{kind(item)}</div>}
       {item.weapon ? (
-        <div className="text-haze">
+        <div className="text-haze first-letter:uppercase">
           {item.weapon.max ? <>{t("item.damage", { min: item.weapon.min, max: item.weapon.max })}, </> : null}{t("item.speed", { n: num(item.weapon.speed) })}
           <br />
           {t("item.dps", { n: item.weapon.dps })}
@@ -119,6 +121,7 @@ export function ItemCard({ item, bare = false }: { item: Item; bare?: boolean })
         </div>
       ))}
       {item.statsUnknown ? <div className="pt-1 text-haze">{t("item.unknown")}</div> : null}
+      {item.spellPowerUnknown ? <div data-no-spell-power className="pt-1 text-haze">{t("item.noSpellPower")}</div> : null}
       {item.spells?.map((s, i) => <div key={i} className="pt-1 text-gain">{pick(s)}</div>)}
       {item.classes?.length ? <div className="pt-1 text-haze">{t("item.classes", { list: item.classes.map((c) => pick(CLASSES[c]?.name)).join(", ") })}</div> : null}
       {item.uniqueEquipped || item.limitCategory ? <div className="text-haze">{t("item.unique")}</div> : null}
@@ -137,7 +140,7 @@ export function ItemLink({ id, size = 40, children, className = "" }: { id: numb
   const item = items[id];
   return (
     <div className={`flex min-w-0 items-center gap-3 ${className}`}>
-      <a href={href("item", id)} className={`group/item flex items-center gap-3 rounded ${children ? "shrink-0" : "min-w-0"}`} {...hover.handlers}>
+      <a href={href("item", id)} className={`tap group/item flex items-center gap-3 rounded ${children ? "shrink-0" : "min-w-0"}`} {...hover.handlers}>
         <ItemIcon item={item} size={size} />
         {children ? null : <ItemName item={item} fallback={t("item.number", { n: String(id) })} />}
       </a>
@@ -161,7 +164,7 @@ export function ItemMini({ id, size = 36 }: { id: number; size?: number }) {
   const hover = useHover<HTMLAnchorElement>();
   const item = items[id];
   return (
-    <a href={href("item", id)} aria-label={item ? pick(item.name) : t("item.number", { n: String(id) })} className="inline-flex rounded" {...hover.handlers}>
+    <a href={href("item", id)} aria-label={item ? pick(item.name) : t("item.number", { n: String(id) })} className="tap inline-flex rounded" {...hover.handlers}>
       <ItemIcon item={item} size={size} />
       {hover.anchor && item ? <Floating anchor={hover.anchor} onClose={hover.close}><ItemCard item={item} /></Floating> : null}
     </a>
@@ -169,24 +172,18 @@ export function ItemMini({ id, size = 36 }: { id: number; size?: number }) {
 }
 
 /**
- * What a raider gets out of an item: the gain on their whole gear, or, while its stats aren't known, the item
+ * What a raider gets out of an item: the gain on their whole gear, or, when nobody can tell it yet, the item
  * level they wear there now. Nothing for a BiS piece that adds no stats: its mark says enough.
  */
 export function Worth({ want, itemId, short = false }: { want: Candidate; itemId: number; short?: boolean }) {
   const { t } = useI18n();
   const { items } = useSite();
-  const item = items[want.piece ?? itemId];
   if (want.gain !== null) return want.gain > 0 ? <Gain value={want.gain} /> : null;
-  if (!item?.statsUnknown) return short ? null : <Gain value={null} item={item} />;
+  if (needsOneHander(want, items[want.piece ?? itemId])) return short ? null : <Gain value={null} offHand />;
   if (!want.replaces.length) return <span className="text-haze">{t("worth.empty")}</span>;
   const levels = want.replaces.map((id) => items[id]?.itemLevel).filter((n): n is number => !!n);
   const n = levels.length ? Math.min(...levels) : "?";
   return <span className="whitespace-nowrap text-haze" title={t("worth.worn", { n })}><span aria-hidden>{t("worth.level", { n })}</span><span className="sr-only">{t("worth.worn", { n })}</span></span>;
-}
-
-/** True when the order of an item's raiders rests on item levels: its stats, or its pieces' stats, aren't known. */
-export function rankedByLevel(itemId: number, want: Candidate[], items: Record<string, Item>): boolean {
-  return want.some((w) => w.gain === null && !!items[w.piece ?? itemId]?.statsUnknown);
 }
 
 function ItemName({ item, fallback }: { item?: Item; fallback: string }) {

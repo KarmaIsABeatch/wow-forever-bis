@@ -12,9 +12,25 @@ export function LoadError() {
   return (
     <div role="alert" className="max-w-prose py-16">
       <p>{t("state.error")}</p>
-      <button type="button" className="button mt-4" onClick={() => window.location.reload()}>{t("state.retry")}</button>
+      <Retry />
     </div>
   );
+}
+
+/** The data came, but the page can't show it. */
+export function Broken() {
+  const { t } = useI18n();
+  return (
+    <div role="alert" className="page pt-6 lg:pt-10">
+      <PageTitle title={t("state.broken")}>{t("state.brokenWhy")}</PageTitle>
+      <Retry />
+    </div>
+  );
+}
+
+function Retry() {
+  const { t } = useI18n();
+  return <button type="button" className="button mt-4" onClick={() => window.location.reload()}>{t("state.retry")}</button>;
 }
 
 /** Nothing to show, and what to do about it. */
