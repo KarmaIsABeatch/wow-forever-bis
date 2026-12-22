@@ -44,6 +44,8 @@
     font-size: 1rem;
     line-height: 1.5;
     font-variant-numeric: tabular-nums;
+    /* A name longer than the room it has breaks instead of running off a phone */
+    overflow-wrap: break-word;
   }
   h1, h2, h3 {
     font-family: var(--font-display);
@@ -74,6 +76,14 @@
   .sky {
     isolation: isolate;
     background: linear-gradient(var(--color-night) 12%, #12183a 58%, #222b63 92%);
+  }
+
+  /* A finger needs 44 px: what answers it goes past what is drawn */
+  .tap { position: relative; }
+  .tap::after {
+    content: "";
+    position: absolute;
+    inset: min(0px, (100% - 2.75rem) / 2);
   }
 
   .link {

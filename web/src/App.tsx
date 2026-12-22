@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Component, useEffect, useRef, useState, type ReactNode } from "react";
 import { useI18n } from "./i18n";
 import { useMe } from "./me";
 import { Bis } from "./pages/Bis";
@@ -11,7 +11,7 @@ import { Raiders } from "./pages/Raiders";
 import { href, useRoute } from "./router";
 import { SearchDialog } from "./Search";
 import { useSiteState } from "./site";
-import { Avatar, ext, fullName, IconChest, IconHome, IconList, IconSearch, IconUsers, LoadError, Loading, Moon, Rich, TimeAgo } from "./ui";
+import { Avatar, Broken, ext, fullName, IconChest, IconHome, IconList, IconSearch, IconUsers, LoadError, Loading, Moon, Rich, TimeAgo } from "./ui";
 import { classColor } from "../../shared/colors";
 
 const MENU = [
@@ -33,12 +33,26 @@ function Page({ parts }: { parts: string[] }): ReactNode {
   }
 }
 
+/** A page that breaks says so and leaves the menu working; another page starts afresh. */
+class Guard extends Component<{ children: ReactNode }, { broken: boolean }> {
+  state = { broken: false };
+  static getDerivedStateFromError() {
+    return { broken: true };
+  }
+  render() {
+    return this.state.broken ? <Broken /> : this.props.children;
+  }
+}
+
 export function App() {
   const { t } = useI18n();
-  const { parts } = useRoute();
+  const route = useRoute();
+  const { parts } = route;
   const site = useSiteState();
   const main = useRef<HTMLElement>(null);
   const [searching, setSearching] = useState(false);
+  // Back, Forward or a followed link: the search made way for another page
+  useEffect(() => setSearching(false), [route]);
 
   // A new page takes the focus, so keyboards and screen readers start at its top
   const path = parts.slice(0, 3).join("/");
@@ -70,7 +84,7 @@ export function App() {
         <TopBar onSearch={search} />
         <div className="min-w-0">
           <main ref={main} tabIndex={-1} className="min-h-[75vh] pb-12">
-            {typeof site === "string" ? <div className="page">{site === "error" ? <LoadError /> : <Loading />}</div> : <Page parts={parts} />}
+            {typeof site === "string" ? <div className="page">{site === "error" ? <LoadError /> : <Loading />}</div> : <Guard key={path}><Page parts={parts} /></Guard>}
           </main>
           <Footer />
         </div>
@@ -84,7 +98,7 @@ export function App() {
 function Logo() {
   const { t } = useI18n();
   return (
-    <a href={href()} className="flex items-center gap-2.5 rounded" aria-label={t("nav.logo")}>
+    <a href={href()} className="tap flex items-center gap-2.5 rounded" aria-label={t("nav.logo")}>
       <Moon value={22} size={28} />
       <span className="font-name text-[1.875rem] font-medium leading-none">Minuit</span>
     </a>

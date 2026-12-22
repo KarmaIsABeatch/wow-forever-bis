@@ -4,8 +4,8 @@ import { useI18n } from "../i18n";
 import { href } from "../router";
 import { useSite } from "../site";
 import { classColor } from "../../../shared/colors";
-import { CLASSES, isOffHandOnly } from "../../../shared/gamedata";
-import type { Item, RosterEntry } from "../../../shared/types";
+import { CLASSES } from "../../../shared/gamedata";
+import type { RosterEntry } from "../../../shared/types";
 import { Moon } from "./icons";
 
 /** An element's width, kept up to date: charts draw at the size they are shown. */
@@ -83,9 +83,9 @@ export function useSpecName() {
 }
 
 /** Name in the class colour, linked to the raider's page. */
-export function RaiderLink({ raider, size, children }: { raider: RosterEntry; size?: number; children?: ReactNode }) {
+export function RaiderLink({ raider, size, children, className = "tap" }: { raider: RosterEntry; size?: number; children?: ReactNode; className?: string }) {
   return (
-    <a href={href("character", raider.id)} className="group/raider inline-flex min-w-0 items-center gap-2.5 rounded">
+    <a href={href("character", raider.id)} className={`group/raider inline-flex min-w-0 items-center gap-2.5 rounded ${className}`}>
       {size ? <Avatar raider={raider} size={size} /> : null}
       <span className="min-w-0">
         <span className="font-medium underline-offset-4 group-hover/raider:underline" style={{ color: classColor(raider.classId) }}>{fullName(raider)}</span>
@@ -93,6 +93,12 @@ export function RaiderLink({ raider, size, children }: { raider: RosterEntry; si
       </span>
     </a>
   );
+}
+
+/** "Last read 3 days ago", for a raider Blizzard couldn't give us lately. */
+export function Stale({ raider, className = "" }: { raider: RosterEntry; className?: string }) {
+  const { t } = useI18n();
+  return raider.stale ? <span className={`block text-warn ${className}`}>{t("raiders.stale")} <TimeAgo iso={raider.updatedAt} /></span> : null;
 }
 
 // ---- Best in slot --------------------------------------------------------------------
@@ -131,10 +137,10 @@ export function Bar({ share }: { share: number }) {
   );
 }
 
-/** How much better the whole gear gets. Null: the item's stats aren't known yet, or it needs another weapon first. */
-export function Gain({ value, item, className = "" }: { value: number | null; item?: Item; className?: string }) {
+/** How much better the whole gear gets. Null: some stats aren't known yet, or (`offHand`) it needs a one-hander first. */
+export function Gain({ value, offHand = false, className = "" }: { value: number | null; offHand?: boolean; className?: string }) {
   const { t, pct } = useI18n();
-  if (value === null) return <span className={`text-haze ${className}`}>{t(item && !item.statsUnknown && isOffHandOnly(item.inventoryType) ? "gain.offHand" : "gain.unknown")}</span>;
+  if (value === null) return <span className={`text-haze ${className}`}>{t(offHand ? "gain.offHand" : "gain.unknown")}</span>;
   if (value <= 0) return <span className={`text-haze ${className}`}>{t("gain.none")}</span>;
   return <span className={`whitespace-nowrap font-medium tabular-nums text-gain ${className}`}>{pct(value, true)}</span>;
 }

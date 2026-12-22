@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useI18n } from "../../i18n";
 import { useSite } from "../../site";
 import { BisMark, Choices, Empty, Gain, ItemLink, ItemMini, Sources } from "../../ui";
+import { needsOneHander } from "../../../../shared/demand";
 import type { CharacterData, Item } from "../../../../shared/types";
 
 const PLACES = ["all", "raid", "elsewhere"] as const;
@@ -32,7 +33,7 @@ export function Upgrades({ character }: { character: CharacterData }) {
               </span>
               <span className="flex flex-col items-end gap-x-4 gap-y-0.5 text-right sm:flex-row sm:justify-end">
                 {w.isBis ? <BisMark /> : null}
-                {w.isBis && w.gain !== null && w.gain <= 0 ? null : <Gain value={w.gain} item={items[w.itemId]} />}
+                {w.isBis && w.gain !== null && w.gain <= 0 ? null : <Gain value={w.gain} offHand={needsOneHander(w, items[w.itemId])} />}
               </span>
             </li>
           ))}
