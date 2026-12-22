@@ -1,5 +1,5 @@
 /** Small pieces used on several pages: raiders, BiS marks, gains, filters. */
-import { Fragment, useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from "react";
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode, type RefObject } from "react";
 import { useI18n } from "../i18n";
 import { href } from "../router";
 import { useSite } from "../site";
@@ -25,6 +25,18 @@ export function useWidth<T extends HTMLElement>(): [RefObject<T | null>, number]
     return () => watch.disconnect();
   }, []);
   return [ref, width];
+}
+
+/** True while the screen matches, e.g. "(width >= 64rem)". */
+export function useMedia(query: string): boolean {
+  const media = useMemo(() => window.matchMedia(query), [query]);
+  return useSyncExternalStore(
+    (on) => {
+      media.addEventListener("change", on);
+      return () => media.removeEventListener("change", on);
+    },
+    () => media.matches,
+  );
 }
 
 /** A text whose {blanks} are filled with elements, e.g. links. */

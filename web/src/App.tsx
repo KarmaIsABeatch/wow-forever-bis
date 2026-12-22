@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useI18n } from "./i18n";
 import { useMe } from "./me";
+import { Character } from "./pages/Character";
 import { Home } from "./pages/Home";
+import { Raiders } from "./pages/Raiders";
 import { href, useRoute } from "./router";
 import { SearchDialog } from "./Search";
 import { useSiteState } from "./site";
@@ -15,9 +17,13 @@ const MENU = [
   { key: "bis", to: href("bis"), pages: ["bis"], Icon: IconList },
 ] as const;
 
+/** An address nobody knows shows the home page. */
 function Page({ parts }: { parts: string[] }): ReactNode {
-  void parts;
-  return <Home />;
+  switch (parts[0]) {
+    case "raiders": return <Raiders />;
+    case "character": return <Character />;
+    default: return <Home />;
+  }
 }
 
 export function App() {

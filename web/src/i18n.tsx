@@ -26,8 +26,8 @@ interface Ctx {
   setLang: (l: Lang) => void;
   t: (key: string, vars?: Record<string, string | number>) => string;
   pick: (v: L10n | undefined | null) => string;
-  /** A number the way the language writes it (61.6 / 61,6), at most one decimal. */
-  num: (n: number) => string;
+  /** A number the way the language writes it (61.6 / 61,6), at most one decimal; `exact` always shows it. */
+  num: (n: number, exact?: boolean) => string;
   /** The same as a percentage; `signed` adds the plus of a gain. */
   pct: (n: number, signed?: boolean) => string;
 }
@@ -42,7 +42,7 @@ export function LangProvider({ children }: { children: ReactNode }) {
     store(STORAGE_KEY, l);
     setLangState(l);
   };
-  const num = (n: number) => n.toLocaleString(lang, { maximumFractionDigits: 1 });
+  const num = (n: number, exact = false) => n.toLocaleString(lang, { minimumFractionDigits: exact ? 1 : 0, maximumFractionDigits: 1 });
   const pct = (n: number, signed = false) =>
     (n / 100).toLocaleString(lang, { style: "percent", maximumFractionDigits: 1, signDisplay: signed ? "exceptZero" : "auto" });
   const t = (key: string, vars?: Record<string, string | number>) => {

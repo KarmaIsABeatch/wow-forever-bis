@@ -66,6 +66,14 @@ export function slotGroupOf(inventoryType: string): SlotGroup | null {
   }
 }
 
+/** Slot group of a concrete equipment slot. */
+export function groupOfSlot(slot: EquipSlot): SlotGroup {
+  if (slot === "finger_1" || slot === "finger_2") return "finger";
+  if (slot === "trinket_1" || slot === "trinket_2") return "trinket";
+  if (slot === "main_hand" || slot === "off_hand") return "weapons";
+  return slot;
+}
+
 /** Equipment payload slot type (e.g. "FINGER_1") -> our EquipSlot. */
 export function equipSlotOf(slotType: string): EquipSlot | null {
   const s = slotType.toLowerCase();

@@ -12,7 +12,7 @@ const fr = read("fr");
 const vars = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
 
 /** Keys built in the code from a value: t(`slot.${slot}`). */
-const BUILT = /^(nav|slot|kind|armor|weapon|stat|creature|cap|source|role|sort)\./;
+const BUILT = /^(nav|slot|kind|armor|weapon|stat|creature|cap|source|role|sort|up)\./;
 const code = readdirSync(path.join(root, "web/src"), { recursive: true, encoding: "utf8" })
   .filter((f) => /\.tsx?$/.test(f)).map((f) => readFileSync(path.join(root, "web/src", f), "utf8")).join("\n");
 

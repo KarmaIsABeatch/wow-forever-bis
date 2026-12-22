@@ -153,6 +153,20 @@ export function ItemLink({ id, size = 40, children, className = "" }: { id: numb
   );
 }
 
+/** The icon alone, where a name would take too much room. The name is in the tooltip and for screen readers. */
+export function ItemMini({ id, size = 36 }: { id: number; size?: number }) {
+  const { t, pick } = useI18n();
+  const { items } = useSite();
+  const hover = useHover<HTMLAnchorElement>();
+  const item = items[id];
+  return (
+    <a href={href("item", id)} aria-label={item ? pick(item.name) : t("item.number", { n: String(id) })} className="inline-flex rounded" {...hover.handlers}>
+      <ItemIcon item={item} size={size} />
+      {hover.anchor && item ? <Floating anchor={hover.anchor} onClose={hover.close}><ItemCard item={item} /></Floating> : null}
+    </a>
+  );
+}
+
 function ItemName({ item, fallback }: { item?: Item; fallback: string }) {
   const { pick } = useI18n();
   return (

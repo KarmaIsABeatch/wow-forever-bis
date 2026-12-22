@@ -16,7 +16,7 @@ import type {
   BisSlot, CapGroup, CatalogItem, EquipSlot, SlotGroup, UpgradeEntry,
 } from "../shared/types.js";
 import {
-  CAP_STATS, STAT_ALIASES, canDualWield, canEquip, isMainHandCapable, isOffHandOnly, isPreferredArmor, isTwoHand, slotGroupOf,
+  CAP_STATS, STAT_ALIASES, canDualWield, canEquip, groupOfSlot, isMainHandCapable, isOffHandOnly, isPreferredArmor, isTwoHand, slotGroupOf,
 } from "../shared/gamedata.js";
 
 export type Weights = Record<string, number>;
@@ -218,14 +218,6 @@ export function upgradeFor(ctx: CharContext, item: CatalogItem, score: Scorer = 
   if (!options.length) return null;
   const best = options.reduce((x, y) => (y.gain > x.gain ? y : x));
   return { gain: round(best.gain), replaces: best.replaces, slot: group };
-}
-
-/** Slot group of a concrete equipment slot. */
-export function groupOfSlot(slot: EquipSlot): SlotGroup {
-  if (slot === "finger_1" || slot === "finger_2") return "finger";
-  if (slot === "trinket_1" || slot === "trinket_2") return "trinket";
-  if (slot === "main_hand" || slot === "off_hand") return "weapons";
-  return slot;
 }
 
 /**
