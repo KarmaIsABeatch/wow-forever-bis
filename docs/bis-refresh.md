@@ -10,11 +10,11 @@ Our copies, one line per page, with the date of the guide we copied:
 grep -h '"url"\|"updated"' config/bis/[a-z]*.json | paste - - | sort -u
 ```
 
-Read all the pages in one go: one `WebFetch` per page, all in the same message, with this prompt (put our date in it):
+Read all the pages in one go: one `WebFetch` per page, all in the same message. **Put `?day=` and today's date after each address** (`...-best-in-slot?day=2026-12-23`): without it the answer is often a stored copy from days ago, older than ours. The prompt, with our date in it:
 
-> First line: the "Last Updated" date at the top of the page. If that date is not after OUR DATE, stop there. Otherwise copy every table row of the RAID best in slot lists (e.g. "Full Raid Best in Slot", every variant if there are several; not the pre-raid list), one line per item: list name | slot | item name | item number in the item's link | source. Keep the page's order and leave no row out. When a row has several items, one line for each, first choice first. Write "?" for a number you can't see; never guess one.
+> First line: the "Last Updated" date at the top of the page. If that date is not after OUR DATE, stop there. Otherwise copy every table row of the RAID best in slot lists (e.g. "Full Raid Best in Slot", every variant if there are several; not the pre-raid list), one line per item: list name | slot | item name | item number in the item's link | source. Keep the page's order and leave no row out. When a row has several items, one line for each, first choice first. Leave out enchants, armor kits, shirts and tabards. Write "?" for a number you can't see; never guess one.
 
-Pages are sometimes stored copies a day or two old: only a date **after** ours counts. When an answer says the text was cut before the raid lists, ask the same page again with the `offset` it gives.
+Only a date **after** ours counts. A note that the end of a long page was not read doesn't matter: the raid lists come first.
 
 No page is newer: stop here, without writing to anyone.
 
@@ -22,7 +22,6 @@ No page is newer: stop here, without writing to anyone.
 
 For each newer page, compare its raid lists with `config/bis/<spec>.json` (the bear and the cat share a page) and change what differs: the numbers under `slots`, the item's English name under `names` (drop the names no list uses any more), and `source.updated`. The `_help` line of the file explains the slots.
 
-- Leave out enchants, armor kits, shirts and tabards.
 - The guide's main list is `slots`; its variants go under `otherLists`, named in English and French.
 - A list you can't read in full, or a number you aren't sure of: leave that file as it was, date included. The next run tries again.
 
