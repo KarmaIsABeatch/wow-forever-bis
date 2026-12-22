@@ -5,7 +5,7 @@
  * text lying on an icon, or "NaN" / "undefined" / "null" / "0 to 0 damage" shown as text.
  *
  *   npm run build && npx vite preview --port 4173 &
- *   node scripts/check-pages.cjs            (WIDTHS=375,1440, ONLY=loot,item and BASE_URL can be set)
+ *   node scripts/check-pages.cjs            (WIDTHS=375,1440, ONLY=loot,item, PICTURES=1 and BASE_URL can be set)
  *
  * Needs Playwright (preinstalled in Claude's container; elsewhere: npm i -D playwright && npx playwright install chromium).
  */
@@ -15,6 +15,10 @@ const BASE = process.env.BASE_URL || "http://localhost:4173/";
 const WIDTHS = (process.env.WIDTHS || "375,768,1280").split(",").map(Number);
 /** ONLY=loot,item checks the routes with one of these words. */
 const ONLY = process.env.ONLY?.split(",");
+/** Item icons and portraits come from Blizzard. PICTURES=1 loads them for real and counts those that fail. */
+const PICTURES = process.env.PICTURES === "1";
+const RENDER = /render\.worldofwarcraft\.com/;
+const pictures = { loaded: 0, failed: new Set() };
 const LANGS = ["fr", "en"];
 /** How long a page or a part of it may take to appear, and how many width/language pairs run side by side. */
 const WAIT = 4000;
@@ -83,8 +87,11 @@ async function main() {
       for (const { lang, width } of next) {
         const context = await browser.newContext({ viewport: { width, height: 900 } });
         await context.addInitScript((l) => localStorage.setItem("lang", l), lang);
-        // Icons are Blizzard's: whether its server answers is not what this checks
-        await context.route(/render\.worldofwarcraft\.com/, (r) => r.fulfill({ status: 200, contentType: "image/svg+xml", body: "<svg xmlns='http://www.w3.org/2000/svg'/>" }));
+        if (PICTURES) {
+          context.on("response", (r) => RENDER.test(r.url()) && (r.ok() ? pictures.loaded++ : pictures.failed.add(new URL(r.url()).pathname)));
+        } else {
+          await context.route(RENDER, (r) => r.fulfill({ status: 200, contentType: "image/svg+xml", body: "<svg xmlns='http://www.w3.org/2000/svg'/>" }));
+        }
         for (const check of checks) {
           for (const why of await visit(context, check, width)) failures.push(`${lang} ${width}px ${check.route}${check.me ? ` (me: ${check.me})` : ""}: ${why}`);
         }
@@ -95,6 +102,12 @@ async function main() {
   await browser.close();
 
   const runs = jobs.length * checks.length;
+  if (PICTURES) {
+    console.log(`Pictures from Blizzard: ${pictures.loaded} loaded, ${pictures.failed.size} failed`);
+    for (const p of pictures.failed) console.log(`- ${p.includes("/icons/") ? p : "a portrait"}`);
+    // One picture missing on Blizzard's side is not our problem; many are
+    if (!pictures.loaded || pictures.failed.size > pictures.loaded * 0.02) failures.push("too many pictures don't load");
+  }
   if (failures.length) {
     console.log(`FAIL: ${failures.length} problem(s) in ${runs} page loads`);
     for (const f of failures.sort()) console.log(`- ${f}`);
@@ -108,7 +121,7 @@ async function visit(context, check, width) {
   const problems = [];
   const page = await context.newPage();
   page.on("pageerror", (e) => problems.push(`page error: ${e.message}`));
-  page.on("console", (m) => m.type() === "error" && problems.push(`console: ${m.text()}`));
+  page.on("console", (m) => m.type() === "error" && !RENDER.test(m.location().url) && problems.push(`console: ${m.text()}`));
   if (check.me) await page.addInitScript((id) => localStorage.setItem("me", id), check.me);
   else await page.addInitScript(() => localStorage.removeItem("me"));
   // A table for computers and cards for phones can both be in the page: one of them has to be visible
@@ -151,7 +164,7 @@ function inspect(desktop) {
   if (document.querySelectorAll("h1").length !== 1) out.push("not exactly one main title");
   if (!desktop) {
     const small = [...document.querySelectorAll("button, select, input")].filter((el) => visible(el) && el.getBoundingClientRect().height < 40);
-    if (small.length) out.push(`${small.length} button(s) too small for a finger: ${small[0].textContent.trim().slice(0, 30)}`);
+    if (small.length) out.push(`${small.length} button(s) too small for a finger, first: ${small[0].tagName.toLowerCase()} "${small[0].className}"`);
   }
   return out;
 }
