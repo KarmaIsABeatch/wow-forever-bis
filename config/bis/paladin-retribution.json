@@ -1,0 +1,71 @@
+{
+  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. otherLists = other raid lists of the same guide, shown on the BiS page only. names is there to make the file readable and to name items the game data doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
+  "spec": "paladin-retribution",
+  "source": {
+    "name": "Icy Veins",
+    "list": "Full Raid Best in Slot",
+    "url": "https://www.icy-veins.com/wow-forever/retribution-paladin-melee-dps-pve-gear-best-in-slot",
+    "updated": "2026-12-18"
+  },
+  "name": {"en": "Unsealed Wrath", "fr": "Unsealed Wrath"},
+  "slots": {
+    "head": [278488],
+    "neck": [279498],
+    "shoulder": [280929],
+    "back": [278412],
+    "chest": [280928],
+    "wrist": [278499],
+    "hands": [279503],
+    "waist": [279497],
+    "legs": [278932],
+    "feet": [278459],
+    "finger": [278921, 280212],
+    "trinket": [22321, 19289],
+    "weapons": [278217],
+    "ranged": [23203]
+  },
+  "otherLists": [
+    {
+      "name": {"en": "Shockadin", "fr": "Shockadin"},
+      "slots": {
+        "head": [278488],
+        "neck": [278495],
+        "shoulder": [278946],
+        "back": [278539],
+        "chest": [278935],
+        "wrist": [279494],
+        "hands": [279503],
+        "waist": [279497],
+        "legs": [278932],
+        "feet": [278459],
+        "finger": [278921, 280212],
+        "trinket": [22321, 19289],
+        "weapons": [278217],
+        "ranged": [23203]
+      }
+    }
+  ],
+  "names": {
+    "278488": "Thaloruun, Crown of the Wild King",
+    "279498": "Locket of Forbidden Love",
+    "280929": "Justice Spaulders",
+    "278412": "Cloak of the Unerring",
+    "280928": "Justice Breastplate",
+    "278499": "Kindred Bands",
+    "279503": "Talons of the Iron Raven",
+    "279497": "Warbelt of the Wildlord",
+    "278932": "Undertow Legplates",
+    "278459": "Direclaw Greaves",
+    "278921": "Ring of Violet Diamonds",
+    "280212": "Band of Fallen Ambition",
+    "22321": "Heart of Wyrmthalak",
+    "19289": "Darkmoon Card: Maelstrom",
+    "278217": "Wyr'raendor, the Rotcleaver",
+    "23203": "Libram of Fervor",
+    "278495": "King's Covenant",
+    "278946": "Deepburn Mantle",
+    "278539": "Astral Veil",
+    "278935": "Scarletfang Vest",
+    "279494": "Vambraces of Echoing Stone"
+  }
+}

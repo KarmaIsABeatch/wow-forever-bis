@@ -11,15 +11,15 @@ export interface L10n {
 
 export type Quality = "POOR" | "COMMON" | "UNCOMMON" | "RARE" | "EPIC" | "LEGENDARY" | "ARTIFACT" | "HEIRLOOM";
 
-/** Where an item drops / comes from. Filled from config/loot/*.json and config/item-sources.json. */
+/** Where an item comes from: the raid loot lists and config/item-sources.json. */
 export interface ItemSource {
-  type: "raid" | "dungeon" | "crafted" | "reputation" | "quest" | "pvp" | "world" | "other";
-  /** Raid id from config/loot (e.g. "onyxia") when type is "raid". */
+  type: "raid" | "dungeon" | "crafted" | "reputation" | "quest" | "pvp" | "vendor" | "world" | "other";
+  /** Raid id (e.g. "hyjal-summit") when type is "raid". */
   raid?: string;
-  /** Boss id within that raid. */
+  /** Boss id within that raid; absent for trash. */
   boss?: string;
-  /** Free text, e.g. dungeon or faction name. */
-  note?: string;
+  /** Free text, e.g. dungeon and boss, or faction. */
+  note?: string | L10n;
 }
 
 export interface CatalogItem {

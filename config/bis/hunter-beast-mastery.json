@@ -1,10 +1,10 @@
 {
-  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. names is only there to make the file readable and to name items the game API doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
+  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. otherLists = other raid lists of the same guide, shown on the BiS page only. names is there to make the file readable and to name items the game data doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
   "spec": "hunter-beast-mastery",
   "source": {
     "name": "Icy Veins",
     "list": "Full Raid Best in Slot",
-    "url": "https://www.icy-veins.com/wow-forever/beast-mastery-hunter-pve-gear-best-in-slot",
+    "url": "https://www.icy-veins.com/wow-forever/beast-mastery-hunter-ranged-dps-pve-gear-best-in-slot",
     "updated": "2026-12-16"
   },
   "slots": {
@@ -25,19 +25,19 @@
   },
   "names": {
     "252605": "Black Dragonscale Helm",
-    "278205": "Longwatch Handguards",
     "18404": "Onyxia Tooth Pendant",
-    "278308": "Moonsplitter Cord",
     "280897": "Wildstalker's Spaulders",
-    "278436": "Leggings of Borrowed Flesh",
     "278259": "Phantom Commander Cloak",
-    "280894": "Wildstalker's Greaves",
     "252483": "Dawn Armor",
+    "278473": "Sky-Shorn Bracers",
+    "278205": "Longwatch Handguards",
+    "278308": "Moonsplitter Cord",
+    "278436": "Leggings of Borrowed Flesh",
+    "280894": "Wildstalker's Greaves",
     "278433": "Loop of Lingering Echoes",
     "19325": "Don Julio's Band",
     "13965": "Blackhand's Breadth",
     "22321": "Heart of Wyrmthalak",
-    "278473": "Sky-Shorn Bracers",
     "278669": "Blackmaw Chopper",
     "278219": "Featherstorm Longbow"
   }

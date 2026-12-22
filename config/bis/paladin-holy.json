@@ -1,5 +1,5 @@
 {
-  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. names is only there to make the file readable and to name items the game API doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
+  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. otherLists = other raid lists of the same guide, shown on the BiS page only. names is there to make the file readable and to name items the game data doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
   "spec": "paladin-holy",
   "source": {
     "name": "Icy Veins",
@@ -25,19 +25,19 @@
   },
   "names": {
     "278247": "Hood of Twisted Renewal",
-    "278407": "Gloves of Flourishing Grace",
     "278913": "Umbrinoth's Heart",
-    "278392": "Grovemender's Cinch",
     "278263": "Spritewing Mantle",
-    "278967": "Kilt of Eternal Devotion",
     "278317": "Shroud of Vitality",
-    "279496": "Broodweaver's Sabatons",
     "278422": "Gloomhide Chestguard",
+    "278321": "Snowdrift Bindings",
+    "278407": "Gloves of Flourishing Grace",
+    "278392": "Grovemender's Cinch",
+    "278967": "Kilt of Eternal Devotion",
+    "279496": "Broodweaver's Sabatons",
     "278519": "Votive Ring",
     "278498": "Astraea's Promise",
     "270276": "Cleansed Vilebranch Icon",
     "11832": "Burst of Knowledge",
-    "278321": "Snowdrift Bindings",
     "278551": "Matron's Call",
     "279262": "Evergreen Shield",
     "272436": "Libram of Economy"

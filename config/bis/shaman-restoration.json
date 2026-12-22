@@ -1,5 +1,5 @@
 {
-  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. names is only there to make the file readable and to name items the game API doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
+  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. otherLists = other raid lists of the same guide, shown on the BiS page only. names is there to make the file readable and to name items the game data doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
   "spec": "shaman-restoration",
   "source": {
     "name": "Icy Veins",
@@ -25,19 +25,19 @@
   },
   "names": {
     "278940": "Circlet of Preserved Moments",
-    "278947": "Hands of the Ancestors",
     "278913": "Umbrinoth's Heart",
-    "278272": "Belt of Restorative Gales",
     "278481": "Final Bloom Spaulders",
-    "278408": "Chaps of Faded Reverie",
     "278317": "Shroud of Vitality",
-    "278522": "Footpads of the Sisterhood",
     "278422": "Gloomhide Chestguard",
+    "278505": "Shackles of Lost Sisters",
+    "278947": "Hands of the Ancestors",
+    "278272": "Belt of Restorative Gales",
+    "278408": "Chaps of Faded Reverie",
+    "278522": "Footpads of the Sisterhood",
     "278498": "Astraea's Promise",
     "275983": "Warden's Signet of Resolve",
     "272439": "Serenity Field",
     "11819": "Second Wind",
-    "278505": "Shackles of Lost Sisters",
     "278664": "Gallowsbough",
     "249398": "Polished Driftwood Icon"
   }

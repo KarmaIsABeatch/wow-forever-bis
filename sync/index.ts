@@ -19,6 +19,7 @@ import { itemFromPayload, l10n, mergeItem, stubFromAtlasLoot } from "./catalog.j
 import { addGuideStubs, guideItemIds, readGuides } from "./guides.js";
 import { readAddonExport, type AddonExport } from "./addon-import.js";
 import type { LootConfig } from "./atlasloot.js";
+import { mergeLoot, type LootOverlay } from "./loot.js";
 import {
   bisCompletion, computeBis, computeWishlist, makeScorer, upgradeFor, weightOf,
   type BonusTable, type CharContext,
@@ -72,40 +73,6 @@ interface GuildConfig {
   extraRaiders: string[];
   excludeRaiders: string[];
   specOverrides: Record<string, string>;
-}
-
-interface LootOverlay {
-  raids: { id: string; name?: L10n; size?: number; bosses?: { id: string; name?: L10n; items?: number[]; removeItems?: number[] }[] }[];
-  tokens?: Record<string, Record<string, number | number[]>>;
-}
-
-/** Imported loot (AtlasLoot) + officers' corrections from config/loot.json. */
-function mergeLoot(base: LootConfig, overlay: LootOverlay): LootConfig {
-  const raids = structuredClone(base.raids);
-  for (const o of overlay.raids ?? []) {
-    let r = raids.find((x) => x.id === o.id);
-    if (!r) {
-      r = { id: o.id, name: o.name ?? { en: o.id, fr: o.id }, size: o.size ?? 0, bosses: [] };
-      raids.push(r);
-    }
-    if (o.name) r.name = o.name;
-    if (o.size) r.size = o.size;
-    for (const ob of o.bosses ?? []) {
-      let b = r.bosses.find((x) => x.id === ob.id);
-      if (!b) {
-        b = { id: ob.id, name: ob.name ?? { en: ob.id, fr: ob.id }, items: [] };
-        r.bosses.push(b);
-      }
-      if (ob.name) b.name = ob.name;
-      const remove = new Set(ob.removeItems ?? []);
-      b.items = [...new Set([...b.items, ...(ob.items ?? [])])].filter((id) => !remove.has(id));
-    }
-  }
-  const tokens: LootConfig["tokens"] = structuredClone(base.tokens ?? {});
-  for (const [tid, map] of Object.entries(overlay.tokens ?? {})) {
-    tokens[tid] = Object.fromEntries(Object.entries(map).map(([c, v]) => [c, Array.isArray(v) ? v : [v]]));
-  }
-  return { raids, tokens, items: base.items };
 }
 
 async function main() {
