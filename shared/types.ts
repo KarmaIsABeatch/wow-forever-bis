@@ -94,8 +94,14 @@ export interface TalentInfo {
   hit: { any: number; spell: number; physical: number };
 }
 
-/** What Blizzard answered about one raider, before any computing (data/raiders.json). */
-export interface RaiderInput {
+/** One of a raider's two talent setups. */
+export interface TalentSetup {
+  talentPoints: { name: L10n; points: number }[];
+  talents: TalentInfo;
+}
+
+/** What Blizzard answered about one raider, before any computing (data/raiders.json). The setup is their active one. */
+export interface RaiderInput extends TalentSetup {
   id: number;
   slug: string;
   name: string;
@@ -103,8 +109,8 @@ export interface RaiderInput {
   level: number;
   rank: number;
   classId: number;
-  talentPoints: { name: L10n; points: number }[];
-  talents: TalentInfo;
+  /** The talents they switch to with dual specialization. */
+  second?: TalentSetup;
   gear: WornItem[];
   avatar?: string;
   /** ISO time of the last successful read. */
@@ -177,6 +183,8 @@ export interface CharacterData {
   /** Key into the stat weights and BiS lists, e.g. "shaman-restoration". */
   specKey: string;
   specSource: "talents" | "override" | "default";
+  /** The spec they switch to with dual specialization, when it is another one. */
+  otherSpec?: string;
   talentPoints: { name: L10n; points: number }[];
   /** Hit / expertise / defense against their caps, for specs that have caps. */
   caps?: CapStatus[];

@@ -44,14 +44,16 @@ All in the `config` folder. Each has a `_help` line that explains it.
 | `minLevel` | Characters below this level are left out (60). |
 | `extraRaiders` | Characters to add by hand, as `"name-surname"` in lowercase, accents kept: `["thrall-exemple"]` |
 | `excludeRaiders` | Characters to leave out (alts, retired raiders), same format. |
-| `specOverrides` | Force a spec when the talents say something else: `{ "thrall-exemple": "shaman-restoration" }` |
+| `specOverrides` | Pin someone to one spec, whatever they wear or play that day: `{ "thrall-exemple": "shaman-restoration" }` |
 
 Spec names are the file names in `config/bis` (`warrior-protection`, `druid-feral-tank` for bears, `druid-feral-dps` for cats...). The site reads the spec from the talents; for feral druids the gear decides between bear and cat.
+
+**Dual specialization**: the site knows both specs of a raider and follows the one they log out in. If they log out in the gear of one spec and the talents of the other (healing gear with Enhancement talents, for example), the gear decides. The character page shows the other spec too. To always count someone as the spec they raid with, pin it in `specOverrides`.
 
 ### `bis/<spec>.json`: the BiS lists
 One file per spec, copied from the **Icy Veins** WoW Forever guides (`source` has the page and its date). These items are the spec's BiS on the whole site, whatever their armor type.
 
-**These lists don't change by themselves**: Icy Veins has no API. When a guide changes, open its *Gear and Best in Slot* page, take the number in each item's link, put it in the right slot with its name under `names`, and update `source.updated`. Or ask Claude to read the guides again.
+**Claude re-reads the guides every day** (a scheduled task in the owner's Claude project, described in `docs/bis-refresh.md`) and updates the lists that changed. Icy Veins has no API, so the site can't do it alone. By hand: open the guide's *Gear and Best in Slot* page, take the number in each item's link, put it in the right slot with its name under `names`, and update `source.updated`.
 
 `otherLists` holds the guide's other raid lists (threat, survivability...). They show on the BiS page only.
 
@@ -101,13 +103,13 @@ The file holds no character, account or realm name.
 | A raider is missing | They must be level 60 and have logged out once since. Then check `raiderRanks` and `excludeRaiders`, or add them to `extraRaiders`. |
 | "Gear last seen 3 days ago" on a character | Blizzard didn't answer for this character (some EU characters give errors). The last known gear is shown; it usually fixes itself. |
 | Old gear | The player has to log out, then wait for the next refresh or start one. |
-| Wrong spec | `specOverrides` in `guild.json`. |
+| Wrong spec | They last logged out in their other spec: it changes back when they do. To pin one, `specOverrides` in `guild.json`. |
 | "Stats not known yet" | Nobody in the guild wears it and the export doesn't have it: send a fresh export (section 3). |
 | "Gain unknown" on a weapon | Its spell power, or that of the weapon it replaces, isn't known: send a fresh export (section 3). |
-| "The gear is for another spec than the talents" | They healed in their other gear, or respecced. If they really play the other spec, set it in `specOverrides`. |
+| "The gear is for another spec than the talents" | They respecced, or have no second spec that matches the gear. If they really play the other spec, set it in `specOverrides`. |
 | The run says the roster has only some of our raiders | Blizzard sent half a guild: nothing was changed, the next run tries again. If many people really left, delete `data/raiders.json` and run again. |
 | A boss or an item is missing | Update AtlasLoot, log in, log out. Or add it in `loot.json`. |
-| A BiS list is out of date | Section 2, `bis/<spec>.json`. |
+| A BiS list is out of date | The guides are re-read every day; `source.updated` in the file says which version we have. To change one by hand: section 2, `bis/<spec>.json`. |
 | The Actions run is red | Click it, then the red step. "Missing BLIZZARD_CLIENT_ID" = the secrets are gone (section 5). A JSON error = a typo in a settings file. |
 
 ---

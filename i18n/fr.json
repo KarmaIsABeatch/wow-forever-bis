@@ -82,6 +82,7 @@
   "char.unknownWhy": "Ce personnage ne fait plus partie des membres de niveau 60 de la guilde, ou le lien est faux.",
   "char.all": "Voir tous les raiders",
   "char.talents": "Talents : {list}",
+  "char.secondSpec": "Deuxième spé : {spec}",
   "char.stale": "Blizzard n'a pas pu lire ce personnage. Dernier équipement connu",
   "char.otherSpecGear": "L'équipement est celui d'une autre spé que les talents : impossible de dire les gains.",
   "char.isMe": "C'est moi",

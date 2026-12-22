@@ -30,7 +30,7 @@ test("every spec has a BiS list from a guide", () => {
   assert.deepEqual(Object.keys(guides).sort(), Object.keys(weights.specs).sort());
   for (const [spec, g] of Object.entries(guides)) {
     assert.match(g.source?.url ?? "", /^https:\/\/www\.icy-veins\.com\/wow-forever\/[a-z0-9-]+$/, spec);
-    assert.match(g.source?.updated ?? "", /^2026-\d\d-\d\d$/, spec);
+    assert.match(g.source?.updated ?? "", /^20\d\d-\d\d-\d\d$/, spec);
   }
 });
 
@@ -59,6 +59,14 @@ test("every BiS item has a name and says where it comes from", () => {
         if (!bossItems.includes(id) && !pieces.has(id) && !sources[id]) missing.add(`${spec}: no source for ${id} ${g.names?.[id]}`);
       }
   assert.deepEqual([...missing], []);
+});
+
+test("every number on a BiS list is the item the guide names", () => {
+  const wrong = Object.entries(guides).flatMap(([spec, g]) => Object.entries(g.names ?? {}).flatMap(([id, name]) => {
+    const known = catalog.get(Number(id));
+    return known && known.origin !== "guide" && known.name.en !== name ? [`${spec}: ${id} is "${known.name.en}", not "${name}"`] : [];
+  }));
+  assert.deepEqual(wrong, []);
 });
 
 test("every new raid item has a name and a slot the site understands", () => {

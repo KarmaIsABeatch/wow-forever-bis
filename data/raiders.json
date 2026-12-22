@@ -59,6 +59,60 @@
     "physical": 0
    }
   },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 8
+    },
+    {
+     "name": {
+      "en": "Feral Combat",
+      "fr": "Combat farouche"
+     },
+     "points": 33
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 10
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Genesis",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Ferocity",
+     "Furor",
+     "Feral Swiftness",
+     "Shredding Attacks",
+     "Savage Fury",
+     "Feral Charge",
+     "Sharpened Claws",
+     "Predatory Strikes",
+     "Predatory Discipline",
+     "Blood Frenzy",
+     "Leader of the Pack",
+     "Natural Instinct",
+     "Rend and Tear",
+     "Shifting Power",
+     "Heart of the Wild",
+     "Naturalist"
+    ],
+    "hit": {
+     "any": 2,
+     "spell": 0,
+     "physical": 0
+    }
+   }
+  },
   "gear": [
    {
     "slot": "head",
@@ -146,7 +200,7 @@
    },
    {
     "slot": "main_hand",
-    "itemId": 280018,
+    "itemId": 278991,
     "enchant": {
      "en": "Enchanted: Crusader",
      "fr": "Enchanté : Croisé"
@@ -158,7 +212,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/76/383308-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -209,6 +263,51 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 38
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 13
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Starlight Wrath",
+     "Genesis",
+     "Moonglow",
+     "Moon and Stars",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Nature's Splendor",
+     "Insect Swarm",
+     "Vengeance",
+     "Improved Starfire",
+     "Nature's Grace",
+     "Eclipse",
+     "Dreamstate",
+     "Moonkin Form",
+     "Nature's Focus",
+     "Naturalist",
+     "Reflection"
+    ],
+    "hit": {
+     "any": 4,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -290,7 +389,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/209/420049-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -441,7 +540,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/168/458920-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -502,6 +601,54 @@
     "any": 0,
     "spell": 6,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Arcane",
+      "fr": "Arcane"
+     },
+     "points": 18
+    },
+    {
+     "name": {
+      "en": "Frost",
+      "fr": "Givre"
+     },
+     "points": 33
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Wand Specialization",
+     "Arcane Resilience",
+     "Arcane Subtlety",
+     "Magic Absorption",
+     "Arcane Concentration",
+     "Arcane Impact",
+     "Arcane Meditation",
+     "Improved Frostbolt",
+     "Precision",
+     "Ice Shards",
+     "Frost Channeling",
+     "Ice Lance",
+     "Arctic Reach",
+     "Ice Block",
+     "Shatter",
+     "Improved Cone of Cold",
+     "Cold Snap",
+     "Fingers of Frost",
+     "Winter's Chill",
+     "Ice Barrier"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 6,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -611,7 +758,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/5/538629-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -665,6 +812,59 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Holy",
+      "fr": "Sacré"
+     },
+     "points": 12
+    },
+    {
+     "name": {
+      "en": "Protection",
+      "fr": "Protection"
+     },
+     "points": 8
+    },
+    {
+     "name": {
+      "en": "Retribution",
+      "fr": "Vindicte"
+     },
+     "points": 31
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Divine Strength",
+     "Improved Seals",
+     "Holy Conduit",
+     "Divine Intellect",
+     "Precision",
+     "Benediction",
+     "Improved Judgement",
+     "Conviction",
+     "Sanctified Judgement",
+     "Vindication",
+     "Seal of Command",
+     "Pursuit of Justice",
+     "Sacred Arbiter",
+     "Two-Handed Weapon Specialization",
+     "Repentance",
+     "Vengeance",
+     "Champion of the Light",
+     "Unsealed Wrath"
+    ],
+    "hit": {
+     "any": 3,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -750,7 +950,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/63/550719-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -813,6 +1013,57 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Assassination",
+      "fr": "Assassinat"
+     },
+     "points": 21
+    },
+    {
+     "name": {
+      "en": "Combat",
+      "fr": "Combat"
+     },
+     "points": 30
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Malice",
+     "Ruthlessness",
+     "Improved Slice and Dice",
+     "Vigor",
+     "Lethality",
+     "Vile Poisons",
+     "Cold Blood",
+     "Improved Poisons",
+     "Venom",
+     "Coup de Grace",
+     "Efficient Strikes",
+     "Deflection",
+     "Precision",
+     "Endurance",
+     "Riposte",
+     "Composure",
+     "Flawless Execution",
+     "Weapon Expertise",
+     "Aggression",
+     "Dual Wield Specialization",
+     "Blade Flurry",
+     "Hack and Slash",
+     "Flash of Steel"
+    ],
+    "hit": {
+     "any": 3,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -898,7 +1149,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/140/601228-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -952,6 +1203,55 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Holy",
+      "fr": "Sacré"
+     },
+     "points": 22
+    },
+    {
+     "name": {
+      "en": "Retribution",
+      "fr": "Vindicte"
+     },
+     "points": 29
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Divine Strength",
+     "Reverence",
+     "Improved Seals",
+     "Purifying Power",
+     "Divine Favor",
+     "Holy Conduit",
+     "Divine Precision",
+     "Infusion of Light",
+     "Consecrated Ground",
+     "Holy Shock",
+     "Benediction",
+     "Improved Judgement",
+     "Conviction",
+     "Sanctified Judgement",
+     "Vindication",
+     "Seal of Command",
+     "Pursuit of Justice",
+     "Sacred Arbiter",
+     "Two-Handed Weapon Specialization",
+     "Vengeance",
+     "Champion of the Light"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 8,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -1053,7 +1353,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/31/675615-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -1067,55 +1367,98 @@
   "talentPoints": [
    {
     "name": {
-     "en": "Elemental Combat",
-     "fr": "Combat élémentaire"
-    },
-    "points": 11
-   },
-   {
-    "name": {
      "en": "Enhancement",
      "fr": "Amélioration"
     },
-    "points": 29
+    "points": 10
    },
    {
     "name": {
      "en": "Restoration",
      "fr": "Restauration"
     },
-    "points": 11
+    "points": 41
    }
   ],
   "talents": {
    "found": true,
    "names": [
-    "Concussion",
-    "Elemental Devastation",
-    "Call of Flame",
-    "Elemental Focus",
     "Thundering Strikes",
     "Ancestral Knowledge",
-    "Mental Dexterity",
-    "Improved Lightning Shield",
-    "Elemental Weapons",
-    "Shamanistic Focus",
-    "Flurry",
-    "Stormstrike",
-    "Improved Ghost Wolf",
-    "Spirit Weapons",
-    "Mental Quickness",
-    "Improved Stormstrike",
-    "Maelstrom Weapon",
+    "Improved Healing Wave",
     "Tidal Focus",
     "Mindfulness",
-    "Totemic Focus",
-    "Water Shield"
+    "Ancestral Healing",
+    "Healing Focus",
+    "Water Shield",
+    "Tidal Mastery",
+    "Restorative Totems",
+    "Mana Tide Totem",
+    "Healing Way",
+    "Nature's Swiftness",
+    "Purification",
+    "Riptide"
    ],
    "hit": {
     "any": 5,
-    "spell": 1,
+    "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Elemental Combat",
+      "fr": "Combat élémentaire"
+     },
+     "points": 11
+    },
+    {
+     "name": {
+      "en": "Enhancement",
+      "fr": "Amélioration"
+     },
+     "points": 29
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 11
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Concussion",
+     "Elemental Devastation",
+     "Call of Flame",
+     "Elemental Focus",
+     "Thundering Strikes",
+     "Ancestral Knowledge",
+     "Mental Dexterity",
+     "Improved Lightning Shield",
+     "Elemental Weapons",
+     "Shamanistic Focus",
+     "Flurry",
+     "Stormstrike",
+     "Improved Ghost Wolf",
+     "Spirit Weapons",
+     "Mental Quickness",
+     "Improved Stormstrike",
+     "Maelstrom Weapon",
+     "Tidal Focus",
+     "Mindfulness",
+     "Totemic Focus",
+     "Water Shield"
+    ],
+    "hit": {
+     "any": 5,
+     "spell": 1,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -1181,7 +1524,7 @@
    },
    {
     "slot": "trinket_2",
-    "itemId": 11819
+    "itemId": 13544
    },
    {
     "slot": "back",
@@ -1205,7 +1548,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/94/904798-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -1265,6 +1608,55 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Holy",
+      "fr": "Sacré"
+     },
+     "points": 21
+    },
+    {
+     "name": {
+      "en": "Retribution",
+      "fr": "Vindicte"
+     },
+     "points": 30
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Divine Strength",
+     "Improved Seals",
+     "Purifying Power",
+     "Divine Favor",
+     "Holy Conduit",
+     "Divine Precision",
+     "Infusion of Light",
+     "Oath of Light",
+     "Holy Shock",
+     "Benediction",
+     "Improved Judgement",
+     "Conviction",
+     "Sanctified Judgement",
+     "Seal of Command",
+     "Pursuit of Justice",
+     "Sacred Arbiter",
+     "Two-Handed Weapon Specialization",
+     "Turn Evil",
+     "Repentance",
+     "Vengeance",
+     "Champion of the Light"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 8,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -1330,7 +1722,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/23/1242391-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -1388,6 +1780,62 @@
     "any": 5,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Elemental Combat",
+      "fr": "Combat élémentaire"
+     },
+     "points": 17
+    },
+    {
+     "name": {
+      "en": "Enhancement",
+      "fr": "Amélioration"
+     },
+     "points": 23
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 11
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Convection",
+     "Concussion",
+     "Elemental Devastation",
+     "Call of Flame",
+     "Elemental Focus",
+     "Trial by Fire",
+     "Thundering Strikes",
+     "Ancestral Knowledge",
+     "Mental Dexterity",
+     "Shamanistic Focus",
+     "Anticipation",
+     "Toughness",
+     "Stormstrike",
+     "Improved Ghost Wolf",
+     "Spirit Weapons",
+     "Mental Quickness",
+     "Improved Stormstrike",
+     "Tidal Focus",
+     "Mindfulness",
+     "Improved Reincarnation",
+     "Water Shield"
+    ],
+    "hit": {
+     "any": 5,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -1497,7 +1945,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/12/1441804-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -1551,6 +1999,60 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Holy",
+      "fr": "Sacré"
+     },
+     "points": 31
+    },
+    {
+     "name": {
+      "en": "Protection",
+      "fr": "Protection"
+     },
+     "points": 7
+    },
+    {
+     "name": {
+      "en": "Retribution",
+      "fr": "Vindicte"
+     },
+     "points": 13
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Spiritual Focus",
+     "Healing Light",
+     "Reverence",
+     "Purifying Power",
+     "Divine Favor",
+     "Illumination",
+     "Divine Precision",
+     "Infusion of Light",
+     "Oath of Light",
+     "Holy Shock",
+     "Boundless Light",
+     "Holy Power",
+     "Light's Vigil",
+     "Divine Intellect",
+     "Sacred Duty",
+     "Benediction",
+     "Conviction",
+     "Sanctified Judgement",
+     "Pursuit of Justice"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 4,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -1636,7 +2138,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/43/1552683-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -1693,6 +2195,51 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Marksmanship",
+      "fr": "Précision"
+     },
+     "points": 37
+    },
+    {
+     "name": {
+      "en": "Survival",
+      "fr": "Survie"
+     },
+     "points": 14
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Hawk Eye",
+     "Lethal Attacks",
+     "Improved Stings",
+     "Efficiency",
+     "Careful Aim",
+     "Improved Arcane Shot",
+     "Lone Wolf",
+     "Trueshot Aura",
+     "Mortal Shots",
+     "Barrage",
+     "Scatter Shot",
+     "Ranged Weapon Specialization",
+     "Sniper Shot",
+     "Improved Tracking",
+     "Entrapment",
+     "Savage Strikes",
+     "Clever Traps"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -1786,7 +2333,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/241/1597425-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -1847,6 +2394,59 @@
     "any": 0,
     "spell": 6,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Arcane",
+      "fr": "Arcane"
+     },
+     "points": 16
+    },
+    {
+     "name": {
+      "en": "Fire",
+      "fr": "Feu"
+     },
+     "points": 32
+    },
+    {
+     "name": {
+      "en": "Frost",
+      "fr": "Givre"
+     },
+     "points": 3
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Improved Channeling",
+     "Arcane Subtlety",
+     "Arcane Concentration",
+     "Missile Barrage",
+     "Arcane Blast",
+     "Arcane Meditation",
+     "Incineration",
+     "Accelerant",
+     "Ignite",
+     "Pyroblast",
+     "Improved Fire Blast",
+     "Improved Scorch",
+     "Heating Up",
+     "Master of Elements",
+     "Critical Mass",
+     "Fire Power",
+     "Combustion",
+     "Precision"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 6,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -1948,7 +2548,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/62/1647678-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -2000,6 +2600,55 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Beast Mastery",
+      "fr": "Maîtrise des bêtes"
+     },
+     "points": 7
+    },
+    {
+     "name": {
+      "en": "Marksmanship",
+      "fr": "Précision"
+     },
+     "points": 39
+    },
+    {
+     "name": {
+      "en": "Survival",
+      "fr": "Survie"
+     },
+     "points": 5
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Deadly Aspects",
+     "Focused Fire",
+     "Lethal Attacks",
+     "Improved Stings",
+     "Efficiency",
+     "Careful Aim",
+     "Rapid Killing",
+     "Improved Arcane Shot",
+     "Trueshot Aura",
+     "Mortal Shots",
+     "Rapid Recuperation",
+     "Ranged Weapon Specialization",
+     "Sniper Shot",
+     "Improved Tracking"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -2085,7 +2734,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/1667784-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -2139,6 +2788,49 @@
     "any": 0,
     "spell": 9,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Enhancement",
+      "fr": "Amélioration"
+     },
+     "points": 10
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 41
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Thundering Strikes",
+     "Ancestral Knowledge",
+     "Improved Healing Wave",
+     "Tidal Focus",
+     "Mindfulness",
+     "Ancestral Healing",
+     "Healing Focus",
+     "Water Shield",
+     "Tidal Mastery",
+     "Restorative Totems",
+     "Mana Tide Totem",
+     "Healing Way",
+     "Nature's Swiftness",
+     "Purification",
+     "Riptide"
+    ],
+    "hit": {
+     "any": 5,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -2236,7 +2928,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/224/2205664-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -2295,6 +2987,53 @@
     "any": 5,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Elemental Combat",
+      "fr": "Combat élémentaire"
+     },
+     "points": 33
+    },
+    {
+     "name": {
+      "en": "Enhancement",
+      "fr": "Amélioration"
+     },
+     "points": 18
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Convection",
+     "Reverberation",
+     "Elemental Alacrity",
+     "Call of Flame",
+     "Elemental Focus",
+     "Eye of the Storm",
+     "Earthbound",
+     "Elemental Reach",
+     "Call of Thunder",
+     "Lightning Overload",
+     "Elemental Fury",
+     "Lightning Mastery",
+     "Earth's Grasp",
+     "Thundering Strikes",
+     "Guardian Totems",
+     "Improved Lightning Shield",
+     "Shamanistic Focus",
+     "Anticipation",
+     "Improved Ghost Wolf"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -2392,7 +3131,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/200/2253256-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -2453,6 +3192,59 @@
     "any": 0,
     "spell": 5,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "points": 14
+    },
+    {
+     "name": {
+      "en": "Holy",
+      "fr": "Sacré"
+     },
+     "points": 3
+    },
+    {
+     "name": {
+      "en": "Shadow Magic",
+      "fr": "Magie de l'ombre"
+     },
+     "points": 34
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Twin Disciplines",
+     "Mental Strength",
+     "Inner Focus",
+     "Meditation",
+     "Twilight Focus",
+     "Spirit Tap",
+     "Improved Mind Blast",
+     "Improved Shadow Word: Pain",
+     "Shadow Reach",
+     "Mind Flay",
+     "Improved Mind Flay",
+     "Dark Inspiration",
+     "Vampiric Embrace",
+     "Shadow Weaving",
+     "Silence",
+     "Devouring Contagion",
+     "Darkness",
+     "Shadowform"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -2562,7 +3354,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/18/2276882-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -2616,6 +3408,53 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Protection",
+      "fr": "Protection"
+     },
+     "points": 35
+    },
+    {
+     "name": {
+      "en": "Retribution",
+      "fr": "Vindicte"
+     },
+     "points": 16
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Redoubt",
+     "Precision",
+     "Sacred Duty",
+     "Templar's Bulwark",
+     "Shield Specialization",
+     "Toughness",
+     "Swift Judgement",
+     "Improved Righteous Fury",
+     "Anticipation",
+     "Holy Shield",
+     "Reckoning",
+     "Iron Creed",
+     "Shieldsworn",
+     "Deflection",
+     "Improved Judgement",
+     "Conviction",
+     "Sanctified Judgement",
+     "Pursuit of Justice",
+     "Sacred Arbiter"
+    ],
+    "hit": {
+     "any": 3,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -2733,7 +3572,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/16/2299408-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -2792,6 +3631,59 @@
     "any": 5,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Affliction",
+      "fr": "Affliction"
+     },
+     "points": 2
+    },
+    {
+     "name": {
+      "en": "Demonology",
+      "fr": "Démonologie"
+     },
+     "points": 31
+    },
+    {
+     "name": {
+      "en": "Destruction",
+      "fr": "Destruction"
+     },
+     "points": 18
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Suppression",
+     "Improved Corruption",
+     "Unholy Power",
+     "Fel Vitality",
+     "Demonic Energies",
+     "Improved Sayaad",
+     "Demonic Sacrifice",
+     "Master Summoner",
+     "Decimation",
+     "Demonic Brand",
+     "Soul Link",
+     "Demonic Knowledge",
+     "Master Demonologist",
+     "Demonic Pact",
+     "Improved Shadow Bolt",
+     "Bane",
+     "Ruin",
+     "Agonizing Flames"
+    ],
+    "hit": {
+     "any": 1,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -2901,7 +3793,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/14/2468366-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -2962,6 +3854,53 @@
     "any": 0,
     "spell": 5,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "points": 20
+    },
+    {
+     "name": {
+      "en": "Holy",
+      "fr": "Sacré"
+     },
+     "points": 31
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Twin Disciplines",
+     "Mental Strength",
+     "Mental Agility",
+     "Inner Focus",
+     "Improved Power Word: Shield",
+     "Meditation",
+     "Soul Warding",
+     "Twilight Focus",
+     "Improved Renew",
+     "Holy Specialization",
+     "Divine Fury",
+     "Inspiration",
+     "Improved Healing",
+     "Holy Binding",
+     "Litany of Light",
+     "Spirit of Redemption",
+     "Spiritual Guidance",
+     "Spiritual Healing",
+     "Prayer of Mending"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -3031,7 +3970,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/110/2558830-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -3083,6 +4022,52 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Marksmanship",
+      "fr": "Précision"
+     },
+     "points": 20
+    },
+    {
+     "name": {
+      "en": "Survival",
+      "fr": "Survie"
+     },
+     "points": 31
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Lethal Attacks",
+     "Improved Stings",
+     "Careful Aim",
+     "Improved Arcane Shot",
+     "Lone Wolf",
+     "Trueshot Aura",
+     "Mortal Shots",
+     "Improved Tracking",
+     "Entrapment",
+     "Savage Strikes",
+     "Clever Traps",
+     "Surefooted",
+     "Predator's Edge",
+     "Resourcefulness",
+     "Expose Prey",
+     "Strider Kick",
+     "Lightning Reflexes",
+     "Lacerating Strikes"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -3188,7 +4173,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/210/2877906-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -3318,7 +4303,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/189/2938045-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -3371,6 +4356,59 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 9
+    },
+    {
+     "name": {
+      "en": "Feral Combat",
+      "fr": "Combat farouche"
+     },
+     "points": 32
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 10
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Genesis",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Ferocity",
+     "Furor",
+     "Feral Swiftness",
+     "Savage Fury",
+     "Feral Charge",
+     "Sharpened Claws",
+     "Predatory Strikes",
+     "Predatory Discipline",
+     "Blood Frenzy",
+     "Leader of the Pack",
+     "Natural Instinct",
+     "Rend and Tear",
+     "Shifting Power",
+     "Heart of the Wild",
+     "Naturalist"
+    ],
+    "hit": {
+     "any": 4,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -3448,7 +4486,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/163/3112611-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -3501,6 +4539,51 @@
     "any": 4,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 36
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 15
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Starlight Wrath",
+     "Genesis",
+     "Moonglow",
+     "Moon and Stars",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Nature's Splendor",
+     "Insect Swarm",
+     "Vengeance",
+     "Nature's Grace",
+     "Eclipse",
+     "Dreamstate",
+     "Moonkin Form",
+     "Heart of the Wild",
+     "Naturalist",
+     "Reflection",
+     "Subtlety"
+    ],
+    "hit": {
+     "any": 4,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -3610,7 +4693,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/232/3729640-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -3663,6 +4746,53 @@
     "any": 4,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 28
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 23
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Starlight Wrath",
+     "Genesis",
+     "Moonglow",
+     "Moon and Stars",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Nature's Splendor",
+     "Insect Swarm",
+     "Vengeance",
+     "Nature's Grace",
+     "Eclipse",
+     "Nature's Focus",
+     "Naturalist",
+     "Reflection",
+     "Gift of Nature",
+     "Bloom",
+     "Improved Rejuvenation",
+     "Swiftmend",
+     "Living Spirit"
+    ],
+    "hit": {
+     "any": 4,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -3772,7 +4902,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/150/4358550-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -3831,6 +4961,53 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Protection",
+      "fr": "Protection"
+     },
+     "points": 35
+    },
+    {
+     "name": {
+      "en": "Retribution",
+      "fr": "Vindicte"
+     },
+     "points": 16
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Redoubt",
+     "Precision",
+     "Sacred Duty",
+     "Templar's Bulwark",
+     "Shield Specialization",
+     "Toughness",
+     "Swift Judgement",
+     "Improved Righteous Fury",
+     "Anticipation",
+     "Holy Shield",
+     "Reckoning",
+     "Iron Creed",
+     "Shieldsworn",
+     "Deflection",
+     "Improved Judgement",
+     "Conviction",
+     "Sanctified Judgement",
+     "Pursuit of Justice",
+     "Sacred Arbiter"
+    ],
+    "hit": {
+     "any": 3,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -3916,7 +5093,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/164/4914340-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -3977,6 +5154,60 @@
     "any": 1,
     "spell": 9,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Elemental Combat",
+      "fr": "Combat élémentaire"
+     },
+     "points": 14
+    },
+    {
+     "name": {
+      "en": "Enhancement",
+      "fr": "Amélioration"
+     },
+     "points": 36
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 1
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Concussion",
+     "Elemental Devastation",
+     "Reverberation",
+     "Call of Flame",
+     "Elemental Focus",
+     "Thundering Strikes",
+     "Ancestral Knowledge",
+     "Mental Dexterity",
+     "Elemental Weapons",
+     "Shamanistic Focus",
+     "Flurry",
+     "Stormstrike",
+     "Improved Ghost Wolf",
+     "Spirit Weapons",
+     "Mental Quickness",
+     "Improved Stormstrike",
+     "Maelstrom Weapon",
+     "Rage of the Farseer",
+     "Tidal Focus"
+    ],
+    "hit": {
+     "any": 1,
+     "spell": 9,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -4070,7 +5301,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/78/5528398-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -4196,7 +5427,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/222/6732254-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -4254,6 +5485,53 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Arms",
+      "fr": "Armes"
+     },
+     "points": 18
+    },
+    {
+     "name": {
+      "en": "Fury",
+      "fr": "Fureur"
+     },
+     "points": 33
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Improved Heroic Strike",
+     "Improved Rend",
+     "Improved Tactical Mastery",
+     "Improved Overpower",
+     "Anger Management",
+     "Deep Wounds",
+     "Spearing Strike",
+     "Impale",
+     "Cruelty",
+     "Unbridled Wrath",
+     "Furious Precision",
+     "Enrage",
+     "Dual Wield Specialization",
+     "Reckless Swings",
+     "Improved Berserker Rage",
+     "Death Wish",
+     "Improved Whirlwind",
+     "Flurry",
+     "Bloodthirst"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 10
+    }
    }
   },
   "gear": [
@@ -4367,7 +5645,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/202/6736842-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -4423,6 +5701,65 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Assassination",
+      "fr": "Assassinat"
+     },
+     "points": 16
+    },
+    {
+     "name": {
+      "en": "Combat",
+      "fr": "Combat"
+     },
+     "points": 14
+    },
+    {
+     "name": {
+      "en": "Subtlety",
+      "fr": "Finesse"
+     },
+     "points": 21
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Improved Gouge",
+     "Malice",
+     "Ruthlessness",
+     "Improved Slice and Dice",
+     "Vigor",
+     "Lethality",
+     "Cold Blood",
+     "Coup de Grace",
+     "Efficient Strikes",
+     "Puncturing Wounds",
+     "Improved Sprint",
+     "Endurance",
+     "Composure",
+     "Master of Deception",
+     "Opportunity",
+     "Dirty Deeds",
+     "Camouflage",
+     "Improved Ambush",
+     "Dirty Tricks",
+     "Initiative",
+     "Premeditation",
+     "Elusiveness",
+     "Quick Getaway",
+     "Preparation"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -4536,7 +5873,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/206/6760398-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -4595,6 +5932,58 @@
     "any": 5,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Affliction",
+      "fr": "Affliction"
+     },
+     "points": 2
+    },
+    {
+     "name": {
+      "en": "Demonology",
+      "fr": "Démonologie"
+     },
+     "points": 31
+    },
+    {
+     "name": {
+      "en": "Destruction",
+      "fr": "Destruction"
+     },
+     "points": 18
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Improved Life Tap",
+     "Unholy Power",
+     "Fel Vitality",
+     "Demonic Energies",
+     "Improved Sayaad",
+     "Demonic Sacrifice",
+     "Master Summoner",
+     "Decimation",
+     "Demonic Brand",
+     "Soul Link",
+     "Demonic Knowledge",
+     "Master Demonologist",
+     "Demonic Pact",
+     "Improved Shadow Bolt",
+     "Bane",
+     "Ruin",
+     "Intensity"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -4708,7 +6097,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/107/6858091-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -4761,6 +6150,53 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "points": 8
+    },
+    {
+     "name": {
+      "en": "Shadow Magic",
+      "fr": "Magie de l'ombre"
+     },
+     "points": 43
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Wand Specialization",
+     "Twin Disciplines",
+     "Mental Strength",
+     "Shadow Focus",
+     "Blackout",
+     "Spirit Tap",
+     "Improved Mind Blast",
+     "Improved Shadow Word: Pain",
+     "Shadow Reach",
+     "Improved Psychic Scream",
+     "Mind Flay",
+     "Improved Mind Flay",
+     "Vampiric Embrace",
+     "Shadow Weaving",
+     "Silence",
+     "Devouring Contagion",
+     "Early Demise",
+     "Darkness",
+     "Shadowform"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 5,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -4850,7 +6286,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/174/6887342-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -5008,7 +6444,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/201/7185609-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -5062,6 +6498,55 @@
     "any": 0,
     "spell": 0,
     "physical": 10
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Arms",
+      "fr": "Armes"
+     },
+     "points": 33
+    },
+    {
+     "name": {
+      "en": "Fury",
+      "fr": "Fureur"
+     },
+     "points": 18
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Deflection",
+     "Improved Rend",
+     "Improved Charge",
+     "Improved Tactical Mastery",
+     "Improved Overpower",
+     "Anger Management",
+     "Deep Wounds",
+     "Spearing Strike",
+     "Two-Handed Weapon Specialization",
+     "Impale",
+     "Bloodthrill",
+     "Sweeping Strikes",
+     "Weaponmaster",
+     "Improved Slam",
+     "Improved Hamstring",
+     "Mortal Strike",
+     "Cruelty",
+     "Unbridled Wrath",
+     "Piercing Howl",
+     "Enrage",
+     "Improved Execute"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -5159,7 +6644,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/81/7578449-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -5219,6 +6704,52 @@
     "any": 5,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Elemental Combat",
+      "fr": "Combat élémentaire"
+     },
+     "points": 17
+    },
+    {
+     "name": {
+      "en": "Enhancement",
+      "fr": "Amélioration"
+     },
+     "points": 34
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Convection",
+     "Concussion",
+     "Elemental Devastation",
+     "Call of Flame",
+     "Elemental Focus",
+     "Trial by Fire",
+     "Thundering Strikes",
+     "Ancestral Knowledge",
+     "Mental Dexterity",
+     "Elemental Weapons",
+     "Flurry",
+     "Stormstrike",
+     "Improved Ghost Wolf",
+     "Spirit Weapons",
+     "Mental Quickness",
+     "Improved Stormstrike",
+     "Maelstrom Weapon",
+     "Rage of the Farseer"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 9,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -5304,7 +6835,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/8266037-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -5365,6 +6896,52 @@
     "any": 1,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Affliction",
+      "fr": "Affliction"
+     },
+     "points": 38
+    },
+    {
+     "name": {
+      "en": "Demonology",
+      "fr": "Démonologie"
+     },
+     "points": 13
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Improved Life Tap",
+     "Suppression",
+     "Improved Corruption",
+     "Improved Bane of Agony",
+     "Fel Concentration",
+     "Amplify Curse",
+     "Pandemic",
+     "Malevolence",
+     "Nightfall",
+     "Siphon Life",
+     "Soul Siphon",
+     "Shadow Mastery",
+     "Wrack",
+     "Demonic Embrace",
+     "Demonic Aegis",
+     "Fel Vitality",
+     "Demonic Energies",
+     "Demonic Sacrifice"
+    ],
+    "hit": {
+     "any": 5,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -5462,7 +7039,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/58/8708666-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -5514,6 +7091,51 @@
     "any": 4,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 11
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 40
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Genesis",
+     "Moonglow",
+     "Nature's Majesty",
+     "Nature's Splendor",
+     "Nature's Focus",
+     "Heart of the Wild",
+     "Naturalist",
+     "Reflection",
+     "Gift of Nature",
+     "Bloom",
+     "Improved Rejuvenation",
+     "Swiftmend",
+     "Nature's Swiftness",
+     "Living Spirit",
+     "Improved Tranquility",
+     "Improved Regrowth",
+     "Wild Growth"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -5615,7 +7237,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/149/10144149-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -5744,7 +7366,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/13/10485005-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -5798,6 +7420,60 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Arcane",
+      "fr": "Arcane"
+     },
+     "points": 32
+    },
+    {
+     "name": {
+      "en": "Fire",
+      "fr": "Feu"
+     },
+     "points": 16
+    },
+    {
+     "name": {
+      "en": "Frost",
+      "fr": "Givre"
+     },
+     "points": 3
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Improved Channeling",
+     "Arcane Subtlety",
+     "Arcane Concentration",
+     "Missile Barrage",
+     "Arcane Impact",
+     "Arcane Blast",
+     "Arcane Meditation",
+     "Arcane Wrath",
+     "Presence of Mind",
+     "Arcane Mind",
+     "Arcane Instability",
+     "Arcane Power",
+     "Incineration",
+     "Accelerant",
+     "Ignite",
+     "Pyroblast",
+     "Improved Fire Blast",
+     "Heating Up",
+     "Precision"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 6,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -5907,7 +7583,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/135/10934663-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -6073,7 +7749,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/12995893-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -6132,6 +7808,51 @@
     "any": 0,
     "spell": 5,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "points": 17
+    },
+    {
+     "name": {
+      "en": "Holy",
+      "fr": "Sacré"
+     },
+     "points": 34
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Twin Disciplines",
+     "Mental Strength",
+     "Mental Agility",
+     "Inner Focus",
+     "Meditation",
+     "Twilight Focus",
+     "Improved Renew",
+     "Holy Specialization",
+     "Divine Fury",
+     "Inspiration",
+     "Improved Healing",
+     "Holy Binding",
+     "Litany of Light",
+     "Spirit of Redemption",
+     "Spiritual Guidance",
+     "Spiritual Healing",
+     "Prayer of Mending"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -6201,7 +7922,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/238/14158830-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -6257,6 +7978,56 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Assassination",
+      "fr": "Assassinat"
+     },
+     "points": 16
+    },
+    {
+     "name": {
+      "en": "Combat",
+      "fr": "Combat"
+     },
+     "points": 35
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Remorseless Attacks",
+     "Malice",
+     "Ruthlessness",
+     "Improved Slice and Dice",
+     "Vigor",
+     "Lethality",
+     "Cold Blood",
+     "Coup de Grace",
+     "Efficient Strikes",
+     "Deflection",
+     "Precision",
+     "Endurance",
+     "Riposte",
+     "Composure",
+     "Flawless Execution",
+     "Weapon Expertise",
+     "Aggression",
+     "Dual Wield Specialization",
+     "Blade Flurry",
+     "Hack and Slash",
+     "Flash of Steel",
+     "Adrenaline Rush"
+    ],
+    "hit": {
+     "any": 3,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -6366,7 +8137,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/52/14864180-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -6518,7 +8289,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/223/15740127-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -6642,7 +8413,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/0/16488960-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -6697,6 +8468,52 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 16
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 35
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Starlight Wrath",
+     "Genesis",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Nature's Splendor",
+     "Insect Swarm",
+     "Heart of the Wild",
+     "Naturalist",
+     "Reflection",
+     "Gift of Nature",
+     "Bloom",
+     "Improved Rejuvenation",
+     "Swiftmend",
+     "Nature's Swiftness",
+     "Living Spirit",
+     "Improved Tranquility",
+     "Improved Regrowth",
+     "Wild Growth"
+    ],
+    "hit": {
+     "any": 4,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -6774,7 +8591,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/18/17976082-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -6830,6 +8647,52 @@
     "any": 0,
     "spell": 3,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "points": 18
+    },
+    {
+     "name": {
+      "en": "Holy",
+      "fr": "Sacré"
+     },
+     "points": 33
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Twin Disciplines",
+     "Mental Strength",
+     "Inner Focus",
+     "Improved Power Word: Shield",
+     "Meditation",
+     "Soul Warding",
+     "Twilight Focus",
+     "Improved Renew",
+     "Holy Specialization",
+     "Divine Fury",
+     "Inspiration",
+     "Improved Healing",
+     "Holy Binding",
+     "Litany of Light",
+     "Spirit of Redemption",
+     "Spiritual Guidance",
+     "Spiritual Healing",
+     "Prayer of Mending"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -6919,7 +8782,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/171/18495659-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -6982,6 +8845,55 @@
     "any": 3,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Assassination",
+      "fr": "Assassinat"
+     },
+     "points": 16
+    },
+    {
+     "name": {
+      "en": "Combat",
+      "fr": "Combat"
+     },
+     "points": 35
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Malice",
+     "Ruthlessness",
+     "Improved Slice and Dice",
+     "Vigor",
+     "Lethality",
+     "Cold Blood",
+     "Coup de Grace",
+     "Efficient Strikes",
+     "Deflection",
+     "Precision",
+     "Improved Sprint",
+     "Endurance",
+     "Composure",
+     "Flawless Execution",
+     "Weapon Expertise",
+     "Aggression",
+     "Dual Wield Specialization",
+     "Blade Flurry",
+     "Hack and Slash",
+     "Flash of Steel",
+     "Adrenaline Rush"
+    ],
+    "hit": {
+     "any": 3,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -7059,7 +8971,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/90/19246938-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -7118,6 +9030,52 @@
     "any": 5,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Affliction",
+      "fr": "Affliction"
+     },
+     "points": 38
+    },
+    {
+     "name": {
+      "en": "Demonology",
+      "fr": "Démonologie"
+     },
+     "points": 13
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Improved Life Tap",
+     "Suppression",
+     "Improved Corruption",
+     "Grim Reach",
+     "Improved Drains",
+     "Improved Bane of Agony",
+     "Amplify Curse",
+     "Pandemic",
+     "Malevolence",
+     "Siphon Life",
+     "Soul Siphon",
+     "Shadow Mastery",
+     "Wrack",
+     "Demonic Embrace",
+     "Demonic Aegis",
+     "Improved Voidwalker",
+     "Demonic Energies",
+     "Demonic Sacrifice"
+    ],
+    "hit": {
+     "any": 5,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -7211,7 +9169,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/20273096-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -7277,6 +9235,56 @@
     "physical": 0
    }
   },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Assassination",
+      "fr": "Assassinat"
+     },
+     "points": 21
+    },
+    {
+     "name": {
+      "en": "Combat",
+      "fr": "Combat"
+     },
+     "points": 30
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Malice",
+     "Ruthlessness",
+     "Improved Slice and Dice",
+     "Vigor",
+     "Lethality",
+     "Vile Poisons",
+     "Cold Blood",
+     "Venom",
+     "Coup de Grace",
+     "Efficient Strikes",
+     "Deflection",
+     "Precision",
+     "Improved Sprint",
+     "Endurance",
+     "Composure",
+     "Flawless Execution",
+     "Weapon Expertise",
+     "Aggression",
+     "Dual Wield Specialization",
+     "Blade Flurry",
+     "Hack and Slash",
+     "Flash of Steel"
+    ],
+    "hit": {
+     "any": 3,
+     "spell": 0,
+     "physical": 0
+    }
+   }
+  },
   "gear": [
    {
     "slot": "head",
@@ -7316,7 +9324,11 @@
    },
    {
     "slot": "feet",
-    "itemId": 226831
+    "itemId": 226831,
+    "enchant": {
+     "en": "Enchanted: Speed Increase",
+     "fr": "Enchanté : Vitesse augmentée"
+    }
    },
    {
     "slot": "wrist",
@@ -7352,7 +9364,7 @@
    },
    {
     "slot": "back",
-    "itemId": 13340,
+    "itemId": 272414,
     "enchant": {
      "en": "Enchanted: +5 Agility",
      "fr": "Enchanté : +5 à l’Agilité"
@@ -7380,7 +9392,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/231/36572135-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -7442,6 +9454,53 @@
     "any": 0,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Arms",
+      "fr": "Armes"
+     },
+     "points": 17
+    },
+    {
+     "name": {
+      "en": "Fury",
+      "fr": "Fureur"
+     },
+     "points": 34
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Improved Heroic Strike",
+     "Improved Rend",
+     "Improved Tactical Mastery",
+     "Improved Overpower",
+     "Anger Management",
+     "Deep Wounds",
+     "Impale",
+     "Cruelty",
+     "Unbridled Wrath",
+     "Furious Precision",
+     "Blood Craze",
+     "Enrage",
+     "Dual Wield Specialization",
+     "Reckless Swings",
+     "Death Wish",
+     "Gore Drinker",
+     "Improved Whirlwind",
+     "Flurry",
+     "Bloodthirst"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 10
+    }
    }
   },
   "gear": [
@@ -7511,7 +9570,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/178/58302386-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -7636,7 +9695,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/61355961-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -7697,6 +9756,61 @@
     "any": 4,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 11
+    },
+    {
+     "name": {
+      "en": "Feral Combat",
+      "fr": "Combat farouche"
+     },
+     "points": 11
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 29
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Genesis",
+     "Moon and Stars",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Nature's Splendor",
+     "Furor",
+     "Feral Swiftness",
+     "Brutal Impact",
+     "Thick Hide",
+     "Feral Charge",
+     "Heart of the Wild",
+     "Naturalist",
+     "Natural Shapeshifter",
+     "Gift of Nature",
+     "Bloom",
+     "Improved Rejuvenation",
+     "Swiftmend",
+     "Nature's Swiftness",
+     "Living Spirit",
+     "Improved Regrowth"
+    ],
+    "hit": {
+     "any": 4,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -7774,7 +9888,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/126/88659326-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  },
  {
@@ -7835,6 +9949,52 @@
     "any": 4,
     "spell": 0,
     "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Balance",
+      "fr": "Equilibre"
+     },
+     "points": 18
+    },
+    {
+     "name": {
+      "en": "Restoration",
+      "fr": "Restauration"
+     },
+     "points": 33
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Starlight Wrath",
+     "Genesis",
+     "Moonglow",
+     "Nature's Majesty",
+     "Nature's Reach",
+     "Nature's Splendor",
+     "Insect Swarm",
+     "Heart of the Wild",
+     "Naturalist",
+     "Reflection",
+     "Gift of Nature",
+     "Bloom",
+     "Improved Rejuvenation",
+     "Swiftmend",
+     "Nature's Swiftness",
+     "Living Spirit",
+     "Improved Regrowth",
+     "Wild Growth"
+    ],
+    "hit": {
+     "any": 4,
+     "spell": 0,
+     "physical": 0
+    }
    }
   },
   "gear": [
@@ -7904,7 +10064,7 @@
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/196/177545668-avatar.jpg",
-  "updatedAt": "2026-12-22T19:24:44.433Z",
+  "updatedAt": "2026-12-22T19:57:28.808Z",
   "stale": false
  }
 ]

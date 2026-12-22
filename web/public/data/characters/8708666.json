@@ -31,6 +31,7 @@
    "points": 18
   }
  ],
+ "otherSpec": "warlock-affliction",
  "caps": [
   {
    "group": "HIT",
@@ -751,6 +752,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T19:24:44.433Z",
+ "updatedAt": "2026-12-22T19:57:28.808Z",
  "stale": false
 }

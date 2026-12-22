@@ -7,7 +7,7 @@ import { itemFromPayload, l10n, mergeItem } from "./catalog.js";
 import { readTalents } from "./specs.js";
 import { equipSlotOf } from "../shared/gamedata.js";
 import type { ApiResult, BlizzardClient } from "./blizzard.js";
-import type { CatalogItem, RaiderInput, WornItem } from "../shared/types.js";
+import type { CatalogItem, RaiderInput, TalentSetup, WornItem } from "../shared/types.js";
 
 type Json = any; // Raw Blizzard payloads
 
@@ -98,6 +98,11 @@ export function pickRaiders(members: Json[], cfg: GuildConfig): { raiders: Raide
   };
 }
 
+const readSetup = (group: Json): TalentSetup => ({
+  talentPoints: (group?.specializations ?? []).map((s: Json) => ({ name: l10n(s.specialization_name ?? s.specialization?.name), points: s.spent_points ?? 0 })),
+  talents: readTalents(group),
+});
+
 /** One raider, from Blizzard's four answers. */
 export function readRaider(
   ref: { slug: string; rank: number },
@@ -113,11 +118,11 @@ export function readRaider(
   }
   const groups: Json[] = specs?.specialization_groups ?? [];
   const active = groups.find((g) => g.is_active) ?? groups[0];
+  const second = groups.filter((g) => g !== active).map(readSetup).find((s) => s.talentPoints.some((t) => t.points > 0));
   const avatar = media?.assets?.find((a: Json) => a.key === "avatar")?.value;
   return {
     id: p.id, slug: ref.slug, name: p.name, surname: p.surname ?? "", level: p.level ?? 60, rank: ref.rank, classId: p.character_class?.id,
-    talentPoints: (active?.specializations ?? []).map((s: Json) => ({ name: l10n(s.specialization_name ?? s.specialization?.name), points: s.spent_points ?? 0 })),
-    talents: readTalents(active),
+    ...readSetup(active), ...(second ? { second } : {}),
     gear, ...(avatar ? { avatar } : {}), updatedAt: now, stale: false,
   };
 }
@@ -160,7 +165,7 @@ export async function fetchGuild(api: GuildApi, cfg: GuildConfig, previous: Raid
     if (!media.ok && before?.avatar) r.avatar = before.avatar;
     if (!specs.ok) {
       (before ? noTalents : guessed).add(specs.status);
-      if (before) Object.assign(r, { talentPoints: before.talentPoints, talents: before.talents });
+      if (before) Object.assign(r, { talentPoints: before.talentPoints, talents: before.talents, ...(before.second ? { second: before.second } : {}) });
     }
     return r;
   });
