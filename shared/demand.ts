@@ -1,5 +1,6 @@
 /** What the loot means for the guild and for one raider: counts over demand.json, loot.json and a wishlist. */
-import type { DemandFile, Item, LootRaid, UpgradeEntry } from "./types.js";
+import { isOffHandOnly } from "./gamedata.js";
+import type { Candidate, DemandFile, Item, LootEntry, LootRaid, UpgradeEntry } from "./types.js";
 
 export interface BossDemand {
   raid: string;
@@ -16,6 +17,39 @@ export function bossDemand(loot: LootRaid[], demand: DemandFile): BossDemand[] {
       const wants = boss.items.flatMap((e) => (demand[e.itemId]?.want ?? []).filter((w) => w.bis));
       return { raid: raid.id, boss: boss.id, bis: wants.length, raiders: new Set(wants.map((w) => w.c)).size };
     }));
+}
+
+/** BiS pieces our raiders still miss in a raid: an item that several bosses drop counts once. */
+export function raidBis(raid: LootRaid, demand: DemandFile): number {
+  const ids = new Set(raid.bosses.flatMap((b) => b.items.map((e) => e.itemId)));
+  return [...ids].reduce((n, id) => n + (demand[id]?.want.filter((w) => w.bis).length ?? 0), 0);
+}
+
+/** True while nobody can say who gains from a drop: its stats, or those of one of the pieces a token gives, aren't all known. */
+export function statsMissing(entry: Pick<LootEntry, "itemId" | "tokenFor">, items: Record<string, Item>): boolean {
+  return [entry.itemId, ...Object.values(entry.tokenFor ?? {}).flat()].some((id) => !items[id] || !!items[id].statsUnknown || !!items[id].spellPowerUnknown);
+}
+
+/** An off hand for someone who holds a two-hander: its gain only exists with a one-hander. */
+export const needsOneHander = (want: Pick<Candidate, "gain" | "replaces">, item: Item | undefined): boolean =>
+  want.gain === null && !want.replaces.length && !!item && !item.statsUnknown && isOffHandOnly(item.inventoryType);
+
+/** True when some of an item's raiders are in order of the item level they wear, because nobody can tell their gain. */
+export function rankedByLevel(itemId: number, want: Candidate[], items: Record<string, Item>): boolean {
+  return want.some((w) => w.gain === null && !needsOneHander(w, items[w.piece ?? itemId]));
+}
+
+/** A boss's items: the ones someone wants (most BiS lists first), the ones whose stats nobody knows, the ones nobody gains from. */
+export function sortLoot(entries: LootEntry[], demand: DemandFile, items: Record<string, Item>): { wanted: number[]; unknown: number[]; nobody: number[] } {
+  const want = (id: number) => demand[id]?.want ?? [];
+  const bis = (id: number) => want(id).filter((w) => w.bis).length;
+  const rest = entries.filter((e) => !want(e.itemId).length);
+  const unknown = rest.filter((e) => statsMissing(e, items));
+  return {
+    wanted: entries.map((e) => e.itemId).filter((id) => want(id).length).sort((a, b) => bis(b) - bis(a) || (want(b)[0].gain ?? 0) - (want(a)[0].gain ?? 0)),
+    unknown: unknown.map((e) => e.itemId),
+    nobody: rest.filter((e) => !unknown.includes(e)).map((e) => e.itemId),
+  };
 }
 
 /** Items the most raiders miss for their BiS. A tier token stands for its pieces. */

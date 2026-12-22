@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { bossDemand, mostWanted, targetsFor } from "../shared/demand.js";
+import { bossDemand, mostWanted, raidBis, rankedByLevel, sortLoot, statsMissing, targetsFor } from "../shared/demand.js";
 import type { Candidate, DemandFile, Item, LootRaid, UpgradeEntry } from "../shared/types.js";
 
 const l = (s: string) => ({ en: s, fr: s });
@@ -29,6 +29,40 @@ test("each boss counts the BiS pieces it holds for us, and for how many raiders"
     { raid: "raid", boss: "second", bis: 2, raiders: 2 },
     { raid: "raid", boss: "third", bis: 0, raiders: 0 },
   ]);
+});
+
+test("a raid counts an item once, whichever of its bosses drop it", () => {
+  const shared: LootRaid = { ...LOOT[0], bosses: [...LOOT[0].bosses, { id: "fourth", name: l("Fourth"), items: [{ itemId: 1 }] }] };
+  assert.equal(raidBis(LOOT[0], DEMAND), 5);
+  assert.equal(raidBis(shared, DEMAND), 5);
+});
+
+test("a boss's loot: wanted, stats not known yet, no gain for anyone", () => {
+  const item = (id: number, extra: Partial<Item> = {}) => [String(id), { id, ...extra } as Item] as const;
+  const items = Object.fromEntries([
+    item(1), item(2), item(3), item(20, { statsUnknown: true }), item(21), item(22, { spellPowerUnknown: true }), item(23), item(24), item(25, { statsUnknown: true }), item(26, { statsUnknown: true }),
+  ]);
+  const entries = [21, 3, 20, 2, 22, 1].map((itemId) => ({ itemId }));
+  const tokens = [{ itemId: 23, tokenFor: { "1": [21, 25] } }, { itemId: 24, tokenFor: { "1": [21] } }];
+  assert.deepEqual(sortLoot([...entries, ...tokens], DEMAND, items), { wanted: [1, 2, 3], unknown: [20, 22, 23], nobody: [21, 24] });
+  assert.deepEqual(sortLoot([{ itemId: 26 }], { "26": { want: [want(1, true, { gain: null })], worn: [] } }, items).wanted, [26], "on a BiS list: we know who wants it");
+});
+
+test("an item, or a token by one of its pieces, whose stats aren't all known", () => {
+  const items = Object.fromEntries([{ id: 1 }, { id: 2, statsUnknown: true }, { id: 3, spellPowerUnknown: true }].map((i) => [String(i.id), i as Item]));
+  assert.deepEqual([{ itemId: 1 }, { itemId: 2 }, { itemId: 3 }, { itemId: 99 }].map((e) => statsMissing(e, items)), [false, true, true, true]);
+  assert.deepEqual([[1], [1, 2]].map((ids) => statsMissing({ itemId: 1, tokenFor: { "1": ids } }, items)), [false, true]);
+});
+
+test("gains nobody can tell are ranked by item level, except an off hand that waits for a one-hander", () => {
+  const items = Object.fromEntries([{ id: 1, inventoryType: "HEAD" }, { id: 2, inventoryType: "SHIELD" }, { id: 3, inventoryType: "SHIELD", statsUnknown: true }].map((i) => [String(i.id), i as Item]));
+  const no = (extra: Partial<Candidate> = {}) => want(1, true, { gain: null, ...extra });
+  assert.equal(rankedByLevel(1, [want(1, true), want(2, false)], items), false);
+  assert.equal(rankedByLevel(1, [want(1, true), no({ replaces: [7] })], items), true);
+  assert.equal(rankedByLevel(2, [no()], items), false, "they hold a two-hander");
+  assert.equal(rankedByLevel(2, [no({ replaces: [7] })], items), true, "what they wear can't be compared");
+  assert.equal(rankedByLevel(3, [no()], items), true, "stats unknown");
+  assert.equal(rankedByLevel(9, [no({ piece: 2 })], items), false, "a token goes by the piece they take");
 });
 
 test("most wanted: items by how many lack them, a token counted once and not again as its pieces", () => {
