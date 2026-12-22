@@ -220,7 +220,7 @@
    "curated": true
   }
  ],
- "ilvl": 54.4,
+ "ilvl": 53.5,
  "wishlist": [
   {
    "itemId": 278228,
@@ -610,6 +610,15 @@
    "isBis": false
   },
   {
+   "itemId": 226804,
+   "slot": "chest",
+   "gain": 2.4,
+   "replaces": [
+    280016
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278421,
    "slot": "shoulder",
    "gain": 2.3,
@@ -633,6 +642,15 @@
    "gain": 2.1,
    "replaces": [
     270115
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 226801,
+   "slot": "head",
+   "gain": 2.1,
+   "replaces": [
+    270117
    ],
    "isBis": false
   },
@@ -826,15 +844,6 @@
    "isBis": false
   },
   {
-   "itemId": 15064,
-   "slot": "chest",
-   "gain": 1.4,
-   "replaces": [
-    280016
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278550,
    "slot": "back",
    "gain": 1.4,
@@ -889,6 +898,15 @@
    "isBis": false
   },
   {
+   "itemId": 280018,
+   "slot": "weapons",
+   "gain": 1.1,
+   "replaces": [
+    279910
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278442,
    "slot": "shoulder",
    "gain": 1,
@@ -910,15 +928,6 @@
    "itemId": 287019,
    "slot": "head",
    "gain": 0.9,
-   "replaces": [
-    270117
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 16707,
-   "slot": "head",
-   "gain": 0.7,
    "replaces": [
     270117
    ],
@@ -997,6 +1006,15 @@
    "isBis": false
   },
   {
+   "itemId": 12966,
+   "slot": "wrist",
+   "gain": 0.2,
+   "replaces": [
+    226796
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 272414,
    "slot": "back",
    "gain": 0.1,
@@ -1015,6 +1033,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-18T18:29:12.910Z",
+ "updatedAt": "2026-12-22T18:12:24.497Z",
  "stale": false
 }
