@@ -508,6 +508,15 @@
    "isBis": false
   },
   {
+   "itemId": 18467,
+   "slot": "trinket",
+   "gain": 3,
+   "replaces": [
+    13968
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 22329,
    "slot": "weapons",
    "gain": 2.8,
@@ -742,6 +751,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T18:12:24.497Z",
+ "updatedAt": "2026-12-22T19:14:36.436Z",
  "stale": false
 }

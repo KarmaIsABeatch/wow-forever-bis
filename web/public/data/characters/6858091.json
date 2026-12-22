@@ -262,6 +262,15 @@
    "isBis": true
   },
   {
+   "itemId": 18467,
+   "slot": "trinket",
+   "gain": 2.8,
+   "replaces": [
+    13968
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 19595,
    "slot": "wrist",
    "gain": 2.3,
@@ -367,15 +376,6 @@
    "gain": -0.9,
    "replaces": [
     22267
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 18467,
-   "slot": "trinket",
-   "gain": -1.4,
-   "replaces": [
-    13968
    ],
    "isBis": true
   },
@@ -632,6 +632,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T18:12:24.497Z",
+ "updatedAt": "2026-12-22T19:14:36.436Z",
  "stale": false
 }
