@@ -13,7 +13,8 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 - Token: client credentials at `https://oauth.battle.net/token`, sent as `Authorization: Bearer`. Host `https://eu.api.blizzard.com`; namespaces `profile-forever-eu`, `static-forever-eu`.
 - Omit `locale` to get every locale in one response: that is how we get EN + FR in one call.
 - Character: `/profile/wow/character/{slug}` + `/equipment`, `/specializations`, `/character-media`. Guild roster: `/data/wow/guild/minuit/roster` in the **profile** namespace (rank 0–9, class id, level, slug).
-- `/equipment` has stats, armor, weapon dps, enchants, Equip:/Use: text, all locales, but **no item level** (the static item gives it when it exists).
+- `/equipment` has stats, armor, weapon dps, enchants, Equip:/Use: text, all locales, but **no item level** (the static item gives it when it exists), and **never the spell power of melee weapons and staves** (nor does the static item): only the in-game export has it. `completeWorn` takes it from there, else marks the item `spellPowerUnknown`: its gains are null, never 0.
+- The roster's `character.id` is the profile's id: raiders are recognised by it, names change.
 - `/data/wow/item/{id}` (static) misses about half of the items and every new raid item (278xxx–281xxx). **A 404 must never break the sync**; misses are retried daily (`data/static-misses.json`). Item media works for most.
 - `journal-instance/index` is empty: boss loot comes from AtlasLoot.
 - Characters appear from level 10 and change after logout; some EU characters 404 (we keep their last known gear, `stale`).
@@ -28,21 +29,24 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 
 ## How it works
 1. `sync/fetch.ts`: roster → each raider's equipment, talents, portrait → `data/raiders.json` (what Blizzard answered), items into `data/catalog.json`. `sync/index.ts` orders the steps; `--offline` skips every API.
-2. `sync/build.ts` `buildSite()` is **pure**: caches + config in, site files out. `sync/upgrades.ts` scores (BiS, gains, caps, who can wear what), `sync/specs.ts` picks the spec, `sync/history.ts` remembers when an item was first seen (news).
+2. `sync/build.ts` `buildSite()` is **pure**: caches + config in, site files out, `notes` for the officers (by character id, never by name; shown as "To check" warnings on the run). `sync/upgrades.ts` scores (BiS, gains, caps, who can wear what), `sync/specs.ts` picks the spec, `sync/history.ts` remembers when an item was first seen (news).
 3. Output in `web/public/data/`: `roster`, `characters/<id>`, `items`, `loot` (boss → items), `demand` (item → who wants it in order, who wears it), `bis`, `top-gear`, `news`, `meta`.
 - **BiS** = `config/bis/<spec>.json` (28 specs, copied by hand from Icy Veins with date and link); our score only fills open slots. **Gain** = score difference over the score of the whole gear, in %. Order for an item: BiS first, then gain; when stats aren't known, the lowest item level worn in the slot.
-- Items on a guide's list, or worn by 10% of a spec's top players, are wearable whatever the armor or weapon type tables in `shared/gamedata.ts` say. Otherwise plate wearers get plate, and so on.
+- A gain that can't be told is **null, never 0** (unknown stats, unknown spell power, gear of another spec than the talents: `otherSpecGear`). Those raiders come after the known gains, lowest worn item level first, and only if the drop may help them (`mayHelp`). A boss's drops with unknown stats have their own group (`sortLoot`).
+- A worn BiS piece is never replaced (`keep`): only the other ring, trinket or hand can change.
+- Items on a guide's list, or worn by 10% of a spec's top players, are wearable whatever the armor or weapon type tables in `shared/gamedata.ts` say. Otherwise plate wearers get plate, and so on, and the stats decide (`madeForSpec`): spell bonuses go to the specs that count them, strength and agility to fighters.
 - Boss loot = AtlasLoot (from the in-game export when it has it, else `config/loot-atlasloot.json`) + `config/loot.json` (corrections and additions from Icy Veins' boss guides). Tier tokens: `tokens`.
 - Item facts, best first: worn gear (EN + FR), in-game export (`imports/MinuitBisExport.lua` ← `addon/`, sent by `tools/uploader/`), static API, then name-only stubs from guides and logs (`statsUnknown`).
 - `tools/uploader/`: PowerShell 5.1, no admin, scheduled task through `conhost.exe --headless`. `.ps1` files stay UTF-8 **with BOM**, `.bat` files CRLF. The workflow zips it with the addon (`dist/MinuitBisUploader.zip`).
-- Deploy: `.github/workflows/sync-and-deploy.yml` (every 3 h, manual, on push). Pages deploy from `main` only; run on a branch, it refreshes that branch's data.
+- A roster with fewer than half of our known raiders is refused (Blizzard sometimes sends part of a guild); so is an empty one. JSON files are read through `sync/json.ts`, whose errors give the file and line but never quote it (names).
+- Deploy: `.github/workflows/sync-and-deploy.yml` (every 3 h, manual, on push). Pages deploy from `main` only; run on a branch, it refreshes that branch's data. `check.yml` checks each pull request; run by hand with an address, it checks the live site.
 
 ## The site (`web/`, Vite + React + Tailwind v4)
 - Hash router (`web/src/router.ts`): `#/`, `#/raiders`, `#/character/<id>`, `#/loot[/<raid>[/<boss>]]`, `#/item/<id>`, `#/bis[/<spec>]`. State that matters is in the address (`?slot=`, `?role=`, `?list=`); old links must keep working, unknown ones get a clear message.
 - `web/src/site.tsx` loads the shared files once; `web/src/ui/` has the pieces used everywhere; what can be computed is in `shared/` with tests (`demand`, `lists`, `compare`, `search`, `sky`).
 - Look: a night sky. Colours are tokens in `styles.css`, mirrored in `shared/colors.ts` (a test keeps them equal and readable). The moon's warm white (`moon`) means **best in slot** and nothing else; `moonwell` = what you can act on. Items are square with their quality colour, raiders round with their class colour.
 - We only see what people wear: write "worn", never "owned". No all-caps labels, no middle dots, no arrows in texts.
-- 44 px touch targets on phones, nothing by hover only, no sideways scroll at 375 px, contrast 4.5:1.
+- 44 px touch targets on phones (class `tap` widens what answers a finger; `check-pages` measures every link), nothing by hover only, no sideways scroll at 360 px, contrast 4.5:1.
 
 ## Code rules
 - **All Blizzard HTTP calls go through `sync/blizzard.ts`, all Warcraft Logs calls through `sync/wcl.ts`.** Nowhere else.
@@ -54,5 +58,5 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 ## Commands
 - `npm run sync`: everything from the APIs (reads `.env` if present). `npm run rebuild`: the site's data from the caches, offline.
 - `npm test`, `npm run typecheck`, `npm run build`, `npm run dev`.
-- `npm run check-pages`: every page in a real browser at 375/768/1280 px in both languages, on `npx vite preview --port 4173` (`ONLY=loot,item` for some routes).
+- `npm run check-pages`: every page in a real browser at 360/768/1280 px in both languages, on `npx vite preview --port 4173` (`ONLY=loot,item` for some routes).
 - `npm run import-atlasloot -- <addon folder>`, `npm run bis-ids`, `npm run spike` (Blizzard API test, `TEST_CHAR_NAME`/`TEST_CHAR_SURNAME`), `npm run wcl-spike`.

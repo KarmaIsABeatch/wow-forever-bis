@@ -8,7 +8,7 @@
 ## Fill in first (ask me if anything is missing)
 - Guild name (exactly as in game): [GUILD NAME]
 - Region: EU
-- Test character: (removed for privacy; pass any character name to the "API spike" workflow)
+- Test character: (removed for privacy; pass any character name to `npm run spike`, on your own computer)
 - Who counts as a raider: [guild rank numbers, e.g. 0–4 (the API usually gives numbers, not rank names) OR a list of characters]
 - Raids we run: [Barrow Deeps (10) / Hyjal Summit (20) / Onyxia's Lair (40)]
 - Site language: [French] (keep all UI text in one file so we can add English later)

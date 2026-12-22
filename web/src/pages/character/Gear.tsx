@@ -136,8 +136,10 @@ function SlotDetail({ character, slot }: { character: CharacterData; slot: Equip
           <ItemLink id={targetItem.id}><Sources item={targetItem} /></ItemLink>
           {target.curated ? null : <p className="mt-2 text-[0.9375rem] text-haze">{t("gear.ourPick", { spec: guide })}</p>}
           {elsewhere ? <p className="mt-2 text-[0.9375rem] text-haze">{t("gear.inPlaceOf", { item: new Intl.ListFormat(lang).format(replaced.map((i) => pick(i.name))) })}</p> : null}
-          <p className="mt-2"><Gain value={wish?.gain ?? null} offHand={!!wish && needsOneHander(wish, targetItem)} />{(wish?.gain ?? 0) > 0 ? <span className="text-haze"> {t("gain.whole")}</span> : null}</p>
-          {dark ? <p className="text-[0.9375rem] text-haze">{t("gear.noSpellPower", { item: pick(dark.name) })}</p> : null}
+          <p className="mt-2">
+            {dark ? <span className="text-haze">{t("gear.noSpellPower", { item: pick(dark.name) })}</span> : <Gain value={wish?.gain ?? null} offHand={!!wish && needsOneHander(wish, targetItem)} />}
+            {(wish?.gain ?? 0) > 0 ? <span className="text-haze"> {t("gain.whole")}</span> : null}
+          </p>
           <Diff from={replaced} to={targetItem} />
         </Block>
       ) : null}

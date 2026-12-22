@@ -1,11 +1,15 @@
 # Checks a pull request before it goes online: types, tests, then every page in a real browser,
-# with Blizzard's pictures.
+# with Blizzard's pictures. Run by hand with an address, it opens every page of the published site instead.
 name: Check
 
 on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      address:
+        description: "Address of the published site, ending with a slash (empty: check this code)"
+        required: false
 
 permissions:
   contents: read
@@ -22,11 +26,15 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run typecheck
+        if: ${{ !inputs.address }}
       - run: npm test
+        if: ${{ !inputs.address }}
       - run: npm run build
+        if: ${{ !inputs.address }}
       - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
       - name: Open every page
+        env:
+          BASE_URL: ${{ inputs.address }}
         run: |
-          npx vite preview --port 4173 &
-          sleep 3
+          if [ -z "$BASE_URL" ]; then npx vite preview --port 4173 & sleep 3; fi
           PICTURES=1 npm run check-pages

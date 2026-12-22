@@ -42,14 +42,14 @@ export function Boss({ raidId, bossId }: { raidId: string; bossId: string }) {
       <JumpTo raidId={raid.id} bossId={boss.id} />
       <div className="grid items-start gap-x-12 lg:grid-cols-[minmax(0,1fr)_15rem]">
         <div>
-          <p className="max-w-prose text-haze"><Rich text={t("boss.how")} parts={{ moon: <Moon value={100} size={14} className="mx-0.5 inline-block align-[-0.1em]" /> }} /></p>
+          <p className="max-w-prose text-haze">
+            <Rich text={t("boss.how")} parts={{ moon: <Moon value={100} size={14} className="mx-0.5 inline-block align-[-0.1em]" /> }} />
+            {wanted.some((id) => rankedByLevel(id, want(id), items)) ? ` ${t("worth.how")}` : ""}
+          </p>
           <ul className="rows mt-3">
             {wanted.map((id) => (
               <li key={id} className="grid gap-x-8 gap-y-2 py-4 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
-                <ItemLink id={id} size={48} className="self-start">
-                  {items[id] ? kind(items[id]) : null}
-                  {rankedByLevel(id, want(id), items) ? <span className="block">{t("worth.how")}</span> : null}
-                </ItemLink>
+                <ItemLink id={id} size={48} className="self-start">{items[id] ? kind(items[id]) : null}</ItemLink>
                 <Who itemId={id} want={want(id)} />
               </li>
             ))}

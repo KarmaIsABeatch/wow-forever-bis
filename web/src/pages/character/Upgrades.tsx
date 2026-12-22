@@ -26,7 +26,7 @@ export function Upgrades({ character }: { character: CharacterData }) {
       {list.length ? (
         <ul className="rows mt-3">
           {(all ? list : list.slice(0, FIRST)).map((w) => (
-            <li key={w.itemId} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 py-2.5 lg:grid-cols-[minmax(0,1fr)_14rem_8.5rem]">
+            <li key={w.itemId} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 py-2.5 lg:grid-cols-[minmax(0,1fr)_11rem_11rem]">
               <ItemLink id={w.itemId} size={42}><span>{t(`slot.${w.slot}`)}. </span><Sources item={items[w.itemId]} /></ItemLink>
               <span className="hidden items-center gap-2 text-[0.9375rem] text-haze lg:flex">
                 {w.replaces.length ? <>{t("up.replaces")} {w.replaces.map((id) => <ItemMini key={id} id={id} size={32} />)}</> : null}
