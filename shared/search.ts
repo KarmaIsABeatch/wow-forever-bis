@@ -27,14 +27,19 @@ function rank(name: string, q: string, words: string[]): number {
   return ` ${name}`.includes(` ${words[0]}`) ? 1 : 2;
 }
 
+/** There are ten times more items than the rest: a raider, boss or spec needs one word only to come before them. */
 export function search(entries: SearchEntry[], query: string, limit = 8): SearchEntry[] {
   const q = fold(query);
   if (!q) return [];
   const words = q.split(" ");
   return entries
-    .map((e) => ({ e, r: Math.min(...namesOf(e).map((n) => rank(n, q, words))), length: Math.min(...namesOf(e).map((n) => n.length)) }))
+    .map((e) => {
+      const item = Number(e.kind === "item");
+      const r = Math.min(...namesOf(e).map((n) => rank(n, q, words)));
+      return { e, item, r, tier: !item && r === 1 ? 0 : r, length: Math.min(...namesOf(e).map((n) => n.length)) };
+    })
     .filter((x) => x.r < 3)
-    .sort((a, b) => a.r - b.r || a.length - b.length)
+    .sort((a, b) => a.tier - b.tier || a.item - b.item || a.r - b.r || a.length - b.length)
     .slice(0, limit)
     .map((x) => x.e);
 }

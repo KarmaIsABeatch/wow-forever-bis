@@ -107,7 +107,7 @@ export function ItemCard({ item, bare = false }: { item: Item; bare?: boolean })
       {item.itemLevel ? <div className="text-haze">{t("item.level", { n: item.itemLevel })}</div> : null}
       {bare ? null : <div>{kind(item)}</div>}
       {item.weapon ? (
-        <div className="text-haze">
+        <div className="text-haze first-letter:uppercase">
           {item.weapon.max ? <>{t("item.damage", { min: item.weapon.min, max: item.weapon.max })}, </> : null}{t("item.speed", { n: num(item.weapon.speed) })}
           <br />
           {t("item.dps", { n: item.weapon.dps })}
