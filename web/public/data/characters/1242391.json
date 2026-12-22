@@ -417,9 +417,9 @@
    "isBis": false
   },
   {
-   "itemId": 19323,
+   "itemId": 278991,
    "slot": "weapons",
-   "gain": 7.8,
+   "gain": 8.2,
    "replaces": [
     276403
    ],
@@ -1002,6 +1002,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T19:24:44.433Z",
+ "updatedAt": "2026-12-22T19:57:28.808Z",
  "stale": false
 }

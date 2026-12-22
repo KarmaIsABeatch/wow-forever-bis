@@ -2968,6 +2968,30 @@
   "armor": 2089,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
+ "13544": {
+  "id": 13544,
+  "name": {
+   "en": "Spectral Essence",
+   "fr": "Essence spectrale"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134337.jpg",
+  "spells": [
+   {
+    "en": "Use: Releases the spirit from an Undead corpse within 10 yds, laying it to rest and restoring 878 to 988 Health. (5 Min Cooldown)",
+    "fr": "Utiliser : Libère l’esprit d’un cadavre mort-vivant à moins de 10 m, ce qui lui permet de reposer en paix et rend 878 à 988 points de vie. (5 min de recharge.)"
+   }
+  ]
+ },
  "13860": {
   "id": 13860,
   "name": {
@@ -24282,6 +24306,36 @@
     "boss": "umbrinoth"
    }
   ]
+ },
+ "278991": {
+  "id": 278991,
+  "name": {
+   "en": "Ancient Verdict",
+   "fr": "Verdict antique"
+  },
+  "quality": "EPIC",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 5,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "STRENGTH": 20,
+   "STAMINA": 30,
+   "DEFENSE_SKILL_RATING": 7,
+   "NATURE_RESISTANCE": 15
+  },
+  "requiredLevel": 60,
+  "weapon": {
+   "min": 159,
+   "max": 239,
+   "speed": 3.4,
+   "dps": 58.5
+  },
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg"
  },
  "278992": {
   "id": 278992,

@@ -5,15 +5,14 @@
   "memberCount": 168
  },
  "region": "eu",
- "generatedAt": "2026-12-22T19:24:44.433Z",
- "lastSuccessAt": "2026-12-22T19:24:44.433Z",
+ "generatedAt": "2026-12-22T19:57:28.808Z",
+ "lastSuccessAt": "2026-12-22T19:57:28.808Z",
  "raiderCount": 53,
  "staleCount": 0,
  "errors": [
-  "1 raider could not be read and has no earlier data (HTTP 404)",
-  "Character 904798 wears the gear of another spec than their talents: their gains aren't shown. If they play another spec, set it in config/guild.json (specOverrides)"
+  "1 raider could not be read and has no earlier data (HTTP 404)"
  ],
- "catalogSize": 1205,
+ "catalogSize": 1206,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -57,6 +56,6 @@
   "specs": 28,
   "refreshed": 0,
   "queries": 0,
-  "pointsLeft": 998
+  "pointsLeft": 997
  }
 }
