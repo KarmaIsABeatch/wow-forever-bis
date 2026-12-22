@@ -5,11 +5,13 @@
   "memberCount": 168
  },
  "region": "eu",
- "generatedAt": "2026-12-22T20:01:21.820Z",
- "lastSuccessAt": "2026-12-22T19:57:28.808Z",
+ "generatedAt": "2026-12-22T21:36:49.386Z",
+ "lastSuccessAt": "2026-12-22T21:36:49.386Z",
  "raiderCount": 53,
  "staleCount": 0,
- "errors": [],
+ "errors": [
+  "1 raider could not be read and has no earlier data (HTTP 404)"
+ ],
  "catalogSize": 1206,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
@@ -54,6 +56,6 @@
   "specs": 28,
   "refreshed": 0,
   "queries": 0,
-  "pointsLeft": 997
+  "pointsLeft": 999
  }
 }

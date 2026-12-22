@@ -863,6 +863,15 @@
    "isBis": false
   },
   {
+   "itemId": 226792,
+   "slot": "head",
+   "gain": 1.7,
+   "replaces": [
+    287019
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278503,
    "slot": "feet",
    "gain": 1.6,
@@ -980,6 +989,15 @@
    "isBis": false
   },
   {
+   "itemId": 226795,
+   "slot": "chest",
+   "gain": 1.3,
+   "replaces": [
+    13378
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 226801,
    "slot": "head",
    "gain": 1.3,
@@ -1057,15 +1075,6 @@
    "gain": 0.9,
    "replaces": [
     13118
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 252484,
-   "slot": "chest",
-   "gain": 0.9,
-   "replaces": [
-    13378
    ],
    "isBis": false
   },
@@ -1160,6 +1169,15 @@
    "isBis": false
   },
   {
+   "itemId": 226789,
+   "slot": "waist",
+   "gain": 0.5,
+   "replaces": [
+    13118
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 226798,
    "slot": "shoulder",
    "gain": 0.5,
@@ -1176,8 +1194,17 @@
     18744
    ],
    "isBis": false
+  },
+  {
+   "itemId": 226790,
+   "slot": "shoulder",
+   "gain": 0.1,
+   "replaces": [
+    14503
+   ],
+   "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T19:57:28.808Z",
+ "updatedAt": "2026-12-22T21:36:49.386Z",
  "stale": false
 }
