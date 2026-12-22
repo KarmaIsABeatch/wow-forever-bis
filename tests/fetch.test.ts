@@ -53,7 +53,24 @@ test("a raider is read from Blizzard's answers: gear, active talents, portrait",
   assert.deepEqual(r.gear, [{ slot: "head", itemId: 10, enchant: { en: "+8 Strength", fr: "+8 Strength (fr)" } }, { slot: "finger_1", itemId: 40 }]);
   assert.deepEqual(r.talentPoints, [{ name: { en: "Arms", fr: "Arms (fr)" }, points: 31 }]);
   assert.deepEqual(r.talents.names, ["Deflection"]);
+  assert.deepEqual(r.second?.talentPoints, [{ name: { en: "Fury", fr: "Fury (fr)" }, points: 51 }], "the talents they switch to with dual specialization");
   assert.deepEqual([r.id, r.name, r.surname, r.classId, r.avatar, r.updatedAt, r.stale], [7, "Ana", "Test", 1, "https://example.test/avatar.jpg", NOW, false]);
+});
+
+test("a second setup without talents, or none at all, is no dual specialization", () => {
+  const groups = (...second: unknown[]) => ({ specialization_groups: [SPECS.specialization_groups[1], ...second] });
+  const read = (specs: unknown) => readRaider({ slug: "ana-test", rank: 0 }, { profile: PROFILE, equipment: EQUIPMENT, specs, media: MEDIA }, NOW);
+  assert.equal("second" in read(groups()), false);
+  assert.equal("second" in read(groups({ is_active: false, specializations: [{ specialization_name: loc("Fury"), spent_points: 0 }] })), false);
+  assert.equal("second" in read(groups({ is_active: false })), false);
+});
+
+test("talents Blizzard doesn't answer stay as they were, the second setup too", async () => {
+  const second = { talentPoints: [{ name: { en: "Fury", fr: "Fureur" }, points: 51 }], talents: { found: false, names: [], hit: { any: 0, spell: 0, physical: 0 } } };
+  const known = raider(7, 1, { head: 11 }, { slug: "ana-test", second });
+  const read = await fetchGuild(api({ characterSpecializations: async () => fail(503) }), { ...CFG, extraRaiders: [], excludeRaiders: [] }, [known], NOW);
+  assert.ok(read.ok);
+  assert.deepEqual(read.raiders.find((r) => r.id === 7)?.second, second);
 });
 
 test("a raider Blizzard can't read keeps what we knew, and no message names them", async () => {

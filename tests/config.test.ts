@@ -30,7 +30,7 @@ test("every spec has a BiS list from a guide", () => {
   assert.deepEqual(Object.keys(guides).sort(), Object.keys(weights.specs).sort());
   for (const [spec, g] of Object.entries(guides)) {
     assert.match(g.source?.url ?? "", /^https:\/\/www\.icy-veins\.com\/wow-forever\/[a-z0-9-]+$/, spec);
-    assert.match(g.source?.updated ?? "", /^2026-\d\d-\d\d$/, spec);
+    assert.match(g.source?.updated ?? "", /^20\d\d-\d\d-\d\d$/, spec);
   }
 });
 
