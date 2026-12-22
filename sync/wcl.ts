@@ -40,6 +40,8 @@ export interface WclOptions {
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+/** A request that hangs counts as failed. */
+const TIMEOUT_MS = 30_000;
 export const WCL_SITE = "https://forever.warcraftlogs.com";
 
 export class WclClient {
@@ -81,6 +83,7 @@ export class WclClient {
           method: "POST",
           headers: { Authorization: `Basic ${basic}`, "Content-Type": "application/x-www-form-urlencoded" },
           body: "grant_type=client_credentials",
+          signal: AbortSignal.timeout(TIMEOUT_MS),
         });
         if (!res.ok) {
           problems.push(`${url}: HTTP ${res.status}`);
@@ -129,6 +132,7 @@ export class WclClient {
           method: "POST",
           headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", Accept: "application/json" },
           body: JSON.stringify({ query, variables }),
+          signal: AbortSignal.timeout(TIMEOUT_MS),
         });
         lastStatus = res.status;
         if (res.status === 429 || res.status >= 500) {

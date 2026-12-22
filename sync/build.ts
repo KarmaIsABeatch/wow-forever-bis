@@ -1,343 +1,297 @@
 /**
- * From the cached reports to what the website shows: per raider (parses per boss, weekly progress,
- * consumables, deaths, attendance), per raid night, and the detail files. Pure: no API calls.
+ * Turns what the sync knows (raiders' gear, item catalog, config) into the files the website reads.
+ * Pure: no API, no disk, no clock. `npm run rebuild` runs it on the cached data alone.
+ *
+ *   each raider -> spec, weights, caps -> BiS (the guide's list first) -> wishlist
+ *   each item   -> who wants it (demand), who wears it, where it comes from
  */
+import { effectLines } from "./catalog.js";
+import { addDay, updateHistory, type History } from "./history.js";
+import { allLists, guideItemIds, type Guide } from "./guides.js";
+import { capsFor, chooseSpec, wearsOtherSpec, weightsFor } from "./specs.js";
+import { popularItems, type TopGearCache } from "./top-gear.js";
+import { byPriority, computeBis, computeWishlist, makeScorer, weightOf, worthOf, type BonusTable, type CharContext, type CuratedBis, type Scorer } from "./upgrades.js";
+import { WCL_SITE } from "./wcl.js";
+import { slotGroupOf } from "../shared/gamedata.js";
+import type { LootConfig } from "./atlasloot.js";
 import type {
-  BossStats, ConsumableStats, L10n, NightDetail, NightPull, NightSummary, PullRaider, RaiderDetail, RaiderKill,
-  RaiderNight, RaiderSummary, Requirement, Role, Summary, WeekPoint, Zone,
+  BisFile, Candidate, CatalogItem, CharacterData, DemandFile, EquipSlot, Item, ItemSource, LootRaid, NewsFile, NewsItem,
+  RaiderInput, RosterEntry, SlotGroup, TopGearFile, WeightsFile,
 } from "../shared/types.js";
-import { classifyPull, countKind, missing, type Consumables } from "./consumables.js";
-import type { CachedReport, WclZone } from "./logs.js";
-import { raidWeek } from "../shared/weeks.js";
-export { raidWeek };
 
-export const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
-/** "Kalyth Valewind" or Blizzard's slug "kalyth-valewind" -> "kalyth-valewind". */
-export const keyOf = (s: string) => fold(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-
-export interface BuildOptions {
-  site: string;
-  zones: WclZone[];
-  zoneNames: Record<string, L10n>;
-  /** Guild members' keys, or null when the roster could not be read (everyone counts as a member). */
-  members: Set<string> | null;
-  membersOnly: boolean;
-  include: string[];
-  exclude: string[];
-  consumables: Consumables;
+export interface BuildInput {
+  /** ISO time of this run. */
+  now: string;
+  raiders: RaiderInput[];
+  catalog: Map<number, CatalogItem>;
+  /** The raids' loot, its tokens complete (see completeTokens). */
+  loot: LootConfig;
+  /** config/item-sources.json: where items no boss drops come from. */
+  sources: Record<string, ItemSource>;
+  guides: Record<string, Guide>;
+  weights: WeightsFile;
+  bonus: BonusTable;
+  topGear: TopGearCache;
+  history: History | null;
+  /** Raider slug -> spec key, set by the officers. */
+  specOverrides: Record<string, string>;
 }
 
-export interface BuildResult {
-  summary: Summary;
-  nights: NightDetail[];
-  raiders: RaiderDetail[];
+export interface BuildOutput {
+  characters: CharacterData[];
+  roster: RosterEntry[];
+  items: Record<string, Item>;
+  loot: LootRaid[];
+  demand: DemandFile;
+  bis: BisFile;
+  topGear: TopGearFile;
+  news: NewsFile;
+  history: History;
+  unweightedStats: string[];
+  /** What an officer should look at. Never names a player. */
+  notes: string[];
 }
 
-const round1 = (x: number) => Math.round(x * 10) / 10;
-const mean = (xs: number[]) => (xs.length ? xs.reduce((s, x) => s + x, 0) / xs.length : null);
-function median(xs: number[]): number {
-  const s = [...xs].sort((a, b) => a - b);
-  const m = Math.floor(s.length / 2);
-  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
-}
-/** Wednesday 05:00 UTC starts a raid week on EU servers (the weekly reset). */
-function mostCommon<T extends string>(counts: Map<T, number>, fallback: T): T {
-  let best = fallback;
-  let n = -1;
-  for (const [k, v] of counts) if (v > n) [best, n] = [k, v];
-  return best;
-}
-const reportUrl = (site: string, code: string) => `${site}/reports/${code}`;
+/** "Recently received" on the site. */
+const RECENT_DAYS = 14;
+const NEWS_KEPT = 60;
+/** Items under these shares of a spec's top players are left out. */
+const TOP_MIN_PLAYERS = 2;
+const TOP_MIN_SHARE = 0.05;
+const TOP_PER_SLOT = 5;
 
-interface Acc {
-  key: string;
-  name: string;
-  cls: string;
-  member: boolean;
-  roles: Map<Role, number>;
-  specs: Map<string, number>;
-  kills: RaiderKill[];
-  nights: Map<string, RaiderNight & { parses: number[]; scores: number[]; metCount: Partial<Record<Requirement, number>>; counted: number }>;
-  pulls: number;
-  counted: number;
-  scores: number[];
-  met: Partial<Record<Requirement, number>>;
-  potions: number;
-  extras: number;
-  deathsOnKills: number;
-  firstDeaths: number;
-  lastIlvl: { at: number; ilvl: number } | null;
-}
+const round1 = (n: number) => Math.round(n * 10) / 10;
 
-export function build(reports: CachedReport[], o: BuildOptions): BuildResult {
-  const c = o.consumables;
-  const required = c.cfg.required;
-  const include = new Set(o.include.map(keyOf));
-  const exclude = new Set(o.exclude.map(keyOf));
-  const accs = new Map<string, Acc>();
-  const nightDetails: NightDetail[] = [];
-  const nightSummaries: NightSummary[] = [];
-  const bossNames = new Map<number, string>();
-  const usage: Record<string, number> = {};
+export function buildSite(input: BuildInput): BuildOutput {
+  const { now, catalog, guides, weights } = input;
+  const item = (id: number) => catalog.get(id);
+  const { tokens } = input.loot;
+  const loot: LootRaid[] = input.loot.raids.map((r) => ({
+    ...r,
+    bosses: r.bosses.map((b) => ({ ...b, items: b.items.map((id) => ({ itemId: id, ...(tokens[id] ? { tokenFor: tokens[id] } : {}) })) })),
+  }));
+  const history = updateHistory(input.history, input.raiders, now);
+  const topGear = topGearFile(input);
 
-  for (const report of [...reports].sort((a, b) => a.start - b.start)) {
-    for (const [id, name] of Object.entries(report.bosses)) bossNames.set(Number(id), name);
-    const detail: NightDetail = {
-      code: report.code,
-      url: reportUrl(o.site, report.code),
-      start: report.start,
-      end: report.end,
-      zone: report.zone,
-      raiders: [],
-      pulls: [],
-    };
-    const present = new Map<string, Acc>();
-    const nightParses: number[] = [];
-    const nightScores: number[] = [];
-    let nightDeaths = 0;
+  // Everything we can score: gear with known stats (tokens are not worn)
+  const pool = [...catalog.values()].filter((i) => slotGroupOf(i.inventoryType) && !tokens[i.id] && !i.statsUnknown);
 
-    const accFor = (actorId: string): Acc | null => {
-      const actor = report.actors[actorId];
-      if (!actor) return null;
-      const key = keyOf(actor.name);
-      if (!key || exclude.has(key)) return null;
-      const member = o.members ? o.members.has(key) : true;
-      if (!member && o.membersOnly && !include.has(key)) return null;
-      let acc = accs.get(key);
-      if (!acc) {
-        acc = {
-          key, name: actor.name, cls: actor.cls, member, roles: new Map(), specs: new Map(), kills: [], nights: new Map(),
-          pulls: 0, counted: 0, scores: [], met: {}, potions: 0, extras: 0, deathsOnKills: 0, firstDeaths: 0, lastIlvl: null,
-        };
-        accs.set(key, acc);
-      }
-      acc.name = actor.name; // latest spelling
-      return acc;
-    };
+  // ---- Raiders ------------------------------------------------------------
+  const computed = [...input.raiders].sort((a, b) => a.id - b.id).map((r) => computeRaider(r, input, pool));
+  const characters = computed.map((c) => c.character);
 
-    for (const pull of report.pulls) {
-      const duration = Math.round((pull.end - pull.start) / 1000);
-      const counted = (pull.kill || c.cfg.pulls.includeWipes) && duration >= c.cfg.pulls.minSeconds;
-      // First to die among everyone in the raid
-      let firstActor: string | null = null;
-      for (const [id, d] of Object.entries(pull.deaths)) {
-        if (firstActor === null || d.t < pull.deaths[firstActor].t) firstActor = id;
-      }
-      const np: NightPull = {
-        id: pull.id, boss: pull.boss, kill: pull.kill, start: pull.start, duration, bossPct: pull.kill ? null : pull.bossPct, counted, raiders: {},
-      };
-      const when = report.start + pull.start;
-      for (const actorId of pull.players.map(String)) {
-        const acc = accFor(actorId);
-        if (!acc) continue;
-        if (!present.has(acc.key)) present.set(acc.key, acc);
-        let night = acc.nights.get(report.code);
-        if (!night) {
-          night = {
-            code: report.code, date: report.start, zone: report.zone, pulls: 0, kills: 0, avgParse: null, score: null, met: {}, used: {},
-            potions: 0, deaths: 0, parses: [], scores: [], metCount: {}, counted: 0,
-          };
-          acc.nights.set(report.code, night);
-        }
-        acc.pulls++;
-        night.pulls++;
-        const pr: PullRaider = { used: {}, missing: [] };
-
-        const rank = pull.ranks[actorId];
-        if (rank) {
-          acc.roles.set(rank.role, (acc.roles.get(rank.role) ?? 0) + 1);
-          if (rank.spec) acc.specs.set(rank.spec, (acc.specs.get(rank.spec) ?? 0) + 1);
-        }
-        if (pull.kill && rank) {
-          pr.parse = rank.pct;
-          pr.amount = rank.amount;
-          pr.metric = rank.metric;
-          pr.spec = rank.spec;
-          if (rank.ilvl) pr.ilvl = rank.ilvl;
-          acc.kills.push({
-            night: report.code, pull: pull.id, boss: pull.boss, date: when, parse: rank.pct, amount: rank.amount,
-            metric: rank.metric, ilvl: rank.ilvl, spec: rank.spec,
-          });
-          night.kills++;
-          night.parses.push(rank.pct);
-          nightParses.push(rank.pct);
-        }
-        const ilvl = rank?.ilvl ?? pull.ilvl[actorId] ?? null;
-        if (ilvl && (!acc.lastIlvl || when >= acc.lastIlvl.at)) acc.lastIlvl = { at: when, ilvl };
-
-        // Consumables: only when the logs have the raider's buffs at the pull
-        if (pull.auras[actorId]) {
-          const { used, kinds } = classifyPull(c, pull.auras[actorId], pull.weapon[actorId] ?? [], pull.casts[actorId] ?? {}, report.names);
-          pr.used = used;
-          pr.missing = missing(required, kinds);
-          if (counted) {
-            const score = required.length ? (100 * (required.length - pr.missing.length)) / required.length : 100;
-            acc.counted++;
-            acc.scores.push(score);
-            night.counted++;
-            night.scores.push(score);
-            nightScores.push(score);
-            for (const r of required) {
-              if (!pr.missing.includes(r)) {
-                acc.met[r] = (acc.met[r] ?? 0) + 1;
-                night.metCount[r] = (night.metCount[r] ?? 0) + 1;
-              }
-            }
-            const potions = countKind(c, used, ["potion"]);
-            acc.potions += potions;
-            night.potions += potions;
-            acc.extras += countKind(c, used, ["rune", "explosive", "buff"]);
-            for (const [k, n] of Object.entries(used)) {
-              night.used[k] = (night.used[k] ?? 0) + n;
-              usage[k] = (usage[k] ?? 0) + n;
-            }
-          }
-        }
-
-        const death = pull.deaths[actorId];
-        if (death) {
-          pr.death = { t: Math.round(death.t / 100) / 10, by: death.by, first: firstActor === actorId };
-          if (firstActor === actorId) acc.firstDeaths++;
-          if (pull.kill) {
-            acc.deathsOnKills++;
-            night.deaths++;
-            nightDeaths++;
-          }
-        }
-        np.raiders[acc.key] = pr;
-      }
-      detail.pulls.push(np);
+  // ---- Who wants what -------------------------------------------------------
+  const wanted = new Set<number>(loot.flatMap((r) => r.bosses.flatMap((b) => b.items.map((e) => e.itemId))));
+  for (const g of Object.values(guides)) for (const id of guideItemIds(g)) wanted.add(id);
+  for (const c of characters) for (const w of c.wishlist) wanted.add(w.itemId);
+  const demand: DemandFile = {};
+  /** An empty slot comes before everything, an item whose level nobody knows after. */
+  const wornLevel = (w: Candidate) => (w.replaces.length ? Math.min(...w.replaces.map((id) => item(id)?.itemLevel ?? 999)) : 0);
+  for (const id of wanted) {
+    const want: Candidate[] = [];
+    for (const c of computed) {
+      const options = tokens[id] ? (tokens[id][c.character.classId] ?? []) : [id];
+      const best = bestOption(c, options.map(item).filter((x): x is CatalogItem => !!x));
+      if (best) want.push(tokens[id] ? { ...best.candidate, piece: best.id } : best.candidate);
     }
-
-    for (const acc of present.values()) {
-      detail.raiders.push({ key: acc.key, name: acc.name, cls: acc.cls, role: mostCommon(acc.roles, "dps"), spec: mostCommon(acc.specs, "") });
+    // Equal, or a gain nobody can tell: who wears the lowest item level there first
+    if (want.length) demand[id] = { want: want.sort((a, b) => byPriority(a, b) || wornLevel(a) - wornLevel(b) || a.c - b.c), worn: [] };
+  }
+  for (const c of characters) {
+    for (const g of c.gear) {
+      const entries = [g.itemId, ...Object.keys(tokens).filter((t) => tokens[t][c.classId]?.includes(g.itemId)).map(Number)];
+      for (const id of entries) {
+        const worn = (demand[id] ??= { want: [], worn: [] }).worn;
+        if (!worn.includes(c.id)) worn.push(c.id);
+      }
     }
-    detail.raiders.sort((a, b) => a.name.localeCompare(b.name));
-    nightDetails.push(detail);
-    const killed = report.pulls.filter((p) => p.kill);
-    const avgParse = mean(nightParses);
-    const cons = mean(nightScores);
-    nightSummaries.push({
-      code: report.code,
-      url: detail.url,
-      start: report.start,
-      end: report.end,
-      zone: report.zone,
-      pulls: report.pulls.length,
-      kills: killed.length,
-      bosses: killed.map((p) => p.boss),
-      raiders: present.size,
-      avgParse: avgParse === null ? null : round1(avgParse),
-      consumables: cons === null ? null : Math.round(cons),
-      deathsOnKills: nightDeaths,
-    });
   }
 
-  // Raiders
-  const raiders: RaiderSummary[] = [];
-  const details: RaiderDetail[] = [];
-  for (const acc of accs.values()) {
-    const role = mostCommon(acc.roles, "dps");
-    const spec = mostCommon(acc.specs, "");
-    const byBoss = new Map<number, RaiderKill[]>();
-    for (const k of acc.kills) byBoss.set(k.boss, [...(byBoss.get(k.boss) ?? []), k]);
-    const bosses: Record<string, BossStats> = {};
-    for (const [boss, kills] of byBoss) {
-      const sorted = [...kills].sort((a, b) => a.date - b.date);
-      const last = sorted[sorted.length - 1];
-      bosses[boss] = {
-        kills: kills.length,
-        best: Math.max(...kills.map((k) => k.parse)),
-        median: round1(median(kills.map((k) => k.parse))),
-        last: last.parse,
-        lastDate: last.date,
-        bestAmount: Math.max(...kills.map((k) => k.amount)),
-      };
-    }
-    const weeks = new Map<string, RaiderKill[]>();
-    for (const k of acc.kills) {
-      const w = raidWeek(k.date);
-      weeks.set(w, [...(weeks.get(w) ?? []), k]);
-    }
-    const weekPoints: WeekPoint[] = [...weeks.entries()]
-      .sort(([a], [b]) => a.localeCompare(b))
-      .map(([week, kills]) => {
-        const il = kills.map((k) => k.ilvl).filter((x): x is number => typeof x === "number");
-        return { week, avg: round1(mean(kills.map((k) => k.parse)) ?? 0), kills: kills.length, ilvl: il.length ? round1(mean(il)!) : null };
-      });
-    const pct = (n: number | undefined) => (acc.counted ? Math.round((100 * (n ?? 0)) / acc.counted) : null);
-    const consumables: ConsumableStats = {
-      pulls: acc.counted,
-      score: acc.scores.length ? Math.round(mean(acc.scores)!) : null,
-      flaskOrElixir: required.includes("flaskOrElixir") ? pct(acc.met.flaskOrElixir) : null,
-      food: required.includes("food") ? pct(acc.met.food) : null,
-      weapon: required.includes("weapon") ? pct(acc.met.weapon) : null,
-      potions: acc.counted ? Math.round((100 * acc.potions) / acc.counted) / 100 : 0,
-      extras: acc.counted ? Math.round((100 * acc.extras) / acc.counted) / 100 : 0,
+  // ---- BiS lists --------------------------------------------------------------
+  const bis: BisFile = {};
+  for (const [key, spec] of Object.entries(weights.specs)) {
+    const g = guides[key];
+    bis[key] = {
+      classId: spec.classId, name: spec.name, role: spec.role ?? "dps", ...(g?.source ? { source: g.source } : {}),
+      lists: g ? allLists(g).map((l) => ({ name: l.name, slots: listSlots(l.slots) })) : [],
     };
-    raiders.push({
-      key: acc.key,
-      name: acc.name,
-      cls: acc.cls,
-      spec,
-      role,
-      member: acc.member,
-      nights: acc.nights.size,
-      kills: acc.kills.length,
-      bosses,
-      weeks: weekPoints,
-      ilvl: acc.lastIlvl?.ilvl ?? null,
-      consumables,
-      deaths: { onKills: acc.deathsOnKills, first: acc.firstDeaths, pulls: acc.pulls },
-    });
-    const nights: RaiderNight[] = [...acc.nights.values()]
-      .sort((a, b) => b.date - a.date)
-      .map(({ parses, scores, metCount, counted, ...n }) => ({
-        ...n,
-        avgParse: parses.length ? round1(mean(parses)!) : null,
-        score: scores.length ? Math.round(mean(scores)!) : null,
-        met: Object.fromEntries(required.map((r) => [r, counted ? Math.round((100 * (metCount[r] ?? 0)) / counted) : 0])),
-      }));
-    details.push({ key: acc.key, name: acc.name, cls: acc.cls, role, spec, kills: [...acc.kills].sort((a, b) => a.date - b.date), nights });
   }
-  raiders.sort((a, b) => a.name.localeCompare(b.name));
 
-  // Raids and bosses: Warcraft Logs' list (in-game order), only the raids the guild has logs of
-  const loggedZones = new Set(reports.map((r) => r.zone));
-  const zones: Zone[] = o.zones
-    .filter((z) => loggedZones.has(z.id))
-    .map((z) => ({
-      id: z.id,
-      name: o.zoneNames[z.id] ?? { en: z.name, fr: z.name },
-      bosses: z.bosses.map((b) => ({ id: b.id, name: { en: b.name, fr: b.name } })),
-    }));
-  // A boss seen in the logs but missing from the list (new raid, list not loaded) still gets a column
-  const listed = new Set(zones.flatMap((z) => z.bosses.map((b) => b.id)));
-  for (const report of reports) {
-    for (const p of report.pulls) {
-      if (listed.has(p.boss)) continue;
-      listed.add(p.boss);
-      let zone = zones.find((z) => z.id === report.zone);
-      if (!zone) {
-        zone = { id: report.zone ?? 0, name: o.zoneNames[report.zone ?? 0] ?? { en: report.zoneName ?? "?", fr: report.zoneName ?? "?" }, bosses: [] };
-        zones.push(zone);
-      }
-      const name = bossNames.get(p.boss) ?? String(p.boss);
-      zone.bosses.push({ id: p.boss, name: { en: name, fr: name } });
+  // ---- News ---------------------------------------------------------------------
+  const news: NewsItem[] = [];
+  for (const c of characters) {
+    const bisIds = new Set(c.bis.map((b) => b.itemId));
+    for (const [id, at] of Object.entries(history.gear[c.id] ?? {})) {
+      const it = item(Number(id));
+      if (!at || !it) continue;
+      const isBis = bisIds.has(it.id);
+      if (isBis || it.quality === "EPIC" || it.quality === "LEGENDARY") news.push({ c: c.id, item: it.id, at, bis: isBis });
     }
   }
+  news.sort((a, b) => b.at.localeCompare(a.at) || Number(b.bis) - Number(a.bis) || a.c - b.c);
+  const recentSince = Date.parse(now) - RECENT_DAYS * 86400_000;
+  const recent = (c: number) => news.filter((n) => n.c === c && Date.parse(n.at) >= recentSince).length;
+
+  // ---- Roster and progress ------------------------------------------------------
+  const roster: RosterEntry[] = characters.map((c) => {
+    const slots = c.bis.filter((b) => b.itemId !== null);
+    return {
+      id: c.id, name: c.name, surname: c.surname, classId: c.classId, specKey: c.specKey, role: weights.specs[c.specKey]?.role ?? "dps", rank: c.rank,
+      ilvl: c.ilvl, bisWorn: slots.filter((b) => b.worn).length, bisTotal: slots.length, next: c.wishlist.slice(0, 3).map((w) => w.itemId),
+      recent: recent(c.id), updatedAt: c.updatedAt, stale: c.stale, ...(c.avatar ? { avatar: c.avatar } : {}),
+    };
+  });
+  const levels = roster.map((r) => r.ilvl).filter((x): x is number => x !== null);
+  history.days = addDay(history.days, {
+    d: now.slice(0, 10), ilvl: levels.length ? round1(levels.reduce((a, b) => a + b, 0) / levels.length) : null,
+    bis: roster.reduce((n, r) => n + r.bisWorn, 0), total: roster.reduce((n, r) => n + r.bisTotal, 0), raiders: roster.length,
+  });
+
+  // ---- Items: only those a page can show ------------------------------------------
+  const used = new Set<number>(Object.keys(demand).map(Number));
+  for (const c of characters) {
+    for (const g of c.gear) used.add(g.itemId);
+    for (const b of c.bis) if (b.itemId !== null) used.add(b.itemId);
+  }
+  for (const r of loot) for (const b of r.bosses) for (const e of b.items) {
+    used.add(e.itemId);
+    for (const ids of Object.values(e.tokenFor ?? {})) for (const id of ids) used.add(id);
+  }
+  for (const g of Object.values(guides)) for (const id of guideItemIds(g)) used.add(id);
+  for (const id of topGearIds(topGear)) used.add(id);
+  for (const n of news) used.add(n.item);
+  const sources = sourcesByItem(loot, input.sources);
+  const items: Record<string, Item> = {};
+  for (const id of [...used].sort((a, b) => a - b)) {
+    const it = item(id);
+    if (!it) continue;
+    const { origin, updatedAt, parsedStats, spells, ...pub } = it;
+    void origin, updatedAt, parsedStats, spells;
+    const effects = effectLines(it);
+    items[id] = { ...pub, ...(effects.length ? { spells: effects } : {}), sources: sources.get(id) };
+  }
+
+  const tables = Object.values(weights.specs).flatMap((s) => [s.weights, ...Object.values(s.talentWeights ?? {})]);
+  const unweightedStats = [...new Set(pool.flatMap((i) => Object.keys(i.stats)))].filter((st) => !tables.some((w) => weightOf(w, st))).sort();
+
+  // ---- For the officers -------------------------------------------------------------
+  const forced = Object.keys(input.specOverrides);
+  const strangers = forced.filter((slug) => !characters.some((c) => c.slug === slug)).length;
+  const notes = [
+    ...characters.filter((c) => c.otherSpecGear).map((c) =>
+      `Character ${c.id} wears the gear of another spec than their talents: their gains aren't shown. If they play another spec, set it in config/guild.json (specOverrides)`),
+    ...characters.filter((c) => forced.includes(c.slug) && c.specSource !== "override").map((c) =>
+      `config/guild.json: specOverrides gives character ${c.id} the spec "${input.specOverrides[c.slug]}", which their class doesn't have`),
+    ...(strangers ? [`config/guild.json: ${strangers} name${strangers > 1 ? "s" : ""} in specOverrides ${strangers > 1 ? "are" : "is"} not one of the raiders`] : []),
+  ];
 
   return {
-    summary: {
-      generatedAt: new Date().toISOString(),
-      zones,
-      nights: nightSummaries.sort((a, b) => b.start - a.start),
-      raiders,
-      required,
-      consumables: c.seen,
-      usage,
-    },
-    nights: nightDetails,
-    raiders: details,
+    characters, roster, items, loot, demand, bis, topGear, history, unweightedStats, notes,
+    news: { since: history.since, items: news.slice(0, NEWS_KEPT), days: history.days },
   };
+}
+
+// ---- One raider -------------------------------------------------------------------
+
+interface Computed {
+  character: CharacterData;
+  ctx: CharContext;
+  score: Scorer;
+  /** A score difference as a share of everything they wear, in %; null when it means nothing. */
+  share: (gain: number) => number | null;
+  missingBis: Set<number>;
+}
+
+function computeRaider(r: RaiderInput, input: BuildInput, pool: CatalogItem[]): Computed {
+  const { catalog, guides, topGear } = input;
+  const specs = input.weights.specs;
+  const equipped: Partial<Record<EquipSlot, CatalogItem>> = {};
+  for (const g of r.gear) {
+    const it = catalog.get(g.itemId);
+    if (it) equipped[g.slot] = it;
+  }
+  const top = [...r.talentPoints].sort((a, b) => b.points - a.points)[0];
+  const { specKey, source: specSource } = chooseSpec({
+    specs, classId: r.classId, override: input.specOverrides[r.slug], topTree: top && top.points > 0 ? top.name.en : undefined, equipped,
+  });
+  const spec = specs[specKey];
+  const { weights, applied } = weightsFor(spec, r.talents);
+  const caps = capsFor(spec, weights, equipped, r.talents);
+  const guide = guides[specKey];
+  const ctx: CharContext = {
+    classId: r.classId, level: r.level, specKey, weights, bonus: input.bonus, equipped, caps: caps.states, shield: !!spec?.shield,
+    // The guide's items, and what top players wear, are fine whatever their armor type
+    provenOk: new Set([...guideItemIds(guide), ...popularItems(topGear.specs[specKey], 0.1)]),
+  };
+  const score = makeScorer(ctx);
+  const total = (Object.entries(equipped) as [EquipSlot, CatalogItem][]).reduce((n, [slot, it]) => n + score(it, slot === "off_hand"), 0);
+  const otherSpecGear = wearsOtherSpec(weights, equipped);
+  const share = (gain: number) => (total > 0 && !otherSpecGear ? round1((gain / total) * 100) : null);
+  const lookup = (id: number) => catalog.get(id);
+  const bis = computeBis(ctx, pool, guide?.slots, score, lookup);
+  ctx.keep = new Set(bis.filter((b) => b.worn).map((b) => b.itemId!));
+  const levels = Object.values(equipped).map((i) => i?.itemLevel).filter((x): x is number => !!x);
+  const character: CharacterData = {
+    id: r.id, slug: r.slug, name: r.name, surname: r.surname, level: r.level, rank: r.rank, classId: r.classId,
+    specKey, specSource, talentPoints: r.talentPoints,
+    ...(caps.status.length ? { caps: caps.status } : {}),
+    ...(applied.length ? { talentAdjust: applied } : {}),
+    ...(r.avatar ? { avatar: r.avatar } : {}),
+    gear: r.gear, bis, ...(otherSpecGear ? { otherSpecGear } : {}), ilvl: levels.length ? round1(levels.reduce((a, b) => a + b, 0) / levels.length) : null,
+    wishlist: computeWishlist(ctx, pool, bis, lookup, share, undefined, score),
+    updatedAt: r.updatedAt, stale: r.stale,
+  };
+  const missingBis = new Set(bis.filter((b) => !b.worn && b.itemId !== null).map((b) => b.itemId!));
+  return { character, ctx, score, share, missingBis };
+}
+
+/** The best of several items for one raider (a token's pieces, or the item alone); null when none helps. */
+function bestOption(c: Computed, options: CatalogItem[]): { id: number; candidate: Candidate } | null {
+  const found = options.flatMap((it) => {
+    const bis = c.missingBis.has(it.id);
+    const w = worthOf(c.ctx, it, bis, c.share, c.score);
+    return w ? [{ id: it.id, candidate: { c: c.character.id, gain: w.gain, bis, replaces: w.replaces } }] : [];
+  });
+  return found.sort((a, b) => byPriority(a.candidate, b.candidate))[0] ?? null;
+}
+
+// ---- Helpers ----------------------------------------------------------------------
+
+/** A guide's slot groups as equipment slots: finger -> finger_1 and finger_2, weapons -> main and off hand. */
+function listSlots(slots: CuratedBis): { slot: EquipSlot; itemId: number }[] {
+  return (Object.entries(slots) as [SlotGroup, number[]][]).flatMap(([group, ids]) =>
+    ids.map((itemId, i) => ({
+      slot: (group === "finger" || group === "trinket" ? `${group}_${i + 1}` : group === "weapons" ? (i ? "off_hand" : "main_hand") : group) as EquipSlot, itemId,
+    })));
+}
+
+function sourcesByItem(loot: LootRaid[], config: Record<string, ItemSource>): Map<number, ItemSource[]> {
+  const out = new Map<number, ItemSource[]>();
+  const add = (id: number, s: ItemSource) => out.set(id, [...(out.get(id) ?? []), s]);
+  for (const r of loot) for (const b of r.bosses) for (const e of b.items) {
+    const s: ItemSource = { type: "raid", raid: r.id, boss: b.id };
+    add(e.itemId, s);
+    for (const id of new Set(Object.values(e.tokenFor ?? {}).flat())) add(id, s);
+  }
+  for (const [id, s] of Object.entries(config)) add(Number(id), s);
+  return out;
+}
+
+/** Per slot, the items enough of a spec's top players wear. */
+export function topGearFile({ topGear, weights, now }: Pick<BuildInput, "topGear" | "weights" | "now">): TopGearFile {
+  const out: TopGearFile = { generatedAt: now, source: { name: "Warcraft Logs", url: WCL_SITE }, specs: {} };
+  for (const [key, spec] of Object.entries(topGear.specs)) {
+    if (!weights.specs[key] || !spec.players) continue;
+    const slots: typeof spec.slots = {};
+    for (const [g, list] of Object.entries(spec.slots) as [SlotGroup, { id: number; n: number }[]][]) {
+      const keep = list.filter((e) => e.n >= TOP_MIN_PLAYERS && e.n / spec.players >= TOP_MIN_SHARE).slice(0, TOP_PER_SLOT);
+      if (keep.length) slots[g] = keep;
+    }
+    out.specs[key] = { ...spec, slots };
+  }
+  return out;
+}
+
+export function topGearIds(file: TopGearFile): Set<number> {
+  return new Set(Object.values(file.specs).flatMap((s) => Object.values(s.slots).flatMap((list) => (list ?? []).map((e) => e.id))));
 }

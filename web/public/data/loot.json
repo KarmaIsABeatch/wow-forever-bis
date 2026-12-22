@@ -1,0 +1,1485 @@
+[
+ {
+  "id": "hyjal-summit",
+  "name": {
+   "en": "Hyjal Summit",
+   "fr": "Sommet d'Hyjal"
+  },
+  "size": 20,
+  "bosses": [
+   {
+    "id": "bandalar",
+    "name": {
+     "en": "Bandalar",
+     "fr": "Bandalar"
+    },
+    "items": [
+     {
+      "itemId": 278496
+     },
+     {
+      "itemId": 18202
+     },
+     {
+      "itemId": 278202
+     },
+     {
+      "itemId": 278203
+     },
+     {
+      "itemId": 278204
+     },
+     {
+      "itemId": 278205
+     },
+     {
+      "itemId": 278206
+     },
+     {
+      "itemId": 278207
+     },
+     {
+      "itemId": 278208
+     },
+     {
+      "itemId": 278209
+     },
+     {
+      "itemId": 278210
+     },
+     {
+      "itemId": 278211
+     },
+     {
+      "itemId": 278212
+     },
+     {
+      "itemId": 278213
+     },
+     {
+      "itemId": 278214
+     },
+     {
+      "itemId": 278215
+     },
+     {
+      "itemId": 278509
+     },
+     {
+      "itemId": 278513
+     },
+     {
+      "itemId": 278519
+     }
+    ]
+   },
+   {
+    "id": "old-gloomlurker",
+    "name": {
+     "en": "Old Gloomlurker",
+     "fr": "Old Gloomlurker"
+    },
+    "items": [
+     {
+      "itemId": 278503
+     },
+     {
+      "itemId": 278226
+     },
+     {
+      "itemId": 278227
+     },
+     {
+      "itemId": 278413
+     },
+     {
+      "itemId": 278414
+     },
+     {
+      "itemId": 278416
+     },
+     {
+      "itemId": 278417
+     },
+     {
+      "itemId": 278418
+     },
+     {
+      "itemId": 278419
+     },
+     {
+      "itemId": 278420
+     },
+     {
+      "itemId": 278421
+     },
+     {
+      "itemId": 278422
+     },
+     {
+      "itemId": 278424
+     },
+     {
+      "itemId": 278425
+     },
+     {
+      "itemId": 278426
+     },
+     {
+      "itemId": 278508
+     },
+     {
+      "itemId": 278510
+     },
+     {
+      "itemId": 278514
+     }
+    ]
+   },
+   {
+    "id": "gharalis-the-abyssal",
+    "name": {
+     "en": "Gharalis the Abyssal",
+     "fr": "Gharalis the Abyssal"
+    },
+    "items": [
+     {
+      "itemId": 278504
+     },
+     {
+      "itemId": 278228
+     },
+     {
+      "itemId": 278428
+     },
+     {
+      "itemId": 278430
+     },
+     {
+      "itemId": 278431
+     },
+     {
+      "itemId": 278432
+     },
+     {
+      "itemId": 278433
+     },
+     {
+      "itemId": 278434
+     },
+     {
+      "itemId": 278435
+     },
+     {
+      "itemId": 278436
+     },
+     {
+      "itemId": 278438
+     },
+     {
+      "itemId": 278439
+     },
+     {
+      "itemId": 278440
+     },
+     {
+      "itemId": 278442
+     },
+     {
+      "itemId": 279491
+     },
+     {
+      "itemId": 280206
+     },
+     {
+      "itemId": 278545
+     },
+     {
+      "itemId": 279492
+     }
+    ]
+   },
+   {
+    "id": "kathris-the-haunted",
+    "name": {
+     "en": "Kathris the Haunted",
+     "fr": "Kathris the Haunted"
+    },
+    "items": [
+     {
+      "itemId": 278229
+     },
+     {
+      "itemId": 278449
+     },
+     {
+      "itemId": 278450
+     },
+     {
+      "itemId": 278453
+     },
+     {
+      "itemId": 278463
+     },
+     {
+      "itemId": 279028,
+      "tokenFor": {
+       "3": [
+        280897
+       ],
+       "8": [
+        280454
+       ],
+       "11": [
+        280976,
+        280987,
+        280999,
+        280993
+       ]
+      }
+     },
+     {
+      "itemId": 279029,
+      "tokenFor": {
+       "2": [
+        280935,
+        280942,
+        280929
+       ],
+       "4": [
+        280876
+       ],
+       "5": [
+        280917,
+        280923
+       ]
+      }
+     },
+     {
+      "itemId": 279030,
+      "tokenFor": {
+       "1": [
+        280903,
+        280909
+       ],
+       "7": [
+        280944,
+        280956,
+        280962
+       ],
+       "9": [
+        280882
+       ]
+      }
+     },
+     {
+      "itemId": 278505
+     },
+     {
+      "itemId": 278445
+     },
+     {
+      "itemId": 278474
+     }
+    ]
+   },
+   {
+    "id": "ancient-of-decay",
+    "name": {
+     "en": "Ancient of Decay",
+     "fr": "Ancient of Decay"
+    },
+    "items": [
+     {
+      "itemId": 278217
+     },
+     {
+      "itemId": 278236
+     },
+     {
+      "itemId": 278237
+     },
+     {
+      "itemId": 278238
+     },
+     {
+      "itemId": 278239
+     },
+     {
+      "itemId": 278240
+     },
+     {
+      "itemId": 278247
+     },
+     {
+      "itemId": 278248
+     },
+     {
+      "itemId": 278250
+     },
+     {
+      "itemId": 278251
+     },
+     {
+      "itemId": 278253
+     },
+     {
+      "itemId": 278270
+     },
+     {
+      "itemId": 278271
+     },
+     {
+      "itemId": 278511
+     },
+     {
+      "itemId": 279484
+     },
+     {
+      "itemId": 279485
+     },
+     {
+      "itemId": 279486
+     },
+     {
+      "itemId": 272403
+     },
+     {
+      "itemId": 278216
+     },
+     {
+      "itemId": 278497
+     }
+    ]
+   },
+   {
+    "id": "time-lost-battalion",
+    "name": {
+     "en": "Time-Lost Battalion",
+     "fr": "Time-Lost Battalion"
+    },
+    "items": [
+     {
+      "itemId": 278218
+     },
+     {
+      "itemId": 278254
+     },
+     {
+      "itemId": 278255
+     },
+     {
+      "itemId": 278256
+     },
+     {
+      "itemId": 278257
+     },
+     {
+      "itemId": 278258
+     },
+     {
+      "itemId": 278260
+     },
+     {
+      "itemId": 278263
+     },
+     {
+      "itemId": 278264
+     },
+     {
+      "itemId": 278266
+     },
+     {
+      "itemId": 278267
+     },
+     {
+      "itemId": 278268
+     },
+     {
+      "itemId": 278526
+     },
+     {
+      "itemId": 279489
+     },
+     {
+      "itemId": 278520
+     },
+     {
+      "itemId": 278498
+     },
+     {
+      "itemId": 278539
+     },
+     {
+      "itemId": 278259
+     },
+     {
+      "itemId": 278269
+     }
+    ]
+   },
+   {
+    "id": "sylvestris-dusksong",
+    "name": {
+     "en": "Sylvestris Dusksong",
+     "fr": "Sylvestris Dusksong"
+    },
+    "items": [
+     {
+      "itemId": 18203
+     },
+     {
+      "itemId": 278219
+     },
+     {
+      "itemId": 278220
+     },
+     {
+      "itemId": 278272
+     },
+     {
+      "itemId": 278273
+     },
+     {
+      "itemId": 278274
+     },
+     {
+      "itemId": 278275
+     },
+     {
+      "itemId": 278277
+     },
+     {
+      "itemId": 278278
+     },
+     {
+      "itemId": 278280
+     },
+     {
+      "itemId": 278294
+     },
+     {
+      "itemId": 278295
+     },
+     {
+      "itemId": 278296
+     },
+     {
+      "itemId": 278297
+     },
+     {
+      "itemId": 278546
+     },
+     {
+      "itemId": 278499
+     },
+     {
+      "itemId": 278537
+     },
+     {
+      "itemId": 278547
+     },
+     {
+      "itemId": 278298
+     }
+    ]
+   },
+   {
+    "id": "anara-chillwind",
+    "name": {
+     "en": "Anara Chillwind",
+     "fr": "Anara Chillwind"
+    },
+    "items": [
+     {
+      "itemId": 278500
+     },
+     {
+      "itemId": 278221
+     },
+     {
+      "itemId": 278299
+     },
+     {
+      "itemId": 278300
+     },
+     {
+      "itemId": 278301
+     },
+     {
+      "itemId": 278302
+     },
+     {
+      "itemId": 278303
+     },
+     {
+      "itemId": 278304
+     },
+     {
+      "itemId": 278305
+     },
+     {
+      "itemId": 278306
+     },
+     {
+      "itemId": 278307
+     },
+     {
+      "itemId": 278308
+     },
+     {
+      "itemId": 278309
+     },
+     {
+      "itemId": 278310
+     },
+     {
+      "itemId": 278311
+     },
+     {
+      "itemId": 278524
+     },
+     {
+      "itemId": 278538
+     },
+     {
+      "itemId": 278540
+     },
+     {
+      "itemId": 279487
+     }
+    ]
+   },
+   {
+    "id": "elder-minderel",
+    "name": {
+     "en": "Elder Minderel",
+     "fr": "Elder Minderel"
+    },
+    "items": [
+     {
+      "itemId": 278312
+     },
+     {
+      "itemId": 278314
+     },
+     {
+      "itemId": 278315
+     },
+     {
+      "itemId": 278316
+     },
+     {
+      "itemId": 278317
+     },
+     {
+      "itemId": 278318
+     },
+     {
+      "itemId": 278319
+     },
+     {
+      "itemId": 278320
+     },
+     {
+      "itemId": 278480
+     },
+     {
+      "itemId": 278542
+     },
+     {
+      "itemId": 278541
+     },
+     {
+      "itemId": 278313
+     },
+     {
+      "itemId": 278501
+     },
+     {
+      "itemId": 278222
+     },
+     {
+      "itemId": 278223
+     },
+     {
+      "itemId": 278323
+     },
+     {
+      "itemId": 278321
+     },
+     {
+      "itemId": 278544
+     },
+     {
+      "itemId": 278322
+     }
+    ]
+   },
+   {
+    "id": "tracker-stillwind",
+    "name": {
+     "en": "Tracker Stillwind",
+     "fr": "Tracker Stillwind"
+    },
+    "items": [
+     {
+      "itemId": 278224
+     },
+     {
+      "itemId": 278389
+     },
+     {
+      "itemId": 278390
+     },
+     {
+      "itemId": 278412
+     },
+     {
+      "itemId": 278451
+     },
+     {
+      "itemId": 279040,
+      "tokenFor": {
+       "3": [
+        280894
+       ],
+       "8": [
+        280452
+       ],
+       "11": [
+        280967,
+        280990,
+        281002,
+        280996
+       ]
+      }
+     },
+     {
+      "itemId": 279041,
+      "tokenFor": {
+       "2": [
+        280932,
+        280939,
+        280926
+       ],
+       "4": [
+        280878
+       ],
+       "5": [
+        280914,
+        280921
+       ]
+      }
+     },
+     {
+      "itemId": 279042,
+      "tokenFor": {
+       "1": [
+        280900,
+        280906
+       ],
+       "7": [
+        280945,
+        280953,
+        280959
+       ],
+       "9": [
+        280889
+       ]
+      }
+     },
+     {
+      "itemId": 278410
+     },
+     {
+      "itemId": 278502
+     },
+     {
+      "itemId": 278393
+     }
+    ]
+   },
+   {
+    "id": "council-of-thorns",
+    "name": {
+     "en": "Council of Thorns",
+     "fr": "Council of Thorns"
+    },
+    "items": [
+     {
+      "itemId": 278455
+     },
+     {
+      "itemId": 278456
+     },
+     {
+      "itemId": 278443
+     },
+     {
+      "itemId": 278506
+     },
+     {
+      "itemId": 278457
+     },
+     {
+      "itemId": 278446
+     },
+     {
+      "itemId": 278407
+     },
+     {
+      "itemId": 278392
+     },
+     {
+      "itemId": 278459
+     },
+     {
+      "itemId": 278522
+     },
+     {
+      "itemId": 278454
+     },
+     {
+      "itemId": 278460
+     },
+     {
+      "itemId": 278447
+     },
+     {
+      "itemId": 278409
+     },
+     {
+      "itemId": 279488
+     },
+     {
+      "itemId": 278458
+     },
+     {
+      "itemId": 278411
+     },
+     {
+      "itemId": 279490
+     }
+    ]
+   },
+   {
+    "id": "nythus-the-dreambound",
+    "name": {
+     "en": "Nythus the Dreambound",
+     "fr": "Nythus the Dreambound"
+    },
+    "items": [
+     {
+      "itemId": 278394
+     },
+     {
+      "itemId": 278395
+     },
+     {
+      "itemId": 278405
+     },
+     {
+      "itemId": 278429
+     },
+     {
+      "itemId": 278461
+     },
+     {
+      "itemId": 278464
+     },
+     {
+      "itemId": 278473
+     },
+     {
+      "itemId": 278475
+     },
+     {
+      "itemId": 278507
+     },
+     {
+      "itemId": 278476
+     },
+     {
+      "itemId": 278441
+     },
+     {
+      "itemId": 278448
+     },
+     {
+      "itemId": 278408
+     },
+     {
+      "itemId": 278444
+     },
+     {
+      "itemId": 278452
+     }
+    ]
+   },
+   {
+    "id": "the-wild-king",
+    "name": {
+     "en": "The Wild King",
+     "fr": "The Wild King"
+    },
+    "items": [
+     {
+      "itemId": 279024,
+      "tokenFor": {
+       "3": [
+        280896
+       ],
+       "8": [
+        280450
+       ],
+       "11": [
+        280974,
+        280988,
+        281000,
+        280994
+       ]
+      }
+     },
+     {
+      "itemId": 279025,
+      "tokenFor": {
+       "2": [
+        280934,
+        280941,
+        280928
+       ],
+       "4": [
+        280879
+       ],
+       "5": [
+        280912,
+        280919
+       ]
+      }
+     },
+     {
+      "itemId": 279026,
+      "tokenFor": {
+       "1": [
+        280902,
+        280908
+       ],
+       "7": [
+        280950,
+        280955,
+        280961
+       ],
+       "9": [
+        280883
+       ]
+      }
+     },
+     {
+      "itemId": 280213
+     },
+     {
+      "itemId": 278477
+     },
+     {
+      "itemId": 278488
+     },
+     {
+      "itemId": 280207
+     },
+     {
+      "itemId": 278478
+     },
+     {
+      "itemId": 278427
+     },
+     {
+      "itemId": 280212
+     },
+     {
+      "itemId": 280205
+     },
+     {
+      "itemId": 278495
+     },
+     {
+      "itemId": 291869
+     },
+     {
+      "itemId": 278487
+     },
+     {
+      "itemId": 280208
+     },
+     {
+      "itemId": 280209
+     },
+     {
+      "itemId": 279482
+     },
+     {
+      "itemId": 278481
+     },
+     {
+      "itemId": 280210
+     },
+     {
+      "itemId": 280211
+     },
+     {
+      "itemId": 278486
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "barrow-deeps",
+  "name": {
+   "en": "Barrow Deeps",
+   "fr": "Profondeurs des Tertres"
+  },
+  "size": 10,
+  "bosses": [
+   {
+    "id": "chillhowl",
+    "name": {
+     "en": "Chillhowl",
+     "fr": "Chillhowl"
+    },
+    "items": [
+     {
+      "itemId": 18204
+     },
+     {
+      "itemId": 278555
+     },
+     {
+      "itemId": 278607
+     },
+     {
+      "itemId": 278611
+     },
+     {
+      "itemId": 278615
+     },
+     {
+      "itemId": 278616
+     },
+     {
+      "itemId": 278656
+     },
+     {
+      "itemId": 278657
+     },
+     {
+      "itemId": 278666
+     },
+     {
+      "itemId": 279493
+     }
+    ]
+   },
+   {
+    "id": "elder-tangleclaw",
+    "name": {
+     "en": "Elder Tangleclaw",
+     "fr": "Elder Tangleclaw"
+    },
+    "items": [
+     {
+      "itemId": 278668
+     },
+     {
+      "itemId": 278669
+     },
+     {
+      "itemId": 278947
+     },
+     {
+      "itemId": 278958
+     },
+     {
+      "itemId": 278960
+     },
+     {
+      "itemId": 278961
+     },
+     {
+      "itemId": 278962
+     },
+     {
+      "itemId": 278963
+     },
+     {
+      "itemId": 279497
+     },
+     {
+      "itemId": 278959
+     }
+    ]
+   },
+   {
+    "id": "khalith-the-dreadspinner",
+    "name": {
+     "en": "Khalith the Dreadspinner",
+     "fr": "Khalith the Dreadspinner"
+    },
+    "items": [
+     {
+      "itemId": 278659
+     },
+     {
+      "itemId": 278660
+     },
+     {
+      "itemId": 278664
+     },
+     {
+      "itemId": 278934
+     },
+     {
+      "itemId": 278935
+     },
+     {
+      "itemId": 278938
+     },
+     {
+      "itemId": 278939
+     },
+     {
+      "itemId": 278942
+     },
+     {
+      "itemId": 279496
+     },
+     {
+      "itemId": 278936
+     }
+    ]
+   },
+   {
+    "id": "well-of-sorrow",
+    "name": {
+     "en": "Well of Sorrow",
+     "fr": "Well of Sorrow"
+    },
+    "items": [
+     {
+      "itemId": 278661
+     },
+     {
+      "itemId": 278927
+     },
+     {
+      "itemId": 278931
+     },
+     {
+      "itemId": 278933
+     },
+     {
+      "itemId": 278932
+     },
+     {
+      "itemId": 279495
+     },
+     {
+      "itemId": 278667
+     },
+     {
+      "itemId": 278928
+     },
+     {
+      "itemId": 278929
+     },
+     {
+      "itemId": 278930
+     }
+    ]
+   },
+   {
+    "id": "amethrax",
+    "name": {
+     "en": "Amethrax",
+     "fr": "Amethrax"
+    },
+    "items": [
+     {
+      "itemId": 278614
+     },
+     {
+      "itemId": 278658
+     },
+     {
+      "itemId": 278662
+     },
+     {
+      "itemId": 278663
+     },
+     {
+      "itemId": 278914
+     },
+     {
+      "itemId": 278918
+     },
+     {
+      "itemId": 278919
+     },
+     {
+      "itemId": 278921
+     },
+     {
+      "itemId": 279494
+     },
+     {
+      "itemId": 278920
+     }
+    ]
+   },
+   {
+    "id": "del-lynar-songwood",
+    "name": {
+     "en": "Del'lynar Songwood",
+     "fr": "Del'lynar Songwood"
+    },
+    "items": [
+     {
+      "itemId": 279499
+     },
+     {
+      "itemId": 278671
+     },
+     {
+      "itemId": 278940
+     },
+     {
+      "itemId": 278941
+     },
+     {
+      "itemId": 278945
+     }
+    ]
+   },
+   {
+    "id": "ravus-and-darlissa",
+    "name": {
+     "en": "Ravus and Darlissa",
+     "fr": "Ravus and Darlissa"
+    },
+    "items": [
+     {
+      "itemId": 279498
+     },
+     {
+      "itemId": 279034,
+      "tokenFor": {
+       "3": [
+        280893
+       ],
+       "8": [
+        280451
+       ],
+       "11": [
+        280965,
+        280991
+       ]
+      }
+     },
+     {
+      "itemId": 279035,
+      "tokenFor": {
+       "2": [
+        280925,
+        280938,
+        280931
+       ],
+       "4": [
+        280875
+       ],
+       "5": [
+        280913,
+        280920
+       ]
+      }
+     },
+     {
+      "itemId": 279036,
+      "tokenFor": {
+       "1": [
+        280899,
+        280905
+       ],
+       "7": [
+        280952,
+        280958
+       ],
+       "9": [
+        280888
+       ]
+      }
+     },
+     {
+      "itemId": 278670
+     },
+     {
+      "itemId": 278969
+     },
+     {
+      "itemId": 278964
+     },
+     {
+      "itemId": 278556
+     },
+     {
+      "itemId": 278966
+     },
+     {
+      "itemId": 278965
+     },
+     {
+      "itemId": 278967
+     },
+     {
+      "itemId": 278968
+     },
+     {
+      "itemId": 278916
+     },
+     {
+      "itemId": 278971
+     }
+    ]
+   },
+   {
+    "id": "sonya-darkhallow",
+    "name": {
+     "en": "Sonya Darkhallow",
+     "fr": "Sonya Darkhallow"
+    },
+    "items": [
+     {
+      "itemId": 279503
+     },
+     {
+      "itemId": 279037,
+      "tokenFor": {
+       "3": [
+        280895
+       ],
+       "8": [
+        280453
+       ],
+       "11": [
+        280971,
+        280989
+       ]
+      }
+     },
+     {
+      "itemId": 279038,
+      "tokenFor": {
+       "2": [
+        280927,
+        280940,
+        280933
+       ],
+       "4": [
+        280872
+       ],
+       "5": [
+        280915
+       ]
+      }
+     },
+     {
+      "itemId": 279039,
+      "tokenFor": {
+       "1": [
+        280901,
+        280907
+       ],
+       "7": [
+        280954
+       ],
+       "9": [
+        280886
+       ]
+      }
+     },
+     {
+      "itemId": 278981
+     },
+     {
+      "itemId": 278977
+     },
+     {
+      "itemId": 278971
+     }
+    ]
+   },
+   {
+    "id": "umbrinoth",
+    "name": {
+     "en": "Umbrinoth",
+     "fr": "Umbrinoth"
+    },
+    "items": [
+     {
+      "itemId": 278685
+     },
+     {
+      "itemId": 278913
+     },
+     {
+      "itemId": 278946
+     },
+     {
+      "itemId": 278971
+     },
+     {
+      "itemId": 278986
+     },
+     {
+      "itemId": 278970
+     },
+     {
+      "itemId": 278951
+     },
+     {
+      "itemId": 278988
+     },
+     {
+      "itemId": 278973
+     },
+     {
+      "itemId": 278926
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "onyxia-s-lair",
+  "name": {
+   "en": "Onyxia's Lair",
+   "fr": "Repaire d'Onyxia"
+  },
+  "size": 40,
+  "bosses": [
+   {
+    "id": "onyxia",
+    "name": {
+     "en": "Onyxia",
+     "fr": "Onyxia"
+    },
+    "items": [
+     {
+      "itemId": 278548
+     },
+     {
+      "itemId": 278550
+     },
+     {
+      "itemId": 278551
+     },
+     {
+      "itemId": 278553
+     },
+     {
+      "itemId": 17067
+     },
+     {
+      "itemId": 279032,
+      "tokenFor": {
+       "2": [
+        280936,
+        280937,
+        280930
+       ],
+       "4": [
+        280877
+       ],
+       "5": [
+        280918,
+        280924
+       ]
+      }
+     },
+     {
+      "itemId": 279033,
+      "tokenFor": {
+       "1": [
+        280904,
+        280910
+       ],
+       "7": [
+        280951,
+        280957,
+        280963
+       ],
+       "9": [
+        280887
+       ]
+      }
+     },
+     {
+      "itemId": 279031,
+      "tokenFor": {
+       "3": [
+        280898
+       ],
+       "8": [
+        280455
+       ],
+       "11": [
+        280977,
+        280986,
+        280998,
+        280992
+       ]
+      }
+     },
+     {
+      "itemId": 17064
+     },
+     {
+      "itemId": 17075
+     },
+     {
+      "itemId": 17068
+     },
+     {
+      "itemId": 279047
+     },
+     {
+      "itemId": 278552
+     },
+     {
+      "itemId": 278549
+     },
+     {
+      "itemId": 18205
+     },
+     {
+      "itemId": 18404
+     },
+     {
+      "itemId": 228162
+     },
+     {
+      "itemId": 228166
+     },
+     {
+      "itemId": 228165
+     },
+     {
+      "itemId": 17078
+     },
+     {
+      "itemId": 18813
+     }
+    ]
+   }
+  ]
+ }
+]

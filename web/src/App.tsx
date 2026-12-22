@@ -1,114 +1,217 @@
-import { useEffect } from "react";
-import { useI18n, type Lang } from "./i18n";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useI18n } from "./i18n";
+import { useMe } from "./me";
+import { Bis } from "./pages/Bis";
+import { Boss } from "./pages/Boss";
+import { Character } from "./pages/Character";
+import { Home } from "./pages/Home";
+import { ItemPage } from "./pages/Item";
+import { Loot } from "./pages/Loot";
+import { Raiders } from "./pages/Raiders";
 import { href, useRoute } from "./router";
-import { useData } from "./data";
-import type { Meta, Summary } from "../../shared/types";
-import { ext, LoadError, Loading, Moon, TimeAgo } from "./components";
-import { Overview } from "./pages/Overview";
-import { Parses } from "./pages/Parses";
-import { Consumables } from "./pages/Consumables";
-import { Night, Nights } from "./pages/Nights";
-import { Raider } from "./pages/Raider";
+import { SearchDialog } from "./Search";
+import { useSiteState } from "./site";
+import { Avatar, ext, fullName, IconChest, IconHome, IconList, IconSearch, IconUsers, LoadError, Loading, Moon, Rich, TimeAgo } from "./ui";
+import { classColor } from "../../shared/colors";
 
-const REPO = "https://github.com/KarmaIsABeatch/wow-forever-bis";
-const PAGES = ["", "parses", "consumables", "nights", "raider"];
+const MENU = [
+  { key: "home", to: href(), pages: [undefined], Icon: IconHome },
+  { key: "raiders", to: href("raiders"), pages: ["raiders", "character"], Icon: IconUsers },
+  { key: "loot", to: href("loot"), pages: ["loot", "item"], Icon: IconChest },
+  { key: "bis", to: href("bis"), pages: ["bis"], Icon: IconList },
+] as const;
+
+/** An address nobody knows shows the home page. */
+function Page({ parts }: { parts: string[] }): ReactNode {
+  switch (parts[0]) {
+    case "raiders": return <Raiders />;
+    case "character": return <Character />;
+    case "loot": return parts.length > 2 ? <Boss raidId={parts[1]} bossId={parts[2]} /> : <Loot raidId={parts[1]} />;
+    case "item": return <ItemPage id={Number(parts[1])} />;
+    case "bis": return <Bis spec={parts[1]} />;
+    default: return <Home />;
+  }
+}
 
 export function App() {
-  const { t, lang, setLang } = useI18n();
-  const route = useRoute();
-  const { data: meta } = useData<Meta>("meta.json");
-  const { data: summary, error } = useData<Summary>("summary.json");
-  const page = PAGES.includes(route[0] ?? "") ? route[0] ?? "" : "";
+  const { t } = useI18n();
+  const { parts } = useRoute();
+  const site = useSiteState();
+  const main = useRef<HTMLElement>(null);
+  const [searching, setSearching] = useState(false);
+
+  // A new page takes the focus, so keyboards and screen readers start at its top
+  const path = parts.slice(0, 3).join("/");
+  const shown = useRef(path);
   useEffect(() => {
-    document.title = t("site.title");
-  }, [t, lang]);
+    if (shown.current !== path) main.current?.focus({ preventScroll: true });
+    shown.current = path;
+  }, [path]);
 
-  const nav = [
-    { key: "", label: t("nav.overview") },
-    { key: "parses", label: t("nav.parses") },
-    { key: "consumables", label: t("nav.consumables") },
-    { key: "nights", label: t("nav.nights"), short: t("nav.nightsShort") },
-  ];
-  const active = page === "raider" ? "" : page;
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const typing = (e.target as Element).closest?.("input, textarea, select, [contenteditable]");
+      if ((e.key === "/" && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) || (e.key.toLowerCase() === "k" && (e.ctrlKey || e.metaKey))) {
+        e.preventDefault();
+        setSearching(true);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
+  const current = MENU.find((m) => (m.pages as readonly (string | undefined)[]).includes(parts[0]))?.key ?? "home";
+  const search = () => setSearching(true);
   return (
-    <div className="mx-auto flex min-h-screen max-w-6xl flex-col px-4 sm:px-8">
-      <header className="flex flex-wrap items-center gap-x-10 gap-y-2 pt-6 pb-4">
-        <a href={href()} className="group flex items-center gap-3 rounded-sm">
-          <Moon value={28} size={34} className="-rotate-12" />
-          <span>
-            <span className="block font-display text-[1.75rem] leading-none tracking-[0.04em] text-moonlight group-hover:text-moon">
-              {meta?.guild.name ?? "Minuit"}
-            </span>
-            <span className="mt-1 hidden text-[13px] leading-tight text-haze sm:block">{t("site.subtitle")}</span>
-          </span>
-        </a>
-        <nav aria-label={t("nav.main")} className="scroll-x order-3 -mx-1 flex w-full gap-5 sm:order-none sm:mx-0 sm:w-auto sm:gap-6">
-          {nav.map((n) => (
-            <a
-              key={n.key}
-              href={href(n.key)}
-              aria-current={active === n.key ? "page" : undefined}
-              className={`shrink-0 border-b-2 px-1 pb-1 text-[17px] transition-colors ${
-                active === n.key ? "border-moonwell text-moonlight" : "border-transparent text-haze hover:text-moonlight"
-              }`}
-            >
-              {n.short ? (
-                <>
-                  <span className="sm:hidden">{n.short}</span>
-                  <span className="hidden sm:inline">{n.label}</span>
-                </>
-              ) : (
-                n.label
-              )}
-            </a>
-          ))}
-        </nav>
-        <div role="group" aria-label={t("lang.label")} className="ml-auto flex text-[13px]">
-          {(["fr", "en"] as Lang[]).map((l) => (
-            <button
-              key={l}
-              onClick={() => setLang(l)}
-              aria-pressed={lang === l}
-              className={`px-2 py-1 font-medium ${lang === l ? "text-moonwell" : "text-haze hover:text-moonlight"}`}
-            >
-              {l.toUpperCase()}
-            </button>
-          ))}
+    <>
+      <button type="button" className="button absolute -top-20 left-4 z-50 focus:top-4" onClick={() => main.current?.focus()}>{t("nav.skip")}</button>
+      <div className="lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]">
+        <SideMenu current={current} onSearch={search} />
+        <TopBar onSearch={search} />
+        <div className="min-w-0">
+          <main ref={main} tabIndex={-1} className="min-h-[75vh] pb-12">
+            {typeof site === "string" ? <div className="page">{site === "error" ? <LoadError /> : <Loading />}</div> : <Page parts={parts} />}
+          </main>
+          <Footer />
         </div>
-      </header>
+      </div>
+      <BottomBar current={current} />
+      <SearchDialog open={searching} onClose={() => setSearching(false)} />
+    </>
+  );
+}
 
-      <main className="flex-1 border-t border-rule pt-8 pb-16">
-        {error ? (
-          <LoadError />
-        ) : !summary ? (
-          <Loading />
-        ) : page === "parses" ? (
-          <Parses summary={summary} />
-        ) : page === "consumables" ? (
-          <Consumables summary={summary} />
-        ) : page === "nights" && route[1] ? (
-          <Night key={route[1]} code={route[1]} summary={summary} />
-        ) : page === "nights" ? (
-          <Nights summary={summary} />
-        ) : page === "raider" && route[1] ? (
-          <Raider key={route[1]} id={route[1]} summary={summary} />
-        ) : (
-          <Overview summary={summary} />
-        )}
-      </main>
+function Logo() {
+  const { t } = useI18n();
+  return (
+    <a href={href()} className="flex items-center gap-2.5 rounded" aria-label={t("nav.logo")}>
+      <Moon value={22} size={28} />
+      <span className="font-name text-[1.875rem] font-medium leading-none">Minuit</span>
+    </a>
+  );
+}
 
-      <footer className="border-t border-rule py-6 text-[13px] leading-relaxed text-haze">
-        <p className="max-w-3xl">
-          {t("footer.data")}{" "}
-          <a className="underline decoration-rule underline-offset-2 hover:text-moonlight" href={meta?.guild.url ?? "https://forever.warcraftlogs.com"} {...ext}>Warcraft Logs</a>
-          {meta ? <> · {t("footer.updated")} <TimeAgo iso={meta.generatedAt} /></> : null}
-          {meta?.since ? <> · {t("footer.since", { date: new Date(`${meta.since}T12:00:00Z`).toLocaleDateString(lang === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "long" }) })}</> : null}
-          {" · "}
-          <a className="underline decoration-rule underline-offset-2 hover:text-moonlight" href={REPO} {...ext}>{t("footer.source")}</a>
-        </p>
-        <p className="mt-2 max-w-3xl">{t("footer.privacy")} {t("footer.disclaimer")}</p>
-      </footer>
+function SideMenu({ current, onSearch }: { current: string; onSearch: () => void }) {
+  const { t } = useI18n();
+  return (
+    <div data-nav="side" className="sticky top-0 hidden h-dvh flex-col gap-6 overflow-y-auto bg-[#0a0d1d] px-4 py-7 lg:flex">
+      <div className="px-2"><Logo /></div>
+      <button type="button" className="flex h-11 items-center gap-2.5 rounded-lg border border-[#4b568c] px-3 text-haze hover:text-moonlight" onClick={onSearch}>
+        <IconSearch size={18} />
+        <span className="flex-1 text-left">{t("search.open")}</span>
+        <kbd className="rounded border border-rule px-1.5 font-sans text-[0.8125rem] leading-5">/</kbd>
+      </button>
+      <nav aria-label={t("nav.main")} className="flex flex-col gap-1">
+        {MENU.map(({ key, to, Icon }) => (
+          <a
+            key={key}
+            href={to}
+            aria-current={key === current ? "page" : undefined}
+            className="flex h-11 items-center gap-3 rounded-lg px-3 text-haze hover:text-moonlight aria-[current=page]:bg-panel-2 aria-[current=page]:font-medium aria-[current=page]:text-moonlight"
+          >
+            <Icon />
+            {t(`nav.${key}`)}
+          </a>
+        ))}
+      </nav>
+      <MyShortcut />
+      <div className="mt-auto space-y-4 px-2 text-[0.875rem] text-haze">
+        <Freshness />
+        <LangSwitch />
+      </div>
     </div>
+  );
+}
+
+/** Once chosen, your own page is one click away from anywhere. */
+function MyShortcut() {
+  const { t } = useI18n();
+  const [me] = useMe();
+  const site = useSiteState();
+  const raider = typeof site === "string" || me === null ? undefined : site.raiders.get(me);
+  if (!raider) return null;
+  return (
+    <a href={href("character", raider.id)} className="flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-panel">
+      <Avatar raider={raider} size={36} />
+      <span className="min-w-0 leading-tight">
+        <span className="block text-[0.875rem] text-haze">{t("me.short")}</span>
+        <span className="block truncate font-medium" style={{ color: classColor(raider.classId) }}>{fullName(raider)}</span>
+      </span>
+    </a>
+  );
+}
+
+function Freshness() {
+  const { t } = useI18n();
+  const site = useSiteState();
+  if (typeof site === "string") return null;
+  return <p>{t("site.read")} <TimeAgo iso={site.meta.lastSuccessAt} /></p>;
+}
+
+function TopBar({ onSearch }: { onSearch: () => void }) {
+  const { t } = useI18n();
+  return (
+    <header className="flex items-center gap-1 px-4 pt-3 sm:px-6 lg:hidden">
+      <div className="mr-auto"><Logo /></div>
+      <button type="button" aria-label={t("search.open")} className="flex h-11 w-11 items-center justify-center rounded-lg text-moonlight" onClick={onSearch}>
+        <IconSearch size={22} />
+      </button>
+      <LangSwitch />
+    </header>
+  );
+}
+
+function BottomBar({ current }: { current: string }) {
+  const { t } = useI18n();
+  return (
+    <nav
+      data-nav="bottom"
+      aria-label={t("nav.main")}
+      className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-rule bg-[#0a0d1d] pb-[env(safe-area-inset-bottom)] lg:hidden"
+    >
+      {MENU.map(({ key, to, Icon }) => (
+        <a
+          key={key}
+          href={to}
+          aria-current={key === current ? "page" : undefined}
+          className="flex h-15 flex-col items-center justify-center gap-0.5 text-[0.8125rem] text-haze aria-[current=page]:text-moonlight"
+        >
+          <span className="flex h-7 w-14 items-center justify-center rounded-full in-aria-[current=page]:bg-panel-2"><Icon size={21} /></span>
+          {t(`nav.${key}`)}
+        </a>
+      ))}
+    </nav>
+  );
+}
+
+function LangSwitch() {
+  const { lang, setLang, t } = useI18n();
+  const other = lang === "fr" ? "en" : "fr";
+  return (
+    <button type="button" lang={other} className="flex h-11 items-center rounded-lg px-2 text-haze hover:text-moonlight lg:-ml-2" onClick={() => setLang(other)}>
+      {t("lang.other")}
+    </button>
+  );
+}
+
+function Footer() {
+  const { t } = useI18n();
+  return (
+    <footer className="page pb-28 pt-6 text-[0.875rem] text-haze lg:pb-12">
+      <div className="max-w-prose space-y-2 border-t border-rule pt-6">
+        <p>
+          <Rich
+            text={t("footer.credits")}
+            parts={{
+              icy: <a className="link" href="https://www.icy-veins.com/wow-forever/" {...ext}>Icy Veins</a>,
+              wcl: <a className="link" href="https://forever.warcraftlogs.com/" {...ext}>Warcraft Logs</a>,
+              atlas: <a className="link" href="https://www.curseforge.com/wow/addons/atlasloot-forever-edition" {...ext}>AtlasLoot Forever Edition</a>,
+            }}
+          />
+        </p>
+        <p>{t("footer.privacy")}</p>
+        <p>{t("footer.disclaimer")}</p>
+      </div>
+    </footer>
   );
 }

@@ -1,15 +1,61 @@
 {
  "guild": {
   "name": "Minuit",
-  "url": "https://forever.warcraftlogs.com/guild/id/838091"
+  "slug": "minuit",
+  "memberCount": 168
  },
- "generatedAt": "2026-12-22T19:09:40.851Z",
- "lastSuccessAt": "2026-12-22T19:09:40.851Z",
- "reports": 8,
- "since": "2026-12-09",
- "errors": [],
- "points": {
-  "spent": 239,
-  "limit": 1000
+ "region": "eu",
+ "generatedAt": "2026-12-22T19:02:16.750Z",
+ "lastSuccessAt": "2026-12-22T18:12:24.497Z",
+ "raiderCount": 53,
+ "staleCount": 0,
+ "errors": [
+  "Character 904798 wears the gear of another spec than their talents: their gains aren't shown. If they play another spec, set it in config/guild.json (specOverrides)"
+ ],
+ "catalogSize": 1205,
+ "unweightedStats": [
+  "ARCANE_RESISTANCE",
+  "ATTACK_POWER_VS_BEAST",
+  "ATTACK_POWER_VS_DEMON",
+  "ATTACK_POWER_VS_DRAGONKIN",
+  "ATTACK_POWER_VS_ELEMENTAL",
+  "ATTACK_POWER_VS_HUMANOID",
+  "ATTACK_POWER_VS_UNDEAD",
+  "BONUS_STAT_ATTACK_POWER_VS_BEAST",
+  "BONUS_STAT_ATTACK_POWER_VS_DEMON",
+  "BONUS_STAT_ATTACK_POWER_VS_DRAGONKIN",
+  "BONUS_STAT_ATTACK_POWER_VS_ELEMENTAL",
+  "BONUS_STAT_ATTACK_POWER_VS_GIANT",
+  "BONUS_STAT_ATTACK_POWER_VS_HUMANOID",
+  "BONUS_STAT_ATTACK_POWER_VS_UNDEAD",
+  "BONUS_STAT_PHYSICAL_DAMAGE_DONE",
+  "BONUS_STAT_SPELL_DAMAGE_VS_BEAST",
+  "BONUS_STAT_SPELL_DAMAGE_VS_DEMON",
+  "BONUS_STAT_SPELL_DAMAGE_VS_ELEMENTAL",
+  "BONUS_STAT_SPELL_DAMAGE_VS_HUMANOID",
+  "BONUS_STAT_SPELL_DAMAGE_VS_UNDEAD",
+  "BONUS_STAT_SPELL_RESISTANCE_ALL_SCHOOLS",
+  "BONUS_STAT_SWORDS_SKILL",
+  "FIRE_RESISTANCE",
+  "FROST_RESISTANCE",
+  "NATURE_RESISTANCE",
+  "SHADOW_RESISTANCE",
+  "SPELL_DAMAGE_VS_DEMON",
+  "SPELL_DAMAGE_VS_DRAGONKIN",
+  "SPELL_DAMAGE_VS_ELEMENTAL",
+  "SPELL_DAMAGE_VS_HUMANOID",
+  "SPELL_DAMAGE_VS_UNDEAD"
+ ],
+ "addonExport": {
+  "items": 295,
+  "locale": "enUS",
+  "lootSource": "importer",
+  "at": "2026-12-18T16:19:30.000Z"
+ },
+ "topGear": {
+  "specs": 28,
+  "refreshed": 28,
+  "queries": 56,
+  "pointsLeft": 999
  }
 }

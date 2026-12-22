@@ -1,8 +1,7 @@
 /**
  * All Blizzard API access lives in this one module, because WoW Forever's
  * endpoints are undocumented and may change. Nothing else should call fetch()
- * against Blizzard directly. The parse site only reads the guild roster, to know
- * who is in the guild.
+ * against Blizzard directly.
  *
  * Facts (Dec 2026, community-tested):
  *  - OAuth client-credentials token from https://oauth.battle.net/token,
@@ -32,6 +31,8 @@ export interface BlizzardClientOptions {
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+/** A request that hangs counts as failed. */
+const TIMEOUT_MS = 30_000;
 
 export class BlizzardClient {
   readonly region: Region;
@@ -77,6 +78,7 @@ export class BlizzardClient {
         "Content-Type": "application/x-www-form-urlencoded",
       },
       body: "grant_type=client_credentials",
+      signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     if (!res.ok) {
       throw new Error(`OAuth token request failed: HTTP ${res.status} ${await res.text()}`);
@@ -98,7 +100,7 @@ export class BlizzardClient {
    * GET an API path. `locale` undefined = Blizzard returns every locale in
    * localized fields (e.g. name: { en_GB: "...", fr_FR: "..." }), which is what
    * we want for an EN/FR site.
-   * Never throws on 404/4xx: returns { ok: false, data: null }.
+   * Never throws on 404/4xx or when nothing answers (status 0): returns { ok: false, data: null }.
    */
   async get<T = unknown>(
     path: string,
@@ -126,13 +128,13 @@ export class BlizzardClient {
       this.requestCount++;
       let res: Response;
       try {
-        res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
-      } catch (err) {
+        res = await fetch(url, { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(TIMEOUT_MS) });
+      } catch {
         if (attempt < this.maxRetries) {
           await sleep(500 * 2 ** attempt);
           continue;
         }
-        throw err;
+        return { status: 0, ok: false, data: null, url: redact(url) };
       }
       if (res.status === 401 && attempt < this.maxRetries) {
         this.token = null; // token expired: fetch a new one
@@ -150,6 +152,29 @@ export class BlizzardClient {
     }
   }
 
+  // ---- Character ---------------------------------------------------------
+
+  /** Path segment for a Forever character: "{name}-{surname}", lowercase, accents kept, URL-encoded. */
+  static characterSlug(name: string, surname: string): string {
+    return encodeURIComponent(`${name}-${surname}`.toLocaleLowerCase("fr-FR"));
+  }
+
+  character(slug: string, locale?: string) {
+    return this.get(`/profile/wow/character/${slug}`, "profile", locale);
+  }
+  characterEquipment(slug: string, locale?: string) {
+    return this.get(`/profile/wow/character/${slug}/equipment`, "profile", locale);
+  }
+  characterSpecializations(slug: string, locale?: string) {
+    return this.get(`/profile/wow/character/${slug}/specializations`, "profile", locale);
+  }
+  characterMedia(slug: string) {
+    return this.get(`/profile/wow/character/${slug}/character-media`, "profile");
+  }
+  characterEncounters(slug: string, locale?: string) {
+    return this.get(`/profile/wow/character/${slug}/encounters`, "profile", locale);
+  }
+
   // ---- Guild -------------------------------------------------------------
 
   guild(guildPath: string, locale?: string) {
@@ -157,6 +182,27 @@ export class BlizzardClient {
   }
   guildRoster(guildPath: string, locale?: string) {
     return this.get(`${guildPath}/roster`, "profile", locale);
+  }
+
+  // ---- Static game data --------------------------------------------------
+
+  item(id: number, locale?: string) {
+    return this.get(`/data/wow/item/${id}`, "static", locale);
+  }
+  itemMedia(id: number) {
+    return this.get(`/data/wow/media/item/${id}`, "static");
+  }
+  journalInstanceIndex(locale?: string) {
+    return this.get(`/data/wow/journal-instance/index`, "static", locale);
+  }
+  journalInstance(id: number, locale?: string) {
+    return this.get(`/data/wow/journal-instance/${id}`, "static", locale);
+  }
+  journalEncounter(id: number, locale?: string) {
+    return this.get(`/data/wow/journal-encounter/${id}`, "static", locale);
+  }
+  playableClassIndex(locale?: string) {
+    return this.get(`/data/wow/playable-class/index`, "static", locale);
   }
 }
 

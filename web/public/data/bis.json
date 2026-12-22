@@ -1,0 +1,2870 @@
+{
+ "warrior-arms": {
+  "classId": 1,
+  "name": {
+   "en": "Arms",
+   "fr": "Armes"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/arms-warrior-melee-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 279498
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280903
+     },
+     {
+      "slot": "back",
+      "itemId": 18204
+     },
+     {
+      "slot": "chest",
+      "itemId": 278509
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278977
+     },
+     {
+      "slot": "hands",
+      "itemId": 278239
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 278486
+     },
+     {
+      "slot": "feet",
+      "itemId": 280900
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278311
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 280212
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 11815
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 22321
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 272604
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278666
+     }
+    ]
+   }
+  ]
+ },
+ "warrior-fury": {
+  "classId": 1,
+  "name": {
+   "en": "Fury",
+   "fr": "Fureur"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/fury-warrior-melee-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 279498
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280903
+     },
+     {
+      "slot": "back",
+      "itemId": 18204
+     },
+     {
+      "slot": "chest",
+      "itemId": 278452
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278977
+     },
+     {
+      "slot": "hands",
+      "itemId": 278537
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 278486
+     },
+     {
+      "slot": "feet",
+      "itemId": 280900
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278311
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 280212
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 19289
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 22321
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 17068
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 278218
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278666
+     }
+    ]
+   }
+  ]
+ },
+ "warrior-protection": {
+  "classId": 1,
+  "name": {
+   "en": "Protection",
+   "fr": "Protection"
+  },
+  "role": "tank",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/protection-warrior-tank-pve-gear-best-in-slot",
+   "updated": "2026-12-20"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Balanced",
+     "fr": "Équilibrée"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280910
+     },
+     {
+      "slot": "neck",
+      "itemId": 278475
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280909
+     },
+     {
+      "slot": "back",
+      "itemId": 278412
+     },
+     {
+      "slot": "chest",
+      "itemId": 280902
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278549
+     },
+     {
+      "slot": "hands",
+      "itemId": 280899
+     },
+     {
+      "slot": "waist",
+      "itemId": 278303
+     },
+     {
+      "slot": "legs",
+      "itemId": 280907
+     },
+     {
+      "slot": "feet",
+      "itemId": 280906
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 19325
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278426
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272437
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 18466
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 280207
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 278216
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278666
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Threat",
+     "fr": "Menace"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 279498
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278297
+     },
+     {
+      "slot": "back",
+      "itemId": 278412
+     },
+     {
+      "slot": "chest",
+      "itemId": 280902
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278948
+     },
+     {
+      "slot": "hands",
+      "itemId": 280899
+     },
+     {
+      "slot": "waist",
+      "itemId": 278303
+     },
+     {
+      "slot": "legs",
+      "itemId": 278486
+     },
+     {
+      "slot": "feet",
+      "itemId": 278961
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278311
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 280212
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 18466
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272437
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 280207
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 278216
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278666
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Survivability",
+     "fr": "Survie"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280910
+     },
+     {
+      "slot": "neck",
+      "itemId": 278538
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280909
+     },
+     {
+      "slot": "back",
+      "itemId": 278550
+     },
+     {
+      "slot": "chest",
+      "itemId": 280908
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278445
+     },
+     {
+      "slot": "hands",
+      "itemId": 280905
+     },
+     {
+      "slot": "waist",
+      "itemId": 278513
+     },
+     {
+      "slot": "legs",
+      "itemId": 280907
+     },
+     {
+      "slot": "feet",
+      "itemId": 278439
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 275984
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278269
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272437
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 278208
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 280207
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 278216
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278666
+     }
+    ]
+   }
+  ]
+ },
+ "paladin-holy": {
+  "classId": 2,
+  "name": {
+   "en": "Holy",
+   "fr": "Sacré"
+  },
+  "role": "healer",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/holy-paladin-healer-pve-gear-best-in-slot",
+   "updated": "2026-12-16"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278247
+     },
+     {
+      "slot": "neck",
+      "itemId": 278913
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278263
+     },
+     {
+      "slot": "back",
+      "itemId": 278317
+     },
+     {
+      "slot": "chest",
+      "itemId": 278422
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278321
+     },
+     {
+      "slot": "hands",
+      "itemId": 278407
+     },
+     {
+      "slot": "waist",
+      "itemId": 278392
+     },
+     {
+      "slot": "legs",
+      "itemId": 278967
+     },
+     {
+      "slot": "feet",
+      "itemId": 279496
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278519
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278498
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 270276
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 11832
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278551
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 279262
+     },
+     {
+      "slot": "ranged",
+      "itemId": 272436
+     }
+    ]
+   }
+  ]
+ },
+ "paladin-protection": {
+  "classId": 2,
+  "name": {
+   "en": "Protection",
+   "fr": "Protection"
+  },
+  "role": "tank",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-gear-best-in-slot",
+   "updated": "2026-12-16"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280937
+     },
+     {
+      "slot": "neck",
+      "itemId": 278323
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280942
+     },
+     {
+      "slot": "back",
+      "itemId": 278446
+     },
+     {
+      "slot": "chest",
+      "itemId": 280928
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278507
+     },
+     {
+      "slot": "hands",
+      "itemId": 280925
+     },
+     {
+      "slot": "waist",
+      "itemId": 278240
+     },
+     {
+      "slot": "legs",
+      "itemId": 280940
+     },
+     {
+      "slot": "feet",
+      "itemId": 280939
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 275984
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278927
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272440
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 278208
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 22383
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 278216
+     },
+     {
+      "slot": "ranged",
+      "itemId": 272435
+     }
+    ]
+   }
+  ]
+ },
+ "paladin-retribution": {
+  "classId": 2,
+  "name": {
+   "en": "Retribution",
+   "fr": "Vindicte"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/retribution-paladin-melee-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-18"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Unsealed Wrath",
+     "fr": "Unsealed Wrath"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 279498
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280929
+     },
+     {
+      "slot": "back",
+      "itemId": 278412
+     },
+     {
+      "slot": "chest",
+      "itemId": 280928
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278499
+     },
+     {
+      "slot": "hands",
+      "itemId": 279503
+     },
+     {
+      "slot": "waist",
+      "itemId": 279497
+     },
+     {
+      "slot": "legs",
+      "itemId": 278932
+     },
+     {
+      "slot": "feet",
+      "itemId": 278459
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278921
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 280212
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 22321
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 19289
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278217
+     },
+     {
+      "slot": "ranged",
+      "itemId": 23203
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Shockadin",
+     "fr": "Shockadin"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278946
+     },
+     {
+      "slot": "back",
+      "itemId": 278539
+     },
+     {
+      "slot": "chest",
+      "itemId": 278935
+     },
+     {
+      "slot": "wrist",
+      "itemId": 279494
+     },
+     {
+      "slot": "hands",
+      "itemId": 279503
+     },
+     {
+      "slot": "waist",
+      "itemId": 279497
+     },
+     {
+      "slot": "legs",
+      "itemId": 278932
+     },
+     {
+      "slot": "feet",
+      "itemId": 278459
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278921
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 280212
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 22321
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 19289
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278217
+     },
+     {
+      "slot": "ranged",
+      "itemId": 23203
+     }
+    ]
+   }
+  ]
+ },
+ "hunter-beast-mastery": {
+  "classId": 3,
+  "name": {
+   "en": "Beast Mastery",
+   "fr": "Maîtrise des bêtes"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/beast-mastery-hunter-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-16"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 252605
+     },
+     {
+      "slot": "neck",
+      "itemId": 18404
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280897
+     },
+     {
+      "slot": "back",
+      "itemId": 278259
+     },
+     {
+      "slot": "chest",
+      "itemId": 252483
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278473
+     },
+     {
+      "slot": "hands",
+      "itemId": 278205
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 278436
+     },
+     {
+      "slot": "feet",
+      "itemId": 280894
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278433
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 19325
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 13965
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 22321
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278669
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278219
+     }
+    ]
+   }
+  ]
+ },
+ "hunter-marksmanship": {
+  "classId": 3,
+  "name": {
+   "en": "Marksmanship",
+   "fr": "Précision"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/marksmanship-hunter-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-16"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 252605
+     },
+     {
+      "slot": "neck",
+      "itemId": 18404
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280897
+     },
+     {
+      "slot": "back",
+      "itemId": 278259
+     },
+     {
+      "slot": "chest",
+      "itemId": 252483
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278473
+     },
+     {
+      "slot": "hands",
+      "itemId": 278205
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 278436
+     },
+     {
+      "slot": "feet",
+      "itemId": 280894
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278433
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 19325
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 13965
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 22321
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278669
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278219
+     }
+    ]
+   }
+  ]
+ },
+ "hunter-survival": {
+  "classId": 3,
+  "name": {
+   "en": "Survival",
+   "fr": "Survie"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/survival-hunter-melee-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-16"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Weaving",
+     "fr": "Weaving (tir et mêlée)"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 252605
+     },
+     {
+      "slot": "neck",
+      "itemId": 18404
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280897
+     },
+     {
+      "slot": "back",
+      "itemId": 278259
+     },
+     {
+      "slot": "chest",
+      "itemId": 252483
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278473
+     },
+     {
+      "slot": "hands",
+      "itemId": 278205
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 278436
+     },
+     {
+      "slot": "feet",
+      "itemId": 280894
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278433
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 19325
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 13965
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 22321
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278614
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278219
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Pure melee",
+     "fr": "Mêlée pure"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 252605
+     },
+     {
+      "slot": "neck",
+      "itemId": 18404
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280897
+     },
+     {
+      "slot": "back",
+      "itemId": 278259
+     },
+     {
+      "slot": "chest",
+      "itemId": 252483
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278473
+     },
+     {
+      "slot": "hands",
+      "itemId": 278205
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 278436
+     },
+     {
+      "slot": "feet",
+      "itemId": 280894
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278433
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 19325
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 13965
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 22321
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 17068
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 18202
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278219
+     }
+    ]
+   }
+  ]
+ },
+ "rogue-assassination": {
+  "classId": 4,
+  "name": {
+   "en": "Assassination",
+   "fr": "Assassinat"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/assassination-rogue-melee-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-18"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 279498
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280876
+     },
+     {
+      "slot": "back",
+      "itemId": 18204
+     },
+     {
+      "slot": "chest",
+      "itemId": 280879
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278977
+     },
+     {
+      "slot": "hands",
+      "itemId": 280875
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 280872
+     },
+     {
+      "slot": "feet",
+      "itemId": 280878
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278945
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 280212
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 22321
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 11815
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278461
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 12590
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278260
+     }
+    ]
+   }
+  ]
+ },
+ "rogue-combat": {
+  "classId": 4,
+  "name": {
+   "en": "Combat",
+   "fr": "Combat"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/combat-rogue-melee-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-18"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 279498
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280876
+     },
+     {
+      "slot": "back",
+      "itemId": 18204
+     },
+     {
+      "slot": "chest",
+      "itemId": 280879
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278977
+     },
+     {
+      "slot": "hands",
+      "itemId": 280875
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 280872
+     },
+     {
+      "slot": "feet",
+      "itemId": 280878
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278945
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 280212
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 22321
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 11815
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 17068
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 278218
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278260
+     }
+    ]
+   }
+  ]
+ },
+ "rogue-subtlety": {
+  "classId": 4,
+  "name": {
+   "en": "Subtlety",
+   "fr": "Finesse"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/subtlety-rogue-melee-dps-pve-gear-best-in-slot",
+   "updated": "2026-11-07"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 18205
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280876
+     },
+     {
+      "slot": "back",
+      "itemId": 18204
+     },
+     {
+      "slot": "chest",
+      "itemId": 280879
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278977
+     },
+     {
+      "slot": "hands",
+      "itemId": 280875
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 280872
+     },
+     {
+      "slot": "feet",
+      "itemId": 280878
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278945
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 280212
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 22321
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 270275
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 17068
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 18202
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278260
+     }
+    ]
+   }
+  ]
+ },
+ "priest-discipline": {
+  "classId": 5,
+  "name": {
+   "en": "Discipline",
+   "fr": "Discipline"
+  },
+  "role": "healer",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/discipline-priest-healer-pve-gear-best-in-slot",
+   "updated": "2026-12-12"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280918
+     },
+     {
+      "slot": "neck",
+      "itemId": 18723
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280917
+     },
+     {
+      "slot": "back",
+      "itemId": 278317
+     },
+     {
+      "slot": "chest",
+      "itemId": 280912
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278505
+     },
+     {
+      "slot": "hands",
+      "itemId": 280913
+     },
+     {
+      "slot": "waist",
+      "itemId": 278272
+     },
+     {
+      "slot": "legs",
+      "itemId": 278448
+     },
+     {
+      "slot": "feet",
+      "itemId": 280914
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278498
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278519
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 18371
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272439
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278664
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278667
+     }
+    ]
+   }
+  ]
+ },
+ "priest-holy": {
+  "classId": 5,
+  "name": {
+   "en": "Holy",
+   "fr": "Sacré"
+  },
+  "role": "healer",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-gear-best-in-slot",
+   "updated": "2026-12-14"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280918
+     },
+     {
+      "slot": "neck",
+      "itemId": 18723
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280917
+     },
+     {
+      "slot": "back",
+      "itemId": 278317
+     },
+     {
+      "slot": "chest",
+      "itemId": 280912
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278505
+     },
+     {
+      "slot": "hands",
+      "itemId": 280913
+     },
+     {
+      "slot": "waist",
+      "itemId": 278272
+     },
+     {
+      "slot": "legs",
+      "itemId": 278448
+     },
+     {
+      "slot": "feet",
+      "itemId": 280914
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278498
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278519
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 18371
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272439
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278664
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278667
+     }
+    ]
+   }
+  ]
+ },
+ "priest-shadow": {
+  "classId": 5,
+  "name": {
+   "en": "Shadow",
+   "fr": "Ombre"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/shadow-priest-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-16"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278615
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278441
+     },
+     {
+      "slot": "back",
+      "itemId": 278270
+     },
+     {
+      "slot": "chest",
+      "itemId": 278236
+     },
+     {
+      "slot": "wrist",
+      "itemId": 280208
+     },
+     {
+      "slot": "hands",
+      "itemId": 278413
+     },
+     {
+      "slot": "waist",
+      "itemId": 18405
+     },
+     {
+      "slot": "legs",
+      "itemId": 279495
+     },
+     {
+      "slot": "feet",
+      "itemId": 278463
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 21563
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 275982
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272438
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 278304
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278229
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278226
+     }
+    ]
+   }
+  ]
+ },
+ "shaman-elemental": {
+  "classId": 7,
+  "name": {
+   "en": "Elemental",
+   "fr": "Élémentaire"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/elemental-shaman-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278457
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278959
+     },
+     {
+      "slot": "back",
+      "itemId": 278270
+     },
+     {
+      "slot": "chest",
+      "itemId": 278236
+     },
+     {
+      "slot": "wrist",
+      "itemId": 279494
+     },
+     {
+      "slot": "hands",
+      "itemId": 278552
+     },
+     {
+      "slot": "waist",
+      "itemId": 279489
+     },
+     {
+      "slot": "legs",
+      "itemId": 278414
+     },
+     {
+      "slot": "feet",
+      "itemId": 278301
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278395
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 275982
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 278304
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272438
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278209
+     },
+     {
+      "slot": "off_hand",
+      "itemId": 278658
+     },
+     {
+      "slot": "ranged",
+      "itemId": 23199
+     }
+    ]
+   }
+  ]
+ },
+ "shaman-enhancement": {
+  "classId": 7,
+  "name": {
+   "en": "Enhancement",
+   "fr": "Amélioration"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 279498
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280956
+     },
+     {
+      "slot": "back",
+      "itemId": 278539
+     },
+     {
+      "slot": "chest",
+      "itemId": 280955
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278499
+     },
+     {
+      "slot": "hands",
+      "itemId": 280952
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 280954
+     },
+     {
+      "slot": "feet",
+      "itemId": 280953
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278921
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278311
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 278304
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 22321
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278217
+     },
+     {
+      "slot": "ranged",
+      "itemId": 272432
+     }
+    ]
+   }
+  ]
+ },
+ "shaman-restoration": {
+  "classId": 7,
+  "name": {
+   "en": "Restoration",
+   "fr": "Restauration"
+  },
+  "role": "healer",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/restoration-shaman-healer-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278940
+     },
+     {
+      "slot": "neck",
+      "itemId": 278913
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278481
+     },
+     {
+      "slot": "back",
+      "itemId": 278317
+     },
+     {
+      "slot": "chest",
+      "itemId": 278422
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278505
+     },
+     {
+      "slot": "hands",
+      "itemId": 278947
+     },
+     {
+      "slot": "waist",
+      "itemId": 278272
+     },
+     {
+      "slot": "legs",
+      "itemId": 278408
+     },
+     {
+      "slot": "feet",
+      "itemId": 278522
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278498
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 275983
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272439
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 11819
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278664
+     },
+     {
+      "slot": "ranged",
+      "itemId": 249398
+     }
+    ]
+   }
+  ]
+ },
+ "mage-arcane": {
+  "classId": 8,
+  "name": {
+   "en": "Arcane",
+   "fr": "Arcanes"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/arcane-mage-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-18"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280455
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280454
+     },
+     {
+      "slot": "back",
+      "itemId": 278270
+     },
+     {
+      "slot": "chest",
+      "itemId": 280450
+     },
+     {
+      "slot": "wrist",
+      "itemId": 280208
+     },
+     {
+      "slot": "hands",
+      "itemId": 280451
+     },
+     {
+      "slot": "waist",
+      "itemId": 18405
+     },
+     {
+      "slot": "legs",
+      "itemId": 278520
+     },
+     {
+      "slot": "feet",
+      "itemId": 280452
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278981
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278395
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272438
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 278304
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278229
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278226
+     }
+    ]
+   }
+  ]
+ },
+ "mage-fire": {
+  "classId": 8,
+  "name": {
+   "en": "Fire",
+   "fr": "Feu"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/fire-mage-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-18"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280455
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280454
+     },
+     {
+      "slot": "back",
+      "itemId": 278270
+     },
+     {
+      "slot": "chest",
+      "itemId": 280450
+     },
+     {
+      "slot": "wrist",
+      "itemId": 279047
+     },
+     {
+      "slot": "hands",
+      "itemId": 280451
+     },
+     {
+      "slot": "waist",
+      "itemId": 18405
+     },
+     {
+      "slot": "legs",
+      "itemId": 278520
+     },
+     {
+      "slot": "feet",
+      "itemId": 280452
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278981
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 275982
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272438
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 278304
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278229
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278226
+     }
+    ]
+   }
+  ]
+ },
+ "mage-frost": {
+  "classId": 8,
+  "name": {
+   "en": "Frost",
+   "fr": "Givre"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/frost-mage-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-19"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280455
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280454
+     },
+     {
+      "slot": "back",
+      "itemId": 278270
+     },
+     {
+      "slot": "chest",
+      "itemId": 14152
+     },
+     {
+      "slot": "wrist",
+      "itemId": 280208
+     },
+     {
+      "slot": "hands",
+      "itemId": 280451
+     },
+     {
+      "slot": "waist",
+      "itemId": 18405
+     },
+     {
+      "slot": "legs",
+      "itemId": 280453
+     },
+     {
+      "slot": "feet",
+      "itemId": 280452
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278981
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278395
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272438
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 278304
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 228166
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278226
+     }
+    ]
+   }
+  ]
+ },
+ "warlock-affliction": {
+  "classId": 9,
+  "name": {
+   "en": "Affliction",
+   "fr": "Affliction"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/affliction-warlock-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278280
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278946
+     },
+     {
+      "slot": "back",
+      "itemId": 278539
+     },
+     {
+      "slot": "chest",
+      "itemId": 14153
+     },
+     {
+      "slot": "wrist",
+      "itemId": 19595
+     },
+     {
+      "slot": "hands",
+      "itemId": 278971
+     },
+     {
+      "slot": "waist",
+      "itemId": 18405
+     },
+     {
+      "slot": "legs",
+      "itemId": 279495
+     },
+     {
+      "slot": "feet",
+      "itemId": 278463
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278981
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 275982
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 18467
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272438
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278229
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278226
+     }
+    ]
+   }
+  ]
+ },
+ "warlock-demonology": {
+  "classId": 9,
+  "name": {
+   "en": "Demonology",
+   "fr": "Démonologie"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/demonology-warlock-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280887
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278946
+     },
+     {
+      "slot": "back",
+      "itemId": 278539
+     },
+     {
+      "slot": "chest",
+      "itemId": 280883
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278210
+     },
+     {
+      "slot": "hands",
+      "itemId": 278971
+     },
+     {
+      "slot": "waist",
+      "itemId": 18405
+     },
+     {
+      "slot": "legs",
+      "itemId": 279495
+     },
+     {
+      "slot": "feet",
+      "itemId": 278463
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278981
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278395
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 278304
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272438
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278229
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278226
+     }
+    ]
+   }
+  ]
+ },
+ "warlock-destruction": {
+  "classId": 9,
+  "name": {
+   "en": "Destruction",
+   "fr": "Destruction"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/destruction-warlock-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280887
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280882
+     },
+     {
+      "slot": "back",
+      "itemId": 278270
+     },
+     {
+      "slot": "chest",
+      "itemId": 280883
+     },
+     {
+      "slot": "wrist",
+      "itemId": 279047
+     },
+     {
+      "slot": "hands",
+      "itemId": 278971
+     },
+     {
+      "slot": "waist",
+      "itemId": 18405
+     },
+     {
+      "slot": "legs",
+      "itemId": 280886
+     },
+     {
+      "slot": "feet",
+      "itemId": 280889
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278981
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 275982
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 18467
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272438
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278671
+     },
+     {
+      "slot": "ranged",
+      "itemId": 278226
+     }
+    ]
+   }
+  ]
+ },
+ "druid-balance": {
+  "classId": 11,
+  "name": {
+   "en": "Balance",
+   "fr": "Équilibre"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/balance-druid-ranged-dps-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278457
+     },
+     {
+      "slot": "neck",
+      "itemId": 278495
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278946
+     },
+     {
+      "slot": "back",
+      "itemId": 278270
+     },
+     {
+      "slot": "chest",
+      "itemId": 278307
+     },
+     {
+      "slot": "wrist",
+      "itemId": 280208
+     },
+     {
+      "slot": "hands",
+      "itemId": 278941
+     },
+     {
+      "slot": "waist",
+      "itemId": 18405
+     },
+     {
+      "slot": "legs",
+      "itemId": 278414
+     },
+     {
+      "slot": "feet",
+      "itemId": 278274
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 278395
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278981
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 278304
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272438
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278229
+     },
+     {
+      "slot": "ranged",
+      "itemId": 272430
+     }
+    ]
+   }
+  ]
+ },
+ "druid-feral-dps": {
+  "classId": 11,
+  "name": {
+   "en": "Feral (cat)",
+   "fr": "Farouche (félin)"
+  },
+  "role": "dps",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot",
+   "updated": "2026-12-18"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Cat",
+     "fr": "Félin"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 279498
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 272105
+     },
+     {
+      "slot": "back",
+      "itemId": 278412
+     },
+     {
+      "slot": "chest",
+      "itemId": 278509
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278977
+     },
+     {
+      "slot": "hands",
+      "itemId": 279503
+     },
+     {
+      "slot": "waist",
+      "itemId": 278308
+     },
+     {
+      "slot": "legs",
+      "itemId": 278294
+     },
+     {
+      "slot": "feet",
+      "itemId": 278930
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 280212
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278945
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 280065
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 13965
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278477
+     },
+     {
+      "slot": "ranged",
+      "itemId": 220606
+     }
+    ]
+   }
+  ]
+ },
+ "druid-feral-tank": {
+  "classId": 11,
+  "name": {
+   "en": "Feral (bear)",
+   "fr": "Farouche (ours)"
+  },
+  "role": "tank",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot",
+   "updated": "2026-12-18"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Defensive",
+     "fr": "Défensive"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 278323
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280987
+     },
+     {
+      "slot": "back",
+      "itemId": 12551
+     },
+     {
+      "slot": "chest",
+      "itemId": 280988
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278300
+     },
+     {
+      "slot": "hands",
+      "itemId": 280991
+     },
+     {
+      "slot": "waist",
+      "itemId": 278497
+     },
+     {
+      "slot": "legs",
+      "itemId": 280989
+     },
+     {
+      "slot": "feet",
+      "itemId": 280990
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 279518
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278506
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 278208
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 14557
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278228
+     },
+     {
+      "slot": "ranged",
+      "itemId": 23198
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Offensive",
+     "fr": "Offensive"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 278488
+     },
+     {
+      "slot": "neck",
+      "itemId": 278475
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 278660
+     },
+     {
+      "slot": "back",
+      "itemId": 278446
+     },
+     {
+      "slot": "chest",
+      "itemId": 278935
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278977
+     },
+     {
+      "slot": "hands",
+      "itemId": 279503
+     },
+     {
+      "slot": "waist",
+      "itemId": 278965
+     },
+     {
+      "slot": "legs",
+      "itemId": 278294
+     },
+     {
+      "slot": "feet",
+      "itemId": 278211
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 280212
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278506
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 13965
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 272437
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 278228
+     },
+     {
+      "slot": "ranged",
+      "itemId": 23198
+     }
+    ]
+   }
+  ]
+ },
+ "druid-restoration": {
+  "classId": 11,
+  "name": {
+   "en": "Restoration",
+   "fr": "Restauration"
+  },
+  "role": "healer",
+  "source": {
+   "name": "Icy Veins",
+   "list": "Full Raid Best in Slot",
+   "url": "https://www.icy-veins.com/wow-forever/restoration-druid-healer-pve-gear-best-in-slot",
+   "updated": "2026-12-17"
+  },
+  "lists": [
+   {
+    "name": {
+     "en": "Full raid",
+     "fr": "Raid complet"
+    },
+    "slots": [
+     {
+      "slot": "head",
+      "itemId": 280977
+     },
+     {
+      "slot": "neck",
+      "itemId": 278913
+     },
+     {
+      "slot": "shoulder",
+      "itemId": 280976
+     },
+     {
+      "slot": "back",
+      "itemId": 278317
+     },
+     {
+      "slot": "chest",
+      "itemId": 280974
+     },
+     {
+      "slot": "wrist",
+      "itemId": 278505
+     },
+     {
+      "slot": "hands",
+      "itemId": 280965
+     },
+     {
+      "slot": "waist",
+      "itemId": 278272
+     },
+     {
+      "slot": "legs",
+      "itemId": 280971
+     },
+     {
+      "slot": "feet",
+      "itemId": 226781
+     },
+     {
+      "slot": "finger_1",
+      "itemId": 275983
+     },
+     {
+      "slot": "finger_2",
+      "itemId": 278519
+     },
+     {
+      "slot": "trinket_1",
+      "itemId": 272439
+     },
+     {
+      "slot": "trinket_2",
+      "itemId": 19288
+     },
+     {
+      "slot": "main_hand",
+      "itemId": 266153
+     },
+     {
+      "slot": "ranged",
+      "itemId": 279250
+     }
+    ]
+   }
+  ]
+ }
+}

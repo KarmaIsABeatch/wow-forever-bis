@@ -1,48 +1,165 @@
 @import "tailwindcss";
 
 /*
- * Minuit = midnight. The page is a night sky (indigo, not black), text is moonlight, and the only
- * ornament is the moon: BiS completion is drawn as a moon phase. Items keep WoW's quality colours
- * and characters their class colours, so the interface itself stays quiet: no boxed cards, hairline
- * rules, sentence-case labels. Moonwell teal marks what you can click.
+ * Minuit = midnight. Deep indigo night, moonlight text, and moonwell teal for what you can act on. The
+ * moon's warm white means one thing only: best in slot. Items keep the game's quality colours, raiders
+ * their class colours. Values are mirrored in shared/colors.ts (a test keeps them equal and readable).
  */
 @theme {
-  --color-night: #10142b;
-  --color-dusk: #171c3a;
-  --color-dusk-2: #1f2550;
+  --color-night: #0c1024;
+  --color-panel: #141a36;
+  --color-panel-2: #1c2349;
   --color-rule: #2a3160;
   --color-moonlight: #e6eaf7;
-  --color-haze: #98a1c6;
+  --color-haze: #a3abcf;
   --color-moonwell: #74dccd;
   --color-moon: #f3e8c2;
   --color-gain: #6be38b;
-  --font-display: "Marcellus", "Palatino Linotype", Palatino, Georgia, serif;
-  --font-sans: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  --color-loss: #ef9a9a;
+  --color-warn: #e8c25a;
+  --color-tooltip: #090c1c;
+
+  /* The guild's name; headings in its roman sibling; everything else */
+  --font-name: "Grenze Gotisch", Georgia, serif;
+  --font-display: "Grenze", Georgia, serif;
+  --font-sans: "Fira Sans", "Segoe UI", system-ui, sans-serif;
+
+  --text-title: clamp(2.125rem, 1.75rem + 1.6vw, 2.875rem);
+  --text-title--line-height: 1.05;
+  --text-heading: 1.625rem;
+  --text-heading--line-height: 1.15;
+  --text-sub: 1.25rem;
+  --text-sub--line-height: 1.25;
 }
 
-html {
-  background: var(--color-night);
-  color: var(--color-moonlight);
-  -webkit-text-size-adjust: 100%;
-}
-body {
-  min-height: 100vh;
-  /* One soft moonglow behind the header; the rest of the sky stays flat */
-  background:
-    radial-gradient(56rem 28rem at 88% -12%, rgb(243 232 194 / 0.075), transparent 62%),
-    var(--color-night);
-  font-size: 1.0625rem;
-  line-height: 1.5;
-  /* Alegreya's figures are old-style by default: numbers in tables read better lining */
-  font-feature-settings: "lnum" 1;
+@layer base {
+  html {
+    background: var(--color-night);
+    color: var(--color-moonlight);
+    scrollbar-color: var(--color-rule) var(--color-night);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100vh;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-wrap: balance;
+    /* Old-style figures belong to running text: headings carry counts */
+    font-variant-numeric: lining-nums;
+  }
+  button, summary, [role="option"] { cursor: pointer; }
+  :focus-visible {
+    outline: 2px solid var(--color-moonwell);
+    outline-offset: 2px;
+  }
+  main:focus { outline: none; }
+  ::selection { background: rgb(116 220 205 / 0.3); }
 }
 
-:focus-visible {
-  outline: 2px solid var(--color-moonwell);
-  outline-offset: 2px;
-  border-radius: 3px;
+@layer components {
+  /* The width every page keeps; only the sky runs wider */
+  .page {
+    margin-inline: auto;
+    max-width: 72rem;
+    padding-inline: 1rem;
+  }
+  @media (width >= 40rem) { .page { padding-inline: 1.5rem; } }
+  @media (width >= 64rem) { .page { padding-inline: 2.5rem; } }
+
+  .sky {
+    isolation: isolate;
+    background: linear-gradient(var(--color-night) 12%, #12183a 58%, #222b63 92%);
+  }
+
+  .link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgb(163 171 207 / 0.45);
+    text-underline-offset: 0.2em;
+  }
+  .link:hover { color: var(--color-moonwell); text-decoration-color: currentColor; }
+
+  /* What a page mainly lets you do */
+  .button {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 8px;
+    background: var(--color-moonwell);
+    padding: 0 1.125rem;
+    font-weight: 500;
+    color: var(--color-night);
+  }
+  .button:hover { background: #93e6da; }
+  .button-quiet {
+    background: var(--color-panel-2);
+    color: var(--color-moonlight);
+  }
+  .button-quiet:hover { background: var(--color-rule); }
+
+  /* One of a few choices; the chosen one is lit */
+  .chip {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 6px;
+    padding: 0 0.875rem;
+    color: var(--color-haze);
+    background: var(--color-panel);
+  }
+  .chip:hover { color: var(--color-moonlight); background: var(--color-panel-2); }
+  .chip[aria-pressed="true"], .chip[aria-selected="true"], .chip[aria-current="true"] {
+    background: var(--color-moonlight);
+    color: var(--color-night);
+  }
+  @media (width >= 64rem) {
+    .chip { min-height: 2.25rem; padding: 0 0.75rem; font-size: 0.9375rem; }
+  }
+
+  .field {
+    min-height: 2.75rem;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #4b568c;
+    background: var(--color-panel);
+    padding: 0 0.875rem;
+  }
+  select.field { padding: 0 0.375rem 0 0.625rem; }
+  .field::placeholder { color: var(--color-haze); opacity: 1; }
+
+  /* The game's square icon frame */
+  .item-icon {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1.5px solid;
+    border-radius: 4px;
+    background: var(--color-tooltip);
+  }
+  .item-icon img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); }
+
+  /* Lists lie on the night itself, a thin rule between two rows */
+  .rows > * + * { border-top: 1px solid rgb(42 49 96 / 0.75); }
+
+  .tooltip {
+    border: 1px solid #6d7699;
+    border-radius: 6px;
+    background: var(--color-tooltip);
+    box-shadow: 0 12px 32px rgb(0 0 0 / 0.55);
+  }
 }
-::selection { background: rgb(116 220 205 / 0.3); }
+
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -51,33 +168,3 @@ body {
     scroll-behavior: auto !important;
   }
 }
-
-/* Item icons: a black inner edge and a quality-coloured frame, like the game's bags */
-.icon-frame {
-  border: 1px solid;
-  box-shadow: inset 0 0 0 1px #000;
-  border-radius: 3px;
-}
-
-/* The game's tooltip: near-opaque night with a silver edge */
-.tooltip {
-  background: rgb(9 12 28 / 0.97);
-  border: 1px solid #6d7699;
-  border-radius: 4px;
-  box-shadow: 0 10px 30px rgb(0 0 0 / 0.55);
-}
-
-/* The one moment of motion: the hero moon rises into its phase when a character page opens */
-@keyframes moonrise {
-  from { opacity: 0; transform: translateY(6px) scale(0.96); }
-  to { opacity: 1; transform: none; }
-}
-.moonrise { animation: moonrise 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-
-/* Horizontal scrollers (boss list on phones) without a visible scrollbar */
-.scroll-x {
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-}
-.scroll-x::-webkit-scrollbar { display: none; }

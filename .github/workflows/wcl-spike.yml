@@ -1,41 +1,20 @@
-# Warcraft Logs test: checks the key and what the WoW Forever logs API returns.
-#  - mode "rankings": classes, zones, one page of rankings with gear (what top players wear)
-#  - mode "guild": what the guild's own logs contain (parses, buffs at pull, potions, deaths, attendance)
-# Player names are never printed. Run it from the Actions tab: "Warcraft Logs spike" -> "Run workflow".
+# Warcraft Logs test: checks the key and what the WoW Forever logs API returns
+# (classes, zones, one page of rankings with gear). Player names are never printed.
+# Run it from the Actions tab: "Warcraft Logs spike" -> "Run workflow".
 name: Warcraft Logs spike
 
 on:
   workflow_dispatch:
     inputs:
-      mode:
-        description: "rankings = top players' gear; guild = the guild's own logs"
-        type: choice
-        options: [rankings, guild]
-        default: rankings
-      guild_url:
-        description: "guild mode: the guild's Warcraft Logs link (optional)"
-        default: ""
-      report:
-        description: "guild mode: a report code to look at (optional, default: the latest with a boss kill)"
-        default: ""
-      followup:
-        description: "guild mode: only the follow-up checks on that report (names, metrics, deaths, potions)"
-        type: boolean
-        default: false
       zone:
-        description: "rankings mode: zone id (3001 Onyxia's Lair, 3002 Hyjal Summit, 3003 The Barrow Deeps)"
+        description: "Zone id (3001 Onyxia's Lair, 3002 Hyjal Summit, 3003 The Barrow Deeps)"
         default: "3002"
       class:
-        description: "rankings mode: class slug"
+        description: "Class slug"
         default: "Warrior"
       spec:
-        description: "rankings mode: spec slug"
+        description: "Spec slug"
         default: "Fury"
-  push:
-    branches: [main]
-    paths:
-      - "scripts/wcl-spike.ts"
-      - ".github/workflows/wcl-spike.yml"
 
 permissions:
   contents: read
@@ -43,6 +22,7 @@ permissions:
 jobs:
   spike:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -51,7 +31,6 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Call the Warcraft Logs API
-        if: inputs.mode != 'guild'
         run: npm run wcl-spike
         env:
           WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID }}
@@ -59,19 +38,3 @@ jobs:
           WCL_ZONE: ${{ inputs.zone }}
           WCL_CLASS: ${{ inputs.class }}
           WCL_SPEC: ${{ inputs.spec }}
-      - name: Look at the guild's own logs
-        if: inputs.mode == 'guild'
-        run: npm run wcl-guild-spike
-        env:
-          WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID }}
-          WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET }}
-          WCL_GUILD_URL: ${{ inputs.guild_url }}
-          WCL_REPORT: ${{ inputs.report }}
-          WCL_FOLLOWUP: ${{ inputs.followup && '1' || '' }}
-      # GitHub keeps about 10 notices per step: print the rest of the report in more steps
-      - name: Report, part 2
-        if: always() && inputs.mode == 'guild'
-        run: node -e "for (const n of require('./spike-notices.json').slice(10, 20)) console.log(n)"
-      - name: Report, part 3
-        if: always() && inputs.mode == 'guild'
-        run: node -e "for (const n of require('./spike-notices.json').slice(20, 30)) console.log(n)"

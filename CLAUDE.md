@@ -1,52 +1,58 @@
 # CLAUDE.md
 
-Raid parses & consumables website for the **WoW Forever** guild "Minuit" (EU), built from the guild's public Warcraft Logs reports. Officer guide: `README.md`.
-It replaced the guild's BiS/gear website on 18 Dec 2026 (old code in git history, last commit `8d9e84e`).
-**Privacy:** never commit the owner's character name, email or account details; the repo is public. Never print player names in Actions logs or annotations (spike output is public).
-The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n/fr.json` (same keys; `key_one` = singular form, picked by `Intl.PluralRules`). Raid names in FR come from `config/raids.json`; WCL gives English names only.
+Gear & best-in-slot website for the **WoW Forever** guild "Minuit" (EU, Alliance). Officer guide: `README.md`. Design and its reasons: `docs/superpowers/specs/2026-12-22-bis-site-redesign-design.md`.
+**Privacy:** never commit the owner's character name, email or account details; the repo is public. Never print player names in Actions logs or annotations.
+The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n/fr.json` (same keys; `key_one` = singular, picked by `Intl.PluralRules`; French says "tu"). `tests/i18n.test.ts` fails on a missing or unused text. Boss names exist in English only.
 
-## Warcraft Logs (spikes 18 Dec 2026)
-- Forever logs: `https://forever.warcraftlogs.com`, GraphQL `/api/v2/client`, token from `/oauth/token` (client credentials, Basic auth). Secrets `WCL_CLIENT_ID`, `WCL_CLIENT_SECRET`. All calls go through `sync/wcl.ts` (client) and `sync/logs.ts` (queries).
-- The key must be opted in ("Use New Limits", Web API section of the Forever profile), else every query is 401. Free key: 1000 points/hour.
-- The WCL host is not reachable from Claude's container: test through the workflow "Warcraft Logs spike" (`scripts/wcl-guild-spike.ts`, mode `guild`, optional follow-up on one report), which writes its findings into the run's annotations (`gh api .../check-runs/{job id}/annotations`).
-- Guild: id 838091, server slug `normal` (= ruleset; EU servers pvp, normal, roleplay, roleplay-pvp), Alliance. Only public reports are listed.
-- Player names in reports are "First Surname" (space). `keyOf` (fold accents, non-alphanumerics → `-`) gives the Blizzard slug `first-surname`: 20/20 matched the roster.
-- Zones 3001 Onyxia (encounter 251084), 3002 Hyjal Summit (3337–3349), 3003 Barrow Deeps (3483–3491).
-- `report.rankings` with the default metric ranks everyone on dps: query `playerMetric: dps` and `hps` (aliases) and take healers from hps. Cost ≈ 21 points for 10 fights, 6 for one.
-- `combatantinfo` events: `auras` (buffs at pull, with names) and `gear[15]/[16].temporaryEnchant` (oils, stones). 200 events fit in one page.
-- Potions: `playerDetails.potionUse` is always 0, so potions = max(casts during the pull, potion aura at the pull), from `table(dataType: Casts, viewBy: Ability)` and filtered cast events (`filterExpression: "ability.id in (...)"`).
-- Deaths table entries: `id`, `fight`, `timestamp`, `killingBlow`.
-- GraphQL rejects declared variables a query doesn't use (`allEvents` declares only what it passes).
-- Character lookup by name fails ("permission to view the claimed characters"): don't use it.
-- Never store or show names of players outside the guild (API terms); guild members only, WCL credited in the footer.
+## History
+- First BiS site until 18 Dec 2026 (`8d9e84e`). Parse site (raid parses, consumables) 18–22 Dec: online version `623d8c4`, unfinished redesign `46f027d`. This second BiS site since 22 Dec, at the owner's request.
+- The owner's wishes: all level 60 members are raiders; BiS = the recommended site's list (Icy Veins), never an armor type rule on top of it; no About page; nothing to do by hand; free hosting; EN + FR.
 
-## Blizzard API (roster only)
-- Token: client credentials at `https://oauth.battle.net/token`, sent as `Authorization: Bearer`. Host `https://eu.api.blizzard.com`, namespace `profile-forever-eu`.
-- `/data/wow/guild/minuit/roster` (profile namespace): members `{name}-{surname}` slugs, rank, class, level. Used only for `membersOnly` filtering; if it fails, the sync keeps going with everyone.
-- Secrets `BLIZZARD_CLIENT_ID`, `BLIZZARD_CLIENT_SECRET`. **All Blizzard HTTP calls go through `sync/blizzard.ts`.**
+## Blizzard API (Forever isn't documented; tested Dec 2026)
+- No realms: characters are `{name}-{surname}` (lowercase, accents kept, URL-encoded), unique per region. Profiles have `surname` + `ruleset`, no `active_spec`.
+- Token: client credentials at `https://oauth.battle.net/token`, sent as `Authorization: Bearer`. Host `https://eu.api.blizzard.com`; namespaces `profile-forever-eu`, `static-forever-eu`.
+- Omit `locale` to get every locale in one response: that is how we get EN + FR in one call.
+- Character: `/profile/wow/character/{slug}` + `/equipment`, `/specializations`, `/character-media`. Guild roster: `/data/wow/guild/minuit/roster` in the **profile** namespace (rank 0–9, class id, level, slug).
+- `/equipment` has stats, armor, weapon dps, enchants, Equip:/Use: text, all locales, but **no item level** (the static item gives it when it exists).
+- `/data/wow/item/{id}` (static) misses about half of the items and every new raid item (278xxx–281xxx). **A 404 must never break the sync**; misses are retried daily (`data/static-misses.json`). Item media works for most.
+- `journal-instance/index` is empty: boss loot comes from AtlasLoot.
+- Characters appear from level 10 and change after logout; some EU characters 404 (we keep their last known gear, `stale`).
+- Limits: 36,000 req/h, 100 req/s. We throttle to 25/s and retry 429/5xx.
 
-## How the sync works (`sync/index.ts`)
-1. Roster (optional) → guild id → zones (cached `data/zones.json`) → report list since `config/guild.json` `since` / `keepWeeks`.
-2. Each report is cached in `data/reports/<code>.json` (fights, ranks, auras, weapon enchants, ilvl, casts, deaths per actor). Refetched when new or changed (end, revision, cast ids), within the points budget (reserve 120, ~110 per report); the rest waits for the next run. Rankings of reports < 7 days old are re-read if older than 20 h. Reports deleted on WCL or out of the window are pruned.
-3. `sync/build.ts` (pure) turns the cache into `web/public/data/summary.json`, `meta.json`, `nights/<code>.json`, `raiders/<key>.json`.
-- Consumables (`sync/consumables.ts`, `config/consumables.json`): classified by spell id, then name regex; keys `s<spell id>` / `w<enchant id>`. Required: flask or elixir, food, weapon. Pulls count from 20 s, wipes included. Ignore 1243969 (XP food buff).
-- Raid weeks start Wednesday 05:00 UTC (`shared/weeks.ts`, used by both sides).
-- `npm run rebuild` (`--offline`) rebuilds from the cache without API calls.
+## Warcraft Logs (top players' gear only)
+- `https://forever.warcraftlogs.com`, GraphQL `/api/v2/client`, token `/oauth/token` (client credentials, Basic auth). The key must be opted in ("Use New Limits"), else 401. 1000 points/hour.
+- The host isn't reachable from Claude's container: test through the workflow "Warcraft Logs spike", which writes into the run's annotations (`gh api .../check-runs/{id}/annotations`).
+- `encounter.characterRankings(className, specName, metric, includeCombatantInfo: true)`: 100 rankings, ~7 points, each with `gear[18]` (index 3 shirt, 14 back, 15–17 weapons). The Wild King 3349, Umbrinoth 3488. Druids: `Feral` and `Guardian`.
+- `sync/top-gear.ts`: per spec, items counted once per player; refreshed when older than 22 h within 60% of the hourly points. **Never store or show names of players outside the guild** (API terms); Warcraft Logs is credited in the footer.
+- What the parse site knew about reports, rankings and consumables is in the CLAUDE.md of `623d8c4`.
 
-## Layout
-- `sync/` writer (Node + tsx): `wcl.ts`, `logs.ts`, `consumables.ts`, `build.ts`, `blizzard.ts`, `index.ts`.
-- `shared/` types and `weeks.ts`. `web/` Vite + React + Tailwind reader (hash router: `#/`, `#/parses`, `#/consumables`, `#/nights`, `#/nights/<code>`, `#/raider/<key>`). `config/` officer-editable JSON (`guild.json`, `consumables.json`, `raids.json`).
-- Charts follow the dataviz rules: one axis, quiet dots for kills, moonwell line for weekly averages, tooltips plus a table of every value. Parse colours are Warcraft Logs' tiers (`web/src/lib.ts`).
-- Deploy: `.github/workflows/sync-and-deploy.yml` (every 3 h + manual + on push): sync, commit `data/` and `web/public/data/`, build; Pages deploy only from `main`.
+## How it works
+1. `sync/fetch.ts`: roster → each raider's equipment, talents, portrait → `data/raiders.json` (what Blizzard answered), items into `data/catalog.json`. `sync/index.ts` orders the steps; `--offline` skips every API.
+2. `sync/build.ts` `buildSite()` is **pure**: caches + config in, site files out. `sync/upgrades.ts` scores (BiS, gains, caps, who can wear what), `sync/specs.ts` picks the spec, `sync/history.ts` remembers when an item was first seen (news).
+3. Output in `web/public/data/`: `roster`, `characters/<id>`, `items`, `loot` (boss → items), `demand` (item → who wants it in order, who wears it), `bis`, `top-gear`, `news`, `meta`.
+- **BiS** = `config/bis/<spec>.json` (28 specs, copied by hand from Icy Veins with date and link); our score only fills open slots. **Gain** = score difference over the score of the whole gear, in %. Order for an item: BiS first, then gain; when stats aren't known, the lowest item level worn in the slot.
+- Items on a guide's list, or worn by 10% of a spec's top players, are wearable whatever the armor or weapon type tables in `shared/gamedata.ts` say. Otherwise plate wearers get plate, and so on.
+- Boss loot = AtlasLoot (from the in-game export when it has it, else `config/loot-atlasloot.json`) + `config/loot.json` (corrections and additions from Icy Veins' boss guides). Tier tokens: `tokens`.
+- Item facts, best first: worn gear (EN + FR), in-game export (`imports/MinuitBisExport.lua` ← `addon/`, sent by `tools/uploader/`), static API, then name-only stubs from guides and logs (`statsUnknown`).
+- `tools/uploader/`: PowerShell 5.1, no admin, scheduled task through `conhost.exe --headless`. `.ps1` files stay UTF-8 **with BOM**, `.bat` files CRLF. The workflow zips it with the addon (`dist/MinuitBisUploader.zip`).
+- Deploy: `.github/workflows/sync-and-deploy.yml` (every 3 h, manual, on push). Pages deploy from `main` only; run on a branch, it refreshes that branch's data.
+
+## The site (`web/`, Vite + React + Tailwind v4)
+- Hash router (`web/src/router.ts`): `#/`, `#/raiders`, `#/character/<id>`, `#/loot[/<raid>[/<boss>]]`, `#/item/<id>`, `#/bis[/<spec>]`. State that matters is in the address (`?slot=`, `?role=`, `?list=`); old links must keep working, unknown ones get a clear message.
+- `web/src/site.tsx` loads the shared files once; `web/src/ui/` has the pieces used everywhere; what can be computed is in `shared/` with tests (`demand`, `lists`, `compare`, `search`, `sky`).
+- Look: a night sky. Colours are tokens in `styles.css`, mirrored in `shared/colors.ts` (a test keeps them equal and readable). The moon's warm white (`moon`) means **best in slot** and nothing else; `moonwell` = what you can act on. Items are square with their quality colour, raiders round with their class colour.
+- We only see what people wear: write "worn", never "owned". No all-caps labels, no middle dots, no arrows in texts.
+- 44 px touch targets on phones, nothing by hover only, no sideways scroll at 375 px, contrast 4.5:1.
 
 ## Code rules
-- No secret may reach the browser: the frontend only reads generated JSON.
-- Don't scrape the Armory, Warcraft Logs pages, Wowhead or other sites: APIs only.
-- The guild's maintainers aren't developers: keep config in plain JSON files with a `_help` line, explained in the README.
+- **All Blizzard HTTP calls go through `sync/blizzard.ts`, all Warcraft Logs calls through `sync/wcl.ts`.** Nowhere else.
+- No secret may reach the browser: the site only reads generated JSON. Secrets: `BLIZZARD_CLIENT_ID`, `BLIZZARD_CLIENT_SECRET`, `WCL_CLIENT_ID`, `WCL_CLIENT_SECRET`.
+- The sync uses APIs only: no scraping of the Armory, Warcraft Logs pages, Wowhead, Icy Veins or others.
+- The guild's maintainers aren't developers: config stays in plain JSON with a `_help` line, explained in the README.
+- Test data is made up (`tests/fixtures.ts`): never real players.
 
 ## Commands
-- `npm run sync` — full sync (reads `.env` if present).
-- `npm run rebuild` — site data from the cache, offline.
-- `npm run dev` / `npm run build` — website.
-- `npm run wcl-guild-spike` — WCL API test (env `WCL_GUILD_URL`, optional `WCL_FOLLOWUP=1` + `WCL_REPORT`).
-- `npm run typecheck` — both sync and web.
+- `npm run sync`: everything from the APIs (reads `.env` if present). `npm run rebuild`: the site's data from the caches, offline.
+- `npm test`, `npm run typecheck`, `npm run build`, `npm run dev`.
+- `npm run check-pages`: every page in a real browser at 375/768/1280 px in both languages, on `npx vite preview --port 4173` (`ONLY=loot,item` for some routes).
+- `npm run import-atlasloot -- <addon folder>`, `npm run bis-ids`, `npm run spike` (Blizzard API test, `TEST_CHAR_NAME`/`TEST_CHAR_SURNAME`), `npm run wcl-spike`.

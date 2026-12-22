@@ -1,155 +1,130 @@
-# Minuit – raid parses & consumables (WoW Forever)
+# Minuit – the guild's gear site (WoW Forever)
 
-A free website for our raid team, in **French and English**, built from the guild's reports on [Warcraft Logs](https://forever.warcraftlogs.com/guild/eu/normal/minuit). It shows:
+**https://karmaisabeatch.github.io/wow-forever-bis/**, in French and English, free, and up to date by itself.
 
-- **Overview**: every raider ranked by their parses, with their trend from one raid week to the next, consumables, attendance and deaths.
-- **Parses**: each raider's best, median or last parse on every boss, in Warcraft Logs colours.
-- **Consumables**: who had a flask or an elixir, food and a weapon oil or stone on boss pulls, plus potions, runes and other extras.
-- **Raid nights**: each night's pulls, everyone's parse on every kill, consumables and deaths.
-- **Raider page**: progress week by week, parses per boss, raid nights and the consumables they used.
+- **Home**: the guild as a night sky (one star per raider: higher = better gear, bigger = more BiS pieces), your own next pieces, the bosses that give us the most, what is new.
+- **Raiders**: every level 60 member with item level, BiS pieces worn and next pieces.
+- **Character**: the gear slot by slot, the BiS piece still missing and where it drops, what the best players of the spec wear, the bosses worth the trip.
+- **Loot**: each boss, its items, and who gains the most from them. For the officer who gives the loot.
+- **Items**: stats, where it comes from, the full ranking of who should get it, who wears it already.
+- **BiS lists**: the Icy Veins list of all 28 specs, and who in the guild has which piece.
+- **Search** (`/` on a keyboard): any raider, item, boss or spec, in French or English.
 
-New logs are read by themselves every 3 hours. Everything runs on free GitHub services.
+Gear comes from Blizzard's official API every 3 hours. A character changes there **after they log out**.
 
-> Fan site, not affiliated with Blizzard Entertainment or Warcraft Logs.
-
----
-
-## 1. One-time setup (already done for Minuit)
-
-Everything happens on websites; nothing needs installing.
-
-### 1.1 Create the Warcraft Logs API client
-1. Log in on <https://forever.warcraftlogs.com>, then open <https://forever.warcraftlogs.com/api/clients/> and click **Create Client**.
-2. Name: anything (e.g. "Minuit website"). Redirect URL: the site's address. Leave **Public Client** unticked. Save.
-3. Keep the page open: you need the **Client ID** and **Client Secret** in step 1.3.
-4. In your Warcraft Logs **Forever** profile settings, **Web API** section, turn on **Use New Limits**. Without it, Warcraft Logs refuses every request.
-
-### 1.2 Create the Blizzard API client
-Only used to know who is in the guild, so that pugs are left out.
-1. Go to <https://develop.battle.net/access/clients> and log in with your Battle.net account.
-2. Click **Create Client**. Any name, **Redirect URLs** empty, tick that you agree to the terms, **Save**.
-
-### 1.3 Add the four secrets to GitHub
-Repository → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, four times:
-
-| Name | Value |
-|---|---|
-| `WCL_CLIENT_ID` | Warcraft Logs Client ID |
-| `WCL_CLIENT_SECRET` | Warcraft Logs Client Secret |
-| `BLIZZARD_CLIENT_ID` | Blizzard Client ID |
-| `BLIZZARD_CLIENT_SECRET` | Blizzard Client Secret |
-
-Never paste these anywhere else.
-
-### 1.4 Make the repository public and turn on GitHub Pages
-1. **Settings** → **General** → **Danger Zone** → **Change visibility** → **Make public** (Pages is free only for public repositories; the secrets stay hidden).
-2. **Settings** → **Pages** → **Build and deployment** → **Source**: **GitHub Actions**.
-
-### 1.5 Publish the site
-1. **Actions** tab → **Sync & deploy** on the left → **Run workflow** → green **Run workflow** button.
-2. Wait 2–3 minutes for the green tick.
-3. The site is at **https://karmaisabeatch.github.io/wow-forever-bis/**.
+> Fan site, not affiliated with Blizzard Entertainment.
 
 ---
 
-## 2. Everyday use
+## 1. Everyday use
 
-### Logging raids
-Log and upload as usual, to the **Minuit** guild on Warcraft Logs Forever (EU), as **public** reports: private reports can't be read. The next run (within 3 hours) adds the night to the site.
+### Refresh now
+**Actions** tab → **Sync & deploy** → **Run workflow** → green **Run workflow** button. It takes about 3 minutes. Otherwise it runs by itself every 3 hours.
 
-Warcraft Logs ranks the fights some time after the upload, so parses can show up a few hours after the rest of the night. The site re-reads the parses of the last 7 days once a day.
-
-### Force a refresh now
-**Actions** → **Sync & deploy** → **Run workflow** → **Run workflow**.
-
-### Edit a settings file (no software needed)
-1. In the repository, open the `config` folder and click the file.
+### Change a setting (no software needed)
+1. Open the `config` folder and click the file.
 2. Click the **pencil icon** (Edit) at the top right.
 3. Make your change. Keep the quotes, commas and brackets exactly as they are.
-4. Click **Commit changes…** → **Commit changes**.
-5. The site rebuilds by itself within a few minutes. If the run in the **Actions** tab turns red, the file has a typo: open it again and fix the comma or bracket.
+4. **Commit changes…** → **Commit changes**. The site rebuilds within a few minutes.
 
-Tip: paste the file into <https://jsonlint.com> to check it before committing.
+If the run in the **Actions** tab turns red, a comma or bracket is missing: paste the file into <https://jsonlint.com> to find it. The site keeps showing the last good version meanwhile.
 
 ---
 
-## 3. The settings files
+## 2. The settings files
 
-All files are in the `config` folder. Each has a `_help` line explaining it.
+All in the `config` folder. Each has a `_help` line that explains it.
 
-### `guild.json`: which logs, which players
-- `warcraftLogs`: the guild's page on Warcraft Logs.
-- `since`: the first day of logs to read (`YYYY-MM-DD`). `keepWeeks`: how many weeks of raids the site keeps (26 = about six months).
-- `blizzardGuildSlug`: the guild's name in Blizzard's API (`minuit`).
-- `membersOnly`: `true` shows guild members only (pugs are left out).
-- `include` / `exclude`: players to add or hide by hand, written `name-surname` in lowercase without accents, e.g. `"kalyth-valewind"`.
+### `guild.json`: who is a raider
+| Setting | What it does |
+|---|---|
+| `raiderRanks` | Guild rank numbers that count as raiders (`0` = Guild Master). Today: all of them. |
+| `minLevel` | Characters below this level are left out (60). |
+| `extraRaiders` | Characters to add by hand, as `"name-surname"` in lowercase, accents kept: `["thrall-exemple"]` |
+| `excludeRaiders` | Characters to leave out (alts, retired raiders), same format. |
+| `specOverrides` | Force a spec when the talents say something else: `{ "thrall-exemple": "shaman-restoration" }` |
 
-### `consumables.json`: what counts as a consumable
-- `required`: what the consumables score checks on every boss pull: `flaskOrElixir`, `food`, `weapon`.
-- `pulls`: `includeWipes` counts wipes too; `minSeconds` ignores pulls shorter than that (resets, wipes on the pull).
-- `ignore`: buffs that look like consumables but aren't (e.g. the XP food buff).
-- One group per kind (`flask`, `elixir`, `food`, `potion`, `rune`, `explosive`, `buff`), each with `ids` (spell id → name shown on the site) and `match` (name patterns that catch the rest). `weapon` lists weapon enchant ids (oils, stones).
-- A spell id is the number at the end of the buff's Wowhead link, e.g. `wowhead.com/classic/spell=17628`, or in the Warcraft Logs address bar after clicking the buff (`ability=17628`).
+Spec names are the file names in `config/bis` (`warrior-protection`, `druid-feral-tank` for bears, `druid-feral-dps` for cats...). The site reads the spec from the talents; for feral druids the gear decides between bear and cat.
 
-### `raids.json`: raid names in French
-Warcraft Logs gives English names only. Add a raid here when a new one opens.
+### `bis/<spec>.json`: the BiS lists
+One file per spec, copied from the **Icy Veins** WoW Forever guides (`source` has the page and its date). These items are the spec's BiS on the whole site, whatever their armor type.
+
+**These lists don't change by themselves**: Icy Veins has no API. When a guide changes, open its *Gear and Best in Slot* page, take the number in each item's link, put it in the right slot with its name under `names`, and update `source.updated`. Or ask Claude to read the guides again.
+
+`otherLists` holds the guide's other raid lists (threat, survivability...). They show on the BiS page only.
+
+### `loot.json`: what the bosses drop
+Boss loot comes from the **AtlasLoot Forever Edition** addon (`loot-atlasloot.json`, don't edit that one). `loot.json` corrects and completes it:
+- rename a raid or a boss: `{ "id": "hyjal-summit", "name": { "en": "Hyjal Summit", "fr": "Sommet d'Hyjal" } }`
+- add an item to a boss: `{ "id": "onyxia", "items": [12345] }`, and hide a wrong one: `"removeItems": [12345]`
+- `tokens`: which pieces each class gets for a tier token.
+
+### `item-sources.json`: items that no boss drops
+Where dungeon, crafted, reputation or PvP items come from: `"18510": { "type": "dungeon", "note": "Dire Maul" }`.
+
+### `stat-weights.json`: how much a stat is worth for a spec
+Used to compute the gains in percent, to rank raiders who don't have the item on their BiS list, and to fill slots a list leaves open. The numbers follow each guide's stat order (`source`, `priority`).
+- Item score = sum of stat × weight. **Gain** = how much better the raider's whole gear gets, in percent. Set bonuses and special effects are not counted, unless you add points in `item-bonus.json`.
+- Units: 1 = one attack power (physical), one spell damage (casters), one healing power (healers), one stamina (tanks). 10 points of hit, crit, haste, expertise, dodge or parry rating = 1%.
+- `caps`: past the cap, a stat only counts for `after` × its weight. `"HIT": { "cap": 8, "after": 0.35 }`.
+- `talentWeights`: weights that change with a talent. `shield: true`: a tank who keeps a shield.
+
+### `item-bonus.json`: procs, "Use:" effects, set bonuses
+Extra points for one item: `"272439": { "all": 15 }`, or per spec `{ "shaman-restoration": 25 }`.
 
 ### Texts of the site
-All interface texts are in `i18n/fr.json` and `i18n/en.json` (same keys in both files).
+`i18n/fr.json` and `i18n/en.json`: the same keys in both. `{n}` is replaced by a number; a key ending in `_one` is the singular.
 
 ---
 
-## 4. What the numbers mean
+## 3. New loot and item stats: the in-game export
+Blizzard's web API doesn't know the new raid items. Their stats come from the gear our raiders wear, and from a small addon that reads them in game together with AtlasLoot's boss lists. Without it the site still works, but items nobody wears yet say "stats not known yet".
 
-| On the site | Meaning |
-|---|---|
-| Parse | Warcraft Logs percentile against every player of the same spec on that boss: damage for DPS and tanks, healing for healers. Colours as on Warcraft Logs (grey < 25, green, blue, purple, orange ≥ 95, pink 99, gold 100). |
-| Best avg / Median avg | Average over the bosses killed of the best (or median) parse on each boss. Like Warcraft Logs' "Best Perf. Avg". |
-| Trend | Change of the average parse between the last two raid weeks. Raid weeks start on Wednesday. |
-| Consumables | On every boss pull of 20 seconds or more, wipes included: the share of the required three (flask or elixir, food, weapon) a raider had when the boss was pulled. |
-| Potions | Potions (Thistle Tea included) drunk during the pull or just before it. |
-| Deaths | Deaths on boss kills; "1st" = first to die on a pull. |
-| Nights | Raid nights attended out of the nights in the logs. |
+**Automatic, for the officer who owns this repository (once):** download [MinuitBisUploader.zip](https://karmaisabeatch.github.io/wow-forever-bis/MinuitBisUploader.zip), unzip it, double-click `Install.bat`, follow its 4 steps. It installs the addon too. From then on, a few minutes after you log out of WoW, the site gets what is new. No window, no admin rights.
+- Keep **AtlasLoot Forever Edition** installed and up to date (the CurseForge app does it).
+- The GitHub key it asks for can only write to this repository, and Windows keeps it encrypted for your user only. It expires after a year: GitHub e-mails you, then make a new one and run `Install.bat` again.
+- Log: `%LOCALAPPDATA%\MinuitBisUploader\log.txt`. Remove it with `Uninstall.bat`.
+
+**By hand:** install the [addon](https://karmaisabeatch.github.io/wow-forever-bis/MinuitBisExport.zip) in `World of Warcraft\_forever_\Interface\AddOns`, log in, wait for *Raid item data updated* in the chat, log out. Then on GitHub: `imports` folder → **Add file** → **Upload files** → drop `WTF\Account\<YOUR ACCOUNT>\SavedVariables\MinuitBisExport.lua` → **Commit changes**.
+
+The file holds no character, account or realm name.
 
 ---
 
-## 5. Troubleshooting
-
+## 4. When something looks wrong
 | Problem | What to do |
 |---|---|
-| A raid night is missing | Check it was uploaded to the Minuit guild as a public report, then wait for the next run or force one. Nights before `since` or older than `keepWeeks` are left out. |
-| A raider is missing | They must be in the guild on Blizzard's side (characters appear from level 10, after a logout). Or add them to `include` in `guild.json`. |
-| A pug shows up | Add them to `exclude` in `guild.json`. |
-| A parse shows "–" | Warcraft Logs hasn't ranked that fight yet (it comes a few hours after the upload). |
-| A consumable isn't counted | Add its spell id to the right group in `consumables.json`. |
-| The Actions run is red | Click it, then the red step, to read the error. "401" from Warcraft Logs = wrong secrets or **Use New Limits** is off (section 1.1). A JSON error = a typo in a config file. |
-| "Points" in the run's log | The free Warcraft Logs key allows 1,000 points an hour; reading a full raid night costs about 110. When it runs short, the run stops early and carries on at the next one. |
+| A raider is missing | They must be level 60 and have logged out once since. Then check `raiderRanks` and `excludeRaiders`, or add them to `extraRaiders`. |
+| "Gear last seen 3 days ago" on a character | Blizzard didn't answer for this character (some EU characters give errors). The last known gear is shown; it usually fixes itself. |
+| Old gear | The player has to log out, then wait for the next refresh or start one. |
+| Wrong spec | `specOverrides` in `guild.json`. |
+| "Stats not known yet" | Nobody in the guild wears it and the export doesn't have it: send a fresh export (section 3). |
+| A boss or an item is missing | Update AtlasLoot, log in, log out. Or add it in `loot.json`. |
+| A BiS list is out of date | Section 2, `bis/<spec>.json`. |
+| The Actions run is red | Click it, then the red step. "Missing BLIZZARD_CLIENT_ID" = the secrets are gone (section 5). A JSON error = a typo in a settings file. |
 
 ---
 
-## 6. The old BiS website
+## 5. Setup (already done, for whoever starts again)
+1. **Blizzard key**: <https://develop.battle.net/access/clients> → **Create Client** (any name, no redirect URL).
+2. **Warcraft Logs key** (optional, for "worn by the best players"): Forever site → your profile → **Web API** → new client, and tick **Use New Limits**.
+3. In the repository: **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, four times: `BLIZZARD_CLIENT_ID`, `BLIZZARD_CLIENT_SECRET`, `WCL_CLIENT_ID`, `WCL_CLIENT_SECRET`. Never paste them anywhere else.
+4. The repository must be public (free hosting), and **Settings** → **Pages** → **Source** = **GitHub Actions**.
+5. **Actions** → **Sync & deploy** → **Run workflow**.
 
-Until 18 December 2026 this repository was a gear and BiS website. It was replaced by this one; its code is still in the history (commit `8d9e84e`).
-
-If you installed its tools on a PC:
-1. Run **Uninstall.bat** in the `MinuitBisUploader` folder (it removes the scheduled task and the saved token), then delete the folder.
-2. Delete the `MinuitBisExport` folder from `World of Warcraft\_forever_\Interface\AddOns`.
-3. Optional: delete the uploader's token on GitHub (**Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens**).
-
----
-
-## 7. Custom domain (later)
-**Settings → Pages → Custom domain**, then follow GitHub's instructions for your domain provider.
+## 6. The parse site
+From 18 to 22 December 2026 this address showed raid parses and consumables. It is kept in the history: commit `623d8c4` (what was online) and `46f027d` (a redesign, not finished).
 
 ---
 
 ## For developers
-- `npm run sync` – read Warcraft Logs (and the Blizzard roster), write `web/public/data/` (needs a `.env` or env vars; see `.env.example`). Reports are cached in `data/reports/`.
-- `npm run rebuild` – rebuild the site data from the cache, without any API call.
-- `npm run dev` – local website on <http://localhost:5173>
-- `npm run wcl-guild-spike` – raw Warcraft Logs API test (workflow "Warcraft Logs spike"); prints shapes and counts, never player names.
-- `npm run typecheck`, `npm run build`
-- API facts and layout: `CLAUDE.md`.
+- `npm run dev`: the site on <http://localhost:5173>, with the committed data.
+- `npm run rebuild`: compute the site's data again from what is cached in `data/`, without any API (after a change in `config/`).
+- `npm run sync`: read everything again (needs a `.env`, see `.env.example`).
+- `npm test`, `npm run typecheck`, `npm run build`, then `npm run check-pages` (every page in a real browser).
+- `npm run import-atlasloot -- <unzipped AtlasLoot_Forever_Edition folder>`: regenerate `config/loot-atlasloot.json` and the addon's own list.
+- `npm run bis-ids`: write the BiS items into the addon (the workflow does it before zipping).
+- API facts and code layout: `CLAUDE.md`. Design: `docs/superpowers/specs/2026-12-22-bis-site-redesign-design.md`.
 
 ## Licence and credits
-GPL-2.0-or-later (see `LICENSE`). Parses, buffs and deaths from [Warcraft Logs](https://forever.warcraftlogs.com); guild roster from Blizzard's official API. World of Warcraft and Blizzard are trademarks of Blizzard Entertainment, Inc.
+GPL-2.0-or-later (see `LICENSE`), because the boss loot comes from [AtlasLoot Forever Edition](https://www.curseforge.com/wow/addons/atlasloot-forever-edition) by Freezz (GPLv2); its credits are in `docs/ATLASLOOT-CREDITS.txt`. BiS lists: [Icy Veins](https://www.icy-veins.com/wow-forever/). Gear of top players: [Warcraft Logs](https://forever.warcraftlogs.com/). Item data and icons © Blizzard Entertainment, via the official API.

@@ -1,250 +1,205 @@
 /**
- * Sync: Warcraft Logs -> the guild's raids -> static JSON for the website.
+ * Sync: Blizzard (gear), Warcraft Logs (what top players wear) and config/ -> the JSON files of the website.
  *
- *   guild roster (Blizzard API, only to know who is in the guild)
- *   -> the guild's reports on forever.warcraftlogs.com (config/guild.json)
- *   -> each new or changed report: parses, buffs at each pull, weapon oils, potions, deaths (data/reports/)
- *   -> per raider, per raid night and per boss: web/public/data/*.json
+ *   npm run sync     reads everything again (needs BLIZZARD_CLIENT_ID / BLIZZARD_CLIENT_SECRET)
+ *   npm run rebuild  no API: rebuilds the site's files from what the last sync saved in data/
  *
- * Errors never wipe data: a report that fails keeps its last cached copy, and without Warcraft Logs
- * the site keeps showing the last good data.
- * Run: npm run sync   (needs WCL_CLIENT_ID / WCL_CLIENT_SECRET; BLIZZARD_CLIENT_ID / _SECRET optional)
+ * Errors never wipe data: without a roster nothing changes, and a raider who can't be read keeps their
+ * last known gear, marked stale. The logs are public: they hold counts, never a player's name.
  */
-import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import path from "node:path";
+import { readAddonExport, type AddonExport } from "./addon-import.js";
+import type { LootConfig } from "./atlasloot.js";
 import { BlizzardClient } from "./blizzard.js";
-import { WclClient, WCL_SITE } from "./wcl.js";
-import { Consumables, type ConsumablesConfig } from "./consumables.js";
-import { fetchReport, fetchZones, findGuildId, listReports, refreshRanks, type CachedReport, type WclZone } from "./logs.js";
-import { build, keyOf } from "./build.js";
-import type { L10n, Meta } from "../shared/types.js";
-
-type Json = any; // Raw Blizzard payloads
+import { buildSite, topGearFile, topGearIds, type BuildOutput } from "./build.js";
+import { completeWorn, mergeItem } from "./catalog.js";
+import { addWornItems, fetchGuild, fetchIcons, fetchItems, type GuildConfig } from "./fetch.js";
+import { guideItemIds, readGuides } from "./guides.js";
+import type { History } from "./history.js";
+import { brokenLine } from "./json.js";
+import { completeTokens, knownLoot, mergeLoot, type LootOverlay } from "./loot.js";
+import { addStubs } from "./stubs.js";
+import { refreshTopGear, type TopGearCache } from "./top-gear.js";
+import type { BonusTable } from "./upgrades.js";
+import { WclClient } from "./wcl.js";
+import type { CatalogItem, ItemSource, Meta, RaiderInput, WeightsFile } from "../shared/types.js";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const OUT = path.join(ROOT, "web/public/data");
-const CACHE = path.join(ROOT, "data");
-const REPORTS = path.join(CACHE, "reports");
-/** Parses keep moving while new logs come in: re-read them daily for a week after the raid. */
-const RERANK_DAYS = 7;
-const RERANK_EVERY_HOURS = 20;
-/** Points kept free for anything else using the key this hour. */
-const POINTS_RESERVE = 120;
-/** A raid night costs about 55 points (20 players); a 40-player one about twice that. */
-const POINTS_PER_REPORT = 110;
+const config = (file: string) => path.join(ROOT, "config", file);
+const cache = (file: string) => path.join(ROOT, "data", file);
+const site = (file: string) => path.join(ROOT, "web/public/data", file);
 
-interface GuildConfig {
-  guildName: string;
-  region: string;
-  warcraftLogs: string;
-  since: string;
-  keepWeeks: number;
-  blizzardGuildSlug: string;
-  membersOnly: boolean;
-  include: string[];
-  exclude: string[];
+/** A missing file gives the fallback; a broken one stops the sync rather than losing what it held. */
+async function readJson<T>(file: string, fallback?: T): Promise<T> {
+  if (fallback !== undefined && !existsSync(file)) return fallback;
+  const text = await readFile(file, "utf8");
+  const line = brokenLine(text);
+  if (line) throw new Error(`${path.relative(ROOT, file)} could not be read: look at line ${line} (a comma, a quote or a bracket is missing)`);
+  return JSON.parse(text) as T;
 }
 
-async function readJson<T>(file: string, fallback: T): Promise<T> {
-  try {
-    return JSON.parse(await readFile(file, "utf8")) as T;
-  } catch {
-    return fallback;
-  }
-}
-async function writeJson(file: string, data: unknown, pretty = true) {
+async function writeJson(file: string, data: unknown) {
   await mkdir(path.dirname(file), { recursive: true });
-  await writeFile(file, (pretty ? JSON.stringify(data, null, 1) : JSON.stringify(data)) + "\n");
+  await writeFile(file, JSON.stringify(data, null, 1) + "\n");
 }
 
-/** Guild members as the site last knew them (from the current summary.json), or null. */
-async function previousMembers(): Promise<Set<string> | null> {
-  const prev = await readJson<{ raiders?: { key: string; member: boolean }[] } | null>(path.join(OUT, "summary.json"), null);
-  const keys = prev?.raiders?.filter((r) => r.member).map((r) => r.key) ?? [];
-  return keys.length ? new Set(keys) : null;
+async function readConfig(errors: string[]) {
+  const imported = await readJson<LootConfig>(config("loot-atlasloot.json"), { raids: [], tokens: {} });
+  const addon = await readAddon(imported, errors);
+  // The addon reads AtlasLoot in the game, so its loot lists are newer than the ones imported by hand
+  const base: LootConfig = addon?.loot ? { ...addon.loot, items: { ...imported.items, ...addon.loot.items } } : imported;
+  const { bonus, manualItems } = await readJson<{ bonus: BonusTable; manualItems: Partial<CatalogItem>[] }>(config("item-bonus.json"), { bonus: {}, manualItems: [] });
+  const weights = await readJson<WeightsFile>(config("stat-weights.json"));
+  return {
+    addon, bonus, manualItems, weights,
+    guild: await readJson<GuildConfig>(config("guild.json")),
+    loot: mergeLoot(base, await readJson<LootOverlay>(config("loot.json"), { raids: [] })),
+    sources: (await readJson<{ items: Record<string, ItemSource> }>(config("item-sources.json"), { items: {} })).items,
+    guides: await readGuides(config("bis"), errors, Object.keys(weights.specs)),
+  };
 }
 
-/**
- * Who is in the guild, from Blizzard's roster. When it can't be read, the members the site last knew;
- * null (nobody left out) only when there is no previous list either.
- */
-async function guildMembers(slug: string, errors: string[]): Promise<Set<string> | null> {
-  let api: BlizzardClient;
+/** The in-game export (addon/MinuitBisExport, uploaded to imports/): item stats and AtlasLoot's raid lists. */
+async function readAddon(imported: LootConfig, errors: string[]): Promise<AddonExport | null> {
+  const file = path.join(ROOT, "imports/MinuitBisExport.lua");
+  if (!existsSync(file)) return null;
   try {
-    api = BlizzardClient.fromEnv();
-  } catch {
-    console.log("Blizzard API: no key, using the members the site last knew");
-    return previousMembers();
+    const englishNames = Object.fromEntries(Object.entries(imported.items ?? {}).map(([id, i]) => [id, i.name]));
+    const addon = readAddonExport(await readFile(file, "utf8"), englishNames);
+    for (const w of addon?.lootWarnings ?? []) errors.push(`Loot lists from the in-game export: ${w}`);
+    return addon;
+  } catch (err) {
+    errors.push(`imports/MinuitBisExport.lua could not be read: ${(err as Error).message}`);
+    return null;
   }
-  const res = await api.guildRoster(`/data/wow/guild/${encodeURIComponent(slug)}`);
-  const members: Json[] = (res.data as Json)?.members ?? [];
-  if (!res.ok || !members.length) {
-    const prev = await previousMembers();
-    errors.push(`Blizzard guild roster failed (HTTP ${res.status}): ${prev ? "using the members the site last knew" : "every player in the guild's logs is shown"}`);
-    return prev;
-  }
-  const keys = new Set<string>();
-  for (const m of members) {
-    const c = m.character ?? {};
-    const key = keyOf(String(c.slug ?? `${c.name ?? ""} ${c.surname ?? ""}`));
-    if (key) keys.add(key);
-  }
-  console.log(`Guild roster: ${keys.size} members`);
-  return keys;
 }
 
-/**
- * `npm run rebuild`: rebuilds the site data from the cached reports without calling any API, e.g. after
- * changing config/consumables.json. Guild members are taken from the current site data.
- */
-async function rebuildOffline() {
-  const cfg = await readJson<GuildConfig>(path.join(ROOT, "config/guild.json"), null as never);
-  const zoneNames = (await readJson<{ names: Record<string, L10n> }>(path.join(ROOT, "config/raids.json"), { names: {} })).names;
-  const consumables = new Consumables(await readJson<ConsumablesConfig>(path.join(ROOT, "config/consumables.json"), null as never));
-  const members = await previousMembers();
-  const reports: CachedReport[] = [];
-  for (const f of await readdir(REPORTS).catch(() => [])) {
-    const r = await readJson<CachedReport | null>(path.join(REPORTS, f), null);
-    if (r) reports.push(r);
+/** Items from the in-game export. Worn gear knows both languages and stays first; it takes only what Blizzard leaves out. */
+function addExported(catalog: Map<number, CatalogItem>, exported: Map<number, CatalogItem>) {
+  for (const [id, item] of exported) {
+    const known = catalog.get(id);
+    if (known?.origin !== "equipment") catalog.set(id, mergeItem(known, item));
   }
-  const out = build(reports, {
-    site: WCL_SITE,
-    zones: await readJson<WclZone[]>(path.join(CACHE, "zones.json"), []),
-    zoneNames,
-    members,
-    membersOnly: cfg.membersOnly,
-    include: cfg.include,
-    exclude: cfg.exclude,
-    consumables,
-  });
-  await writeSite(out);
-  console.log(`Rebuilt from ${reports.length} cached reports: ${out.summary.raiders.length} raiders`);
 }
 
-async function writeSite(out: ReturnType<typeof build>) {
-  for (const dir of ["nights", "raiders"]) await rm(path.join(OUT, dir), { recursive: true, force: true });
-  for (const n of out.nights) await writeJson(path.join(OUT, "nights", `${n.code}.json`), n, false);
-  for (const r of out.raiders) await writeJson(path.join(OUT, "raiders", `${r.key}.json`), r, false);
-  await writeJson(path.join(OUT, "summary.json"), out.summary, false);
+function completeStats(catalog: Map<number, CatalogItem>, exported: Map<number, CatalogItem>) {
+  for (const [id, item] of catalog) {
+    if (item.origin === "equipment" || item.origin === "static") catalog.set(id, completeWorn(item, exported.get(id)));
+  }
+}
+
+async function writeSite(out: BuildOutput, meta: Meta) {
+  const dir = site("characters");
+  await mkdir(dir, { recursive: true });
+  const keep = new Set(out.characters.map((c) => `${c.id}.json`));
+  for (const f of await readdir(dir)) if (!keep.has(f)) await rm(path.join(dir, f));
+  for (const c of out.characters) await writeJson(path.join(dir, `${c.id}.json`), c);
+  await writeJson(site("roster.json"), out.roster);
+  await writeJson(site("items.json"), out.items);
+  await writeJson(site("loot.json"), out.loot);
+  await writeJson(site("demand.json"), out.demand);
+  await writeJson(site("bis.json"), out.bis);
+  await writeJson(site("top-gear.json"), out.topGear);
+  await writeJson(site("news.json"), out.news);
+  await writeJson(site("meta.json"), meta);
 }
 
 async function main() {
-  const startedAt = new Date();
+  const offline = process.argv.includes("--offline");
+  const startedAt = new Date().toISOString();
   const errors: string[] = [];
-  const cfg = await readJson<GuildConfig>(path.join(ROOT, "config/guild.json"), null as never);
-  const zoneNames = (await readJson<{ names: Record<string, L10n> }>(path.join(ROOT, "config/raids.json"), { names: {} })).names;
-  const consumables = new Consumables(await readJson<ConsumablesConfig>(path.join(ROOT, "config/consumables.json"), null as never));
-  const prevMeta = await readJson<Meta | null>(path.join(OUT, "meta.json"), null);
+  const cfg = await readConfig(errors);
+  const prevMeta = await readJson<Meta | null>(site("meta.json"), null);
+  const catalog = new Map((await readJson<CatalogItem[]>(cache("catalog.json"), [])).map((i) => [i.id, i]));
+  const misses = await readJson<Record<string, string>>(cache("static-misses.json"), {});
+  const topGear = await readJson<TopGearCache>(cache("top-gear.json"), { specs: {}, items: {} });
+  const history = await readJson<History | null>(cache("history.json"), null);
+  let raiders = await readJson<RaiderInput[]>(cache("raiders.json"), []);
+  let guild = prevMeta?.guild ?? { name: cfg.guild.guildName, slug: cfg.guild.guildSlug };
 
-  const wcl = WclClient.fromEnv();
-  const fail = async (msg: string) => {
-    console.error(msg);
-    if (prevMeta) await writeJson(path.join(OUT, "meta.json"), { ...prevMeta, generatedAt: startedAt.toISOString(), errors: [msg] });
-    process.exitCode = 1;
-  };
-  if (!wcl) return fail("Missing WCL_CLIENT_ID / WCL_CLIENT_SECRET: add them as GitHub Actions secrets.");
-
-  const members = await guildMembers(cfg.blizzardGuildSlug, errors);
-
-  const guild = await findGuildId(wcl, cfg.warcraftLogs);
-  if (!guild.id) return fail(guild.error ?? "Warcraft Logs: guild not found");
-
-  const zones: WclZone[] = (await fetchZones(wcl)) ?? (await readJson<WclZone[]>(path.join(CACHE, "zones.json"), []));
-  await writeJson(path.join(CACHE, "zones.json"), zones);
-
-  const since = Math.max(Date.parse(`${cfg.since}T00:00:00Z`) || 0, startedAt.getTime() - cfg.keepWeeks * 7 * 86400_000);
-  const listed = await listReports(wcl, guild.id, since);
-  if (listed.error) errors.push(listed.error);
-
-  // Cache: one file per report; reports older than the window are dropped
-  await mkdir(REPORTS, { recursive: true });
-  const cached = new Map<string, CachedReport>();
-  for (const f of await readdir(REPORTS)) {
-    if (!f.endsWith(".json")) continue;
-    const r = await readJson<CachedReport | null>(path.join(REPORTS, f), null);
-    if (r && r.start >= since) cached.set(r.code, r);
-    else await rm(path.join(REPORTS, f));
-  }
-  // A report deleted on Warcraft Logs disappears here too (only when the list came back complete)
-  if (!listed.error) {
-    const live = new Set(listed.list.map((r) => r.code));
-    for (const code of [...cached.keys()]) {
-      if (!live.has(code)) {
-        cached.delete(code);
-        await rm(path.join(REPORTS, `${code}.json`), { force: true });
-      }
+  // ---- Who raids and what they wear -----------------------------------------
+  const api = offline ? null : BlizzardClient.fromEnv();
+  const worn = new Set(raiders.flatMap((r) => r.gear.map((g) => g.itemId)));
+  if (api) {
+    const read = await fetchGuild(api, cfg.guild, raiders, startedAt);
+    if (!read.ok) {
+      console.error(`${read.error}: the site keeps its data.`);
+      if (prevMeta) await writeJson(site("meta.json"), { ...prevMeta, generatedAt: startedAt, errors: [read.error] });
+      process.exitCode = 1;
+      return;
     }
+    raiders = read.raiders;
+    guild = { name: read.name ?? cfg.guild.guildName, slug: cfg.guild.guildSlug, memberCount: read.memberCount };
+    errors.push(...read.errors);
+    for (const id of addWornItems(catalog, read.payloads)) worn.add(id);
+    console.log(`Blizzard: ${read.memberCount} members, ${raiders.length} raiders (${raiders.filter((r) => r.stale).length} not readable now), gear of ${read.payloads.length} characters`);
+  }
+  const exported = cfg.addon?.items ?? new Map<number, CatalogItem>();
+  addExported(catalog, exported);
+
+  // ---- What each spec's top players wear (optional) ----------------------------
+  const wcl = offline ? null : WclClient.fromEnv();
+  let topGearInfo = offline ? prevMeta?.topGear : undefined;
+  if (wcl) {
+    const run = await refreshTopGear(wcl, cfg.weights.specs, topGear).catch((err: Error) => ({ refreshed: [], queries: 0, pointsLeft: null, errors: [`Warcraft Logs: ${err.message}`] }));
+    errors.push(...run.errors);
+    topGearInfo = { specs: Object.keys(topGear.specs).length, refreshed: run.refreshed.length, queries: run.queries, pointsLeft: run.pointsLeft };
+    console.log(`Warcraft Logs: ${run.refreshed.length} specs refreshed (${run.queries} queries), ${topGearInfo.specs} specs known`);
   }
 
-  // New or changed reports first (newest first), then parses of recent raids
-  const castIds = consumables.castIds().join(",");
-  let fetched = 0;
-  let reranked = 0;
-  let skipped = 0;
-  const budgetOk = async (need: number) => {
-    const rl = await wcl.rateLimit();
-    return !rl || rl.limitPerHour - rl.pointsSpentThisHour >= need + POINTS_RESERVE;
-  };
-  for (const entry of listed.list) {
-    const old = cached.get(entry.code);
-    const changed = !old || old.end !== entry.end || old.revision !== entry.revision || !consumables.castIds().every((id) => old.castIds.includes(id));
-    if (!changed) continue;
-    if (!(await budgetOk(POINTS_PER_REPORT))) {
-      skipped++;
-      continue;
-    }
-    const { report, errors: errs } = await fetchReport(wcl, entry.code, consumables);
-    errors.push(...errs);
-    if (!report) continue;
-    cached.set(report.code, report);
-    await writeJson(path.join(REPORTS, `${report.code}.json`), report, false);
-    fetched++;
-    console.log(`Report ${report.code}: ${report.pulls.length} boss pulls, ${report.pulls.filter((p) => p.kill).length} kills${errs.length ? `, ${errs.length} problems` : ""}`);
-  }
-  const now = startedAt.getTime();
-  for (const report of cached.values()) {
-    const age = now - report.end;
-    const rankedAge = report.rankedAt ? now - Date.parse(report.rankedAt) : Infinity;
-    if (age > RERANK_DAYS * 86400_000 || rankedAge < RERANK_EVERY_HOURS * 3600_000) continue;
-    if (!report.pulls.some((p) => p.kill)) continue;
-    if (!(await budgetOk(60))) break;
-    errors.push(...(await refreshRanks(wcl, report)));
-    await writeJson(path.join(REPORTS, `${report.code}.json`), report, false);
-    reranked++;
-  }
-  if (skipped) errors.push(`${skipped} raid nights wait for the next run (Warcraft Logs points used up for this hour)`);
-  console.log(`Warcraft Logs: ${listed.list.length} reports, ${fetched} read, ${reranked} re-ranked, ${skipped} waiting; cast ids ${castIds}`);
+  // ---- Items: Blizzard first, then a name and a slot for the ones it doesn't describe ------
+  const loot = cfg.loot;
+  loot.tokens = completeTokens(loot.tokens, loot.items ?? {}, [
+    ...[...catalog.values()].map((i) => ({ ...i, name: i.name.en })),
+    ...Object.entries(topGear.items).map(([id, i]) => ({ ...i, id: Number(id) })),
+  ]);
+  const pieces = Object.values(loot.tokens).flatMap((byClass) => Object.values(byClass).flat());
+  const wanted = new Set([...worn, ...pieces, ...loot.raids.flatMap((r) => r.bosses.flatMap((b) => b.items))]);
+  for (const g of Object.values(cfg.guides)) for (const id of guideItemIds(g)) wanted.add(id);
+  if (api) await fetchItems(api, catalog, wanted, misses, startedAt);
+  const fromLogs = new Set([...topGearIds(topGearFile({ topGear, weights: cfg.weights, now: startedAt })), ...pieces]);
+  addStubs(catalog, { manualItems: cfg.manualItems, loot, topGear, fromLogs, guides: cfg.guides }, startedAt, errors);
+  completeStats(catalog, exported);
+  if (api) await fetchIcons(api, catalog);
 
-  // Website data
-  const reports = [...cached.values()];
-  const out = build(reports, {
-    site: wcl.site,
-    zones,
-    zoneNames,
-    members,
-    membersOnly: cfg.membersOnly,
-    include: cfg.include,
-    exclude: cfg.exclude,
-    consumables,
+  // ---- The site's files -----------------------------------------------------------
+  // A rebuild tells the state of the last reading, not of now
+  const readAt = raiders.map((r) => r.updatedAt).sort().at(-1) ?? startedAt;
+  const out = buildSite({
+    now: offline ? readAt : startedAt, raiders, catalog, loot: knownLoot(loot, (id) => catalog.has(id), errors), sources: cfg.sources, guides: cfg.guides, weights: cfg.weights,
+    bonus: cfg.bonus, topGear, history, specOverrides: cfg.guild.specOverrides,
   });
-  await writeSite(out);
-
-  const rl = await wcl.rateLimit();
-  const ok = !errors.some((e) => /failed|not found/i.test(e));
+  errors.push(...out.notes);
+  const { addon } = cfg;
   const meta: Meta = {
-    guild: { name: cfg.guildName, url: `${WCL_SITE}/guild/id/${guild.id}` },
-    generatedAt: startedAt.toISOString(),
-    lastSuccessAt: ok ? startedAt.toISOString() : prevMeta?.lastSuccessAt ?? startedAt.toISOString(),
-    reports: reports.length,
-    since: new Date(since).toISOString().slice(0, 10),
-    errors,
-    ...(rl ? { points: { spent: Math.round(rl.pointsSpentThisHour), limit: rl.limitPerHour } } : {}),
+    guild, region: cfg.guild.region, generatedAt: startedAt, lastSuccessAt: readAt,
+    raiderCount: raiders.length, staleCount: raiders.filter((r) => r.stale).length,
+    errors, catalogSize: catalog.size, unweightedStats: out.unweightedStats,
+    ...(addon ? {
+      addonExport: {
+        items: addon.items.size, locale: addon.locale, lootSource: addon.loot ? "export" : "importer",
+        ...(addon.finishedAt ? { at: new Date(addon.finishedAt * 1000).toISOString() } : {}),
+      },
+    } : {}),
+    ...(topGearInfo ? { topGear: topGearInfo } : {}),
   };
-  await writeJson(path.join(OUT, "meta.json"), meta);
-  console.log(`Site data: ${out.summary.raiders.length} raiders, ${out.summary.nights.length} raid nights, ${wcl.requestCount} requests${errors.length ? `\nProblems:\n- ${errors.join("\n- ")}` : ""}`);
+  await writeSite(out, meta);
+  await writeJson(cache("catalog.json"), [...catalog.values()].sort((a, b) => a.id - b.id));
+  await writeJson(cache("static-misses.json"), misses);
+  await writeJson(cache("top-gear.json"), topGear);
+  await writeJson(cache("raiders.json"), raiders);
+  await writeJson(cache("history.json"), out.history);
+
+  const bossless = Object.values(out.items).filter((i) => !i.sources?.length && out.demand[i.id]?.want.some((w) => w.bis)).length;
+  console.log(`Site: ${raiders.length} raiders, ${Object.values(out.bis).filter((b) => b.lists.length).length} specs with a BiS list, ${Object.keys(out.items).length} items (${bossless} BiS items without a source)${api ? `, ${api.requestCount} API requests` : ""}`);
+  // On GitHub each one also shows on the page of the run
+  for (const e of errors) console.log(process.env.GITHUB_ACTIONS ? `::warning title=To check::${e}` : `To check: ${e}`);
 }
 
-(process.argv.includes("--offline") ? rebuildOffline() : main()).catch((err) => {
-  console.error(err);
-  process.exitCode = 1;
+main().catch((err: Error) => {
+  console.error(process.env.GITHUB_ACTIONS ? `::error title=The sync stopped::${err.message}` : err.message);
+  console.error(err.stack);
+  process.exit(1);
 });

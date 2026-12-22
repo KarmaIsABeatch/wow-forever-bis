@@ -1,0 +1,311 @@
+{
+  "_help": "Where items that no raid boss drops come from (raid bosses are in loot-atlasloot.json and loot.json). Format: \"<itemId>\": { \"type\": \"dungeon\" | \"crafted\" | \"reputation\" | \"quest\" | \"pvp\" | \"vendor\" | \"world\" | \"raid\", \"note\": \"Stratholme\" }. note can also be { \"en\": \"...\", \"fr\": \"...\" }. Sources read on Icy Veins on 22 December 2026.",
+  "items": {
+    "11815": {
+      "type": "dungeon",
+      "note": {
+        "en": "Blackrock Depths, Emperor Dagran Thaurissan",
+        "fr": "Profondeurs de Rochenoire, Empereur Dagran Thaurissan"
+      }
+    },
+    "11819": {
+      "type": "dungeon",
+      "note": {
+        "en": "Blackrock Depths, Golem Lord Argelmach",
+        "fr": "Profondeurs de Rochenoire, Seigneur golem Argelmach"
+      }
+    },
+    "11832": {
+      "type": "dungeon",
+      "note": {
+        "en": "Blackrock Depths, Ambassador Flamelash",
+        "fr": "Profondeurs de Rochenoire, Ambassadeur Cinglefouet"
+      }
+    },
+    "12551": {
+      "type": "dungeon",
+      "note": {
+        "en": "Blackrock Depths, any enemy (can be traded)",
+        "fr": "Profondeurs de Rochenoire, n'importe quel ennemi (échangeable)"
+      }
+    },
+    "12590": {
+      "type": "dungeon",
+      "note": {
+        "en": "Upper Blackrock Spire, Warchief Rend Blackhand",
+        "fr": "Sommet du pic Rochenoire, Chef de guerre Rend Main-Noire"
+      }
+    },
+    "13965": {
+      "type": "quest",
+      "note": {
+        "en": "Upper Blackrock Spire, General Drakkisath",
+        "fr": "Sommet du pic Rochenoire, général Drakkisath"
+      }
+    },
+    "14152": {
+      "type": "crafted",
+      "note": {
+        "en": "Tailoring",
+        "fr": "Couture"
+      }
+    },
+    "14153": {
+      "type": "crafted",
+      "note": {
+        "en": "Tailoring",
+        "fr": "Couture"
+      }
+    },
+    "14557": {
+      "type": "world"
+    },
+    "18371": {
+      "type": "dungeon",
+      "note": {
+        "en": "Dire Maul West, Magister Kalendris",
+        "fr": "Hache-tripes ouest, Magistère Kalendris"
+      }
+    },
+    "18405": {
+      "type": "crafted",
+      "note": {
+        "en": "Tailoring",
+        "fr": "Couture"
+      }
+    },
+    "18466": {
+      "type": "quest",
+      "note": {
+        "en": "Dire Maul, class book",
+        "fr": "Hache-tripes, livre de classe"
+      }
+    },
+    "18467": {
+      "type": "quest",
+      "note": {
+        "en": "Dire Maul, class book",
+        "fr": "Hache-tripes, livre de classe"
+      }
+    },
+    "18723": {
+      "type": "dungeon",
+      "note": {
+        "en": "Stratholme, Ramstein the Gorger",
+        "fr": "Stratholme, Ramstein Grandgosier"
+      }
+    },
+    "19288": {
+      "type": "quest",
+      "note": {
+        "en": "Darkmoon Faire, Beasts Deck",
+        "fr": "Foire de Sombrelune, suite de Fauves"
+      }
+    },
+    "19289": {
+      "type": "quest",
+      "note": {
+        "en": "Darkmoon Faire, Elementals Deck",
+        "fr": "Foire de Sombrelune, suite d'Élémentaires"
+      }
+    },
+    "19325": {
+      "type": "reputation",
+      "note": {
+        "en": "Alterac Valley, exalted",
+        "fr": "Vallée d'Alterac, exalté"
+      }
+    },
+    "19595": {
+      "type": "reputation",
+      "note": {
+        "en": "Warsong Gulch, exalted",
+        "fr": "Goulet des Chanteguerres, exalté"
+      }
+    },
+    "21563": {
+      "type": "reputation",
+      "note": {
+        "en": "Alterac Valley",
+        "fr": "Vallée d'Alterac"
+      }
+    },
+    "22321": {
+      "type": "dungeon",
+      "note": {
+        "en": "Lower Blackrock Spire, Overlord Wyrmthalak",
+        "fr": "Bas du pic Rochenoire, Seigneur Wyrmthalak"
+      }
+    },
+    "22383": {
+      "type": "crafted",
+      "note": {
+        "en": "Blacksmithing",
+        "fr": "Forge"
+      }
+    },
+    "23198": {
+      "type": "dungeon",
+      "note": {
+        "en": "Stratholme, Magistrate Barthilas",
+        "fr": "Stratholme, Magistrat Barthilas"
+      }
+    },
+    "23199": {
+      "type": "world"
+    },
+    "23203": {
+      "type": "world"
+    },
+    "220606": {
+      "type": "crafted",
+      "note": {
+        "en": "Enchanting",
+        "fr": "Enchantement"
+      }
+    },
+    "226781": {
+      "type": "quest",
+      "note": {
+        "en": "Dungeon set upgrade questline",
+        "fr": "Suite de quêtes de l'ensemble de donjon"
+      }
+    },
+    "249398": {
+      "type": "crafted",
+      "note": {
+        "en": "Enchanting",
+        "fr": "Enchantement"
+      }
+    },
+    "252483": {
+      "type": "crafted",
+      "note": {
+        "en": "Leatherworking",
+        "fr": "Travail du cuir"
+      }
+    },
+    "252605": {
+      "type": "crafted",
+      "note": {
+        "en": "Leatherworking",
+        "fr": "Travail du cuir"
+      }
+    },
+    "266153": {
+      "type": "quest",
+      "note": {
+        "en": "Legendary questline",
+        "fr": "Suite de quêtes légendaire"
+      }
+    },
+    "270275": {
+      "type": "quest",
+      "note": {
+        "en": "The Hinterlands",
+        "fr": "Les Hinterlands"
+      }
+    },
+    "270276": {
+      "type": "quest",
+      "note": {
+        "en": "The Hinterlands",
+        "fr": "Les Hinterlands"
+      }
+    },
+    "272105": {
+      "type": "vendor",
+      "note": {
+        "en": "Creeg Bothunk or Bryanna Embreeze",
+        "fr": "Creeg Bothunk ou Bryanna Embreeze"
+      }
+    },
+    "272430": {
+      "type": "vendor",
+      "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+    },
+    "272432": {
+      "type": "vendor",
+      "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+    },
+    "272435": {
+      "type": "vendor",
+      "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+    },
+    "272436": {
+      "type": "vendor",
+      "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+    },
+    "272437": {
+      "type": "vendor",
+      "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+    },
+    "272438": {
+      "type": "vendor",
+      "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+    },
+    "272439": {
+      "type": "vendor",
+      "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+    },
+    "272440": {
+      "type": "vendor",
+      "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+    },
+    "272604": {
+      "type": "pvp",
+      "note": {
+        "en": "Rank 14",
+        "fr": "Rang 14"
+      }
+    },
+    "275982": {
+      "type": "reputation",
+      "note": {
+        "en": "The Watchers, exalted",
+        "fr": "The Watchers, exalté"
+      }
+    },
+    "275983": {
+      "type": "reputation",
+      "note": {
+        "en": "The Watchers, exalted",
+        "fr": "The Watchers, exalté"
+      }
+    },
+    "275984": {
+      "type": "reputation",
+      "note": {
+        "en": "The Watchers, exalted",
+        "fr": "The Watchers, exalté"
+      }
+    },
+    "278948": {
+      "type": "raid",
+      "raid": "barrow-deeps"
+    },
+    "279250": {
+      "type": "crafted",
+      "note": {
+        "en": "Enchanting",
+        "fr": "Enchantement"
+      }
+    },
+    "279262": {
+      "type": "crafted",
+      "note": {
+        "en": "Blacksmithing",
+        "fr": "Forge"
+      }
+    },
+    "279518": {
+      "type": "raid",
+      "raid": "hyjal-summit",
+      "note": "trash"
+    },
+    "280065": {
+      "type": "dungeon",
+      "note": "Blackmaw Hold"
+    }
+  }
+}

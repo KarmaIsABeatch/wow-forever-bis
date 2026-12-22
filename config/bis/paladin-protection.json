@@ -1,0 +1,45 @@
+{
+  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. otherLists = other raid lists of the same guide, shown on the BiS page only. names is there to make the file readable and to name items the game data doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
+  "spec": "paladin-protection",
+  "source": {
+    "name": "Icy Veins",
+    "list": "Full Raid Best in Slot",
+    "url": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-gear-best-in-slot",
+    "updated": "2026-12-16"
+  },
+  "slots": {
+    "head": [280937],
+    "neck": [278323],
+    "shoulder": [280942],
+    "back": [278446],
+    "chest": [280928],
+    "wrist": [278507],
+    "hands": [280925],
+    "waist": [278240],
+    "legs": [280940],
+    "feet": [280939],
+    "finger": [275984, 278927],
+    "trinket": [272440, 278208],
+    "weapons": [22383, 278216],
+    "ranged": [272435]
+  },
+  "names": {
+    "280937": "Justice Greathelm",
+    "278323": "Great Bear's Mark",
+    "280942": "Justice Pauldrons",
+    "278446": "Cloak of the Verdant Conclave",
+    "280928": "Justice Breastplate",
+    "278507": "Dream Prison Shackles",
+    "280925": "Justice Gauntlets",
+    "278240": "Rootbound Girdle",
+    "280940": "Justice Legguards",
+    "280939": "Justice Sabatons",
+    "275984": "Warden's Signet of Vigilance",
+    "278927": "Purified Loop",
+    "272440": "Defender's Grip Stabilizer",
+    "278208": "Seed of Eternity",
+    "22383": "Sageblade",
+    "278216": "Bulwark of Lost Seasons",
+    "272435": "Libram of Law"
+  }
+}

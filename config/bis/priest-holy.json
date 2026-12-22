@@ -1,0 +1,44 @@
+{
+  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. otherLists = other raid lists of the same guide, shown on the BiS page only. names is there to make the file readable and to name items the game data doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
+  "spec": "priest-holy",
+  "source": {
+    "name": "Icy Veins",
+    "list": "Full Raid Best in Slot",
+    "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-gear-best-in-slot",
+    "updated": "2026-12-14"
+  },
+  "slots": {
+    "head": [280918],
+    "neck": [18723],
+    "shoulder": [280917],
+    "back": [278317],
+    "chest": [280912],
+    "wrist": [278505],
+    "hands": [280913],
+    "waist": [278272],
+    "legs": [278448],
+    "feet": [280914],
+    "finger": [278498, 278519],
+    "trinket": [18371, 272439],
+    "weapons": [278664],
+    "ranged": [278667]
+  },
+  "names": {
+    "280918": "Halo of Conviction",
+    "18723": "Animated Chain Necklace",
+    "280917": "Pauldrons of Conviction",
+    "278317": "Shroud of Vitality",
+    "280912": "Robes of Conviction",
+    "278505": "Shackles of Lost Sisters",
+    "280913": "Handguards of Conviction",
+    "278272": "Belt of Restorative Gales",
+    "278448": "Lucid Slumber Leggings",
+    "280914": "Boots of Conviction",
+    "278498": "Astraea's Promise",
+    "278519": "Votive Ring",
+    "18371": "Mindtap Talisman",
+    "272439": "Serenity Field",
+    "278664": "Gallowsbough",
+    "278667": "Sorrow's Reflection"
+  }
+}
