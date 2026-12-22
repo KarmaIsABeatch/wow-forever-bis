@@ -218,7 +218,8 @@ function inspect(desktop) {
     const twin = (el) => el.href && [...(el.parentElement?.parentElement?.querySelectorAll("a[href]") ?? [])].some((a) => a !== el && a.href === el.href && big(a));
     const small = [...document.querySelectorAll("main button, main select, main input, main a[href], header button, header a[href], dialog[open] button")]
       .filter((el) => visible(el) && getComputedStyle(el).display !== "inline" && !big(el) && !twin(el));
-    if (small.length) out.push(`${small.length} too small for a finger, first: ${small[0].tagName.toLowerCase()} "${(small[0].innerText || small[0].ariaLabel || "").slice(0, 40)}" ${area(small[0]).map(Math.round).join(" × ")} px`);
+    // Never its text: it can be a player's name, and the logs on GitHub are public
+    if (small.length) out.push(`${small.length} too small for a finger, first: ${small[0].tagName.toLowerCase()} ${small[0].getAttribute("href") ?? small[0].className} ${area(small[0]).map(Math.round).join(" × ")} px`);
   }
   return out;
 }
