@@ -290,6 +290,8 @@
   "stat.SHADOW_RESISTANCE": "Shadow resistance",
   "stat.NATURE_RESISTANCE": "Nature resistance",
   "stat.ARCANE_RESISTANCE": "Arcane resistance",
+  "stat.SPELL_RESISTANCE_ALL_SCHOOLS": "All resistances",
+  "stat.SWORDS_SKILL": "Sword skill",
   "stat.ARMOR": "Armor",
   "stat.WEAPON_DPS": "Weapon damage per second"
 }

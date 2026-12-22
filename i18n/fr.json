@@ -290,6 +290,8 @@
   "stat.SHADOW_RESISTANCE": "Résistance à l'ombre",
   "stat.NATURE_RESISTANCE": "Résistance à la nature",
   "stat.ARCANE_RESISTANCE": "Résistance aux arcanes",
+  "stat.SPELL_RESISTANCE_ALL_SCHOOLS": "Toutes les résistances",
+  "stat.SWORDS_SKILL": "Compétence en épées",
   "stat.ARMOR": "Armure",
   "stat.WEAPON_DPS": "Dégâts par seconde de l'arme"
 }
