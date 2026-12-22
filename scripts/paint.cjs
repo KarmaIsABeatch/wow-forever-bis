@@ -30,6 +30,9 @@ function paint() {
   /** Sharp crests: mountains. */
   const crest = (n, x, oct = 5) => { let s = 0, a = 1, t = 0; for (let o = 0; o < oct; o++) { s += a * (1 - Math.abs(2 * n(x * 2 ** o + o * 13.7, 1) - 1)); t += a; a *= 0.48; } return s / t; };
 
+  /** The scene is drawn twice as large as its coordinates, then made smaller: its edges come out smooth. */
+  const TWICE = 2;
+  const blur = (px) => `blur(${px * TWICE}px)`;
   function canvas(w, h) { const c = document.createElement("canvas"); c.width = w; c.height = h; return [c, c.getContext("2d", { willReadFrequently: true })]; }
 
   /** A brush: small areas take the colour of their calmest quarter (Kuwahara filter), so photos-smooth gradients look painted. */
@@ -60,7 +63,7 @@ function paint() {
   }
 
   function fog(g, r, w, y, color, alpha, n = 9, spread = 40) {
-    g.save(); g.filter = "blur(26px)"; g.fillStyle = rgba(color, alpha);
+    g.save(); g.filter = blur(26); g.fillStyle = rgba(color, alpha);
     for (let i = 0; i < n; i++) { g.beginPath(); g.ellipse(r() * w, y + (r() - 0.5) * spread, 180 + r() * 320, 14 + r() * 26, 0, 0, 7); g.fill(); }
     g.restore();
   }
@@ -159,7 +162,7 @@ function paint() {
 
   /** Shafts of light from (sx, sy). */
   function rays(g, sx, sy, len, color, n, seed, spread = [0.15, 2.95]) {
-    const r = rng(seed); g.save(); g.globalCompositeOperation = "screen"; g.filter = "blur(9px)";
+    const r = rng(seed); g.save(); g.globalCompositeOperation = "screen"; g.filter = blur(9);
     for (let i = 0; i < n; i++) {
       const a = lerp(spread[0], spread[1], (i + r() * 0.9) / n), wid = 0.012 + r() * 0.045, l = len * (0.6 + r() * 0.5), grad = g.createRadialGradient(sx, sy, 20, sx, sy, l), al = 0.16 + r() * 0.3;
       grad.addColorStop(0, rgba(color, al)); grad.addColorStop(0.5, rgba(color, al * 0.55)); grad.addColorStop(1, rgba(color, 0));
@@ -170,13 +173,14 @@ function paint() {
 
   /** Mount Hyjal at dawn, the World Tree on its summit. */
   function hyjal(w = 2000, h = 860) {
-    const [c, g] = canvas(w, h), r = rng(7), sun = [w * 0.665, h * 0.4];
+    const [c, g] = canvas(w * TWICE, h * TWICE), r = rng(7), sun = [w * 0.665, h * 0.4];
+    g.scale(TWICE, TWICE);
     const sky = g.createLinearGradient(0, 0, 0, h * 0.8);
     [[0, "#1b2a33"], [0.22, "#33505a"], [0.45, "#8a8a68"], [0.62, "#e0b066"], [0.8, "#f6d893"], [1, "#e6b873"]].forEach(([s, col]) => sky.addColorStop(s, col));
     g.fillStyle = sky; g.fillRect(0, 0, w, h);
     // Clouds catching the light
     const n = noise1(3);
-    g.save(); g.filter = "blur(7px)";
+    g.save(); g.filter = blur(7);
     for (let i = 0; i < 46; i++) { const y = h * (0.04 + r() * 0.4), x = r() * w, t = y / (h * 0.45); g.fillStyle = rgba(t > 0.55 ? "#ffe2a4" : "#7f8f86", 0.07 + r() * 0.1); g.beginPath(); g.ellipse(x, y, 90 + r() * 260, 5 + r() * 15, -0.04, 0, 7); g.fill(); }
     g.restore();
     const glow = g.createRadialGradient(...sun, 10, ...sun, h * 0.75);
@@ -198,13 +202,16 @@ function paint() {
     forest(g, w, (x) => h * 0.91 - n(x / 300 + 27) * h * 0.06 - bell(x, 0, 330, h * 0.13) - bell(x, w, 300, h * 0.12), { color: "#162a26", from: "#162a26", to: "#223b32", gap: 24, h0: 70, h1: 150, seed: 42 });
     lake(g, w * 0.58, h * 0.945, w * 0.33, h * 0.052, 61);
     forest(g, w, (x) => h * 1.0 - bell(x, 0, 420, h * 0.17) - bell(x, w, 380, h * 0.16) - n(x / 200 + 51) * h * 0.03, { color: "#0d1613", from: "#0b1411", to: "#12201b", gap: 44, h0: 130, h1: 330, seed: 43, skip: (x) => x > w * 0.24 && x < w * 0.82 });
-    brush(c, 4);
-    g.filter = "blur(0.7px)";
+    brush(c, 4 * TWICE);
+    g.filter = blur(0.7);
     gryphon(g, w * 0.455, h * 0.25, 0.95, "rgba(40,44,38,.92)");
     gryphon(g, w * 0.535, h * 0.14, 0.5, "rgba(64,70,58,.86)");
     g.filter = "none";
-    grit(c, 9, 5);
-    return c;
+    const [small, s] = canvas(2600, Math.round((2600 * h) / w));
+    s.imageSmoothingQuality = "high";
+    s.drawImage(c, 0, 0, small.width, small.height);
+    grit(small, 9, 5);
+    return small;
   }
 
   /** Worn stone, grey, that repeats without a seam: the site tints it (soft-light) for its windows, its ground and its parchment. */
