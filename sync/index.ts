@@ -14,11 +14,12 @@ import { readAddonExport, type AddonExport } from "./addon-import.js";
 import type { LootConfig } from "./atlasloot.js";
 import { BlizzardClient } from "./blizzard.js";
 import { buildSite, topGearFile, topGearIds, type BuildOutput } from "./build.js";
-import { mergeItem } from "./catalog.js";
+import { completeWorn, mergeItem } from "./catalog.js";
 import { addWornItems, fetchGuild, fetchIcons, fetchItems, type GuildConfig } from "./fetch.js";
 import { guideItemIds, readGuides } from "./guides.js";
 import type { History } from "./history.js";
-import { completeTokens, mergeLoot, type LootOverlay } from "./loot.js";
+import { brokenLine } from "./json.js";
+import { completeTokens, knownLoot, mergeLoot, type LootOverlay } from "./loot.js";
 import { addStubs } from "./stubs.js";
 import { refreshTopGear, type TopGearCache } from "./top-gear.js";
 import type { BonusTable } from "./upgrades.js";
@@ -33,11 +34,10 @@ const site = (file: string) => path.join(ROOT, "web/public/data", file);
 /** A missing file gives the fallback; a broken one stops the sync rather than losing what it held. */
 async function readJson<T>(file: string, fallback?: T): Promise<T> {
   if (fallback !== undefined && !existsSync(file)) return fallback;
-  try {
-    return JSON.parse(await readFile(file, "utf8")) as T;
-  } catch (err) {
-    throw new Error(`${path.relative(ROOT, file)} could not be read: ${(err as Error).message}`);
-  }
+  const text = await readFile(file, "utf8");
+  const line = brokenLine(text);
+  if (line) throw new Error(`${path.relative(ROOT, file)} could not be read: look at line ${line} (a comma, a quote or a bracket is missing)`);
+  return JSON.parse(text) as T;
 }
 
 async function writeJson(file: string, data: unknown) {
@@ -51,13 +51,13 @@ async function readConfig(errors: string[]) {
   // The addon reads AtlasLoot in the game, so its loot lists are newer than the ones imported by hand
   const base: LootConfig = addon?.loot ? { ...addon.loot, items: { ...imported.items, ...addon.loot.items } } : imported;
   const { bonus, manualItems } = await readJson<{ bonus: BonusTable; manualItems: Partial<CatalogItem>[] }>(config("item-bonus.json"), { bonus: {}, manualItems: [] });
+  const weights = await readJson<WeightsFile>(config("stat-weights.json"));
   return {
-    addon, bonus, manualItems,
+    addon, bonus, manualItems, weights,
     guild: await readJson<GuildConfig>(config("guild.json")),
-    weights: await readJson<WeightsFile>(config("stat-weights.json")),
     loot: mergeLoot(base, await readJson<LootOverlay>(config("loot.json"), { raids: [] })),
     sources: (await readJson<{ items: Record<string, ItemSource> }>(config("item-sources.json"), { items: {} })).items,
-    guides: await readGuides(config("bis"), errors),
+    guides: await readGuides(config("bis"), errors, Object.keys(weights.specs)),
   };
 }
 
@@ -76,16 +76,17 @@ async function readAddon(imported: LootConfig, errors: string[]): Promise<AddonE
   }
 }
 
-/** Stats from the in-game export, for items nobody wears: worn gear knows both languages and stays first. */
-function addAddonItems(catalog: Map<number, CatalogItem>, addon: AddonExport) {
-  for (const [id, item] of addon.items) {
+/** Items from the in-game export. Worn gear knows both languages and stays first; it takes only what Blizzard leaves out. */
+function addExported(catalog: Map<number, CatalogItem>, exported: Map<number, CatalogItem>) {
+  for (const [id, item] of exported) {
     const known = catalog.get(id);
-    if (known?.origin === "equipment") {
-      known.itemLevel ??= item.itemLevel;
-      known.classes ??= item.classes;
-    } else {
-      catalog.set(id, mergeItem(known, item));
-    }
+    if (known?.origin !== "equipment") catalog.set(id, mergeItem(known, item));
+  }
+}
+
+function completeStats(catalog: Map<number, CatalogItem>, exported: Map<number, CatalogItem>) {
+  for (const [id, item] of catalog) {
+    if (item.origin === "equipment" || item.origin === "static") catalog.set(id, completeWorn(item, exported.get(id)));
   }
 }
 
@@ -135,7 +136,8 @@ async function main() {
     for (const id of addWornItems(catalog, read.payloads)) worn.add(id);
     console.log(`Blizzard: ${read.memberCount} members, ${raiders.length} raiders (${raiders.filter((r) => r.stale).length} not readable now), gear of ${read.payloads.length} characters`);
   }
-  if (cfg.addon) addAddonItems(catalog, cfg.addon);
+  const exported = cfg.addon?.items ?? new Map<number, CatalogItem>();
+  addExported(catalog, exported);
 
   // ---- What each spec's top players wear (optional) ----------------------------
   const wcl = offline ? null : WclClient.fromEnv();
@@ -159,15 +161,17 @@ async function main() {
   if (api) await fetchItems(api, catalog, wanted, misses, startedAt);
   const fromLogs = new Set([...topGearIds(topGearFile({ topGear, weights: cfg.weights, now: startedAt })), ...pieces]);
   addStubs(catalog, { manualItems: cfg.manualItems, loot, topGear, fromLogs, guides: cfg.guides }, startedAt, errors);
+  completeStats(catalog, exported);
   if (api) await fetchIcons(api, catalog);
 
   // ---- The site's files -----------------------------------------------------------
   // A rebuild tells the state of the last reading, not of now
   const readAt = raiders.map((r) => r.updatedAt).sort().at(-1) ?? startedAt;
   const out = buildSite({
-    now: offline ? readAt : startedAt, raiders, catalog, loot, sources: cfg.sources, guides: cfg.guides, weights: cfg.weights,
+    now: offline ? readAt : startedAt, raiders, catalog, loot: knownLoot(loot, (id) => catalog.has(id), errors), sources: cfg.sources, guides: cfg.guides, weights: cfg.weights,
     bonus: cfg.bonus, topGear, history, specOverrides: cfg.guild.specOverrides,
   });
+  errors.push(...out.notes);
   const { addon } = cfg;
   const meta: Meta = {
     guild, region: cfg.guild.region, generatedAt: startedAt, lastSuccessAt: readAt,
@@ -190,10 +194,12 @@ async function main() {
 
   const bossless = Object.values(out.items).filter((i) => !i.sources?.length && out.demand[i.id]?.want.some((w) => w.bis)).length;
   console.log(`Site: ${raiders.length} raiders, ${Object.values(out.bis).filter((b) => b.lists.length).length} specs with a BiS list, ${Object.keys(out.items).length} items (${bossless} BiS items without a source)${api ? `, ${api.requestCount} API requests` : ""}`);
-  if (errors.length) console.log(`To check:\n  ${errors.join("\n  ")}`);
+  // On GitHub each one also shows on the page of the run
+  for (const e of errors) console.log(process.env.GITHUB_ACTIONS ? `::warning title=To check::${e}` : `To check: ${e}`);
 }
 
-main().catch((err) => {
-  console.error(err);
+main().catch((err: Error) => {
+  console.error(process.env.GITHUB_ACTIONS ? `::error title=The sync stopped::${err.message}` : err.message);
+  console.error(err.stack);
   process.exit(1);
 });

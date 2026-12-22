@@ -8,9 +8,9 @@
 import { effectLines } from "./catalog.js";
 import { addDay, updateHistory, type History } from "./history.js";
 import { allLists, guideItemIds, type Guide } from "./guides.js";
-import { capsFor, chooseSpec, weightsFor } from "./specs.js";
+import { capsFor, chooseSpec, wearsOtherSpec, weightsFor } from "./specs.js";
 import { popularItems, type TopGearCache } from "./top-gear.js";
-import { byPriority, computeBis, computeWishlist, makeScorer, upgradeFor, weightOf, type BonusTable, type CharContext, type CuratedBis, type Scorer } from "./upgrades.js";
+import { byPriority, computeBis, computeWishlist, makeScorer, weightOf, worthOf, type BonusTable, type CharContext, type CuratedBis, type Scorer } from "./upgrades.js";
 import { WCL_SITE } from "./wcl.js";
 import { slotGroupOf } from "../shared/gamedata.js";
 import type { LootConfig } from "./atlasloot.js";
@@ -48,6 +48,8 @@ export interface BuildOutput {
   news: NewsFile;
   history: History;
   unweightedStats: string[];
+  /** What an officer should look at. Never names a player. */
+  notes: string[];
 }
 
 /** "Recently received" on the site. */
@@ -92,8 +94,8 @@ export function buildSite(input: BuildInput): BuildOutput {
       const best = bestOption(c, options.map(item).filter((x): x is CatalogItem => !!x));
       if (best) want.push(tokens[id] ? { ...best.candidate, piece: best.id } : best.candidate);
     }
-    // Equal, or stats not known yet: who wears the lowest item level there first
-    if (want.length) demand[id] = { want: want.sort((a, b) => byPriority(a, b) || wornLevel(a) - wornLevel(b)), worn: [] };
+    // Equal, or a gain nobody can tell: who wears the lowest item level there first
+    if (want.length) demand[id] = { want: want.sort((a, b) => byPriority(a, b) || wornLevel(a) - wornLevel(b) || a.c - b.c), worn: [] };
   }
   for (const c of characters) {
     for (const g of c.gear) {
@@ -172,8 +174,19 @@ export function buildSite(input: BuildInput): BuildOutput {
   const tables = Object.values(weights.specs).flatMap((s) => [s.weights, ...Object.values(s.talentWeights ?? {})]);
   const unweightedStats = [...new Set(pool.flatMap((i) => Object.keys(i.stats)))].filter((st) => !tables.some((w) => weightOf(w, st))).sort();
 
+  // ---- For the officers -------------------------------------------------------------
+  const forced = Object.keys(input.specOverrides);
+  const strangers = forced.filter((slug) => !characters.some((c) => c.slug === slug)).length;
+  const notes = [
+    ...characters.filter((c) => c.otherSpecGear).map((c) =>
+      `Character ${c.id} wears the gear of another spec than their talents: their gains aren't shown. If they play another spec, set it in config/guild.json (specOverrides)`),
+    ...characters.filter((c) => forced.includes(c.slug) && c.specSource !== "override").map((c) =>
+      `config/guild.json: specOverrides gives character ${c.id} the spec "${input.specOverrides[c.slug]}", which their class doesn't have`),
+    ...(strangers ? [`config/guild.json: ${strangers} name${strangers > 1 ? "s" : ""} in specOverrides ${strangers > 1 ? "are" : "is"} not one of the raiders`] : []),
+  ];
+
   return {
-    characters, roster, items, loot, demand, bis, topGear, history, unweightedStats,
+    characters, roster, items, loot, demand, bis, topGear, history, unweightedStats, notes,
     news: { since: history.since, items: news.slice(0, NEWS_KEPT), days: history.days },
   };
 }
@@ -184,7 +197,7 @@ interface Computed {
   character: CharacterData;
   ctx: CharContext;
   score: Scorer;
-  /** A score difference as a share of everything they wear, in %. */
+  /** A score difference as a share of everything they wear, in %; null when it means nothing. */
   share: (gain: number) => number | null;
   missingBis: Set<number>;
 }
@@ -212,9 +225,11 @@ function computeRaider(r: RaiderInput, input: BuildInput, pool: CatalogItem[]): 
   };
   const score = makeScorer(ctx);
   const total = (Object.entries(equipped) as [EquipSlot, CatalogItem][]).reduce((n, [slot, it]) => n + score(it, slot === "off_hand"), 0);
-  const share = (gain: number) => (total > 0 ? round1((gain / total) * 100) : null);
+  const otherSpecGear = wearsOtherSpec(weights, equipped);
+  const share = (gain: number) => (total > 0 && !otherSpecGear ? round1((gain / total) * 100) : null);
   const lookup = (id: number) => catalog.get(id);
   const bis = computeBis(ctx, pool, guide?.slots, score, lookup);
+  ctx.keep = new Set(bis.filter((b) => b.worn).map((b) => b.itemId!));
   const levels = Object.values(equipped).map((i) => i?.itemLevel).filter((x): x is number => !!x);
   const character: CharacterData = {
     id: r.id, slug: r.slug, name: r.name, surname: r.surname, level: r.level, rank: r.rank, classId: r.classId,
@@ -222,7 +237,7 @@ function computeRaider(r: RaiderInput, input: BuildInput, pool: CatalogItem[]): 
     ...(caps.status.length ? { caps: caps.status } : {}),
     ...(applied.length ? { talentAdjust: applied } : {}),
     ...(r.avatar ? { avatar: r.avatar } : {}),
-    gear: r.gear, bis, ilvl: levels.length ? round1(levels.reduce((a, b) => a + b, 0) / levels.length) : null,
+    gear: r.gear, bis, ...(otherSpecGear ? { otherSpecGear } : {}), ilvl: levels.length ? round1(levels.reduce((a, b) => a + b, 0) / levels.length) : null,
     wishlist: computeWishlist(ctx, pool, bis, lookup, share, undefined, score),
     updatedAt: r.updatedAt, stale: r.stale,
   };
@@ -232,13 +247,11 @@ function computeRaider(r: RaiderInput, input: BuildInput, pool: CatalogItem[]): 
 
 /** The best of several items for one raider (a token's pieces, or the item alone); null when none helps. */
 function bestOption(c: Computed, options: CatalogItem[]): { id: number; candidate: Candidate } | null {
-  const found: { id: number; candidate: Candidate }[] = [];
-  for (const it of options) {
+  const found = options.flatMap((it) => {
     const bis = c.missingBis.has(it.id);
-    const u = upgradeFor(c.ctx, it, c.score);
-    const gain = u && !it.statsUnknown ? c.share(u.gain) : null;
-    if (bis || (gain ?? 0) > 0) found.push({ id: it.id, candidate: { c: c.character.id, gain, bis, replaces: u?.replaces ?? [] } });
-  }
+    const w = worthOf(c.ctx, it, bis, c.share, c.score);
+    return w ? [{ id: it.id, candidate: { c: c.character.id, gain: w.gain, bis, replaces: w.replaces } }] : [];
+  });
   return found.sort((a, b) => byPriority(a.candidate, b.candidate))[0] ?? null;
 }
 

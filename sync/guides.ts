@@ -5,6 +5,8 @@
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { stubFromGuide } from "./catalog.js";
+import { brokenLine } from "./json.js";
+import { SLOT_GROUPS } from "../shared/gamedata.js";
 import type { CuratedBis } from "./upgrades.js";
 import type { BisSource, CatalogItem, L10n, SlotGroup } from "../shared/types.js";
 
@@ -23,17 +25,43 @@ export interface Guide {
   names?: Record<string, string>;
 }
 
-/** Reads every config/bis/*.json except the _example, keyed by spec. */
-export async function readGuides(dir: string, errors: string[]): Promise<Record<string, Guide>> {
+/** Keeps the slots and item numbers that exist, and says what it leaves out. */
+function readSlots(file: string, slots: Record<string, unknown> | undefined, errors: string[]): CuratedBis {
+  const out: CuratedBis = {};
+  for (const [slot, ids] of Object.entries(slots ?? {})) {
+    if (!SLOT_GROUPS.includes(slot as SlotGroup)) {
+      errors.push(`config/bis/${file}: "${slot}" is not a slot, so its items are left out (slots: ${SLOT_GROUPS.join(", ")})`);
+      continue;
+    }
+    const list = [ids].flat();
+    const good = list.filter((id): id is number => Number.isInteger(id) && (id as number) > 0);
+    for (const id of list) if (!good.includes(id as number)) errors.push(`config/bis/${file}: ${slot}: ${JSON.stringify(id)} is not an item number`);
+    out[slot as SlotGroup] = good;
+  }
+  return out;
+}
+
+/** Reads every config/bis/*.json except the _example, keyed by spec. `specs`: the ones that exist. */
+export async function readGuides(dir: string, errors: string[], specs?: string[]): Promise<Record<string, Guide>> {
   const guides: Record<string, Guide> = {};
   for (const f of (await readdir(dir).catch(() => [] as string[])).sort()) {
     if (!f.endsWith(".json") || f.startsWith("_")) continue;
-    try {
-      const g = JSON.parse(await readFile(path.join(dir, f), "utf8")) as Omit<Guide, "file">;
-      guides[g.spec ?? f.replace(/\.json$/, "")] = { ...g, slots: g.slots ?? {}, file: f };
-    } catch (err) {
-      errors.push(`config/bis/${f} could not be read: ${(err as Error).message}`);
+    const text = await readFile(path.join(dir, f), "utf8");
+    const line = brokenLine(text);
+    if (line) {
+      errors.push(`config/bis/${f} could not be read: look at line ${line} (a comma, a quote or a bracket is missing)`);
+      continue;
     }
+    const g = JSON.parse(text) as Omit<Guide, "file">;
+    const spec = g.spec ?? f.replace(/\.json$/, "");
+    if (specs && !specs.includes(spec)) {
+      errors.push(`config/bis/${f}: there is no spec "${spec}", so the file is not used`);
+      continue;
+    }
+    guides[spec] = {
+      ...g, file: f, slots: readSlots(f, g.slots, errors),
+      ...(g.otherLists ? { otherLists: g.otherLists.map((l) => ({ ...l, slots: readSlots(f, l.slots, errors) })) } : {}),
+    };
   }
   return guides;
 }

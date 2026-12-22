@@ -160,3 +160,14 @@ export const isTwoHand = (t: string) => t === "TWOHWEAPON";
 export const isMainHandCapable = (t: string) => t === "WEAPON" || t === "WEAPONMAINHAND" || t === "TWOHWEAPON";
 export const isOffHandOnly = (t: string) => t === "WEAPONOFFHAND" || t === "SHIELD" || t === "HOLDABLE";
 export const canDualWield = (classId: number) => PROFICIENCY[classId]?.dualWield ?? false;
+
+// ---- Families of stats ("BONUS_STAT_X" is Blizzard's spelling of X) ---------------
+
+export const bareStat = (stat: string) => stat.replace(/^BONUS_STAT_/, "");
+const SPELL_BONUS = /^SPELL_(POWER|HEALING_DONE|DAMAGE_(DONE|FIRE|FROST|SHADOW|ARCANE|NATURE|HOLY))$/;
+const FIGHTER_STAT = /^(STRENGTH|AGILITY|(RANGED_)?ATTACK_POWER|EXPERTISE_|DEFENSE_|DODGE_|PARRY_|BLOCK_|PHYSICAL_)|_SKILL$/;
+
+/** Raises spells: spell power, healing, damage of a school. */
+export const isSpellBonus = (stat: string) => SPELL_BONUS.test(bareStat(stat));
+/** Only fighters and tanks look for it. */
+export const isFighterStat = (stat: string) => FIGHTER_STAT.test(bareStat(stat));

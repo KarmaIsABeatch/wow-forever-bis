@@ -2,6 +2,7 @@
  * Turns Blizzard item payloads (from /equipment or static /data/wow/item preview_item)
  * into our CatalogItem records.
  */
+import { bareStat, isFighterStat, isSpellBonus, slotGroupOf } from "../shared/gamedata.js";
 import type { CatalogItem, Item, L10n, Quality, SlotGroup } from "../shared/types.js";
 
 type Json = any; // Raw Blizzard payloads
@@ -99,6 +100,7 @@ const EQUIP_PATTERNS: [RegExp, (m: RegExpMatchArray) => Record<string, number>][
   [/damage and healing done by magical spells and effects by up to (\d+)/i, (m) => ({ SPELL_POWER: +m[1] })],
   [/Increases spell damage and healing by up to (\d+)/i, (m) => ({ SPELL_POWER: +m[1] })],
   [/healing done by spells and effects by up to (\d+)/i, (m) => ({ SPELL_HEALING_DONE: +m[1] })],
+  [/healing done by up to (\d+) and damage done by up to (\d+) for all magical spells and effects/i, (m) => ({ SPELL_HEALING_DONE: +m[1], SPELL_DAMAGE_DONE: +m[2] })],
   [/damage done by (Fire|Frost|Shadow|Arcane|Nature|Holy) spells and effects by up to (\d+)/i, (m) => ({ [`SPELL_DAMAGE_${m[1].toUpperCase()}`]: +m[2] })],
   [/critical strike with spells by ([\d.]+)%/i, pct("CRIT_RATING")],
   [/chance to hit with spells by ([\d.]+)%/i, pct("HIT_RATING")],
@@ -116,18 +118,17 @@ const EQUIP_PATTERNS: [RegExp, (m: RegExpMatchArray) => Record<string, number>][
   [/Increased Defense \+(\d+)/i, (m) => ({ DEFENSE_SKILL_RATING: +m[1] })],
 ];
 
+/** A bonus against some creatures, in some places or for a moment is not a general stat. */
+const CONDITION = /when fighting|against|vs\.?\s|Undead|Demons?|Beasts?|Dragonkin|Giants?|Elementals?|Humanoids?|\bwhile\b|\bareas?\b|for \d+ sec/i;
+
 export function parseEquipText(lines: string[]): Record<string, number> {
   const out: Record<string, number> = {};
   for (const line of lines) {
     if (!/^Equip:/i.test(line.trim())) continue;
-    // Situational bonuses ("+81 Attack Power when fighting Undead") are not general stats
-    if (/when fighting|against|vs\.?\s|Undead|Demons?|Beasts?|Dragonkin|Giants?|Elementals?|Humanoids?/i.test(line)) continue;
-    for (const [re, fn] of EQUIP_PATTERNS) {
-      const m = line.match(re);
-      if (m) {
-        for (const [k, v] of Object.entries(fn(m))) out[k] = (out[k] ?? 0) + v;
-        break; // one stat phrase per line
-      }
+    for (const sentence of line.split(/(?<=\.)\s+/)) {
+      if (CONDITION.test(sentence)) continue;
+      const found = EQUIP_PATTERNS.map(([re, fn]) => [sentence.match(re), fn] as const).find(([m]) => m);
+      if (found) for (const [k, v] of Object.entries(found[1](found[0]!))) out[k] = (out[k] ?? 0) + v;
     }
   }
   return out;
@@ -216,6 +217,31 @@ export function itemFromPayload(
   if (p.limit_category) item.limitCategory = l10n(p.limit_category).en;
   if (extra.icon) item.icon = extra.icon;
   return item;
+}
+
+// ---- Spell power on weapons ------------------------------------------------------------------------
+
+const CASTER_SIGN = /^(INTELLECT|SPIRIT|MANA_REGENERATION|SPELL_PENETRATION|SPELL_DAMAGE_VS_)/;
+
+/**
+ * Blizzard's answers leave out the spell power of melee weapons and staves (seen on every one of them, Dec 2026).
+ * The in-game export has it; without the export, a weapon made for casters is marked `spellPowerUnknown`.
+ */
+export function completeWorn(item: CatalogItem, exported: CatalogItem | undefined): CatalogItem {
+  const { spellPowerUnknown, ...known } = item;
+  void spellPowerUnknown;
+  const stats = Object.keys(item.stats).map(bareStat);
+  if (exported) {
+    const missing = Object.entries(exported.stats).filter(([stat]) => isSpellBonus(stat) && !stats.includes(bareStat(stat)));
+    return {
+      ...known, stats: { ...item.stats, ...Object.fromEntries(missing) },
+      ...(item.itemLevel ?? exported.itemLevel ? { itemLevel: item.itemLevel ?? exported.itemLevel } : {}),
+      ...(item.classes ?? exported.classes ? { classes: item.classes ?? exported.classes } : {}),
+    };
+  }
+  const casterWeapon = item.itemClass === 2 && slotGroupOf(item.inventoryType) === "weapons"
+    && stats.some((s) => CASTER_SIGN.test(s)) && !stats.some((s) => isFighterStat(s) || isSpellBonus(s));
+  return casterWeapon ? { ...known, spellPowerUnknown: true } : known;
 }
 
 /**

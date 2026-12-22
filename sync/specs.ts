@@ -9,7 +9,7 @@
  */
 import { l10n } from "./catalog.js";
 import { capAmount, capUnitWeight, type CapState, type Weights } from "./upgrades.js";
-import { CAP_BASE, CLASSES } from "../shared/gamedata.js";
+import { CAP_BASE, CLASSES, isFighterStat, isSpellBonus } from "../shared/gamedata.js";
 import type { CapGroup, CapStatus, CatalogItem, EquipSlot, SpecWeights, TalentInfo, WeightsFile } from "../shared/types.js";
 
 type Json = any; // Raw Blizzard payloads
@@ -50,6 +50,23 @@ export function looksLikeTank(equipped: Partial<Record<EquipSlot, CatalogItem>>)
   return n >= 25;
 }
 
+/** Fewer pieces than this say nothing about the spec. */
+const ENOUGH_PIECES = 4;
+
+/**
+ * True when most of the gear is made for casters and healers on a spec that wants fighters' stats, or the other
+ * way round, e.g. healing gear with Enhancement talents. Comparing it with the spec's pieces means nothing.
+ */
+export function wearsOtherSpec(weights: Weights, equipped: Partial<Record<EquipSlot, CatalogItem>>): boolean {
+  const fighter = ["STRENGTH", "AGILITY", "ATTACK_POWER"].some((s) => (weights[s] ?? 0) > 0);
+  const pieces = Object.values(equipped).map((i) => Object.keys(i?.stats ?? {})).filter((stats) => stats.length);
+  const wrong = pieces.filter((stats) => {
+    const [forSpells, forFights] = [stats.some((s) => isSpellBonus(s) || s === "MANA_REGENERATION"), stats.some(isFighterStat)];
+    return fighter ? forSpells && !forFights : forFights && !forSpells;
+  });
+  return pieces.length >= ENOUGH_PIECES && wrong.length > pieces.length / 2;
+}
+
 export function chooseSpec(opts: {
   specs: WeightsFile["specs"];
   classId: number;
@@ -75,7 +92,7 @@ export function chooseSpec(opts: {
   };
 
   if (opts.override) {
-    if (specs[opts.override]) return { specKey: opts.override, source: "override" };
+    if (specs[opts.override]?.classId === classId) return { specKey: opts.override, source: "override" };
     // An old key such as "druid-feral-combat": read it as a talent tree
     const tree = cls ? opts.override.replace(new RegExp(`^${cls.slug}-`), "") : "";
     const k = tree ? forTree(tree) : undefined;

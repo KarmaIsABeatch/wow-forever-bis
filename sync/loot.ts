@@ -43,6 +43,17 @@ export function mergeLoot(base: LootConfig, overlay: LootOverlay): LootConfig {
   return { raids: inOrder(raids, overlay.raids), tokens, items };
 }
 
+/** The loot without the items nothing describes: they would show as a bare number leading nowhere. */
+export function knownLoot(loot: LootConfig, known: (id: number) => boolean, errors: string[]): LootConfig {
+  const raids = loot.raids.map((r) => ({
+    ...r, bosses: r.bosses.map((b) => {
+      for (const id of b.items) if (!known(id)) errors.push(`config/loot.json: item ${id} of "${b.id}" is unknown, so it is left out. Give its name and slot under "items"`);
+      return { ...b, items: b.items.filter(known) };
+    }),
+  }));
+  return { ...loot, raids };
+}
+
 const same = (s: string): L10n => ({ en: s, fr: s });
 /** Entries listed in `order` first, in that order; the others keep their place after them. */
 function inOrder<T extends { id: string }>(list: T[], order: { id: string }[] = []): T[] {

@@ -260,15 +260,6 @@
    "isBis": true
   },
   {
-   "itemId": 278977,
-   "slot": "wrist",
-   "gain": null,
-   "replaces": [
-    226788
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 279503,
    "slot": "hands",
    "gain": null,
@@ -278,20 +269,11 @@
    "isBis": true
   },
   {
-   "itemId": 278930,
-   "slot": "feet",
+   "itemId": 278977,
+   "slot": "wrist",
    "gain": null,
    "replaces": [
-    226794
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 220606,
-   "slot": "ranged",
-   "gain": 0,
-   "replaces": [
-    22397
+    226788
    ],
    "isBis": true
   },
@@ -314,6 +296,24 @@
    "isBis": true
   },
   {
+   "itemId": 278930,
+   "slot": "feet",
+   "gain": null,
+   "replaces": [
+    226794
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 220606,
+   "slot": "ranged",
+   "gain": 0,
+   "replaces": [
+    22397
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 280065,
    "slot": "trinket",
    "gain": null,
@@ -323,20 +323,20 @@
    "isBis": true
   },
   {
-   "itemId": 278412,
-   "slot": "back",
-   "gain": -0.1,
-   "replaces": [
-    13340
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278294,
    "slot": "legs",
    "gain": -0.1,
    "replaces": [
     15065
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278412,
+   "slot": "back",
+   "gain": -0.1,
+   "replaces": [
+    13340
    ],
    "isBis": true
   },
@@ -449,15 +449,6 @@
    "isBis": false
   },
   {
-   "itemId": 13968,
-   "slot": "trinket",
-   "gain": 1,
-   "replaces": [
-    11819
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278480,
    "slot": "feet",
    "gain": 1,
@@ -476,7 +467,16 @@
    "isBis": false
   },
   {
-   "itemId": 270275,
+   "itemId": 13968,
+   "slot": "trinket",
+   "gain": 1,
+   "replaces": [
+    11819
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272437,
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
@@ -485,7 +485,7 @@
    "isBis": false
   },
   {
-   "itemId": 272437,
+   "itemId": 270275,
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
@@ -503,29 +503,20 @@
    "isBis": false
   },
   {
-   "itemId": 11815,
-   "slot": "trinket",
-   "gain": 0.7,
-   "replaces": [
-    11819
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 270276,
-   "slot": "trinket",
-   "gain": 0.7,
-   "replaces": [
-    11819
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278211,
    "slot": "feet",
    "gain": 0.7,
    "replaces": [
     226794
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 11815,
+   "slot": "trinket",
+   "gain": 0.7,
+   "replaces": [
+    11819
    ],
    "isBis": false
   },
@@ -575,15 +566,6 @@
    "isBis": false
   },
   {
-   "itemId": 15063,
-   "slot": "hands",
-   "gain": 0.3,
-   "replaces": [
-    16712
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278259,
    "slot": "back",
    "gain": 0.3,
@@ -593,20 +575,11 @@
    "isBis": false
   },
   {
-   "itemId": 12553,
-   "slot": "feet",
-   "gain": 0.2,
+   "itemId": 15063,
+   "slot": "hands",
+   "gain": 0.3,
    "replaces": [
-    226794
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278421,
-   "slot": "shoulder",
-   "gain": 0.2,
-   "replaces": [
-    12927
+    16712
    ],
    "isBis": false
   },
@@ -620,15 +593,6 @@
    "isBis": false
   },
   {
-   "itemId": 278215,
-   "slot": "back",
-   "gain": 0.2,
-   "replaces": [
-    13340
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 280992,
    "slot": "head",
    "gain": 0.2,
@@ -638,11 +602,38 @@
    "isBis": false
   },
   {
+   "itemId": 278215,
+   "slot": "back",
+   "gain": 0.2,
+   "replaces": [
+    13340
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278271,
    "slot": "neck",
    "gain": 0.2,
    "replaces": [
     19491
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278421,
+   "slot": "shoulder",
+   "gain": 0.2,
+   "replaces": [
+    12927
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 12553,
+   "slot": "feet",
+   "gain": 0.2,
+   "replaces": [
+    226794
    ],
    "isBis": false
   },
@@ -661,6 +652,15 @@
    "gain": 0.1,
    "replaces": [
     12927
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 1713,
+   "slot": "trinket",
+   "gain": 0.1,
+   "replaces": [
+    11819
    ],
    "isBis": false
   }

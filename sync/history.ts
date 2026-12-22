@@ -14,9 +14,12 @@ export interface History {
 
 const DAYS_KEPT = 120;
 
-/** Adds what the raiders wear now. A raider we never saw starts with everything as known ("" = no date). */
+/**
+ * Adds what the raiders wear now. A raider we never saw starts with everything as known ("" = no date); one who
+ * is missing today keeps their dates, so coming back isn't news.
+ */
 export function updateHistory(h: History | null, raiders: RaiderInput[], now: string): History {
-  const gear: History["gear"] = {};
+  const gear: History["gear"] = { ...h?.gear };
   for (const r of raiders) {
     const before = h?.gear[r.id];
     const seen = { ...before };

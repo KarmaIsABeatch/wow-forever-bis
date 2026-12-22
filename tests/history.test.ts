@@ -13,9 +13,10 @@ test("first sight is the baseline, later pieces get a date", () => {
   assert.deepEqual(third.gear["1"], { "10": "", "11": NOW }, "a date never moves");
 });
 
-test("a raider who left is dropped, a new one starts with a baseline", () => {
-  const h = updateHistory({ since: daysAgo(9), gear: { "1": { "10": "" } }, days: [] }, [raider(2, 1, { head: 12 })], NOW);
-  assert.deepEqual(h.gear, { "2": { "12": "" } });
+test("a raider who left keeps their dates for the day they come back, a new one starts with a baseline", () => {
+  const h = updateHistory({ since: daysAgo(9), gear: { "1": { "10": "", "11": daysAgo(3) } }, days: [] }, [raider(2, 1, { head: 12 })], NOW);
+  assert.deepEqual(h.gear, { "1": { "10": "", "11": daysAgo(3) }, "2": { "12": "" } });
+  assert.deepEqual(updateHistory(h, [raider(1, 1, { head: 11, neck: 13 })], NOW).gear["1"], { "10": "", "11": daysAgo(3), "13": NOW });
 });
 
 test("one point per day, the last run of the day wins, 120 days kept", () => {

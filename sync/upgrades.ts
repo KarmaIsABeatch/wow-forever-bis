@@ -7,8 +7,11 @@
  *                hit / expertise / defense past the spec's cap count `after` × their weight
  *   rings/trinkets: replace the weaker one (or the one sharing a unique/limit category)
  *   weapons: 2H vs main-hand + off-hand; shield tanks keep a one-hand weapon and a shield
- * Armor pieces are the class's own armor type (plate for warriors and paladins...), except items of the
- * spec's guide list or that top players of the spec wear; tanks also weigh the armor value (ARMOR).
+ *   a worn BiS piece stays: only the other ring, trinket or hand can change
+ *   unknown when a weapon's spell power is missing and the spec counts it (see completeWorn)
+ * Armor pieces are the class's own armor type (plate for warriors and paladins...), pieces with a spell bonus
+ * go to specs that count it, fighters' pieces to fighters; except items of the spec's guide list or that top
+ * players of the spec wear. Tanks also weigh the armor value (ARMOR).
  * BiS          = the spec's guide list (config/bis, e.g. Icy Veins) when there is one; the score fills
  *                the slots it leaves empty, and picks everything for specs without a list.
  */
@@ -16,7 +19,8 @@ import type {
   BisSlot, CapGroup, CatalogItem, EquipSlot, SlotGroup, UpgradeEntry,
 } from "../shared/types.js";
 import {
-  CAP_STATS, STAT_ALIASES, canDualWield, canEquip, groupOfSlot, isMainHandCapable, isOffHandOnly, isPreferredArmor, isTwoHand, slotGroupOf,
+  CAP_STATS, STAT_ALIASES, canDualWield, canEquip, groupOfSlot, isFighterStat, isMainHandCapable, isOffHandOnly, isPreferredArmor,
+  isSpellBonus, isTwoHand, slotGroupOf,
 } from "../shared/gamedata.js";
 
 export type Weights = Record<string, number>;
@@ -76,6 +80,8 @@ export interface CharContext {
   shield?: boolean;
   /** Items this spec can wear for sure: its guide lists them, or its top players wear them. */
   provenOk?: Set<number>;
+  /** BiS pieces they wear: they stay. */
+  keep?: Set<number>;
 }
 
 /** How much of a capped stat an item gives (in %, or defense skill). */
@@ -131,12 +137,28 @@ export function makeScorer(ctx: CharContext): Scorer {
   };
 }
 
+const countsSpells = (ctx: CharContext) => weightOf(ctx.weights, "SPELL_POWER") > 0 || weightOf(ctx.weights, "SPELL_HEALING_DONE") > 0;
+const countsFights = (ctx: CharContext) => ["STRENGTH", "AGILITY", "ATTACK_POWER"].some((s) => weightOf(ctx.weights, s) > 0);
+
+/** The spell bonus a caster takes the item for: its biggest one. */
+const spellBonusOf = (item: CatalogItem): string | undefined =>
+  Object.entries(item.stats).filter(([stat]) => isSpellBonus(stat)).sort((a, b) => b[1] - a[1])[0]?.[0];
+
+/** Guild loot etiquette: no healing staff for a bear, no agility ring for a mage. */
+function madeForSpec(ctx: CharContext, item: CatalogItem): boolean {
+  if (item.spellPowerUnknown) return countsSpells(ctx);
+  const spell = spellBonusOf(item);
+  const fighter = Object.keys(item.stats).some(isFighterStat);
+  if (spell && !fighter) return weightOf(ctx.weights, spell) > 0;
+  return !!spell || !fighter || countsFights(ctx);
+}
+
 /**
- * Class, armor type and (for shield tanks) weapon rules. Armor pieces must be the class's own type
+ * Class, armor type, kind of stats and (for shield tanks) weapon rules. Armor pieces must be the class's own type
  * (guild loot etiquette), unless the guide lists the item or top players of the spec wear it (ctx.provenOk).
  */
 export function fitsCharacter(ctx: CharContext, item: CatalogItem): boolean {
-  if (!ctx.provenOk?.has(item.id) && !(canEquip(ctx.classId, item) && isPreferredArmor(ctx.classId, item))) return false;
+  if (!ctx.provenOk?.has(item.id) && !(canEquip(ctx.classId, item) && isPreferredArmor(ctx.classId, item) && madeForSpec(ctx, item))) return false;
   if (ctx.shield && slotGroupOf(item.inventoryType) === "weapons") {
     if (isTwoHand(item.inventoryType)) return false;
     if (isOffHandOnly(item.inventoryType) && item.inventoryType !== "SHIELD") return false;
@@ -158,65 +180,81 @@ function sameUniqueGroup(a: CatalogItem, b: CatalogItem): boolean {
 
 type Held = [item: CatalogItem | undefined, asOffHand: boolean];
 
+export interface Upgrade {
+  /** Score difference; only a lower or upper bound when `unknown`. */
+  gain: number;
+  /** A weapon's spell power is missing, so the gain can't be told. */
+  unknown: boolean;
+  replaces: number[];
+  slot: SlotGroup;
+}
+
 /**
- * Gain from equipping `item` compared to what the character wears now.
- * Returns null when the item doesn't fit any slot for this character.
+ * Gain from equipping `item` compared to what the character wears now. `isBis`: a BiS piece they miss.
+ * Returns null when the item doesn't fit any slot for this character, or could only replace a BiS piece.
  */
-export function upgradeFor(ctx: CharContext, item: CatalogItem, score: Scorer = makeScorer(ctx)): { gain: number; replaces: number[]; slot: SlotGroup } | null {
+export function upgradeFor(ctx: CharContext, item: CatalogItem, score: Scorer = makeScorer(ctx), isBis = false): Upgrade | null {
   const group = slotGroupOf(item.inventoryType);
   if (!group || !fitsCharacter(ctx, item)) return null;
   const eq = ctx.equipped;
-  const gainOf = (add: Held[], remove: Held[]) =>
-    add.reduce((n, [it, oh]) => n + score(it, oh), 0) -
-    remove.reduce((n, [it, oh]) => n + score(it, oh), 0) +
-    capAdjust(ctx, add.map((h) => h[0]), remove.map((h) => h[0]));
-  const ids = (list: (CatalogItem | undefined)[]) => list.filter((x): x is CatalogItem => !!x).map((x) => x.id);
+  const stays = (it: CatalogItem | undefined) => !!it && !!ctx.keep?.has(it.id);
+  const swap = (add: Held[], remove: Held[]): Upgrade => {
+    const [added, removed] = [add, remove].map((l) => l.map((h) => h[0]).filter((x): x is CatalogItem => !!x));
+    const gain = add.reduce((n, [it, oh]) => n + score(it, oh), 0) - remove.reduce((n, [it, oh]) => n + score(it, oh), 0) + capAdjust(ctx, added, removed);
+    return { gain: round(gain), unknown: countsSpells(ctx) && [...added, ...removed].some((i) => i.spellPowerUnknown), replaces: removed.map((i) => i.id), slot: group };
+  };
+  /** Already worn: we never suggest a second copy (the catalog can't tell how many they own). */
+  const same = (): Upgrade => ({ gain: 0, unknown: false, replaces: [item.id], slot: group });
 
   const simple = SIMPLE_SLOT[group];
   if (simple) {
     const cur = eq[simple];
-    if (cur?.id === item.id) return { gain: 0, replaces: [cur.id], slot: group };
-    return { gain: round(gainOf([[item, false]], [[cur, false]])), replaces: ids([cur]), slot: group };
+    if (cur?.id === item.id) return same();
+    return stays(cur) && !isBis ? null : swap([[item, false]], [[cur, false]]);
   }
 
   if (group === "finger" || group === "trinket") {
-    const a = eq[`${group}_1` as EquipSlot];
-    const b = eq[`${group}_2` as EquipSlot];
-    // Already wearing it: we never suggest a second copy (the catalog can't tell how many they own)
-    if (a?.id === item.id || b?.id === item.id) return { gain: 0, replaces: [item.id], slot: group };
-    // Must replace an item it conflicts with
-    const conflict = [a, b].find((x) => x && sameUniqueGroup(item, x));
-    const target = conflict ?? (score(a) <= score(b) ? a : b);
-    return { gain: round(gainOf([[item, false]], [[target, false]])), replaces: ids([target]), slot: group };
+    const held = [eq[`${group}_1` as EquipSlot], eq[`${group}_2` as EquipSlot]];
+    if (held.some((x) => x?.id === item.id)) return same();
+    // It replaces the one it conflicts with, else the one that isn't BiS, else the weaker one
+    const conflict = held.find((x) => x && sameUniqueGroup(item, x));
+    const free = held.filter((x) => !stays(x));
+    const [a, b] = free.length ? free : held;
+    const target = conflict ?? (free.length === 1 || score(a) <= score(b) ? a : b);
+    return stays(target) && !isBis ? null : swap([[item, false]], [[target, false]]);
   }
 
   // Weapons
   const mh = eq.main_hand;
   const oh = eq.off_hand;
   const mhIs2H = !!mh && isTwoHand(mh.inventoryType);
-  if (item.id === mh?.id || item.id === oh?.id) return { gain: 0, replaces: [item.id], slot: group };
+  if (item.id === mh?.id || item.id === oh?.id) return same();
   const curOh: CatalogItem | undefined = mhIs2H ? undefined : oh;
+  const asMain: [Held[], Held[]] = [[[item, false]], [[mh, false]]]; // a two-hander it replaces leaves the off hand empty
+  const asOff: [Held[], Held[]] = [[[item, true]], [[oh, true]]];
+  const dual = canDualWield(ctx.classId) && !mhIs2H;
 
-  const options: { gain: number; replaces: number[] }[] = [];
-  const option = (add: Held[], remove: Held[]) =>
-    options.push({ gain: gainOf(add, remove), replaces: ids(remove.map((h) => h[0])) });
-  if (isTwoHand(item.inventoryType)) {
-    option([[item, false]], [[mh, false], [curOh, true]]);
-  } else if (isOffHandOnly(item.inventoryType)) {
-    if (!mhIs2H) option([[item, true]], [[oh, true]]);
-  } else if (isMainHandCapable(item.inventoryType)) {
-    // As main hand (a two-hander it replaces leaves the off hand empty)
-    option([[item, false]], [[mh, false]]);
-    // As off-hand for dual wielders (one-hand "WEAPON" only)
-    if (item.inventoryType === "WEAPON" && canDualWield(ctx.classId) && !mhIs2H && !ctx.shield) {
-      option([[item, true]], [[oh, true]]);
-    }
-  } else if (item.inventoryType === "WEAPONOFFHAND" && canDualWield(ctx.classId) && !mhIs2H) {
-    option([[item, true]], [[oh, true]]);
+  const ways: [Held[], Held[]][] = [];
+  if (isTwoHand(item.inventoryType)) ways.push([[[item, false]], [[mh, false], [curOh, true]]]);
+  else if (item.inventoryType === "WEAPONOFFHAND" ? dual : isOffHandOnly(item.inventoryType) && !mhIs2H) ways.push(asOff);
+  else if (isMainHandCapable(item.inventoryType)) {
+    ways.push(asMain);
+    if (item.inventoryType === "WEAPON" && dual && !ctx.shield) ways.push(asOff);
   }
-  if (!options.length) return null;
-  const best = options.reduce((x, y) => (y.gain > x.gain ? y : x));
-  return { gain: round(best.gain), replaces: best.replaces, slot: group };
+  const gentle = ways.filter(([, remove]) => !remove.some(([it]) => stays(it)));
+  const options = (gentle.length || !isBis ? gentle : ways).map(([add, remove]) => swap(add, remove));
+  return options.length ? options.reduce((x, y) => (y.gain > x.gain ? y : x)) : null;
+}
+
+/**
+ * True when an unknown gain is still worth a place at the end of the list: a higher item level than what it
+ * replaces, and a spell bonus the spec counts.
+ */
+function mayHelp(ctx: CharContext, item: CatalogItem, u: Upgrade): boolean {
+  if (!u.unknown || u.gain <= 0) return false;
+  const spell = spellBonusOf(item);
+  const worn = Object.values(ctx.equipped).filter((i) => i && u.replaces.includes(i.id)).map((i) => i!.itemLevel ?? 0);
+  return !!spell && weightOf(ctx.weights, spell) > 0 && (item.itemLevel ?? 0) > (worn.length ? Math.min(...worn) : 0);
 }
 
 /**
@@ -304,9 +342,21 @@ export function byPriority(a: { bis: boolean; gain: number | null }, b: { bis: b
 }
 
 /**
+ * What a swap is worth to one raider, as shown on the site: the gain in % (null when it can't be told), or
+ * nothing at all when it doesn't help. `share` turns a score difference into the gain; it gives null for a
+ * raider whose gains mean nothing.
+ */
+export function worthOf(ctx: CharContext, item: CatalogItem, isBis: boolean, share: (gain: number) => number | null, score: Scorer): { gain: number | null; replaces: number[]; slot?: SlotGroup } | null {
+  const u = upgradeFor(ctx, item, score, isBis);
+  const gain = u && !item.statsUnknown && !u.unknown ? share(u.gain) : null;
+  if (!isBis && !((gain ?? 0) > 0) && !(u && share(u.gain) !== null && mayHelp(ctx, item, u))) return null;
+  return { gain, replaces: u?.replaces ?? [], slot: u?.slot };
+}
+
+/**
  * Everything worth getting: the BiS items the character doesn't wear, then the best upgrades of each
  * slot. Guide BiS items count even when our score rates them lower than what is worn, and those whose
- * stats we don't know yet are listed without a gain. `share` turns a score difference into the gain shown.
+ * gain can't be told are listed without one.
  */
 export function computeWishlist(
   ctx: CharContext,
@@ -319,25 +369,26 @@ export function computeWishlist(
 ): UpgradeEntry[] {
   const worn = new Set(Object.values(ctx.equipped).map((i) => i?.id));
   const missing = new Set(bis.filter((b) => !b.worn && b.itemId !== null).map((b) => b.itemId!));
+  const level = (e: UpgradeEntry) => lookup(e.itemId)?.itemLevel ?? 0;
+  const order = (a: UpgradeEntry, b: UpgradeEntry) =>
+    byPriority({ bis: a.isBis, gain: a.gain }, { bis: b.isBis, gain: b.gain }) || level(b) - level(a) || a.itemId - b.itemId;
   const out: UpgradeEntry[] = [];
   for (const id of missing) {
     const it = lookup(id);
     if (!it) continue;
-    const u = upgradeFor(ctx, it, score);
-    const slot = u?.slot ?? groupOfSlot(bis.find((b) => b.itemId === id)!.slot);
-    out.push({ itemId: id, slot, gain: u && !it.statsUnknown ? share(u.gain) : null, replaces: u?.replaces ?? [], isBis: true });
+    const { gain, replaces, slot } = worthOf(ctx, it, true, share, score)!;
+    out.push({ itemId: id, slot: slot ?? groupOfSlot(bis.find((b) => b.itemId === id)!.slot), gain, replaces, isBis: true });
   }
   const others = new Map<SlotGroup, UpgradeEntry[]>();
   for (const it of pool) {
     if (worn.has(it.id) || missing.has(it.id) || !isEligible(ctx, it)) continue;
-    const u = upgradeFor(ctx, it, score);
-    const gain = u && u.gain > 0 ? share(u.gain) : null;
-    if (!u || !gain) continue;
-    if (!others.has(u.slot)) others.set(u.slot, []);
-    others.get(u.slot)!.push({ itemId: it.id, slot: u.slot, gain, replaces: u.replaces, isBis: false });
+    const w = worthOf(ctx, it, false, share, score);
+    if (!w?.slot) continue;
+    if (!others.has(w.slot)) others.set(w.slot, []);
+    others.get(w.slot)!.push({ itemId: it.id, slot: w.slot, gain: w.gain, replaces: w.replaces, isBis: false });
   }
-  for (const list of others.values()) out.push(...list.sort((a, b) => b.gain! - a.gain!).slice(0, perSlot));
-  return out.sort((a, b) => byPriority({ bis: a.isBis, gain: a.gain }, { bis: b.isBis, gain: b.gain }));
+  for (const list of others.values()) out.push(...list.sort(order).slice(0, perSlot));
+  return out.sort(order);
 }
 
 const round = (n: number) => Math.round(n * 10) / 10;

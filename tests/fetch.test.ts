@@ -58,7 +58,7 @@ test("a raider is read from Blizzard's answers: gear, active talents, portrait",
 
 test("a raider Blizzard can't read keeps what we knew, and no message names them", async () => {
   const known = raider(8, 1, { head: 11 }, { slug: "bob-test", updatedAt: "2026-12-20T00:00:00.000Z" });
-  const read = await fetchGuild(api(), { ...CFG, extraRaiders: ["new-face"] }, [known], NOW);
+  const read = await fetchGuild(api(), { ...CFG, extraRaiders: ["new-face"], excludeRaiders: [] }, [known], NOW);
   assert.ok(read.ok);
   assert.deepEqual(read.raiders.map((r) => [r.slug, r.stale, r.updatedAt]), [["ana-test", false, NOW], ["bob-test", true, "2026-12-20T00:00:00.000Z"]]);
   assert.deepEqual(read.errors, ["1 raider could not be read and has no earlier data (HTTP 404)"]);
@@ -66,9 +66,43 @@ test("a raider Blizzard can't read keeps what we knew, and no message names them
   assert.equal(read.name, "Test guild");
 });
 
+test("talents or portrait not answered: the raider keeps the earlier ones, and we say so", async () => {
+  const before = raider(7, 1, { head: 11 }, { slug: "ana-test", talentPoints: [{ name: { en: "Fury", fr: "Fureur" }, points: 40 }], talents: { found: true, names: ["Cruelty"], hit: { any: 3, spell: 0, physical: 0 } }, avatar: "https://example.test/old.jpg" });
+  const none = { ...CFG, extraRaiders: [], excludeRaiders: ["bob-test"] };
+  const down = api({ characterSpecializations: async () => fail(500), characterMedia: async () => fail(500) });
+  const read = await fetchGuild(down, none, [before], NOW);
+  assert.ok(read.ok);
+  const [r] = read.raiders;
+  assert.deepEqual([r.talentPoints[0].name.en, r.talents.names, r.avatar, r.stale], ["Fury", ["Cruelty"], "https://example.test/old.jpg", false]);
+  assert.deepEqual(r.gear.map((g) => g.itemId), [10, 40], "their gear is fresh");
+  assert.deepEqual(read.errors, ["The talents of 1 raider could not be read: the site keeps the earlier ones (HTTP 500)"]);
+  const first = await fetchGuild(down, none, [], NOW);
+  assert.ok(first.ok);
+  assert.deepEqual(first.errors, ["The talents of 1 raider could not be read and there are no earlier ones: their spec is a guess (HTTP 500)"]);
+});
+
+test("a renamed raider is still the same one", async () => {
+  const known = raider(8, 1, { head: 11 }, { slug: "old-name" });
+  const roster = { members: [{ rank: 3, character: { id: 8, slug: "new-name", level: 60 } }] };
+  const read = await fetchGuild(api({ guildRoster: async () => ok(roster) }), { ...CFG, extraRaiders: [], excludeRaiders: [] }, [known], NOW);
+  assert.ok(read.ok);
+  assert.deepEqual(read.raiders.map((r) => [r.id, r.slug, r.stale]), [[8, "new-name", true]]);
+  assert.deepEqual(read.errors, []);
+});
+
+test("half the raiders gone at once is Blizzard's mistake, not the guild's", async () => {
+  const known = [1, 2, 3, 4, 5, 6, 7, 8].map((id) => raider(id, 1, {}, { slug: `r${id}` }));
+  const some = (n: number) => api({ guildRoster: async () => ok({ members: known.slice(0, n).map((r) => member(r.slug, 3)) }) });
+  const none = { ...CFG, extraRaiders: [] };
+  assert.deepEqual(await fetchGuild(some(3), none, known, NOW), { ok: false, error: "Guild roster has only 3 of our 8 raiders. If that is right, delete data/raiders.json and run again" });
+  assert.equal((await fetchGuild(some(4), none, known, NOW)).ok, true);
+  const fewer = await fetchGuild(some(8), { ...none, raiderRanks: [0], extraRaiders: ["r1"] }, known, NOW);
+  assert.deepEqual(fewer.ok && fewer.raiders.map((r) => r.slug), ["r1"], "officers can still choose fewer ranks");
+});
+
 test("no roster, or an empty one, is a failure: the site keeps its data", async () => {
   const down = await fetchGuild(api({ guildRoster: async () => fail(503) }), CFG, [], NOW);
   assert.deepEqual(down, { ok: false, error: "Guild roster failed (HTTP 503)" });
-  const empty = await fetchGuild(api({ guildRoster: async () => ok({ members: [] }) }), { ...CFG, extraRaiders: [] }, [], NOW);
+  const empty = await fetchGuild(api({ guildRoster: async () => ok({ members: [] }) }), CFG, [], NOW);
   assert.deepEqual(empty, { ok: false, error: "Guild roster has no raiders" });
 });

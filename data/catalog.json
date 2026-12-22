@@ -2175,7 +2175,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133773.jpg"
  },
  {
@@ -2302,7 +2302,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.417Z",
+  "updatedAt": "2026-12-22T19:02:16.873Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg"
  },
  {
@@ -3058,7 +3058,8 @@
    "dps": 38.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135166.jpg",
-  "itemLevel": 61
+  "itemLevel": 61,
+  "spellPowerUnknown": true
  },
  {
   "id": 13162,
@@ -3517,7 +3518,8 @@
    "dps": 39.3
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135150.jpg",
-  "itemLevel": 62
+  "itemLevel": 62,
+  "spellPowerUnknown": true
  },
  {
   "id": 13252,
@@ -3865,7 +3867,8 @@
    "dps": 27.7
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg",
-  "itemLevel": 63
+  "itemLevel": 63,
+  "spellPowerUnknown": true
  },
  {
   "id": 13368,
@@ -4311,7 +4314,8 @@
    }
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133445.jpg",
-  "itemLevel": 62
+  "itemLevel": 62,
+  "spellPowerUnknown": true
  },
  {
   "id": 13938,
@@ -4547,7 +4551,8 @@
    "dps": 27.2
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
-  "itemLevel": 62
+  "itemLevel": 62,
+  "spellPowerUnknown": true
  },
  {
   "id": 13965,
@@ -5116,7 +5121,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg"
  },
  {
@@ -6975,7 +6980,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg",
   "itemLevel": 68
  },
@@ -7369,7 +7374,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
   "itemLevel": 68
  },
@@ -7554,7 +7559,8 @@
    }
   ],
   "itemLevel": 59,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
+  "spellPowerUnknown": true
  },
  {
   "id": 18323,
@@ -7674,7 +7680,8 @@
    "dps": 38.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135145.jpg",
-  "itemLevel": 61
+  "itemLevel": 61,
+  "spellPowerUnknown": true
  },
  {
   "id": 18371,
@@ -8282,7 +8289,8 @@
    "dps": 25
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135657.jpg",
-  "itemLevel": 57
+  "itemLevel": 57,
+  "spellPowerUnknown": true
  },
  {
   "id": 18495,
@@ -8741,7 +8749,8 @@
    "dps": 40
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
-  "itemLevel": 63
+  "itemLevel": 63,
+  "spellPowerUnknown": true
  },
  {
   "id": 18720,
@@ -9835,7 +9844,8 @@
    }
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135642.jpg",
-  "itemLevel": 52
+  "itemLevel": 52,
+  "spellPowerUnknown": true
  },
  {
   "id": 20037,
@@ -10974,7 +10984,8 @@
    "dps": 31.1
   },
   "itemLevel": 64,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135361.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135361.jpg",
+  "spellPowerUnknown": true
  },
  {
   "id": 22384,
@@ -15391,7 +15402,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
   "itemLevel": 70
  },
@@ -15412,7 +15423,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135130.jpg",
   "itemLevel": 70
  },
@@ -15433,7 +15444,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/237379.jpg",
   "itemLevel": 70
  },
@@ -16193,7 +16204,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957679.jpg"
  },
  {
@@ -18228,7 +18239,8 @@
    "speed": 1.8,
    "dps": 20.3
   },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135656.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135656.jpg",
+  "spellPowerUnknown": true
  },
  {
   "id": 275042,
@@ -18806,7 +18818,8 @@
    "dps": 26.2
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133039.jpg",
-  "itemLevel": 60
+  "itemLevel": 60,
+  "spellPowerUnknown": true
  },
  {
   "id": 276419,
@@ -18878,7 +18891,8 @@
    8
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135291.jpg",
-  "itemLevel": 65
+  "itemLevel": 65,
+  "spellPowerUnknown": true
  },
  {
   "id": 276739,
@@ -19409,7 +19423,8 @@
   "stats": {
    "STAMINA": 6,
    "HIT_RATING": 11,
-   "BONUS_STAT_SPELL_DAMAGE_VS_DEMON": 26
+   "BONUS_STAT_SPELL_DAMAGE_VS_DEMON": 26,
+   "SPELL_POWER": 98
   },
   "origin": "equipment",
   "updatedAt": "2026-12-22T18:12:39.938Z",
@@ -19974,7 +19989,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957558.jpg",
   "itemLevel": 70
  },
@@ -20012,7 +20027,8 @@
     "fr": "Equipé : Augmente les soins prodigués d’un maximum de 18 et les dégâts infligés d’un maximum de 6 pour tous les sorts et effets magiques lorsque vous vous trouvez dans une zone enneigée."
    }
   ],
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135689.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135689.jpg",
+  "spellPowerUnknown": true
  },
  {
   "id": 278224,
@@ -21548,7 +21564,8 @@
    }
   ],
   "itemLevel": 70,
-  "requiredLevel": 60
+  "requiredLevel": 60,
+  "statsUnknown": true
  },
  {
   "id": 278280,
@@ -21788,7 +21805,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133309.jpg",
   "itemLevel": 70
  },
@@ -22743,7 +22760,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
   "itemLevel": 68
  },
@@ -22764,7 +22781,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699246.jpg",
   "itemLevel": 68
  },
@@ -22785,7 +22802,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
   "itemLevel": 68
  },
@@ -22886,7 +22903,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132512.jpg",
   "itemLevel": 70
  },
@@ -22907,7 +22924,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
   "itemLevel": 70
  },
@@ -23055,7 +23072,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132940.jpg",
   "itemLevel": 70
  },
@@ -23076,7 +23093,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134600.jpg",
   "itemLevel": 72
  },
@@ -23097,7 +23114,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
   "itemLevel": 70
  },
@@ -23163,7 +23180,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134673.jpg",
   "itemLevel": 70
  },
@@ -23729,7 +23746,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957559.jpg",
   "itemLevel": 70
  },
@@ -24217,7 +24234,8 @@
    }
   ],
   "itemLevel": 68,
-  "requiredLevel": 60
+  "requiredLevel": 60,
+  "statsUnknown": true
  },
  {
   "id": 278441,
@@ -24369,7 +24387,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132546.jpg",
   "itemLevel": 72
  },
@@ -24417,7 +24435,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133761.jpg",
   "itemLevel": 70
  },
@@ -24470,7 +24488,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134596.jpg",
   "itemLevel": 72
  },
@@ -24627,7 +24645,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
   "itemLevel": 72
  },
@@ -24704,7 +24722,8 @@
    "speed": 1.7,
    "dps": 34.1
   },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957585.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957585.jpg",
+  "spellPowerUnknown": true
  },
  {
   "id": 278455,
@@ -24809,7 +24828,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133157.jpg",
   "itemLevel": 70
  },
@@ -24830,7 +24849,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg",
   "itemLevel": 70
  },
@@ -24851,7 +24870,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132587.jpg",
   "itemLevel": 70
  },
@@ -24872,7 +24891,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg",
   "itemLevel": 70
  },
@@ -25157,7 +25176,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134217.jpg",
   "itemLevel": 65
  },
@@ -25223,7 +25242,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957677.jpg",
   "itemLevel": 70
  },
@@ -25283,7 +25302,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133827.jpg",
   "itemLevel": 72
  },
@@ -25304,7 +25323,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134681.jpg",
   "itemLevel": 72
  },
@@ -25325,7 +25344,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/1045105.jpg"
  },
  {
@@ -25345,7 +25364,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813852.jpg",
   "itemLevel": 75
  },
@@ -25366,7 +25385,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133277.jpg",
   "itemLevel": 72
  },
@@ -25432,7 +25451,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699527.jpg",
   "itemLevel": 75
  },
@@ -25453,7 +25472,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133373.jpg",
   "itemLevel": 75
  },
@@ -25474,7 +25493,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672668.jpg",
   "itemLevel": 75
  },
@@ -25540,7 +25559,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132568.jpg",
   "itemLevel": 75
  },
@@ -25561,7 +25580,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
   "itemLevel": 75
  },
@@ -25659,7 +25678,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
   "itemLevel": 75
  },
@@ -25680,7 +25699,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134413.jpg",
   "itemLevel": 75
  },
@@ -25701,7 +25720,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132614.jpg",
   "itemLevel": 75
  },
@@ -26056,7 +26075,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "itemLevel": 70
  },
@@ -26170,7 +26189,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132965.jpg",
   "itemLevel": 70
  },
@@ -26234,7 +26253,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672594.jpg",
   "itemLevel": 68
  },
@@ -26255,7 +26274,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135429.jpg",
   "itemLevel": 70
  },
@@ -26370,7 +26389,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132627.jpg",
   "itemLevel": 68
  },
@@ -26458,7 +26477,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133370.jpg",
   "itemLevel": 70
  },
@@ -26521,7 +26540,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg",
   "itemLevel": 68
  },
@@ -26632,7 +26651,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7734215.jpg",
   "itemLevel": 68
  },
@@ -26753,7 +26772,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132570.jpg",
   "itemLevel": 70
  },
@@ -27304,7 +27323,9 @@
   "stats": {
    "INTELLECT": 32,
    "STAMINA": 24,
-   "CRIT_RATING": 21
+   "CRIT_RATING": 21,
+   "SPELL_HEALING_DONE": 184,
+   "SPELL_DAMAGE_DONE": 61
   },
   "origin": "equipment",
   "updatedAt": "2026-12-22T18:12:39.933Z",
@@ -27390,7 +27411,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816757.jpg",
   "itemLevel": 70
  },
@@ -27412,7 +27433,8 @@
    "INTELLECT": 8,
    "STAMINA": 8,
    "SPELL_PENETRATION": 3,
-   "BONUS_STAT_SPELL_DAMAGE_VS_BEAST": 19
+   "BONUS_STAT_SPELL_DAMAGE_VS_BEAST": 19,
+   "SPELL_POWER": 98
   },
   "origin": "equipment",
   "updatedAt": "2026-12-22T18:12:39.934Z",
@@ -27495,7 +27517,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7869437.jpg",
   "itemLevel": 70
  },
@@ -27516,7 +27538,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135141.jpg",
   "itemLevel": 70
  },
@@ -27537,7 +27559,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg"
  },
  {
@@ -27557,7 +27579,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134338.jpg",
   "itemLevel": 72
  },
@@ -27618,7 +27640,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132517.jpg",
   "itemLevel": 70
  },
@@ -27807,7 +27829,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132490.jpg"
  },
  {
@@ -27861,7 +27883,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg",
   "itemLevel": 68
  },
@@ -27882,7 +27904,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7731376.jpg",
   "itemLevel": 68
  },
@@ -27903,7 +27925,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132569.jpg",
   "itemLevel": 68
  },
@@ -28144,7 +28166,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg",
   "itemLevel": 68
  },
@@ -28252,7 +28274,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
   "itemLevel": 70
  },
@@ -28273,7 +28295,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.871Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg",
   "itemLevel": 70
  },
@@ -28339,7 +28361,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 70
  },
@@ -28360,7 +28382,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg",
   "itemLevel": 72
  },
@@ -28421,7 +28443,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.417Z",
+  "updatedAt": "2026-12-22T19:02:16.873Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132600.jpg"
  },
  {
@@ -28441,7 +28463,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg",
   "itemLevel": 72
  },
@@ -28507,7 +28529,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg",
   "itemLevel": 65
  },
@@ -28654,7 +28676,8 @@
    }
   ],
   "itemLevel": 65,
-  "requiredLevel": 60
+  "requiredLevel": 60,
+  "statsUnknown": true
  },
  {
   "id": 278964,
@@ -28673,7 +28696,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132658.jpg",
   "itemLevel": 70
  },
@@ -28694,7 +28717,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
   "itemLevel": 70
  },
@@ -28715,7 +28738,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
   "itemLevel": 70
  },
@@ -28736,7 +28759,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134660.jpg",
   "itemLevel": 70
  },
@@ -28757,7 +28780,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135062.jpg",
   "itemLevel": 70
  },
@@ -28778,7 +28801,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134912.jpg",
   "itemLevel": 70
  },
@@ -28799,7 +28822,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
  },
  {
@@ -28819,7 +28842,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132954.jpg",
   "itemLevel": 70
  },
@@ -28840,7 +28863,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132639.jpg"
  },
  {
@@ -28860,7 +28883,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699543.jpg",
   "itemLevel": 72
  },
@@ -28881,7 +28904,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
   "itemLevel": 72
  },
@@ -28902,7 +28925,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132518.jpg",
   "itemLevel": 72
  },
@@ -28923,7 +28946,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7731375.jpg"
  },
  {
@@ -29267,7 +29290,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg"
  },
  {
@@ -29287,7 +29310,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg"
  },
  {
@@ -29307,7 +29330,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg"
  },
  {
@@ -29327,7 +29350,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134693.jpg"
  },
  {
@@ -29347,7 +29370,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134693.jpg"
  },
  {
@@ -29367,7 +29390,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134693.jpg"
  },
  {
@@ -29486,7 +29509,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583597.jpg",
   "itemLevel": 75
  },
@@ -29624,7 +29647,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135035.jpg",
   "itemLevel": 72
  },
@@ -29777,7 +29800,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
   "itemLevel": 65
  },
@@ -29798,7 +29821,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134602.jpg",
   "itemLevel": 70
  },
@@ -29863,7 +29886,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133071.jpg",
   "itemLevel": 70
  },
@@ -29925,7 +29948,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
   "itemLevel": 68
  },
@@ -30029,7 +30052,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134612.jpg",
   "itemLevel": 75
  },
@@ -30135,7 +30158,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133292.jpg",
   "itemLevel": 75
  },
@@ -30156,7 +30179,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg",
   "itemLevel": 75
  },
@@ -30177,7 +30200,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
   "itemLevel": 75
  },
@@ -30267,7 +30290,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133406.jpg"
  },
  {
@@ -30801,7 +30824,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133718.jpg"
  },
  {
@@ -31007,7 +31030,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135792.jpg",
   "itemLevel": 70
  },
@@ -31028,7 +31051,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672593.jpg",
   "itemLevel": 72
  },
@@ -31049,7 +31072,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132959.jpg",
   "itemLevel": 72
  },
@@ -31070,7 +31093,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
   "itemLevel": 72
  },
@@ -31091,7 +31114,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699052.jpg",
   "itemLevel": 72
  },
@@ -31112,7 +31135,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133427.jpg",
   "itemLevel": 72
  },
@@ -31226,7 +31249,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672596.jpg",
   "itemLevel": 70
  },
@@ -31290,7 +31313,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672598.jpg",
   "itemLevel": 72
  },
@@ -31388,7 +31411,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583592.jpg",
   "itemLevel": 72
  },
@@ -31409,7 +31432,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583590.jpg",
   "itemLevel": 70
  },
@@ -31710,7 +31733,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583602.jpg",
   "itemLevel": 72
  },
@@ -31784,7 +31807,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583600.jpg",
   "itemLevel": 70
  },
@@ -32071,7 +32094,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699249.jpg",
   "itemLevel": 70
  },
@@ -32135,7 +32158,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699251.jpg",
   "itemLevel": 72
  },
@@ -32296,7 +32319,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699249.jpg",
   "itemLevel": 70
  },
@@ -32365,7 +32388,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699251.jpg",
   "itemLevel": 72
  },
@@ -32581,7 +32604,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699044.jpg",
   "itemLevel": 70
  },
@@ -32799,7 +32822,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699044.jpg",
   "itemLevel": 70
  },
@@ -32965,7 +32988,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699055.jpg",
   "itemLevel": 70
  },
@@ -33035,7 +33058,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699057.jpg",
   "itemLevel": 72
  },
@@ -33477,7 +33500,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699055.jpg",
   "itemLevel": 70
  },
@@ -33874,7 +33897,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672671.jpg",
   "itemLevel": 70
  },
@@ -33944,7 +33967,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672673.jpg",
   "itemLevel": 72
  },
@@ -34326,7 +34349,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699545.jpg",
   "itemLevel": 70
  },
@@ -34391,7 +34414,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699562.jpg",
   "itemLevel": 72
  },
@@ -34697,7 +34720,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699562.jpg",
   "itemLevel": 72
  },
@@ -34766,7 +34789,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699545.jpg",
   "itemLevel": 70
  },
@@ -35342,7 +35365,8 @@
    "dps": 26.4
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
-  "itemLevel": 60
+  "itemLevel": 60,
+  "spellPowerUnknown": true
  },
  {
   "id": 287040,
@@ -35410,7 +35434,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-22T18:13:20.416Z",
+  "updatedAt": "2026-12-22T19:02:16.872Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/666950.jpg"
  }
 ]

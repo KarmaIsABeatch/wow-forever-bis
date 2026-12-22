@@ -664,30 +664,6 @@
    }
   ]
  },
- "10846": {
-  "id": 10846,
-  "name": {
-   "en": "Bloodshot Greaves",
-   "fr": "Bottes de sanguin"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Mail",
-   "fr": "Mailles"
-  },
-  "stats": {
-   "INTELLECT": 13,
-   "AGILITY": 6,
-   "STRENGTH": 5,
-   "STAMINA": 14
-  },
-  "requiredLevel": 49,
-  "armor": 221,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
- },
  "11122": {
   "id": 11122,
   "name": {
@@ -982,6 +958,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
   "itemLevel": 58,
+  "spells": [
+   {
+    "en": "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect.",
+    "fr": "Equipé : Les coups en mêlée vous confèrent 1 % de chances de bénéficier de 1 attaque supplémentaire. Les attaques contre les cibles naines ont 3 fois plus de chances d’activer cet effet."
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -989,12 +971,6 @@
      "en": "Blackrock Depths, Emperor Dagran Thaurissan",
      "fr": "Profondeurs de Rochenoire, Empereur Dagran Thaurissan"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect.",
-    "fr": "Equipé : Les coups en mêlée vous confèrent 1 % de chances de bénéficier de 1 attaque supplémentaire. Les attaques contre les cibles naines ont 3 fois plus de chances d’activer cet effet."
    }
   ]
  },
@@ -1020,6 +996,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133439.jpg",
   "itemLevel": 59,
+  "spells": [
+   {
+    "en": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)",
+    "fr": "Utiliser : Rend 63 points de mana toutes les 1 s pendant 10 sec. Cet effet est doublé dans les zones montagneuses. (15 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -1027,12 +1009,6 @@
      "en": "Blackrock Depths, Golem Lord Argelmach",
      "fr": "Profondeurs de Rochenoire, Seigneur golem Argelmach"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)",
-    "fr": "Utiliser : Rend 63 points de mana toutes les 1 s pendant 10 sec. Cet effet est doublé dans les zones montagneuses. (15 min de recharge.)"
    }
   ]
  },
@@ -1107,6 +1083,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133282.jpg",
   "itemLevel": 58,
+  "spells": [
+   {
+    "en": "Use: Reduces the Mana cost of all spells by 150 for 10 sec. (6 Min Cooldown)",
+    "fr": "Utiliser : Réduit de 150 le coût en mana de tous vos sorts pendant 10 sec. (6 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -1114,12 +1096,6 @@
      "en": "Blackrock Depths, Ambassador Flamelash",
      "fr": "Profondeurs de Rochenoire, Ambassadeur Cinglefouet"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Reduces the Mana cost of all spells by 150 for 10 sec. (6 Min Cooldown)",
-    "fr": "Utiliser : Réduit de 150 le coût en mana de tous vos sorts pendant 10 sec. (6 min de recharge.)"
    }
   ]
  },
@@ -2102,7 +2078,8 @@
    "dps": 38.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135166.jpg",
-  "itemLevel": 61
+  "itemLevel": 61,
+  "spellPowerUnknown": true
  },
  "13162": {
   "id": 13162,
@@ -2424,35 +2401,6 @@
    }
   ]
  },
- "13249": {
-  "id": 13249,
-  "name": {
-   "en": "Argent Crusader",
-   "fr": "Croisé d'argent"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 10,
-  "subclassName": {
-   "en": "Staff",
-   "fr": "Bâton"
-  },
-  "stats": {
-   "INTELLECT": 30,
-   "STAMINA": 6,
-   "SPIRIT": 10,
-   "BONUS_STAT_SPELL_DAMAGE_VS_UNDEAD": 11
-  },
-  "weapon": {
-   "min": 94,
-   "max": 142,
-   "speed": 3,
-   "dps": 39.3
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135150.jpg",
-  "itemLevel": 62
- },
  "13252": {
   "id": 13252,
   "name": {
@@ -2729,7 +2677,8 @@
    "dps": 27.7
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg",
-  "itemLevel": 63
+  "itemLevel": 63,
+  "spellPowerUnknown": true
  },
  "13368": {
   "id": 13368,
@@ -2996,6 +2945,29 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
   "itemLevel": 60
  },
+ "13529": {
+  "id": 13529,
+  "name": {
+   "en": "Husk of Nerub'enkan",
+   "fr": "Carcasse de Nerub'enkan"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 10,
+   "DEFENSE_SKILL_RATING": 2,
+   "NATURE_RESISTANCE": 15
+  },
+  "requiredLevel": 56,
+  "armor": 2089,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
+ },
  "13860": {
   "id": 13860,
   "name": {
@@ -3046,6 +3018,7 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133445.jpg",
   "itemLevel": 62,
+  "spellPowerUnknown": true,
   "spells": [
    {
     "en": "Use: Gives 20 additional intellect to party members within 30 yards. (10 Min Cooldown)",
@@ -3250,7 +3223,8 @@
    "dps": 27.2
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
-  "itemLevel": 62
+  "itemLevel": 62,
+  "spellPowerUnknown": true
  },
  "13965": {
   "id": 13965,
@@ -3272,6 +3246,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
   "itemLevel": 63,
+  "spells": [
+   {
+    "en": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)",
+    "fr": "Utiliser : Vous marquez votre cible, ce qui augmente vos chances de coup critique contre elle de 5 % pendant 20 sec. Cet effet est doublé contre les Orcs et les Ogres. (5 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "quest",
@@ -3279,12 +3259,6 @@
      "en": "Upper Blackrock Spire, General Drakkisath",
      "fr": "Sommet du pic Rochenoire, général Drakkisath"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)",
-    "fr": "Utiliser : Vous marquez votre cible, ce qui augmente vos chances de coup critique contre elle de 5 % pendant 20 sec. Cet effet est doublé contre les Orcs et les Ogres. (5 min de recharge.)"
    }
   ]
  },
@@ -3553,6 +3527,12 @@
   ],
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132679.jpg",
+  "spells": [
+   {
+    "en": "Use: Restores 375 to 625 mana. (5 Min Cooldown)",
+    "fr": "Utiliser : Rend 375 à 625 points de mana. (5 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "crafted",
@@ -3560,12 +3540,6 @@
      "en": "Tailoring",
      "fr": "Couture"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Restores 375 to 625 mana. (5 Min Cooldown)",
-    "fr": "Utiliser : Rend 375 à 625 points de mana. (5 min de recharge.)"
    }
   ]
  },
@@ -3595,6 +3569,12 @@
   ],
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132692.jpg",
+  "spells": [
+   {
+    "en": "Use: Heal your pet for 450 to 750. (10 Min Cooldown)",
+    "fr": "Utiliser : Rend 450 à 750 points de vie à votre familier. (10 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "crafted",
@@ -3602,12 +3582,6 @@
      "en": "Tailoring",
      "fr": "Couture"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Heal your pet for 450 to 750. (10 Min Cooldown)",
-    "fr": "Utiliser : Rend 450 à 750 points de vie à votre familier. (10 min de recharge.)"
    }
   ]
  },
@@ -4221,32 +4195,6 @@
   "armor": 370,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132633.jpg",
   "itemLevel": 63
- },
- "16669": {
-  "id": 16669,
-  "name": {
-   "en": "Pauldrons of Elements",
-   "fr": "Espauliers des éléments"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Mail",
-   "fr": "Mailles"
-  },
-  "stats": {
-   "INTELLECT": 15,
-   "STRENGTH": 5,
-   "STAMINA": 14,
-   "SPELL_PENETRATION": 2,
-   "SPIRIT": 6
-  },
-  "requiredLevel": 55,
-  "armor": 266,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg",
-  "itemLevel": 60
  },
  "16674": {
   "id": 16674,
@@ -4977,6 +4925,31 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg"
  },
+ "16734": {
+  "id": 16734,
+  "name": {
+   "en": "Boots of Valor",
+   "fr": "Bottes de vaillance"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "AGILITY": 5,
+   "STRENGTH": 9,
+   "STAMINA": 20,
+   "DEFENSE_SKILL_RATING": 2
+  },
+  "requiredLevel": 54,
+  "armor": 424,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
+  "itemLevel": 59
+ },
  "16737": {
   "id": 16737,
   "name": {
@@ -5664,6 +5637,7 @@
   },
   "itemLevel": 59,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
+  "spellPowerUnknown": true,
   "spells": [
    {
     "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
@@ -5760,7 +5734,8 @@
    "dps": 38.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135145.jpg",
-  "itemLevel": 61
+  "itemLevel": 61,
+  "spellPowerUnknown": true
  },
  "18371": {
   "id": 18371,
@@ -6141,6 +6116,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
   "itemLevel": 62,
+  "spells": [
+   {
+    "en": "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons.",
+    "fr": "Equipé : Augmente les soins et dégâts des sorts de 18 au maximum. Inflige 18 points de dégâts supplémentaires aux démons."
+   }
+  ],
   "sources": [
    {
     "type": "quest",
@@ -6148,12 +6129,6 @@
      "en": "Dire Maul, class book",
      "fr": "Hache-tripes, livre de classe"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons.",
-    "fr": "Equipé : Augmente les soins et dégâts des sorts de 18 au maximum. Inflige 18 points de dégâts supplémentaires aux démons."
    }
   ]
  },
@@ -6263,7 +6238,13 @@
   "classes": [
    2
   ],
-  "uniqueEquipped": true
+  "uniqueEquipped": true,
+  "spells": [
+   {
+    "en": "Equip: Restores 9 Mana per 5 sec in Haunted areas.\r\n\r\n",
+    "fr": "Equipé : Rend 9 points de mana toutes les 5 s dans les zones hantées.\r\n\r\n"
+   }
+  ]
  },
  "18473": {
   "id": 18473,
@@ -6318,7 +6299,8 @@
    "dps": 25
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135657.jpg",
-  "itemLevel": 57
+  "itemLevel": 57,
+  "spellPowerUnknown": true
  },
  "18495": {
   "id": 18495,
@@ -6741,7 +6723,8 @@
    "dps": 40
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
-  "itemLevel": 63
+  "itemLevel": 63,
+  "spellPowerUnknown": true
  },
  "18720": {
   "id": 18720,
@@ -7227,6 +7210,12 @@
   "uniqueEquipped": true,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134484.jpg",
+  "spells": [
+   {
+    "en": "Equip: 3% chance on successful spellcast to increase your Spirit by 150 for 15 sec.",
+    "fr": "Equipé : 3 % de chances lors d’un lancer de sort réussi d’augmenter votre Esprit de 150 pendant 15 sec."
+   }
+  ],
   "sources": [
    {
     "type": "quest",
@@ -7234,12 +7223,6 @@
      "en": "Darkmoon Faire, Beasts Deck",
      "fr": "Foire de Sombrelune, suite de Fauves"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: 3% chance on successful spellcast to increase your Spirit by 150 for 15 sec.",
-    "fr": "Equipé : 3 % de chances lors d’un lancer de sort réussi d’augmenter votre Esprit de 150 pendant 15 sec."
    }
   ]
  },
@@ -7262,6 +7245,12 @@
   "uniqueEquipped": true,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134491.jpg",
+  "spells": [
+   {
+    "en": "Equip: Chance to strike your melee target with lightning for 200 to 300 Nature damage. Deals 2 times as much damage to Aquatic enemies.",
+    "fr": "Equipé : Vous avez une chance de frapper votre cible en mêlée avec la foudre, ce qui lui inflige 200 à 300 points de dégâts de nature. Inflige 2 fois plus de dégâts aux adversaires aquatiques."
+   }
+  ],
   "sources": [
    {
     "type": "quest",
@@ -7269,12 +7258,6 @@
      "en": "Darkmoon Faire, Elementals Deck",
      "fr": "Foire de Sombrelune, suite d'Élémentaires"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Chance to strike your melee target with lightning for 200 to 300 Nature damage. Deals 2 times as much damage to Aquatic enemies.",
-    "fr": "Equipé : Vous avez une chance de frapper votre cible en mêlée avec la foudre, ce qui lui inflige 200 à 300 points de dégâts de nature. Inflige 2 fois plus de dégâts aux adversaires aquatiques."
    }
   ]
  },
@@ -7765,6 +7748,37 @@
   },
   "armor": 195,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132964.jpg"
+ },
+ "20503": {
+  "id": 20503,
+  "name": {
+   "en": "Enamored Water Spirit",
+   "fr": "Esprit de l'eau amoureux"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "MANA_REGENERATION": 4,
+   "FROST_RESISTANCE": 15
+  },
+  "classes": [
+   7
+  ],
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135463.jpg",
+  "itemLevel": 52,
+  "spells": [
+   {
+    "en": "Use: Summons a Mana Spring Totem for 24 sec, restoring 33 Mana every 2 sec to party members within 30 yards. (10 Min Cooldown)",
+    "fr": "Utiliser : Vous invoquez un totem Fontaine de mana pendant 24 sec, ce qui rend 33 points de mana toutes les 2 s aux membres de votre groupe à moins de 30 m. (10 min de recharge.)"
+   }
+  ]
  },
  "20505": {
   "id": 20505,
@@ -8370,6 +8384,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
   "itemLevel": 61,
+  "spells": [
+   {
+    "en": "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs.",
+    "fr": "Equipé : Les attaques en mêlée et à distance ont une chance d’infliger 112 à 168 points de dégâts de feu. Inflige 3 fois plus de dégâts aux cibles orques."
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -8377,12 +8397,6 @@
      "en": "Lower Blackrock Spire, Overlord Wyrmthalak",
      "fr": "Bas du pic Rochenoire, Seigneur Wyrmthalak"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs.",
-    "fr": "Equipé : Les attaques en mêlée et à distance ont une chance d’infliger 112 à 168 points de dégâts de feu. Inflige 3 fois plus de dégâts aux cibles orques."
    }
   ]
  },
@@ -8691,6 +8705,7 @@
   },
   "itemLevel": 64,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135361.jpg",
+  "spellPowerUnknown": true,
   "sources": [
    {
     "type": "crafted",
@@ -9027,6 +9042,12 @@
   "requiredLevel": 60,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134912.jpg",
   "itemLevel": 65,
+  "spells": [
+   {
+    "en": "Equip: Reduces the Rage cost of Maul and Swipe by 2.",
+    "fr": "Equipé : Réduit de 2 le coût en rage des techniques Mutiler et Balayage."
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -9034,12 +9055,6 @@
      "en": "Stratholme, Magistrate Barthilas",
      "fr": "Stratholme, Magistrat Barthilas"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Reduces the Rage cost of Maul and Swipe by 2.",
-    "fr": "Equipé : Réduit de 2 le coût en rage des techniques Mutiler et Balayage."
    }
   ]
  },
@@ -9062,15 +9077,15 @@
   "uniqueEquipped": true,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134919.jpg",
-  "sources": [
-   {
-    "type": "world"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Increases damage done by Chain Lightning and Lightning Bolt by up to 33.",
     "fr": "Equipé : Augmente les dégâts infligés par Chaîne d'éclairs et Eclair de 33 au maximum."
+   }
+  ],
+  "sources": [
+   {
+    "type": "world"
    }
   ]
  },
@@ -9137,15 +9152,15 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134917.jpg",
   "requiredLevel": 60,
   "uniqueEquipped": true,
-  "sources": [
-   {
-    "type": "world"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Increases the melee attack power bonus of your Seal of the Crusader by 48 and the Holy damage increase of your Judgement of the Crusader by 33.",
     "fr": "Equipé : Augmente le bonus de puissance d'attaque en mêlée de votre Sceau du Croisé de 48 et les points de dégâts du Sacré infligés par le Jugement du Croisé de 33."
+   }
+  ],
+  "sources": [
+   {
+    "type": "world"
    }
   ]
  },
@@ -13640,6 +13655,12 @@
   "uniqueEquipped": true,
   "itemLevel": 51,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
+  "spells": [
+   {
+    "en": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
+    "fr": "Equipé : +14 à la puissance d’attaque. Cet effet est triplé dans les forêts et les prairies."
+   }
+  ],
   "sources": [
    {
     "type": "quest",
@@ -13647,12 +13668,6 @@
      "en": "The Hinterlands",
      "fr": "Les Hinterlands"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
-    "fr": "Equipé : +14 à la puissance d’attaque. Cet effet est triplé dans les forêts et les prairies."
    }
   ]
  },
@@ -13677,6 +13692,12 @@
   "uniqueEquipped": true,
   "itemLevel": 51,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+  "spells": [
+   {
+    "en": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
+    "fr": "Equipé : Augmente les dégâts infligés et les soins prodigués par les sorts et effets magiques de 8 au maximum. Cet effet est triplé dans les forêts et les prairies."
+   }
+  ],
   "sources": [
    {
     "type": "quest",
@@ -13684,12 +13705,6 @@
      "en": "The Hinterlands",
      "fr": "Les Hinterlands"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
-    "fr": "Equipé : Augmente les dégâts infligés et les soins prodigués par les sorts et effets magiques de 8 au maximum. Cet effet est triplé dans les forêts et les prairies."
    }
   ]
  },
@@ -14173,16 +14188,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/463485.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Increases the duration of your Insect Swarm ability by 2 sec.",
     "fr": "Equipé : Augmente la durée de votre technique Essaim d’insectes de 2 s."
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -14223,16 +14238,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/1020304.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Your Lightning Bolt ability can now also trigger the Maelstrom Weapon talent, but with a 50% reduced chance.",
     "fr": "Equipé : Votre technique Éclair peut désormais également déclencher le talent Arme du Maelström, mais avec 50 % de chances en moins."
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -14279,16 +14294,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133736.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Increases the damage of your Judgement ability by 4%.",
     "fr": "Equipé : Augmente de 4 % les dégâts infligés par votre technique Jugement."
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -14310,16 +14325,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133743.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Reduces the Mana cost of your Holy Light ability by 5%.",
     "fr": "Equipé : Réduit de 5 % le coût en mana de votre technique Lumière sacrée."
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -14344,16 +14359,16 @@
   "limitCategory": "Unique-Equipped: Undermine Trinkets (1)",
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/3610508.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
     "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -14378,16 +14393,16 @@
   "limitCategory": "Unique-Equipped: Undermine Trinkets (1)",
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/321487.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Use: Increases your critical strike chance with all spells and attacks by 5% for 20 sec or until you deal a non-periodic critical effect. (6 Min Cooldown)",
     "fr": "Utiliser : Augmente vos chances de coup critique des sorts et attaques de 5 % pendant 20 sec ou jusqu’à ce que vous infligiez un effet critique non périodique. (6 min de recharge.)"
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -14413,16 +14428,16 @@
   "limitCategory": "Unique-Equipped: Undermine Trinkets (1)",
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/465877.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Use: Increases Spirit by 72 for 15 sec. (6 Min Cooldown)",
     "fr": "Utiliser : Augmente l’esprit de 72 pendant 15 sec. (6 min de recharge.)"
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -14447,16 +14462,16 @@
   "limitCategory": "Unique-Equipped: Undermine Trinkets (1)",
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)",
     "fr": "Utiliser : Augmente vos chances de bloquer de 8 % pendant 15 sec. Cet effet est doublé dans les bastions et les villes. (6 min de recharge.)"
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -15151,7 +15166,8 @@
    "speed": 1.8,
    "dps": 20.3
   },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135656.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135656.jpg",
+  "spellPowerUnknown": true
  },
  "275711": {
   "id": 275711,
@@ -15266,6 +15282,27 @@
   },
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg"
+ },
+ "275831": {
+  "id": 275831,
+  "name": {
+   "en": "Highfeather Bangle",
+   "fr": "Bracelet hauteplume"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 5,
+   "AGILITY": 12
+  },
+  "itemLevel": 58,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133365.jpg"
  },
  "275837": {
   "id": 275837,
@@ -15648,7 +15685,8 @@
    "dps": 26.2
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133039.jpg",
-  "itemLevel": 60
+  "itemLevel": 60,
+  "spellPowerUnknown": true
  },
  "276419": {
   "id": 276419,
@@ -15711,36 +15749,13 @@
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135291.jpg",
   "itemLevel": 65,
+  "spellPowerUnknown": true,
   "spells": [
    {
     "en": "Equip: Melee attacks have a 15% chance to grant a Clearcasting state, reducing the mana cost of your next damage spell by 100%.",
     "fr": "Equipé : Les attaques en mêlée ont 15 % de chances de conférer un état d’Idées claires, réduisant le coût en mana de votre prochain sort de dégâts de 100 %."
    }
   ]
- },
- "276739": {
-  "id": 276739,
-  "name": {
-   "en": "Cutthroat Chestguard",
-   "fr": "Corselet de coupe-gorge"
-  },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Mail",
-   "fr": "Mailles"
-  },
-  "stats": {
-   "STAMINA": 20,
-   "HIT_RATING": 10,
-   "ATTACK_POWER": 32
-  },
-  "requiredLevel": 49,
-  "armor": 322,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
-  "itemLevel": 54
  },
  "276741": {
   "id": 276741,
@@ -16169,7 +16184,8 @@
   "stats": {
    "STAMINA": 6,
    "HIT_RATING": 11,
-   "BONUS_STAT_SPELL_DAMAGE_VS_DEMON": 26
+   "BONUS_STAT_SPELL_DAMAGE_VS_DEMON": 26,
+   "SPELL_POWER": 98
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957629.jpg",
   "sources": [
@@ -16186,13 +16202,7 @@
    "max": 116,
    "speed": 2.6,
    "dps": 34.2
-  },
-  "spells": [
-   {
-    "en": "Equip: Increases damage and healing done by magical spells and effects by up to 98.",
-    "fr": "Equip: Increases damage and healing done by magical spells and effects by up to 98."
-   }
-  ]
+  }
  },
  "278210": {
   "id": 278210,
@@ -16650,17 +16660,18 @@
    "dps": 34.1
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135689.jpg",
+  "spellPowerUnknown": true,
+  "spells": [
+   {
+    "en": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects while in Snowy areas.",
+    "fr": "Equipé : Augmente les soins prodigués d’un maximum de 18 et les dégâts infligés d’un maximum de 6 pour tous les sorts et effets magiques lorsque vous vous trouvez dans une zone enneigée."
+   }
+  ],
   "sources": [
    {
     "type": "raid",
     "raid": "hyjal-summit",
     "boss": "elder-minderel"
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects while in Snowy areas.",
-    "fr": "Equipé : Augmente les soins prodigués d’un maximum de 18 et les dégâts infligés d’un maximum de 6 pour tous les sorts et effets magiques lorsque vous vous trouvez dans une zone enneigée."
    }
   ]
  },
@@ -17846,7 +17857,8 @@
    }
   ],
   "itemLevel": 70,
-  "requiredLevel": 60
+  "requiredLevel": 60,
+  "statsUnknown": true
  },
  "278280": {
   "id": 278280,
@@ -20014,7 +20026,8 @@
    }
   ],
   "itemLevel": 68,
-  "requiredLevel": 60
+  "requiredLevel": 60,
+  "statsUnknown": true
  },
  "278441": {
   "id": 278441,
@@ -20446,6 +20459,7 @@
    "dps": 34.1
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957585.jpg",
+  "spellPowerUnknown": true,
   "sources": [
    {
     "type": "raid",
@@ -22764,7 +22778,9 @@
   "stats": {
    "INTELLECT": 32,
    "STAMINA": 24,
-   "CRIT_RATING": 21
+   "CRIT_RATING": 21,
+   "SPELL_HEALING_DONE": 184,
+   "SPELL_DAMAGE_DONE": 61
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816758.jpg",
   "sources": [
@@ -22781,13 +22797,7 @@
    "max": 198,
    "speed": 3.3,
    "dps": 49.8
-  },
-  "spells": [
-   {
-    "en": "Equip: Increases healing done by up to 184 and damage done by up to 61 for all magical spells and effects.",
-    "fr": "Equip: Increases healing done by up to 184 and damage done by up to 61 for all magical spells and effects."
-   }
-  ]
+  }
  },
  "278666": {
   "id": 278666,
@@ -22869,7 +22879,8 @@
    "INTELLECT": 8,
    "STAMINA": 8,
    "SPELL_PENETRATION": 3,
-   "BONUS_STAT_SPELL_DAMAGE_VS_BEAST": 19
+   "BONUS_STAT_SPELL_DAMAGE_VS_BEAST": 19,
+   "SPELL_POWER": 98
   },
   "requiredLevel": 60,
   "weapon": {
@@ -24003,7 +24014,8 @@
    }
   ],
   "itemLevel": 65,
-  "requiredLevel": 60
+  "requiredLevel": 60,
+  "statsUnknown": true
  },
  "278964": {
   "id": 278964,
@@ -24998,6 +25010,12 @@
   "stats": {},
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/236162.jpg",
   "requiredLevel": 60,
+  "spells": [
+   {
+    "en": "Equip: Reduces the cooldown of your Swiftmend spell by 3 sec.",
+    "fr": "Equipé : Réduit le temps de recharge de votre sort Prompte guérison de 3 s."
+   }
+  ],
   "sources": [
    {
     "type": "crafted",
@@ -25005,12 +25023,6 @@
      "en": "Enchanting",
      "fr": "Enchantement"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Reduces the cooldown of your Swiftmend spell by 3 sec.",
-    "fr": "Equipé : Réduit le temps de recharge de votre sort Prompte guérison de 3 s."
    }
   ]
  },
@@ -30048,7 +30060,8 @@
    "dps": 26.4
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
-  "itemLevel": 60
+  "itemLevel": 60,
+  "spellPowerUnknown": true
  },
  "287040": {
   "id": 287040,

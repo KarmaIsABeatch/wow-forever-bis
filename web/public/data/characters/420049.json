@@ -267,15 +267,6 @@
    "isBis": true
   },
   {
-   "itemId": 278913,
-   "slot": "neck",
-   "gain": null,
-   "replaces": [
-    13960
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278505,
    "slot": "wrist",
    "gain": null,
@@ -285,11 +276,11 @@
    "isBis": true
   },
   {
-   "itemId": 280965,
-   "slot": "hands",
+   "itemId": 278913,
+   "slot": "neck",
    "gain": null,
    "replaces": [
-    278430
+    13960
    ],
    "isBis": true
   },
@@ -299,6 +290,15 @@
    "gain": null,
    "replaces": [
     16694
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280965,
+   "slot": "hands",
+   "gain": null,
+   "replaces": [
+    278430
    ],
    "isBis": true
   },
@@ -338,25 +338,6 @@
     1713
    ],
    "isBis": true
-  },
-  {
-   "itemId": 278551,
-   "slot": "weapons",
-   "gain": 32,
-   "replaces": [
-    278223
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278229,
-   "slot": "weapons",
-   "gain": 12.3,
-   "replaces": [
-    278223,
-    278405
-   ],
-   "isBis": false
   },
   {
    "itemId": 252561,
@@ -422,20 +403,20 @@
    "isBis": false
   },
   {
-   "itemId": 272438,
-   "slot": "trinket",
-   "gain": 1.9,
-   "replaces": [
-    1713
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 272413,
    "slot": "back",
    "gain": 1.9,
    "replaces": [
     275711
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272438,
+   "slot": "trinket",
+   "gain": 1.9,
+   "replaces": [
+    1713
    ],
    "isBis": false
   },
@@ -521,15 +502,6 @@
    "isBis": false
   },
   {
-   "itemId": 280967,
-   "slot": "feet",
-   "gain": 0.8,
-   "replaces": [
-    226781
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 276744,
    "slot": "trinket",
    "gain": 0.7,
@@ -548,29 +520,11 @@
    "isBis": false
   },
   {
-   "itemId": 13360,
-   "slot": "weapons",
-   "gain": 0.5,
-   "replaces": [
-    278223
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278453,
    "slot": "neck",
    "gain": 0.2,
    "replaces": [
     13960
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 18491,
-   "slot": "weapons",
-   "gain": 0.1,
-   "replaces": [
-    278223
    ],
    "isBis": false
   },

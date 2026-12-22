@@ -31,6 +31,8 @@ export interface BlizzardClientOptions {
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+/** A request that hangs counts as failed. */
+const TIMEOUT_MS = 30_000;
 
 export class BlizzardClient {
   readonly region: Region;
@@ -76,6 +78,7 @@ export class BlizzardClient {
         "Content-Type": "application/x-www-form-urlencoded",
       },
       body: "grant_type=client_credentials",
+      signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     if (!res.ok) {
       throw new Error(`OAuth token request failed: HTTP ${res.status} ${await res.text()}`);
@@ -97,7 +100,7 @@ export class BlizzardClient {
    * GET an API path. `locale` undefined = Blizzard returns every locale in
    * localized fields (e.g. name: { en_GB: "...", fr_FR: "..." }), which is what
    * we want for an EN/FR site.
-   * Never throws on 404/4xx: returns { ok: false, data: null }.
+   * Never throws on 404/4xx or when nothing answers (status 0): returns { ok: false, data: null }.
    */
   async get<T = unknown>(
     path: string,
@@ -125,13 +128,13 @@ export class BlizzardClient {
       this.requestCount++;
       let res: Response;
       try {
-        res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
-      } catch (err) {
+        res = await fetch(url, { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(TIMEOUT_MS) });
+      } catch {
         if (attempt < this.maxRetries) {
           await sleep(500 * 2 ** attempt);
           continue;
         }
-        throw err;
+        return { status: 0, ok: false, data: null, url: redact(url) };
       }
       if (res.status === 401 && attempt < this.maxRetries) {
         this.token = null; // token expired: fetch a new one

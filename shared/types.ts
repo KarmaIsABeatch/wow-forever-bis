@@ -64,6 +64,8 @@ export interface Item {
   sources?: ItemSource[];
   /** True when we only know the name and slot: it can't be scored yet. */
   statsUnknown?: boolean;
+  /** True for a caster's weapon read from Blizzard alone: its answers never give a weapon's spell power. */
+  spellPowerUnknown?: boolean;
 }
 
 /** An item in the sync's own catalog (data/catalog.json). */
@@ -120,7 +122,7 @@ export interface WornItem {
 export interface UpgradeEntry {
   itemId: number;
   slot: SlotGroup;
-  /** How much better the whole gear gets, in %; null when the item's stats aren't known yet. */
+  /** How much better the whole gear gets, in %; null when it can't be told (see Candidate). */
   gain: number | null;
   /** Item id(s) it would replace. */
   replaces: number[];
@@ -183,6 +185,8 @@ export interface CharacterData {
   avatar?: string;
   gear: WornItem[];
   bis: BisSlot[];
+  /** They wear the gear of another spec than their talents: no gains. */
+  otherSpecGear?: boolean;
   /** Average item level of worn items whose level is known. */
   ilvl: number | null;
   /** BiS pieces first, then the best upgrades of each slot. */
@@ -236,6 +240,10 @@ export interface LootEntry {
 export interface Candidate {
   /** Character id. */
   c: number;
+  /**
+   * How much better their whole gear gets, in %. Null when it can't be told: the item's stats or the spell power
+   * of a weapon aren't known, an off-hand needs another weapon first, or they wear the gear of another spec.
+   */
   gain: number | null;
   bis: boolean;
   /** For a tier token: the piece this raider would take. */

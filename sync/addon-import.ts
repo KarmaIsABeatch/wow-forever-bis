@@ -4,6 +4,7 @@
  * Forever raid loot that Blizzard's web API lacks.
  */
 import type { CatalogItem, L10n, Quality } from "../shared/types.js";
+import { slotGroupOf } from "../shared/gamedata.js";
 import { normalizeStatType, parseEquipText } from "./catalog.js";
 import { buildLoot, type AtlasRaid, type AtlasTierSet, type LootConfig } from "./atlasloot.js";
 
@@ -219,6 +220,8 @@ export function readAddonExport(src: string, englishNames: Record<number, string
     if (spells.length) item.spells = spells.map((s) => ({ en: s.en || s.fr, fr: s.fr || s.en }));
     if (classes?.length) item.classes = classes;
     if (lines.some((l) => /^Unique/i.test(l))) item.uniqueEquipped = true;
+    // Nothing but a name, e.g. some relics: we can't say what it brings
+    if (slotGroupOf(inventoryType) && !Object.keys(stats).length && !armor && !dps && !spells.length) item.statsUnknown = true;
     items.set(id, item);
   }
   const result: AddonExport = { locale, finishedAt: Number(db.finishedAt) || undefined, items };
