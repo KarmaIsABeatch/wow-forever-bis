@@ -1,13 +1,14 @@
 /**
- * The gear as in the game, two columns of slots. Choosing a slot shows what is worn, the BiS piece and where
- * it drops, other upgrades, and what top players wear there: beside the slots, or under the slot on a phone.
+ * The gear as in the game: the raider between two columns of slots. Choosing a slot shows what is worn, the BiS
+ * piece and where it drops, other upgrades, and what top players wear there: in the raider's place, or under the
+ * slot on a phone.
  */
-import { useMemo, type ReactNode } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { useData } from "../../data";
 import { useI18n } from "../../i18n";
 import { href, setQuery, useRoute } from "../../router";
 import { findBoss, useSite } from "../../site";
-import { BisMark, Gain, IconClose, ItemIcon, ItemLink, ItemMini, Sources, Star, useDate, useMedia, useStatName } from "../../ui";
+import { BisMark, fullName, Gain, IconClose, ItemIcon, ItemLink, ItemMini, Sources, Star, useDate, useMedia, useStatName } from "../../ui";
 import { qualityColor } from "../../../../shared/colors";
 import { othersFor, statDiff, topFor } from "../../../../shared/compare";
 import { needsOneHander, targetsFor } from "../../../../shared/demand";
@@ -23,11 +24,11 @@ export function Gear({ character }: { character: CharacterData }) {
   const beside = useMedia("(width >= 64rem)");
   const slot = [...LEFT, ...RIGHT].find((s) => s === query.get("slot")) ?? null;
   const choose = (s: EquipSlot | null) => setQuery({ slot: s });
-  const column = (slots: EquipSlot[]) => (
+  const column = (slots: EquipSlot[], mirrored = false) => (
     <ul className="rows">
       {slots.map((s) => (
         <li key={s}>
-          <SlotRow character={character} slot={s} open={s === slot} onOpen={() => choose(s === slot ? null : s)} />
+          <SlotRow character={character} slot={s} open={s === slot} onOpen={() => choose(s === slot ? null : s)} mirrored={mirrored} />
           {s === slot && !beside ? <div className="well -mx-2 mb-3 p-4 pt-3"><SlotDetail character={character} slot={s} /></div> : null}
         </li>
       ))}
@@ -36,22 +37,40 @@ export function Gear({ character }: { character: CharacterData }) {
   return (
     <section className="mt-10">
       <h2 className="text-heading">{t("gear.title")}</h2>
-      <p className="mt-1 max-w-prose text-dim">{t("gear.how")}</p>
-      <div className="mt-4 grid items-start gap-x-8 gap-y-10 lg:grid-cols-[minmax(0,1fr)_21rem]">
-        <div className="grid gap-x-8 xl:grid-cols-2">
-          {column(LEFT)}
-          {column(RIGHT)}
+      <p className="mt-1 max-w-[85ch] text-dim">{t("gear.how")}</p>
+      <div className="mt-4 grid items-start gap-x-6 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_20rem_minmax(0,1fr)]">
+        {column(LEFT)}
+        <div className="xl:col-start-3 xl:row-start-1">{column(RIGHT, true)}</div>
+        <div className="max-lg:mt-8 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 xl:row-span-1">
+          {beside && slot ? (
+            <div className="well max-h-[calc(100dvh-3rem)] overflow-y-auto p-5">
+              <button type="button" aria-label={t("gear.close")} className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded text-dim hover:text-ink" onClick={() => choose(null)}>
+                <IconClose />
+              </button>
+              <SlotDetail character={character} slot={slot} />
+            </div>
+          ) : (
+            <div className="space-y-6">
+              {/* A large picture, and a long way down to the slots: not on a phone */}
+              {beside ? <Stage character={character} /> : null}
+              <Targets character={character} />
+            </div>
+          )}
         </div>
-        {beside && slot ? (
-          <div className="well sticky top-6 max-h-[calc(100dvh-3rem)] overflow-y-auto p-5">
-            <button type="button" aria-label={t("gear.close")} className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded text-dim hover:text-ink" onClick={() => choose(null)}>
-              <IconClose />
-            </button>
-            <SlotDetail character={character} slot={slot} />
-          </div>
-        ) : <Targets character={character} />}
       </div>
     </section>
+  );
+}
+
+/** The raider as they stand in the game, in front of Mount Hyjal. */
+function Stage({ character }: { character: CharacterData }) {
+  const { t } = useI18n();
+  const [broken, setBroken] = useState(false);
+  if (!character.picture || broken) return null;
+  return (
+    <div data-stage className="stage well">
+      <img src={character.picture} alt={t("gear.picture", { name: fullName(character) })} decoding="async" onError={() => setBroken(true)} />
+    </div>
   );
 }
 
@@ -74,7 +93,8 @@ function useSlot(character: CharacterData, slot: EquipSlot) {
   };
 }
 
-function SlotRow({ character, slot, open, onOpen }: { character: CharacterData; slot: EquipSlot; open: boolean; onOpen: () => void }) {
+/** `mirrored`: the right side of the character, where there is room for both: its icons on the outside too. */
+function SlotRow({ character, slot, open, onOpen, mirrored }: { character: CharacterData; slot: EquipSlot; open: boolean; onOpen: () => void; mirrored: boolean }) {
   const { t, pick } = useI18n();
   const { items } = useSite();
   const { worn, item, done, target, wish } = useSlot(character, slot);
@@ -84,7 +104,7 @@ function SlotRow({ character, slot, open, onOpen }: { character: CharacterData; 
       type="button"
       data-slot={slot}
       aria-expanded={open}
-      className={`-mx-2 flex min-h-15 w-[calc(100%+1rem)] items-center gap-3 px-2 py-2 text-left rounded hover:bg-panel-2 ${open ? "bg-panel-2 shadow-[inset_0_0_0_1px_var(--color-gold)]" : ""}`}
+      className={`-mx-2 flex min-h-15 w-[calc(100%+1rem)] items-center gap-3 px-2 py-2 text-left rounded hover:bg-panel-2 ${mirrored ? "xl:flex-row-reverse xl:text-right" : ""} ${open ? "bg-panel-2 shadow-[inset_0_0_0_1px_var(--color-gold)]" : ""}`}
       onClick={onOpen}
     >
       <ItemIcon item={item} size={44} />
@@ -92,7 +112,7 @@ function SlotRow({ character, slot, open, onOpen }: { character: CharacterData; 
         <span className="line-clamp-2 font-medium" style={{ color: item ? qualityColor(item.quality) : "var(--color-dim)" }}>
           {item ? pick(item.name) : worn ? t("item.number", { n: String(worn.itemId) }) : t("gear.empty")}
         </span>
-        <span className="flex flex-wrap items-baseline gap-x-2.5 text-[0.875rem] text-dim">
+        <span className={`flex flex-wrap items-baseline gap-x-2.5 text-[0.875rem] text-dim ${mirrored ? "xl:justify-end" : ""}`}>
           <span>{t(slotKey(slot))}{item?.itemLevel ? `, ${item.itemLevel}` : ""}</span>
           {wish && (wish.gain ?? 0) > 0 ? <Gain value={wish.gain} /> : null}
         </span>

@@ -28,7 +28,7 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 - What the parse site knew about reports, rankings and consumables is in the CLAUDE.md of `623d8c4`.
 
 ## How it works
-1. `sync/fetch.ts`: roster → each raider's equipment, talents, portrait → `data/raiders.json` (what Blizzard answered), items into `data/catalog.json`. `sync/index.ts` orders the steps; `--offline` skips every API.
+1. `sync/fetch.ts`: roster → each raider's equipment, talents, portrait and full-length picture (`main-raw`) → `data/raiders.json` (what Blizzard answered), items into `data/catalog.json`. `sync/index.ts` orders the steps; `--offline` skips every API.
 2. `sync/build.ts` `buildSite()` is **pure**: caches + config in, site files out, `notes` for the officers (by character id, never by name; shown as "To check" warnings on the run). `sync/upgrades.ts` scores (BiS, gains, caps, who can wear what), `sync/specs.ts` picks the spec (with dual specialization, which 44 of 53 raiders have: the active setup, unless the gear is clearly made for the other one, `chooseSetup`), `sync/history.ts` remembers when an item was first seen (news).
 3. Output in `web/public/data/`: `roster`, `characters/<id>`, `items`, `loot` (boss → items), `demand` (item → who wants it in order, who wears it), `bis`, `top-gear`, `news`, `meta`.
 - **BiS** = `config/bis/<spec>.json` (28 specs, copied from Icy Veins with date and link; re-read every day by a scheduled Claude task that follows `docs/bis-refresh.md`); our score only fills open slots. **Gain** = score difference over the score of the whole gear, in %. Order for an item: BiS first, then gain; when stats aren't known, the lowest item level worn in the slot.
@@ -43,8 +43,10 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 
 ## The site (`web/`, Vite + React + Tailwind v4)
 - Hash router (`web/src/router.ts`): `#/`, `#/raiders`, `#/character/<id>`, `#/loot[/<raid>[/<boss>]]`, `#/item/<id>`, `#/bis[/<spec>]`. State that matters is in the address (`?slot=`, `?role=`, `?list=`); old links must keep working, unknown ones get a clear message.
-- `web/src/site.tsx` loads the shared files once; `web/src/ui/` has the pieces used everywhere; what can be computed is in `shared/` with tests (`demand`, `lists`, `compare`, `search`, `sky`).
-- Look: a night sky. Colours are tokens in `styles.css`, mirrored in `shared/colors.ts` (a test keeps them equal and readable). The moon's warm white (`moon`) means **best in slot** and nothing else; `moonwell` = what you can act on. Items are square with their quality colour, raiders round with their class colour.
+- `web/src/site.tsx` loads the shared files once; `web/src/ui/` has the pieces used everywhere; what can be computed is in `shared/` with tests (`demand`, `lists`, `compare`, `search`, `raid`).
+- Look: World of Warcraft: Forever as its own interface has looked since 2004 (the owner's wish: closer to the game, no "Minuit" theme). One page is one window: `.window` (bronze frame, `art/frame.svg`), `TitleBar` with a round `medallion` on the corner, `well` for a recess, `parchment` for a quest. Behind the windows, `.world`: Mount Hyjal, painted by `scripts/paint.cjs`. **Never a logo, picture or texture made by Blizzard**, apart from the icons and portraits its API gives.
+- Red buttons and gold titles as in the game. The gold star (`Star`, `BisMark`) means **best in slot** and nothing else. `XpBar` = the way to a full BiS set, `Meter` = BiS pieces per boss (a damage meter), raid frames on the home page (`shared/raid.ts`; the bar is the item level between the guild's lowest and highest).
+- Colours are tokens in `styles.css`, mirrored in `shared/colors.ts` (a test keeps them equal and readable). Items are square with their quality colour, raiders round with their class colour. The site is called "Forever BiS" (`SITE`), the guild stands under it as over a character's head: `<Minuit>`.
 - We only see what people wear: write "worn", never "owned". No all-caps labels, no middle dots, no arrows in texts.
 - 44 px touch targets on phones (class `tap` widens what answers a finger; `check-pages` measures every link), nothing by hover only, no sideways scroll at 360 px, contrast 4.5:1.
 
@@ -59,4 +61,5 @@ The site is **bilingual EN/FR**: every UI string lives in `i18n/en.json` + `i18n
 - `npm run sync`: everything from the APIs (reads `.env` if present). `npm run rebuild`: the site's data from the caches, offline.
 - `npm test`, `npm run typecheck`, `npm run build`, `npm run dev`.
 - `npm run check-pages`: every page in a real browser at 360/768/1280 px in both languages, on `npx vite preview --port 4173` (`ONLY=loot,item` for some routes).
+- `node scripts/paint.cjs`: paints the site's own pictures again (`web/src/art/`).
 - `npm run import-atlasloot -- <addon folder>`, `npm run bis-ids`, `npm run spike` (Blizzard API test, `TEST_CHAR_NAME`/`TEST_CHAR_SURNAME`), `npm run wcl-spike`.

@@ -34,7 +34,7 @@ const onItem = async (page) => {
 
 /**
  * route: hash route; {names} are filled from the site's data (see `known`); a check is left out when there is none.
- * page: expected data-page. expect: selectors that must appear. me: the character chosen in this browser.
+ * page: expected data-page. expect: selectors that must appear (wide: on a large screen). me: the character chosen in this browser.
  * click / keys / act + expectAfter / gone: one interaction, what it must show, what must no longer be there.
  * change: [file, (data) => data], another answer for one of the site's files. breaks: script errors are expected.
  */
@@ -47,6 +47,7 @@ const CHECKS = [
   { route: "#/raiders?role=healer&sort=bis", page: "raiders", expect: ["[href^='#/character/']"] },
   { route: "#/raiders?name=zzzz", page: "raiders", expect: ["[data-empty] button"] },
   { route: "#/character/{raider}", page: "character", expect: ["[data-slot=head]", "[data-targets]"], click: "[data-slot=head]", expectAfter: ["[data-slot-detail=head] [href^='#/item/']"] },
+  { route: "#/character/{pictured}", page: "character", expect: [], wide: ["[data-stage] img"] },
   { route: "#/character/{raider}?slot=trinket_1", page: "character", expect: ["[data-slot-detail=trinket_1]"] },
   { route: "#/character/{dualSpec}", page: "character", expect: ["[data-second-spec] a[href^='#/bis/']"] },
   { route: "#/character/{raider}", page: "character", change: ["characters/{raider}.json", (c) => ({ ...c, otherSpecGear: true })], expect: ["[data-other-spec]"] },
@@ -95,7 +96,7 @@ async function known() {
   return {
     raider: roster[0].id, raiderName: roster[0].name, spec: roster[0].specKey, raid: raid.id, boss: boss.id,
     drop: boss.items.find((e) => wanted(e) && !e.tokenFor).itemId,
-    dualSpec: characters.find((c) => c.otherSpec)?.id,
+    dualSpec: characters.find((c) => c.otherSpec)?.id, pictured: characters.find((c) => c.picture)?.id,
     // A drop so new that nobody knows its stats
     newDrop: fresh?.id, newBoss: fresh?.at,
     noSpellPower: Object.values(items).find((i) => i.spellPowerUnknown)?.id,
@@ -169,7 +170,7 @@ async function visit(context, check, width) {
   try {
     await page.goto(new URL(check.route, BASE).href);
     await page.waitForSelector(check.page && !check.breaks ? `[data-page="${check.page}"]` : "main > *", { timeout: WAIT });
-    for (const sel of check.expect) await need(sel, `missing ${sel}`);
+    for (const sel of [...check.expect, ...(width >= DESKTOP ? (check.wide ?? []) : [])]) await need(sel, `missing ${sel}`);
     if (check.click) await page.click(check.click, { timeout: WAIT }).catch(() => problems.push(`cannot click ${check.click}`));
     for (const keys of check.keys ?? []) await page.keyboard.type(keys);
     await check.act?.(page);

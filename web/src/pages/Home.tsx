@@ -123,7 +123,7 @@ function Pick({ gone, onPick }: { gone: boolean; onPick: (id: number) => void })
   }));
   return (
     <section data-me="pick" className="window parchment">
-      <div className="window-body flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-8">
+      <div className="window-body flex flex-col gap-5 py-6 sm:flex-row sm:items-center sm:gap-8">
         <div className="flex flex-1 items-center gap-4">
           <Quest size={60} />
           <div className="max-w-prose">

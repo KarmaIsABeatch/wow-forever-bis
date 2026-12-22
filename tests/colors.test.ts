@@ -5,6 +5,8 @@ import { classColor, contrastRatio, frameColors, mix, qualityColor, THEME } from
 import { CLASSES } from "../shared/gamedata.js";
 
 const SURFACES = ["ground", "panel", "panel2"] as const;
+/** The bars of styles.css shine on their upper half: where the first line of text stands, a tenth of white lies on them. */
+const shining = (bar: string) => mix("#ffffff", bar, 0.1);
 const reads = (name: string, text: string, surface: string, least = 4.5) => {
   const ratio = contrastRatio(text, surface);
   assert.ok(ratio >= least, `${name}: ${ratio.toFixed(2)}:1`);
@@ -24,7 +26,7 @@ test("text tokens stay readable on every surface", () => {
 });
 
 test("what lies on a bar, a button or parchment reads too, and the edge of a field shows", () => {
-  for (const bar of ["xp", "meter", "skill", "done"] as const) reads(`ink on ${bar}`, THEME.ink, THEME[bar]);
+  for (const bar of ["xp", "meter", "skill", "done"] as const) reads(`ink on ${bar}`, THEME.ink, shining(THEME[bar]));
   reads("gold on a button", THEME.gold, THEME.button);
   reads("quill on parchment", THEME.quill, THEME.parchment, 7);
   for (const surface of SURFACES) reads(`bronze on ${surface}`, THEME.bronze, THEME[surface], 3);
@@ -42,7 +44,7 @@ test("raiders in their class colour and items in their quality colour read on ev
 test("a raid frame keeps its class's hue, and white reads on its full and its empty part", () => {
   for (const id of Object.keys(CLASSES)) {
     const { full, empty } = frameColors(Number(id));
-    reads(`class ${id}, full`, "#ffffff", full);
+    reads(`class ${id}, full`, "#ffffff", shining(full));
     reads(`class ${id}, empty`, "#ffffff", empty);
     assert.ok(contrastRatio(full, empty) >= 1.5, `class ${id}: the two parts look alike`);
   }

@@ -193,6 +193,8 @@ export interface CharacterData {
   /** Talents that changed the weights (English names, e.g. "Careful Aim"). */
   talentAdjust?: string[];
   avatar?: string;
+  /** From head to foot, on nothing. */
+  picture?: string;
   gear: WornItem[];
   bis: BisSlot[];
   /** They wear the gear of another spec than their talents: no gains. */

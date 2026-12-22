@@ -112,7 +112,7 @@ function Logo() {
 function SideMenu({ current, onSearch }: { current: string; onSearch: () => void }) {
   const { t } = useI18n();
   return (
-    <div data-nav="side" className="sticky top-0 -mx-4 hidden h-dvh overflow-y-auto px-6 py-10 lg:block">
+    <div data-nav="side" className="sticky top-0 z-10 -mx-4 hidden h-dvh overflow-y-auto px-6 py-10 lg:block">
       <div className="window flex flex-col gap-4 px-3 pb-3 pt-4 lg:shadow-[0_6px_14px_rgb(0_0_0/0.5)]">
         <div className="text-center"><Logo /></div>
         <button type="button" className="field flex items-center gap-2.5 text-dim hover:text-ink" onClick={onSearch}>

@@ -233,7 +233,7 @@ function computeRaider(r: RaiderInput, input: BuildInput, pool: CatalogItem[]): 
     specKey, specSource, talentPoints: setup.talentPoints, ...(otherSpec ? { otherSpec } : {}),
     ...(caps.status.length ? { caps: caps.status } : {}),
     ...(applied.length ? { talentAdjust: applied } : {}),
-    ...(r.avatar ? { avatar: r.avatar } : {}),
+    ...(r.avatar ? { avatar: r.avatar } : {}), ...(r.picture ? { picture: r.picture } : {}),
     gear: r.gear, bis, ...(otherSpecGear ? { otherSpecGear } : {}), ilvl: levels.length ? round1(levels.reduce((a, b) => a + b, 0) / levels.length) : null,
     wishlist: computeWishlist(ctx, pool, bis, lookup, share, undefined, score),
     updatedAt: r.updatedAt, stale: r.stale,

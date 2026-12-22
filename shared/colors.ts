@@ -25,7 +25,7 @@ export const THEME = {
   xp: "#6d2b9c",
   meter: "#6e5212",
   skill: "#27418f",
-  done: "#1f6b2a",
+  done: "#1b6126",
   tooltip: "#0c0e20",
   parchment: "#dcc595",
   quill: "#2b1a0a",
@@ -79,10 +79,10 @@ export function contrastRatio(a: string, b: string): number {
   return (hi + 0.05) / (lo + 0.05);
 }
 
-/** A raid frame's bar in the class colour, as bright as white text on it allows, and what is left of the bar. */
+/** A raid frame's bar in the class colour, as bright as white text on its shine allows, and what is left of the bar. */
 export function frameColors(classId: number): { full: string; empty: string } {
   const color = classColor(classId);
   let alpha = 0.74;
-  while (contrastRatio("#ffffff", mix(color, "#000000", alpha)) < 5) alpha -= 0.02;
+  while (contrastRatio("#ffffff", mix("#ffffff", mix(color, "#000000", alpha), 0.1)) < 4.6) alpha -= 0.02;
   return { full: mix(color, "#000000", alpha), empty: mix(color, THEME.ground, 0.12) };
 }
