@@ -83,6 +83,8 @@ export function buildSite(input: BuildInput): BuildOutput {
   for (const g of Object.values(guides)) for (const id of guideItemIds(g)) wanted.add(id);
   for (const c of characters) for (const w of c.wishlist) wanted.add(w.itemId);
   const demand: DemandFile = {};
+  /** An empty slot comes before everything, an item whose level nobody knows after. */
+  const wornLevel = (w: Candidate) => (w.replaces.length ? Math.min(...w.replaces.map((id) => item(id)?.itemLevel ?? 999)) : 0);
   for (const id of wanted) {
     const want: Candidate[] = [];
     for (const c of computed) {
@@ -90,7 +92,8 @@ export function buildSite(input: BuildInput): BuildOutput {
       const best = bestOption(c, options.map(item).filter((x): x is CatalogItem => !!x));
       if (best) want.push(tokens[id] ? { ...best.candidate, piece: best.id } : best.candidate);
     }
-    if (want.length) demand[id] = { want: want.sort(byPriority), worn: [] };
+    // Equal, or stats not known yet: who wears the lowest item level there first
+    if (want.length) demand[id] = { want: want.sort((a, b) => byPriority(a, b) || wornLevel(a) - wornLevel(b)), worn: [] };
   }
   for (const c of characters) {
     for (const g of c.gear) {
@@ -205,7 +208,7 @@ function computeRaider(r: RaiderInput, input: BuildInput, pool: CatalogItem[]): 
   const ctx: CharContext = {
     classId: r.classId, level: r.level, specKey, weights, bonus: input.bonus, equipped, caps: caps.states, shield: !!spec?.shield,
     // The guide's items, and what top players wear, are fine whatever their armor type
-    offTypeOk: new Set([...guideItemIds(guide), ...popularItems(topGear.specs[specKey], 0.1)]),
+    provenOk: new Set([...guideItemIds(guide), ...popularItems(topGear.specs[specKey], 0.1)]),
   };
   const score = makeScorer(ctx);
   const total = (Object.entries(equipped) as [EquipSlot, CatalogItem][]).reduce((n, [slot, it]) => n + score(it, slot === "off_hand"), 0);

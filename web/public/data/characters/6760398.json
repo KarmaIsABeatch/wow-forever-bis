@@ -268,6 +268,15 @@
    "isBis": true
   },
   {
+   "itemId": 17068,
+   "slot": "weapons",
+   "gain": 6.1,
+   "replaces": [
+    12940
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 280879,
    "slot": "chest",
    "gain": 2.4,
@@ -385,13 +394,6 @@
    "isBis": true
   },
   {
-   "itemId": 17068,
-   "slot": "weapons",
-   "gain": null,
-   "replaces": [],
-   "isBis": true
-  },
-  {
    "itemId": 11815,
    "slot": "trinket",
    "gain": -0.4,
@@ -431,6 +433,15 @@
    "itemId": 278224,
    "slot": "weapons",
    "gain": 7.5,
+   "replaces": [
+    12940
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278227,
+   "slot": "weapons",
+   "gain": 6.8,
    "replaces": [
     12940
    ],
@@ -550,15 +561,6 @@
    "gain": 1.6,
    "replaces": [
     272408
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 13368,
-   "slot": "weapons",
-   "gain": 1.5,
-   "replaces": [
-    12939
    ],
    "isBis": false
   },

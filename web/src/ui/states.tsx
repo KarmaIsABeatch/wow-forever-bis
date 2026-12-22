@@ -29,11 +29,11 @@ export function useTitle(title?: string) {
   }, [title]);
 }
 
-export function PageTitle({ title, children }: { title: string; children?: ReactNode }) {
+export function PageTitle({ title, color, children }: { title: string; color?: string; children?: ReactNode }) {
   useTitle(title);
   return (
     <header className="mb-8">
-      <h1 className="text-title">{title}</h1>
+      <h1 className="text-title" style={{ color }}>{title}</h1>
       {children ? <p className="mt-2 max-w-prose text-haze">{children}</p> : null}
     </header>
   );

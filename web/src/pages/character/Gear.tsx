@@ -132,7 +132,7 @@ function SlotDetail({ character, slot }: { character: CharacterData; slot: Equip
         <Block title={<BisMark>{t("bis.long")}</BisMark>}>
           <ItemLink id={targetItem.id}><Sources item={targetItem} /></ItemLink>
           {target.curated ? null : <p className="mt-2 text-[0.9375rem] text-haze">{t("gear.ourPick", { spec: guide })}</p>}
-          <p className="mt-2"><Gain value={wish?.gain ?? null} />{(wish?.gain ?? 0) > 0 ? <span className="text-haze"> {t("gain.whole")}</span> : null}</p>
+          <p className="mt-2"><Gain value={wish?.gain ?? null} item={targetItem} />{(wish?.gain ?? 0) > 0 ? <span className="text-haze"> {t("gain.whole")}</span> : null}</p>
           <Diff from={(wish?.replaces ?? []).map((id) => items[id]).filter(Boolean)} to={targetItem} />
         </Block>
       ) : null}
@@ -142,7 +142,7 @@ function SlotDetail({ character, slot }: { character: CharacterData; slot: Equip
             {others.map((w) => (
               <li key={w.itemId} className="flex items-center justify-between gap-3">
                 <ItemLink id={w.itemId} size={36}><Sources item={items[w.itemId]} short /></ItemLink>
-                {w.isBis ? <BisMark /> : <Gain value={w.gain} />}
+                {w.isBis ? <BisMark /> : <Gain value={w.gain} item={items[w.itemId]} />}
               </li>
             ))}
           </ul>

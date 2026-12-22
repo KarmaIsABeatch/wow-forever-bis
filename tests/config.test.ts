@@ -6,6 +6,7 @@ import path from "node:path";
 import { mergeLoot, TIER_SETS, tokenGroup, type LootOverlay } from "../sync/loot.js";
 import { allLists, readGuides } from "../sync/guides.js";
 import type { LootConfig } from "../sync/atlasloot.js";
+import { canEquip } from "../shared/gamedata.js";
 import type { CatalogItem, ItemSource, SlotGroup, WeightsFile } from "../shared/types.js";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -31,6 +32,13 @@ test("every spec has a BiS list from a guide", () => {
     assert.match(g.source?.url ?? "", /^https:\/\/www\.icy-veins\.com\/wow-forever\/[a-z0-9-]+$/, spec);
     assert.match(g.source?.updated ?? "", /^2026-\d\d-\d\d$/, spec);
   }
+});
+
+test("each class can equip what its guides list", () => {
+  const wrong = Object.entries(guides).flatMap(([spec, g]) =>
+    allLists(g).flatMap((l) => Object.values(l.slots).flat()).map((id) => catalog.get(id))
+      .filter((i) => i && !i.statsUnknown && !canEquip(weights.specs[spec].classId, i)).map((i) => `${spec}: ${i!.name.en}`));
+  assert.deepEqual([...new Set(wrong)], []);
 });
 
 test("every list fills its slots", () => {

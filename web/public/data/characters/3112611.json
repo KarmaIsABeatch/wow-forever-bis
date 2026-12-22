@@ -219,6 +219,15 @@
  "ilvl": 60.1,
  "wishlist": [
   {
+   "itemId": 278228,
+   "slot": "weapons",
+   "gain": 23.6,
+   "replaces": [
+    11809
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 280990,
    "slot": "feet",
    "gain": 3.4,
@@ -345,11 +354,13 @@
    "isBis": true
   },
   {
-   "itemId": 278228,
+   "itemId": 278614,
    "slot": "weapons",
-   "gain": null,
-   "replaces": [],
-   "isBis": true
+   "gain": 23.1,
+   "replaces": [
+    11809
+   ],
+   "isBis": false
   },
   {
    "itemId": 278477,
@@ -370,9 +381,27 @@
    "isBis": false
   },
   {
+   "itemId": 278202,
+   "slot": "weapons",
+   "gain": 20.6,
+   "replaces": [
+    11809
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 19323,
    "slot": "weapons",
    "gain": 13,
+   "replaces": [
+    11809
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 279910,
+   "slot": "weapons",
+   "gain": 7.6,
    "replaces": [
     11809
    ],
@@ -415,38 +444,11 @@
    "isBis": false
   },
   {
-   "itemId": 278664,
-   "slot": "weapons",
-   "gain": 4.6,
-   "replaces": [
-    11809
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 276403,
-   "slot": "weapons",
-   "gain": 4,
-   "replaces": [
-    11809
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278480,
    "slot": "feet",
    "gain": 3.8,
    "replaces": [
     8256
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278461,
-   "slot": "weapons",
-   "gain": 3.7,
-   "replaces": [
-    11809
    ],
    "isBis": false
   },

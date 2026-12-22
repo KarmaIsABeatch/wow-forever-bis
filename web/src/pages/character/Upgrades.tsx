@@ -32,7 +32,7 @@ export function Upgrades({ character }: { character: CharacterData }) {
               </span>
               <span className="flex flex-col items-end gap-x-4 gap-y-0.5 text-right sm:flex-row sm:justify-end">
                 {w.isBis ? <BisMark /> : null}
-                {w.isBis && w.gain !== null && w.gain <= 0 ? null : <Gain value={w.gain} />}
+                {w.isBis && w.gain !== null && w.gain <= 0 ? null : <Gain value={w.gain} item={items[w.itemId]} />}
               </span>
             </li>
           ))}

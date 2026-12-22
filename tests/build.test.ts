@@ -52,6 +52,30 @@ test("unknown stats give no gain", () => {
   assert.equal(JSON.stringify(out).includes("NaN"), false);
 });
 
+test("unknown stats: the lowest item level in the slot comes first", () => {
+  const out = buildSite(input({
+    raiders: [raider(4, 1, { head: 13 }), raider(5, 1, { head: 10 }), raider(6, 1, { head: 12 }), raider(7, 1, {})],
+    catalog: catalog(
+      item(10, "HEAD", { ...PLATE, itemLevel: 66 }), item(12, "HEAD", { ...PLATE, itemLevel: 58 }), item(13, "HEAD", { ...PLATE, itemLevel: undefined }),
+      item(11, "HEAD", { ...PLATE, statsUnknown: true }),
+    ),
+    loot: { raids: [boss("b", [11])], tokens: {}, items: {} },
+    guides: arms({ head: [11] }),
+  }));
+  assert.deepEqual(out.demand["11"].want.map((w) => w.c), [7, 6, 5, 4], "an empty slot first, a level nobody knows last");
+});
+
+test("a guide's weapon is worn by the spec, even of a type we would not suggest", () => {
+  const dagger = item(70, "WEAPON", { itemClass: 2, itemSubclass: 15, stats: { INTELLECT: 5 } });
+  const out = buildSite(input({
+    raiders: [raider(1, 8, { main_hand: 70 })],
+    catalog: catalog(dagger, item(71, "WEAPON", { itemClass: 2, itemSubclass: 0, statsUnknown: true })),
+    loot: { raids: [boss("b", [71])], tokens: {}, items: {} },
+    guides: { "mage-fire": { file: "b", slots: { weapons: [71] } } },
+  }));
+  assert.deepEqual(out.demand["71"].want, [{ c: 1, gain: null, bis: true, replaces: [70] }]);
+});
+
 test("who wants an item: BiS first, then the biggest gain", () => {
   const out = buildSite(input({
     raiders: [raider(1, 1, { head: 10 }), raider(2, 8, { finger_1: 41 }), raider(3, 8, { finger_1: 40 })],

@@ -326,14 +326,19 @@
    "itemId": 279250,
    "slot": "ranged",
    "gain": null,
-   "replaces": [],
+   "replaces": [
+    272429
+   ],
    "isBis": true
   },
   {
    "itemId": 266153,
    "slot": "weapons",
    "gain": null,
-   "replaces": [],
+   "replaces": [
+    18491,
+    15805
+   ],
    "isBis": true
   },
   {

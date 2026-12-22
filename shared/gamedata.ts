@@ -34,12 +34,13 @@ export const PROFICIENCY: Record<number, Proficiency> = {
   2: { armor: [CLOTH, LEATHER, MAIL, PLATE, SHIELD, LIBRAM], weapons: [AXE1, AXE2, MACE1, MACE2, POLEARM, SWORD1, SWORD2], dualWield: false },
   // Hunters can equip thrown weapons but their shots need a bow, gun or crossbow: leave thrown out
   3: { armor: [CLOTH, LEATHER, MAIL], weapons: [AXE1, AXE2, BOW, GUN, POLEARM, SWORD1, SWORD2, STAFF, FIST, DAGGER, CROSSBOW], dualWield: true },
-  4: { armor: [CLOTH, LEATHER], weapons: [BOW, GUN, MACE1, SWORD1, FIST, DAGGER, THROWN, CROSSBOW], dualWield: true },
+  // Not as in 2004: rogues wear axes and druids polearms (guides, top players and our own raiders)
+  4: { armor: [CLOTH, LEATHER], weapons: [AXE1, BOW, GUN, MACE1, SWORD1, FIST, DAGGER, THROWN, CROSSBOW], dualWield: true },
   5: { armor: [CLOTH], weapons: [MACE1, STAFF, DAGGER, WAND], dualWield: false },
   7: { armor: [CLOTH, LEATHER, MAIL, SHIELD, TOTEM], weapons: [AXE1, AXE2, MACE1, MACE2, STAFF, FIST, DAGGER], dualWield: false },
   8: { armor: [CLOTH], weapons: [SWORD1, STAFF, DAGGER, WAND], dualWield: false },
   9: { armor: [CLOTH], weapons: [SWORD1, STAFF, DAGGER, WAND], dualWield: false },
-  11: { armor: [CLOTH, LEATHER, IDOL], weapons: [MACE1, MACE2, STAFF, FIST, DAGGER], dualWield: false },
+  11: { armor: [CLOTH, LEATHER, IDOL], weapons: [MACE1, MACE2, POLEARM, STAFF, FIST, DAGGER], dualWield: false },
 };
 
 /** Which slot group an inventory type goes into. Items with no group (shirt, tabard, bags) are ignored. */

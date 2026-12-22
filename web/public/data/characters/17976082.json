@@ -223,6 +223,15 @@
  "ilvl": 54.4,
  "wishlist": [
   {
+   "itemId": 278228,
+   "slot": "weapons",
+   "gain": 15.2,
+   "replaces": [
+    279910
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 280987,
    "slot": "shoulder",
    "gain": 2.9,
@@ -358,11 +367,13 @@
    "isBis": true
   },
   {
-   "itemId": 278228,
+   "itemId": 278614,
    "slot": "weapons",
-   "gain": null,
-   "replaces": [],
-   "isBis": true
+   "gain": 14.7,
+   "replaces": [
+    279910
+   ],
+   "isBis": false
   },
   {
    "itemId": 278477,
@@ -377,6 +388,15 @@
    "itemId": 280206,
    "slot": "weapons",
    "gain": 13.3,
+   "replaces": [
+    279910
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278202,
+   "slot": "weapons",
+   "gain": 12.4,
    "replaces": [
     279910
    ],

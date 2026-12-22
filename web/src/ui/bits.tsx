@@ -4,8 +4,8 @@ import { useI18n } from "../i18n";
 import { href } from "../router";
 import { useSite } from "../site";
 import { classColor } from "../../../shared/colors";
-import { CLASSES } from "../../../shared/gamedata";
-import type { RosterEntry } from "../../../shared/types";
+import { CLASSES, isOffHandOnly } from "../../../shared/gamedata";
+import type { Item, RosterEntry } from "../../../shared/types";
 import { Moon } from "./icons";
 
 /** An element's width, kept up to date: charts draw at the size they are shown. */
@@ -131,10 +131,10 @@ export function Bar({ share }: { share: number }) {
   );
 }
 
-/** How much better the whole gear gets. Null: nobody knows the item's stats yet. */
-export function Gain({ value, className = "" }: { value: number | null; className?: string }) {
+/** How much better the whole gear gets. Null: the item's stats aren't known yet, or it needs another weapon first. */
+export function Gain({ value, item, className = "" }: { value: number | null; item?: Item; className?: string }) {
   const { t, pct } = useI18n();
-  if (value === null) return <span className={`text-haze ${className}`}>{t("gain.unknown")}</span>;
+  if (value === null) return <span className={`text-haze ${className}`}>{t(item && !item.statsUnknown && isOffHandOnly(item.inventoryType) ? "gain.offHand" : "gain.unknown")}</span>;
   if (value <= 0) return <span className={`text-haze ${className}`}>{t("gain.none")}</span>;
   return <span className={`whitespace-nowrap font-medium tabular-nums text-gain ${className}`}>{pct(value, true)}</span>;
 }
@@ -151,7 +151,7 @@ export function Choices<T extends string>({ label, value, options, onChange }: {
   return (
     <div role="group" aria-label={label} className="flex flex-wrap gap-1.5">
       {options.map((o) => (
-        <button key={o.value} type="button" className="chip" aria-pressed={o.value === value} onClick={() => onChange(o.value)}>
+        <button key={o.value} type="button" data-pick={o.value} className="chip" aria-pressed={o.value === value} onClick={() => onChange(o.value)}>
           {o.label}
         </button>
       ))}

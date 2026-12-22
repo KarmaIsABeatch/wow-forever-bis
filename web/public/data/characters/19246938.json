@@ -230,6 +230,15 @@
  "ilvl": 56.6,
  "wishlist": [
   {
+   "itemId": 17068,
+   "slot": "weapons",
+   "gain": 9.9,
+   "replaces": [
+    10837
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 18202,
    "slot": "weapons",
    "gain": 4.5,
@@ -365,13 +374,6 @@
    "isBis": true
   },
   {
-   "itemId": 17068,
-   "slot": "weapons",
-   "gain": null,
-   "replaces": [],
-   "isBis": true
-  },
-  {
    "itemId": 280879,
    "slot": "chest",
    "gain": -0.4,
@@ -426,6 +428,15 @@
    "isBis": false
   },
   {
+   "itemId": 278227,
+   "slot": "weapons",
+   "gain": 10.7,
+   "replaces": [
+    10837
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 18203,
    "slot": "weapons",
    "gain": 10,
@@ -438,15 +449,6 @@
    "itemId": 17075,
    "slot": "weapons",
    "gain": 9.8,
-   "replaces": [
-    10837
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 12940,
-   "slot": "weapons",
-   "gain": 3.5,
    "replaces": [
     10837
    ],

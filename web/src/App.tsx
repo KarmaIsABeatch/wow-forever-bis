@@ -1,8 +1,12 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useI18n } from "./i18n";
 import { useMe } from "./me";
+import { Bis } from "./pages/Bis";
+import { Boss } from "./pages/Boss";
 import { Character } from "./pages/Character";
 import { Home } from "./pages/Home";
+import { ItemPage } from "./pages/Item";
+import { Loot } from "./pages/Loot";
 import { Raiders } from "./pages/Raiders";
 import { href, useRoute } from "./router";
 import { SearchDialog } from "./Search";
@@ -22,6 +26,9 @@ function Page({ parts }: { parts: string[] }): ReactNode {
   switch (parts[0]) {
     case "raiders": return <Raiders />;
     case "character": return <Character />;
+    case "loot": return parts.length > 2 ? <Boss raidId={parts[1]} bossId={parts[2]} /> : <Loot raidId={parts[1]} />;
+    case "item": return <ItemPage id={Number(parts[1])} />;
+    case "bis": return <Bis spec={parts[1]} />;
     default: return <Home />;
   }
 }

@@ -239,6 +239,15 @@
  "ilvl": 61.6,
  "wishlist": [
   {
+   "itemId": 278228,
+   "slot": "weapons",
+   "gain": 14.5,
+   "replaces": [
+    279910
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278208,
    "slot": "trinket",
    "gain": 1.8,
@@ -365,13 +374,6 @@
    "isBis": true
   },
   {
-   "itemId": 278228,
-   "slot": "weapons",
-   "gain": null,
-   "replaces": [],
-   "isBis": true
-  },
-  {
    "itemId": 280990,
    "slot": "feet",
    "gain": -0.2,
@@ -379,6 +381,15 @@
     226803
    ],
    "isBis": true
+  },
+  {
+   "itemId": 278614,
+   "slot": "weapons",
+   "gain": 14,
+   "replaces": [
+    279910
+   ],
+   "isBis": false
   },
   {
    "itemId": 278477,
@@ -393,6 +404,15 @@
    "itemId": 280206,
    "slot": "weapons",
    "gain": 12.8,
+   "replaces": [
+    279910
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278202,
+   "slot": "weapons",
+   "gain": 11.9,
    "replaces": [
     279910
    ],

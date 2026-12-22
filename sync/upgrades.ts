@@ -74,8 +74,8 @@ export interface CharContext {
   caps?: CapState[];
   /** Tank who keeps a one-hand weapon and a shield (no two-handers, no other off-hands). */
   shield?: boolean;
-  /** Items of another armor type that are fine anyway (top players of the spec wear them). */
-  offTypeOk?: Set<number>;
+  /** Items this spec can wear for sure: its guide lists them, or its top players wear them. */
+  provenOk?: Set<number>;
 }
 
 /** How much of a capped stat an item gives (in %, or defense skill). */
@@ -133,11 +133,10 @@ export function makeScorer(ctx: CharContext): Scorer {
 
 /**
  * Class, armor type and (for shield tanks) weapon rules. Armor pieces must be the class's own type
- * (guild loot etiquette), unless top players of the spec wear that item (ctx.offTypeOk).
+ * (guild loot etiquette), unless the guide lists the item or top players of the spec wear it (ctx.provenOk).
  */
 export function fitsCharacter(ctx: CharContext, item: CatalogItem): boolean {
-  if (!canEquip(ctx.classId, item)) return false;
-  if (!isPreferredArmor(ctx.classId, item) && !ctx.offTypeOk?.has(item.id)) return false;
+  if (!ctx.provenOk?.has(item.id) && !(canEquip(ctx.classId, item) && isPreferredArmor(ctx.classId, item))) return false;
   if (ctx.shield && slotGroupOf(item.inventoryType) === "weapons") {
     if (isTwoHand(item.inventoryType)) return false;
     if (isOffHandOnly(item.inventoryType) && item.inventoryType !== "SHIELD") return false;
@@ -299,7 +298,7 @@ export function computeBis(
   return out;
 }
 
-/** Order of candidates and wishes: BiS first, then the biggest gain. An unknown gain ranks as zero. */
+/** Order of candidates and wishes: BiS first, then the biggest gain. An unknown gain counts as zero. */
 export function byPriority(a: { bis: boolean; gain: number | null }, b: { bis: boolean; gain: number | null }): number {
   return Number(b.bis) - Number(a.bis) || (b.gain ?? 0) - (a.gain ?? 0);
 }
