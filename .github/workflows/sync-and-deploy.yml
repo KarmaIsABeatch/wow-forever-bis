@@ -1,4 +1,4 @@
-# Reads the guild's raids on Warcraft Logs and publishes the site on GitHub Pages.
+# Reads the guild's gear from Blizzard and publishes the site on GitHub Pages.
 # Runs every 3 hours, on every code/config change, and from the "Run workflow" button
 # (Actions tab -> "Sync & deploy" -> Run workflow).
 # Run from another branch, it only refreshes that branch's data: the site is published from main only.
@@ -14,7 +14,6 @@ on:
       - "data/**"
       - "web/public/data/**"
       - "samples/**"
-      - "imports/**"
       - "**.md"
 
 permissions:
@@ -37,17 +36,17 @@ jobs:
           cache: npm
       - run: npm ci
 
-      - name: Read the guild's raids on Warcraft Logs
+      - name: Read the guild's gear from the Blizzard API
         id: sync
-        # If Warcraft Logs is down we still deploy the last good data
+        # If Blizzard is down we still deploy the last good data
         continue-on-error: true
         run: npm run sync
         env:
-          WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID }}
-          WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET }}
-          # Only used to know who is in the guild (players outside it are left out)
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+          # Optional: what top players wear (Warcraft Logs); skipped when not set
+          WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID }}
+          WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET }}
 
       - name: Save the new data in the repository
         run: |
@@ -61,7 +60,16 @@ jobs:
           fi
 
       - name: Build the website
-        run: npm run build
+        run: |
+          npm run build
+          # The addon also reads the items of the BiS lists in config/bis
+          npm run bis-ids
+          (cd addon && zip -qr ../dist/MinuitBisExport.zip MinuitBisExport)
+          # PC uploader (tools/uploader) with the addon inside, for the officer who owns the repository
+          mkdir -p /tmp/pkg/MinuitBisUploader
+          cp tools/uploader/* /tmp/pkg/MinuitBisUploader/
+          cp -r addon/MinuitBisExport /tmp/pkg/MinuitBisUploader/
+          (cd /tmp/pkg && zip -qr "$GITHUB_WORKSPACE/dist/MinuitBisUploader.zip" MinuitBisUploader)
 
       - uses: actions/configure-pages@v5
         if: github.ref == 'refs/heads/main'
@@ -73,7 +81,7 @@ jobs:
       - name: Fail the run if the sync failed (after deploying the last good data)
         if: steps.sync.outcome == 'failure'
         run: |
-          echo "::error::Reading Warcraft Logs failed. The site shows the last good data. Open the 'Read the guild's raids on Warcraft Logs' step for details."
+          echo "::error::Reading the gear from Blizzard failed. The site shows the last good data. Open the 'Read the guild's gear from the Blizzard API' step for details."
           exit 1
 
   deploy:

@@ -1,6 +1,6 @@
 /**
  * The site's colours: the theme tokens (also declared in web/src/styles.css, kept equal by a test),
- * Warcraft Logs' parse tiers, WoW class colours, and the contrast maths the tests use.
+ * WoW class colours, and the contrast maths the tests use.
  */
 
 /** Theme tokens. Every text colour reads at 4.5:1 or more on night, panel and panel2. */
@@ -32,24 +32,6 @@ const CLASS_COLORS: Record<string, string> = {
 };
 export const classColor = (cls: string) => CLASS_COLORS[cls] ?? "#c9cfe6";
 
-/**
- * Warcraft Logs' parse colours, as every raider knows them: grey < 25, green < 50, blue < 75,
- * purple < 95, orange < 99, pink 99, gold 100. Grey, blue and purple are lighter than on the site
- * so the numbers keep a readable contrast on the night background; the number itself is the value.
- */
-export function parseColor(p: number): string {
-  if (p >= 100) return "#e5cc80";
-  if (p >= 99) return "#e268a8";
-  if (p >= 95) return "#ff8000";
-  if (p >= 75) return "#b768ff";
-  if (p >= 50) return "#3d95f5";
-  if (p >= 25) return "#1eff00";
-  return "#9aa1bd";
-}
-
-/** Parse tiles: the tier colour at this opacity over the panel, the number in the tier colour. */
-export const TILE_ALPHA = 0.1;
-
 const channels = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
 
 /** `fg` laid over `bg` at `alpha` (0-1), as an opaque hex colour. */
@@ -57,8 +39,6 @@ export function mix(fg: string, bg: string, alpha: number): string {
   const b = channels(bg);
   return "#" + channels(fg).map((c, i) => Math.round(c * alpha + b[i] * (1 - alpha)).toString(16).padStart(2, "0")).join("");
 }
-
-export const tileBackground = (p: number) => mix(parseColor(p), THEME.panel, TILE_ALPHA);
 
 /** WCAG 2 contrast ratio between two hex colours (1 to 21). */
 export function contrastRatio(a: string, b: string): number {

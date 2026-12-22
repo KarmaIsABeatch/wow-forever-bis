@@ -1,0 +1,5 @@
+{
+  "_help": "Optional extra score for effects that are not plain stats (procs, Use: effects, set bonuses). Format: \"<itemId>\": { \"all\": 20 } for everyone, or per spec: { \"shaman-restoration\": 35, \"priest-holy\": 30 }. Also 'manualItems' lets officers add items the API does not know: { \"id\": 12345, \"name\": {\"en\":\"...\",\"fr\":\"...\"}, \"quality\": \"EPIC\", \"inventoryType\": \"HEAD\", \"itemClass\": 4, \"itemSubclass\": 1, \"stats\": { \"INTELLECT\": 20 } }",
+  "bonus": {},
+  "manualItems": []
+}

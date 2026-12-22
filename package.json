@@ -1,19 +1,22 @@
 {
   "name": "wow-forever-bis",
   "private": true,
-  "version": "0.1.0",
+  "version": "2.0.0",
   "type": "module",
-  "description": "Raid performance site for a WoW Forever guild: parses, progress, consumables (EN/FR)",
+  "description": "Raid gear and best-in-slot site for a WoW Forever guild (EN/FR)",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "wcl-spike": "node --env-file-if-exists=.env --import tsx scripts/wcl-spike.ts",
-    "wcl-guild-spike": "node --env-file-if-exists=.env --import tsx scripts/wcl-guild-spike.ts",
-    "typecheck": "tsc --noEmit && tsc --noEmit -p web",
-    "test": "node --import tsx --test tests/*.test.ts",
     "sync": "node --env-file-if-exists=.env --import tsx sync/index.ts",
     "rebuild": "tsx sync/index.ts --offline",
+    "import-atlasloot": "tsx scripts/import-atlasloot.ts",
+    "bis-ids": "tsx scripts/bis-ids.ts",
+    "spike": "node --env-file-if-exists=.env --import tsx scripts/spike.ts",
+    "wcl-spike": "node --env-file-if-exists=.env --import tsx scripts/wcl-spike.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "check-pages": "node scripts/check-pages.cjs",
     "build": "vite build",
     "dev": "vite",
     "preview": "vite preview"

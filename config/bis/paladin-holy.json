@@ -1,0 +1,45 @@
+{
+  "_help": "Raid best-in-slot list for this spec, copied from the Icy Veins WoW Forever guide (see source). The site shows these items as the spec's BiS; slots left empty are filled by the stat score. Each slot lists item IDs (the number in the item's link on the guide): one per slot, two for finger and trinket, weapons = main hand then off hand (or a single two-hander), ranged = bow, wand, thrown, libram, idol or totem. names is only there to make the file readable and to name items the game API doesn't know yet. When the guide changes, update the IDs, names and source.updated.",
+  "spec": "paladin-holy",
+  "source": {
+    "name": "Icy Veins",
+    "list": "Full Raid Best in Slot",
+    "url": "https://www.icy-veins.com/wow-forever/holy-paladin-healer-pve-gear-best-in-slot",
+    "updated": "2026-12-16"
+  },
+  "slots": {
+    "head": [278247],
+    "neck": [278913],
+    "shoulder": [278263],
+    "back": [278317],
+    "chest": [278422],
+    "wrist": [278321],
+    "hands": [278407],
+    "waist": [278392],
+    "legs": [278967],
+    "feet": [279496],
+    "finger": [278519, 278498],
+    "trinket": [270276, 11832],
+    "weapons": [278551, 279262],
+    "ranged": [272436]
+  },
+  "names": {
+    "278247": "Hood of Twisted Renewal",
+    "278407": "Gloves of Flourishing Grace",
+    "278913": "Umbrinoth's Heart",
+    "278392": "Grovemender's Cinch",
+    "278263": "Spritewing Mantle",
+    "278967": "Kilt of Eternal Devotion",
+    "278317": "Shroud of Vitality",
+    "279496": "Broodweaver's Sabatons",
+    "278422": "Gloomhide Chestguard",
+    "278519": "Votive Ring",
+    "278498": "Astraea's Promise",
+    "270276": "Cleansed Vilebranch Icon",
+    "11832": "Burst of Knowledge",
+    "278321": "Snowdrift Bindings",
+    "278551": "Matron's Call",
+    "279262": "Evergreen Shield",
+    "272436": "Libram of Economy"
+  }
+}

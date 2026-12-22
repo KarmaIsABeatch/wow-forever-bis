@@ -1,0 +1,58 @@
+# API test: fetches the test character, its guild roster and item/journal data,
+# then saves the raw JSON as a downloadable artifact of the run.
+# Run it from the Actions tab: "API spike" -> "Run workflow".
+name: API spike
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Test character first name"
+        default: ""
+      surname:
+        description: "Test character surname"
+        default: ""
+      guild:
+        description: "Guild name (only used if the character profile has no guild link)"
+        default: ""
+      item_probe:
+        description: "Optional: item IDs to probe, comma-separated (skips the normal test)"
+        default: ""
+      extra_namespaces:
+        description: "Optional: extra static namespaces to try for the item probe"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  spike:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Call the Blizzard API
+        run: npm run spike
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+          BLIZZARD_REGION: eu
+          TEST_CHAR_NAME: ${{ inputs.name }}
+          TEST_CHAR_SURNAME: ${{ inputs.surname }}
+          GUILD_NAME: ${{ inputs.guild }}
+          ITEM_PROBE: ${{ inputs.item_probe }}
+          EXTRA_NAMESPACES: ${{ inputs.extra_namespaces }}
+      - name: Show summary
+        if: always()
+        run: cat samples/PROBE.md samples/SUMMARY.md 2>/dev/null >> "$GITHUB_STEP_SUMMARY" || true
+      # Raw results are kept as a downloadable artifact (7 days), not committed, so no character data lands in the repo
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: samples
+          path: samples
+          retention-days: 7

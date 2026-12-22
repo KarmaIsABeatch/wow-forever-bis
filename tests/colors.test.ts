@@ -1,20 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { contrastRatio, mix, parseColor, THEME, tileBackground } from "../shared/colors.js";
+import { contrastRatio, mix, THEME } from "../shared/colors.js";
 
 test("contrastRatio and mix match known values", () => {
   assert.equal(Math.round(contrastRatio("#000000", "#ffffff") * 100) / 100, 21);
   assert.equal(contrastRatio("#777777", "#777777"), 1);
   assert.equal(mix("#ffffff", "#000000", 0.5), "#808080");
   assert.equal(mix("#ff0000", "#0000ff", 0.1), "#1a00e6");
-});
-
-test("parse tiers stay readable on tiles", () => {
-  for (const p of [10, 30, 60, 80, 96, 99, 100]) {
-    const ratio = contrastRatio(parseColor(p), tileBackground(p));
-    assert.ok(ratio >= 4.5, `parse ${p}: ${ratio.toFixed(2)}:1`);
-  }
 });
 
 test("text tokens stay readable on every surface", () => {
