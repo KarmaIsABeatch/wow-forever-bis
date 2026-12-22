@@ -1,25 +1,41 @@
 /** Page titles and the loading, error and empty states. */
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { useI18n } from "../i18n";
 
 export function Loading() {
   const { t } = useI18n();
-  return <div className="py-16 text-haze" aria-busy="true">{t("common.loading")}</div>;
-}
-export function LoadError() {
-  const { t } = useI18n();
-  return <div role="alert" className="py-16 text-loss">{t("common.error")}</div>;
-}
-export function Empty({ children }: { children: ReactNode }) {
-  return <p data-empty className="py-10 text-haze">{children}</p>;
+  return <div className="py-16 text-haze" aria-busy="true" role="status">{t("state.loading")}</div>;
 }
 
-export function PageTitle({ title, sub }: { title: string; sub?: ReactNode }) {
+export function LoadError() {
+  const { t } = useI18n();
   return (
-    <div className="mb-6">
-      <h1 className="text-[1.875rem] leading-tight text-moonlight sm:text-[2.125rem]">{title}</h1>
-      {sub ? <p className="mt-1 max-w-3xl text-haze">{sub}</p> : null}
+    <div role="alert" className="max-w-prose py-16">
+      <p>{t("state.error")}</p>
+      <button type="button" className="button mt-4" onClick={() => window.location.reload()}>{t("state.retry")}</button>
     </div>
+  );
+}
+
+/** Nothing to show, and what to do about it. */
+export function Empty({ children }: { children: ReactNode }) {
+  return <div data-empty className="max-w-prose py-8 text-haze">{children}</div>;
+}
+
+/** The browser tab says where you are. */
+export function useTitle(title?: string) {
+  useEffect(() => {
+    document.title = title ? `${title} – Minuit` : "Minuit";
+  }, [title]);
+}
+
+export function PageTitle({ title, children }: { title: string; children?: ReactNode }) {
+  useTitle(title);
+  return (
+    <header className="mb-8">
+      <h1 className="text-title">{title}</h1>
+      {children ? <p className="mt-2 max-w-prose text-haze">{children}</p> : null}
+    </header>
   );
 }
 

@@ -2,7 +2,7 @@
  * Turns Blizzard item payloads (from /equipment or static /data/wow/item preview_item)
  * into our CatalogItem records.
  */
-import type { CatalogItem, L10n, Quality, SlotGroup } from "../shared/types.js";
+import type { CatalogItem, Item, L10n, Quality, SlotGroup } from "../shared/types.js";
 
 type Json = any; // Raw Blizzard payloads
 
@@ -131,6 +131,26 @@ export function parseEquipText(lines: string[]): Record<string, number> {
     }
   }
   return out;
+}
+
+/** Stat lines parseEquipText leaves alone, with the stat Blizzard lists for them. */
+const LISTED_LINES: [RegExp, string][] = [
+  [/^Equip: Increases healing done by up to \d+ and damage done by up to \d+ for all /i, "SPELL_HEALING_DONE"],
+  [/^Equip: Increases your attack speed and casting speed by [\d.]+%/i, "HASTE_RATING"],
+  [/^Equip: \+\d+ (?:ranged )?Attack Power (?:against|when fighting) /i, "ATTACK_POWER_VS_"],
+  [/^Equip: Increases damage done to \w+ by magical spells and effects by up to \d+/i, "SPELL_DAMAGE_VS_"],
+  [/^Equip: Restores \d+ Health per 5 sec/i, "HEALTH_REGEN"],
+  [/^Equip: Your spells pierce \d+ Magical Resistance/i, "SPELL_PENETRATION"],
+];
+
+/** The item's effects without the "Equip:" lines that only repeat its stats. */
+export function effectLines(item: Item): L10n[] {
+  const listed = Object.keys(item.stats);
+  return (item.spells ?? []).filter(({ en }) => {
+    if (/\.\s+\S/.test(en.trim())) return true; // says more than one thing
+    if (Object.keys(parseEquipText([en])).some((k) => listed.includes(k))) return false;
+    return !LISTED_LINES.some(([re, stat]) => re.test(en.trim()) && listed.some((k) => k.includes(stat)));
+  });
 }
 
 /** Build a CatalogItem from an equipment entry or a static preview_item. */

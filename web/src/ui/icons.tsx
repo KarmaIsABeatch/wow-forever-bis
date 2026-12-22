@@ -1,25 +1,25 @@
-/** SVG marks: the guild's moon and the menu icons (24×24, stroked, decorative). */
+/** SVG marks: the moon, and the interface's icons (24×24, stroked). All decorative: the text beside them speaks. */
 import { useId, type ReactNode } from "react";
 
-/** The guild's mark: Minuit is midnight, so a moon (value = how much of it is lit, 0-100). */
+/** A moon lit at `value` percent: how much of the best gear is worn. The guild is called Minuit, midnight. */
 export function Moon({ value, size = 22, className = "" }: { value: number; size?: number; className?: string }) {
-  const id = useId().replace(/:/g, "");
+  const id = useId();
   const f = Math.max(0, Math.min(1, value / 100));
-  const r = 10;
+  const r = 11;
   const c = 12;
   const rx = r * Math.abs(1 - 2 * f);
   const lit = `M ${c} ${c - r} A ${r} ${r} 0 0 1 ${c} ${c + r} A ${rx} ${r} 0 0 ${f > 0.5 ? 1 : 0} ${c} ${c - r} Z`;
   return (
     <svg viewBox="0 0 24 24" width={size} height={size} className={`shrink-0 ${className}`} aria-hidden>
       <defs>
-        <radialGradient id={`moon-${id}`} cx="0.4" cy="0.38" r="0.75">
+        <radialGradient id={id} cx="0.62" cy="0.36" r="0.8">
           <stop offset="0" stopColor="#fffaf0" />
-          <stop offset="0.6" stopColor="var(--color-moon)" />
-          <stop offset="1" stopColor="#d9c98f" />
+          <stop offset="0.55" stopColor="var(--color-moon)" />
+          <stop offset="1" stopColor="#cdbb83" />
         </radialGradient>
       </defs>
-      <circle cx={c} cy={c} r={r} fill="#252c5c" stroke="rgb(243 232 194 / 0.28)" strokeWidth="0.7" />
-      {f > 0 ? <path d={lit} fill={`url(#moon-${id})`} /> : null}
+      <circle cx={c} cy={c} r={r} fill="#252c5c" />
+      {f > 0 ? <path d={lit} fill={`url(#${id})`} /> : null}
     </svg>
   );
 }
@@ -27,16 +27,8 @@ export function Moon({ value, size = 22, className = "" }: { value: number; size
 function Icon({ children, size = 20, className = "" }: { children: ReactNode; size?: number; className?: string }) {
   return (
     <svg
-      viewBox="0 0 24 24"
-      width={size}
-      height={size}
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.8"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={`shrink-0 ${className}`}
-      aria-hidden
+      viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.8"
+      strokeLinecap="round" strokeLinejoin="round" className={`shrink-0 ${className}`} aria-hidden
     >
       {children}
     </svg>
@@ -46,9 +38,8 @@ type IconProps = { size?: number; className?: string };
 
 export const IconHome = (p: IconProps) => (
   <Icon {...p}>
-    <path d="M3 10.5 12 3l9 7.5" />
-    <path d="M5 9.5V21h14V9.5" />
-    <path d="M10 21v-6h4v6" />
+    <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" />
+    <path d="M17 3v4M15 5h4" />
   </Icon>
 );
 export const IconUsers = (p: IconProps) => (
@@ -59,30 +50,38 @@ export const IconUsers = (p: IconProps) => (
     <path d="M18 13.8a5.6 5.6 0 0 1 3.5 5.2" />
   </Icon>
 );
-export const IconSwords = (p: IconProps) => (
+export const IconChest = (p: IconProps) => (
   <Icon {...p}>
-    <path d="M4 4l10 10" />
-    <path d="M20 4 10 14" />
-    <path d="M7 15l2 2" />
-    <path d="M17 15l-2 2" />
-    <path d="M5 19l3-3" />
-    <path d="M19 19l-3-3" />
+    <path d="M3.5 12V9a4.5 4.5 0 0 1 4.5-4.5h8A4.5 4.5 0 0 1 20.5 9v3" />
+    <path d="M3.5 12h17v7.5h-17z" />
+    <path d="M10 10.5h4v4h-4z" />
   </Icon>
 );
-export const IconFlask = (p: IconProps) => (
+export const IconList = (p: IconProps) => (
   <Icon {...p}>
-    <path d="M9 3h6" />
-    <path d="M10 3v6.5L4.8 18.2A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.8L14 9.5V3" />
-    <path d="M7.5 15h9" />
+    <path d="M12 3.5 19 6v5.5c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6z" />
+    <path d="m9 11.8 2.2 2.2 4-4.5" />
   </Icon>
 );
-export const IconMoon = (p: IconProps) => (
+export const IconSearch = (p: IconProps) => (
   <Icon {...p}>
-    <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" />
+    <circle cx="10.5" cy="10.5" r="6.5" />
+    <path d="m15.5 15.5 5 5" />
+  </Icon>
+);
+export const IconClose = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M6 6l12 12M18 6 6 18" />
   </Icon>
 );
 export const IconChevron = (p: IconProps) => (
   <Icon {...p}>
     <path d="m9 6 6 6-6 6" />
+  </Icon>
+);
+/** Stands in for an item or a slot without a picture. */
+export const IconHelm = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M5 20v-8a7 7 0 0 1 14 0v8h-4.5v-6h-5v6z" />
   </Icon>
 );

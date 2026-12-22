@@ -5,6 +5,7 @@
  *   each raider -> spec, weights, caps -> BiS (the guide's list first) -> wishlist
  *   each item   -> who wants it (demand), who wears it, where it comes from
  */
+import { effectLines } from "./catalog.js";
 import { addDay, updateHistory, type History } from "./history.js";
 import { allLists, guideItemIds, type Guide } from "./guides.js";
 import { capsFor, chooseSpec, weightsFor } from "./specs.js";
@@ -159,9 +160,10 @@ export function buildSite(input: BuildInput): BuildOutput {
   for (const id of [...used].sort((a, b) => a - b)) {
     const it = item(id);
     if (!it) continue;
-    const { origin, updatedAt, sources: _old, ...pub } = it;
-    void origin, updatedAt, _old;
-    items[id] = { ...pub, ...(sources.get(id) ? { sources: sources.get(id) } : {}) };
+    const { origin, updatedAt, parsedStats, spells, ...pub } = it;
+    void origin, updatedAt, parsedStats, spells;
+    const effects = effectLines(it);
+    items[id] = { ...pub, ...(effects.length ? { spells: effects } : {}), sources: sources.get(id) };
   }
 
   const tables = Object.values(weights.specs).flatMap((s) => [s.weights, ...Object.values(s.talentWeights ?? {})]);

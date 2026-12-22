@@ -1,10 +1,9 @@
 @import "tailwindcss";
 
 /*
- * Minuit = midnight. Deep indigo night, panels a step lighter, moonlight text, and moonwell teal for
- * what you can click or what is good. Parses keep Warcraft Logs' colours and names their class colours,
- * so the interface itself stays quiet. Values are mirrored in shared/colors.ts (a test keeps them equal,
- * and checks every text colour reads at 4.5:1 or more on night, panel and panel-2).
+ * Minuit = midnight. Deep indigo night, moonlight text, and moonwell teal for what you can act on. The
+ * moon's warm white means one thing only: best in slot. Items keep the game's quality colours, raiders
+ * their class colours. Values are mirrored in shared/colors.ts (a test keeps them equal and readable).
  */
 @theme {
   --color-night: #0c1024;
@@ -18,33 +17,134 @@
   --color-gain: #6be38b;
   --color-loss: #ef9a9a;
   --color-warn: #e8c25a;
-  --font-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --color-tooltip: #090c1c;
+
+  /* The guild's name; headings in its roman sibling; everything else */
+  --font-name: "Grenze Gotisch", Georgia, serif;
+  --font-display: "Grenze", Georgia, serif;
   --font-sans: "Fira Sans", "Segoe UI", system-ui, sans-serif;
+
+  --text-title: clamp(2.125rem, 1.75rem + 1.6vw, 2.875rem);
+  --text-title--line-height: 1.05;
+  --text-heading: 1.625rem;
+  --text-heading--line-height: 1.15;
+  --text-sub: 1.25rem;
+  --text-sub--line-height: 1.25;
 }
 
-html {
-  background: var(--color-night);
-  color: var(--color-moonlight);
-  -webkit-text-size-adjust: 100%;
-}
-body {
-  min-height: 100vh;
-  background: var(--color-night);
-  font-size: 1rem;
-  line-height: 1.5;
-}
-h1, h2, h3 {
-  font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: 0.01em;
+@layer base {
+  html {
+    background: var(--color-night);
+    color: var(--color-moonlight);
+    scrollbar-color: var(--color-rule) var(--color-night);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100vh;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-wrap: balance;
+    /* Old-style figures belong to running text: headings carry counts */
+    font-variant-numeric: lining-nums;
+  }
+  button, summary, [role="option"] { cursor: pointer; }
+  :focus-visible {
+    outline: 2px solid var(--color-moonwell);
+    outline-offset: 2px;
+  }
+  main:focus { outline: none; }
+  ::selection { background: rgb(116 220 205 / 0.3); }
 }
 
-:focus-visible {
-  outline: 2px solid var(--color-moonwell);
-  outline-offset: 2px;
-  border-radius: 4px;
+@layer components {
+  .link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgb(163 171 207 / 0.45);
+    text-underline-offset: 0.2em;
+  }
+  .link:hover { color: var(--color-moonwell); text-decoration-color: currentColor; }
+
+  /* What a page mainly lets you do */
+  .button {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 8px;
+    background: var(--color-moonwell);
+    padding: 0 1.125rem;
+    font-weight: 500;
+    color: var(--color-night);
+  }
+  .button:hover { background: #93e6da; }
+  .button-quiet {
+    background: var(--color-panel-2);
+    color: var(--color-moonlight);
+  }
+  .button-quiet:hover { background: var(--color-rule); }
+
+  /* One of a few choices; the chosen one is lit */
+  .chip {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 6px;
+    padding: 0 0.875rem;
+    color: var(--color-haze);
+    background: var(--color-panel);
+  }
+  .chip:hover { color: var(--color-moonlight); background: var(--color-panel-2); }
+  .chip[aria-pressed="true"], .chip[aria-selected="true"], .chip[aria-current="true"] {
+    background: var(--color-moonlight);
+    color: var(--color-night);
+  }
+  @media (width >= 64rem) {
+    .chip { min-height: 2.25rem; }
+  }
+
+  .field {
+    min-height: 2.75rem;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #4b568c;
+    background: var(--color-panel);
+    padding: 0 0.875rem;
+  }
+  .field::placeholder { color: var(--color-haze); opacity: 1; }
+
+  /* The game's square icon frame */
+  .item-icon {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1.5px solid;
+    border-radius: 4px;
+    background: var(--color-tooltip);
+  }
+  .item-icon img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); }
+
+  /* Lists lie on the night itself, a thin rule between two rows */
+  .rows > * + * { border-top: 1px solid rgb(42 49 96 / 0.75); }
+
+  .tooltip {
+    border: 1px solid #6d7699;
+    border-radius: 6px;
+    background: var(--color-tooltip);
+    box-shadow: 0 12px 32px rgb(0 0 0 / 0.55);
+  }
 }
-::selection { background: rgb(116 220 205 / 0.3); }
+
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -53,25 +153,3 @@ h1, h2, h3 {
     scroll-behavior: auto !important;
   }
 }
-
-/* Tooltips: near-opaque night with a light edge */
-.tooltip {
-  background: rgb(9 12 28 / 0.97);
-  border: 1px solid #6d7699;
-  border-radius: 8px;
-  box-shadow: 0 10px 30px rgb(0 0 0 / 0.55);
-}
-
-/* Horizontal scrollers without a visible scrollbar */
-.scroll-x {
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-}
-.scroll-x::-webkit-scrollbar { display: none; }
-
-/* <details> sections: our own chevron instead of the browser's marker */
-details > summary { list-style: none; cursor: pointer; }
-details > summary::-webkit-details-marker { display: none; }
-details[open] > summary .chevron { transform: rotate(90deg); }
-.chevron { transition: transform 150ms ease-out; }
