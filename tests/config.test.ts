@@ -61,6 +61,14 @@ test("every BiS item has a name and says where it comes from", () => {
   assert.deepEqual([...missing], []);
 });
 
+test("every number on a BiS list is the item the guide names", () => {
+  const wrong = Object.entries(guides).flatMap(([spec, g]) => Object.entries(g.names ?? {}).flatMap(([id, name]) => {
+    const known = catalog.get(Number(id));
+    return known && known.origin !== "guide" && known.name.en !== name ? [`${spec}: ${id} is "${known.name.en}", not "${name}"`] : [];
+  }));
+  assert.deepEqual(wrong, []);
+});
+
 test("every new raid item has a name and a slot the site understands", () => {
   const known = (id: number) => catalog.has(id) || !!loot.items?.[id];
   assert.deepEqual(bossItems.filter((id) => !known(id)), []);

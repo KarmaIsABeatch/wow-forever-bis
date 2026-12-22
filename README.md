@@ -53,7 +53,7 @@ Spec names are the file names in `config/bis` (`warrior-protection`, `druid-fera
 ### `bis/<spec>.json`: the BiS lists
 One file per spec, copied from the **Icy Veins** WoW Forever guides (`source` has the page and its date). These items are the spec's BiS on the whole site, whatever their armor type.
 
-**These lists don't change by themselves**: Icy Veins has no API. When a guide changes, open its *Gear and Best in Slot* page, take the number in each item's link, put it in the right slot with its name under `names`, and update `source.updated`. Or ask Claude to read the guides again.
+**Claude re-reads the guides every day** (a scheduled task in the owner's Claude project, described in `docs/bis-refresh.md`) and updates the lists that changed. Icy Veins has no API, so the site can't do it alone. By hand: open the guide's *Gear and Best in Slot* page, take the number in each item's link, put it in the right slot with its name under `names`, and update `source.updated`.
 
 `otherLists` holds the guide's other raid lists (threat, survivability...). They show on the BiS page only.
 
@@ -109,7 +109,7 @@ The file holds no character, account or realm name.
 | "The gear is for another spec than the talents" | They respecced, or have no second spec that matches the gear. If they really play the other spec, set it in `specOverrides`. |
 | The run says the roster has only some of our raiders | Blizzard sent half a guild: nothing was changed, the next run tries again. If many people really left, delete `data/raiders.json` and run again. |
 | A boss or an item is missing | Update AtlasLoot, log in, log out. Or add it in `loot.json`. |
-| A BiS list is out of date | Section 2, `bis/<spec>.json`. |
+| A BiS list is out of date | The guides are re-read every day; `source.updated` in the file says which version we have. To change one by hand: section 2, `bis/<spec>.json`. |
 | The Actions run is red | Click it, then the red step. "Missing BLIZZARD_CLIENT_ID" = the secrets are gone (section 5). A JSON error = a typo in a settings file. |
 
 ---
