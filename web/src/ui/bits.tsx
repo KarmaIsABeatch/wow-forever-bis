@@ -1,5 +1,5 @@
 /** Small pieces used on several pages: raiders, BiS marks, gains, filters. */
-import { Fragment, useEffect, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from "react";
 import { useI18n } from "../i18n";
 import { href } from "../router";
 import { useSite } from "../site";
@@ -7,6 +7,25 @@ import { classColor } from "../../../shared/colors";
 import { CLASSES } from "../../../shared/gamedata";
 import type { RosterEntry } from "../../../shared/types";
 import { Moon } from "./icons";
+
+/** An element's width, kept up to date: charts draw at the size they are shown. */
+export function useWidth<T extends HTMLElement>(): [RefObject<T | null>, number] {
+  const ref = useRef<T>(null);
+  const [width, setWidth] = useState(0);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const read = () => {
+      const style = getComputedStyle(el);
+      setWidth(Math.floor(el.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)));
+    };
+    read();
+    const watch = new ResizeObserver(read);
+    watch.observe(el);
+    return () => watch.disconnect();
+  }, []);
+  return [ref, width];
+}
 
 /** A text whose {blanks} are filled with elements, e.g. links. */
 export function Rich({ text, parts }: { text: string; parts: Record<string, ReactNode> }) {
@@ -77,16 +96,25 @@ export function BisMark({ children, className = "" }: { children?: ReactNode; cl
   );
 }
 
-/** "3 of 16", with the moon lit to match. */
-export function BisCount({ worn, total, size = 20 }: { worn: number; total: number; size?: number }) {
+/** "3 / 16 BiS", with the moon lit to match. `bare` leaves out the word, for columns whose title has it. */
+export function BisCount({ worn, total, size = 20, bare = false }: { worn: number; total: number; size?: number; bare?: boolean }) {
   const { t } = useI18n();
   return (
     <span className="inline-flex items-center gap-2 whitespace-nowrap tabular-nums">
       <Moon value={total ? (worn / total) * 100 : 0} size={size} />
       <span>
-        <span aria-hidden>{worn}<span className="text-haze"> / {total}</span></span>
+        <span aria-hidden>{worn}<span className="text-haze"> / {total}{bare ? "" : ` ${t("bis.short")}`}</span></span>
         <span className="sr-only">{t("bis.worn", { worn, total })}</span>
       </span>
+    </span>
+  );
+}
+
+/** How many BiS pieces, against the longest bar of the list. The number is always written beside it. */
+export function Bar({ share }: { share: number }) {
+  return (
+    <span className="block h-2.5 w-full" aria-hidden>
+      <span className="block h-full rounded-r-[4px] bg-moon/85" style={{ width: `max(3px, ${share * 100}%)` }} />
     </span>
   );
 }

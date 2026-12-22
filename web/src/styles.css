@@ -62,6 +62,20 @@
 }
 
 @layer components {
+  /* The width every page keeps; only the sky runs wider */
+  .page {
+    margin-inline: auto;
+    max-width: 72rem;
+    padding-inline: 1rem;
+  }
+  @media (width >= 40rem) { .page { padding-inline: 1.5rem; } }
+  @media (width >= 64rem) { .page { padding-inline: 2.5rem; } }
+
+  .sky {
+    isolation: isolate;
+    background: linear-gradient(var(--color-night) 12%, #12183a 58%, #222b63 92%);
+  }
+
   .link {
     color: inherit;
     text-decoration: underline;

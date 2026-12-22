@@ -56,8 +56,8 @@ export function App() {
         <SideMenu current={current} onSearch={search} />
         <TopBar onSearch={search} />
         <div className="min-w-0">
-          <main ref={main} tabIndex={-1} className="mx-auto min-h-[70vh] max-w-6xl px-4 pb-12 pt-6 sm:px-6 lg:px-10 lg:pt-10">
-            {site === "error" ? <LoadError /> : site === "loading" ? <Loading /> : <Page parts={parts} />}
+          <main ref={main} tabIndex={-1} className="min-h-[75vh] pb-12">
+            {typeof site === "string" ? <div className="page">{site === "error" ? <LoadError /> : <Loading />}</div> : <Page parts={parts} />}
           </main>
           <Footer />
         </div>
@@ -184,7 +184,7 @@ function LangSwitch() {
 function Footer() {
   const { t } = useI18n();
   return (
-    <footer className="mx-auto max-w-6xl px-4 pb-28 pt-6 text-[0.875rem] text-haze sm:px-6 lg:px-10 lg:pb-12">
+    <footer className="page pb-28 pt-6 text-[0.875rem] text-haze lg:pb-12">
       <div className="max-w-prose space-y-2 border-t border-rule pt-6">
         <p>
           <Rich
