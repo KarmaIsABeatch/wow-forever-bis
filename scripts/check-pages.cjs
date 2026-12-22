@@ -39,7 +39,7 @@ const onItem = async (page) => {
  * change: [file, (data) => data], another answer for one of the site's files. breaks: script errors are expected.
  */
 const CHECKS = [
-  { route: "#/", page: "home", expect: ["svg[role=img]", "[data-me=pick]"] },
+  { route: "#/", page: "home", expect: ["[data-raid] [href='#/character/{raider}']", "[data-me=pick]"] },
   { route: "#/", me: "{raider}", page: "home", expect: ["[data-me='{raider}'] [href^='#/item/']"] },
   { route: "#/", me: "999999", page: "home", expect: ["[data-me=pick]"] },
   { route: "#/", page: "home", expect: [], keys: ["/", "{raiderName}"], expectAfter: ["dialog[open] [role=option]"] },

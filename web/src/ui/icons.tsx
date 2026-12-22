@@ -1,25 +1,42 @@
-/** SVG marks: the moon, and the interface's icons (24×24, stroked). All decorative: the text beside them speaks. */
+/** SVG marks: the star, and the interface's icons (24×24, stroked). All decorative: the text beside them speaks. */
 import { useId, type ReactNode } from "react";
 
-/** A moon lit at `value` percent: how much of the best gear is worn. The guild is called Minuit, midnight. */
-export function Moon({ value, size = 22, className = "" }: { value: number; size?: number; className?: string }) {
+/** The gold star raiders put over a target. Here it means best in slot, and nothing else. */
+export function Star({ size = 22, className = "" }: { size?: number; className?: string }) {
   const id = useId();
-  const f = Math.max(0, Math.min(1, value / 100));
-  const r = 11;
-  const c = 12;
-  const rx = r * Math.abs(1 - 2 * f);
-  const lit = `M ${c} ${c - r} A ${r} ${r} 0 0 1 ${c} ${c + r} A ${rx} ${r} 0 0 ${f > 0.5 ? 1 : 0} ${c} ${c - r} Z`;
   return (
     <svg viewBox="0 0 24 24" width={size} height={size} className={`shrink-0 ${className}`} aria-hidden>
       <defs>
-        <radialGradient id={id} cx="0.62" cy="0.36" r="0.8">
-          <stop offset="0" stopColor="#fffaf0" />
-          <stop offset="0.55" stopColor="var(--color-moon)" />
-          <stop offset="1" stopColor="#cdbb83" />
-        </radialGradient>
+        <linearGradient id={id} x1="0.3" y1="0" x2="0.65" y2="1">
+          <stop offset="0" stopColor="#fff6b8" />
+          <stop offset="0.42" stopColor="var(--color-gold)" />
+          <stop offset="1" stopColor="#c67f05" />
+        </linearGradient>
       </defs>
-      <circle cx={c} cy={c} r={r} fill="#252c5c" />
-      {f > 0 ? <path d={lit} fill={`url(#${id})`} /> : null}
+      <path
+        d="M12 1.9l3 6.7 7.3.8-5.4 4.9 1.5 7.2L12 17.9l-6.4 3.6 1.5-7.2L1.700 9.400l7.300-.8z"
+        fill={`url(#${id})`} stroke="#2a1800" strokeWidth="1.6" strokeLinejoin="round" paintOrder="stroke"
+      />
+    </svg>
+  );
+}
+
+/** The mark over the head of whoever has something for you. */
+export function Quest({ size = 40, className = "" }: { size?: number; className?: string }) {
+  const id = useId();
+  return (
+    <svg viewBox="0 0 24 40" width={size * 0.6} height={size} className={`shrink-0 ${className}`} aria-hidden>
+      <defs>
+        <linearGradient id={id} x1="0" y1="0" x2="1" y2="0.4">
+          <stop offset="0" stopColor="#fff3a0" />
+          <stop offset="0.4" stopColor="var(--color-gold)" />
+          <stop offset="1" stopColor="#d08a00" />
+        </linearGradient>
+      </defs>
+      <g fill={`url(#${id})`} stroke="#3a2200" strokeWidth="2" strokeLinejoin="round">
+        <path d="M6.500 3.500Q12 1 17.500 3.500L15.200 25Q12 26.500 8.800 25z" />
+        <circle cx="12" cy="33.500" r="4.300" />
+      </g>
     </svg>
   );
 }
@@ -36,10 +53,11 @@ function Icon({ children, size = 20, className = "" }: { children: ReactNode; si
 }
 type IconProps = { size?: number; className?: string };
 
+/** The stone that takes you home. */
 export const IconHome = (p: IconProps) => (
   <Icon {...p}>
-    <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" />
-    <path d="M17 3v4M15 5h4" />
+    <path d="M7.500 3.500h8.500l4.500 5.500-.8 8-5.200 4H8l-4.500-5V8.500z" />
+    <path d="M12 12.200c0-.9 1.500-.9 1.500.3 0 1.700-3.200 1.900-3.200-.4 0-2.900 5.300-3.200 5.300.6 0 4.500-7.300 4.300-7.300-.7 0-2.300 1.600-3.900 3.700-4.200" />
   </Icon>
 );
 export const IconUsers = (p: IconProps) => (
@@ -57,10 +75,32 @@ export const IconChest = (p: IconProps) => (
     <path d="M10 10.5h4v4h-4z" />
   </Icon>
 );
-export const IconList = (p: IconProps) => (
+export const IconStar = (p: IconProps) => (
   <Icon {...p}>
-    <path d="M12 3.5 19 6v5.5c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6z" />
-    <path d="m9 11.8 2.2 2.2 4-4.5" />
+    <path d="m12 3 2.700 5.900 6.400.7-4.800 4.300 1.400 6.300L12 17l-5.700 3.200 1.400-6.300-4.800-4.300 6.400-.7z" />
+  </Icon>
+);
+export const IconSkull = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M12 3a8 8 0 0 0-8 8c0 2.700 1.300 4.700 3.200 5.900V20h9.600v-3.100C18.700 15.700 20 13.700 20 11a8 8 0 0 0-8-8Z" />
+    <path d="M10.200 20v-2M13.800 20v-2M12 13.200l-.9 1.900h1.800z" />
+    <circle cx="8.700" cy="11" r="1.500" /><circle cx="15.300" cy="11" r="1.500" />
+  </Icon>
+);
+/** A raider's place in the group: shield, cross, sword. */
+export const IconTank = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M12 3.200 19 5.800v5.700c0 4.200-2.900 7.400-7 9.200-4.100-1.800-7-5-7-9.200V5.800z" />
+  </Icon>
+);
+export const IconHealer = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M9.200 4h5.600v5.200H20v5.600h-5.200V20H9.200v-5.200H4V9.200h5.200z" />
+  </Icon>
+);
+export const IconDamage = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M19.500 4.500 9 15M19.500 4.500l-4.800.7-8.200 8.200 4.100 4.100 8.200-8.200zM5 12l7 7M8.300 15.700 4.500 19.500" />
   </Icon>
 );
 export const IconSearch = (p: IconProps) => (

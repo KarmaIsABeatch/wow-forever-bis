@@ -5,7 +5,7 @@ import { useI18n } from "../i18n";
 import { useMe } from "../me";
 import { href } from "../router";
 import { useSite } from "../site";
-import { BisMark, Empty, ItemCard, ItemIcon, ItemLink, ItemMini, PageTitle, RaiderLink, Rich, Sources, Stale, useItemKind, useSpecName, useTitle, Worth } from "../ui";
+import { BisMark, Empty, IconChest, ItemCard, ItemIcon, ItemLink, ItemMini, RaiderLink, Rich, Sources, Stale, useItemKind, useSpecName, useTitle, Window, Worth } from "../ui";
 import { classColor, qualityColor } from "../../../shared/colors";
 import { rankedByLevel, statsMissing } from "../../../shared/demand";
 import { CLASSES } from "../../../shared/gamedata";
@@ -18,18 +18,14 @@ export function ItemPage({ id }: { id: number }) {
   const { t } = useI18n();
   const { items } = useSite();
   const item = items[id];
+  if (item) return <Sheet key={id} item={item} />;
   return (
-    <div data-page="item" className="page pt-6 lg:pt-10">
-      {item ? <Sheet key={id} item={item} /> : (
-        <>
-          <PageTitle title={t("item.notFound")} />
-          <Empty>
-            <p>{t("item.notFoundWhy")}</p>
-            <a href={href("loot")} className="button mt-4">{t("home.allBosses")}</a>
-          </Empty>
-        </>
-      )}
-    </div>
+    <Window page="item" title={t("item.notFound")} mark={<IconChest />}>
+      <Empty>
+        <p>{t("item.notFoundWhy")}</p>
+        <a href={href("loot")} className="button mt-4">{t("home.allBosses")}</a>
+      </Empty>
+    </Window>
   );
 }
 
@@ -43,21 +39,21 @@ function Sheet({ item }: { item: Item }) {
   const tokens = [...new Set(drops.filter((e) => Object.values(e.tokenFor ?? {}).some((ids) => ids.includes(item.id))).map((e) => e.itemId))];
   const { want = [], worn = [] } = demand[item.id] ?? {};
   return (
-    <>
-      <header className="mb-8 flex items-center gap-4">
-        <ItemIcon item={item} size={64} />
+    <div data-page="item" className="window">
+      <header className="titlebar plain">
+        <ItemIcon item={item} size={60} />
         <div className="min-w-0">
           <h1 className="text-title" style={{ color: qualityColor(item.quality) }}>{pick(item.name)}</h1>
-          <p className="mt-1 text-haze">{kind(item)}</p>
+          <p className="mt-0.5 text-dim">{kind(item)}</p>
         </div>
       </header>
       {/* On a phone: the item, who should get it, then the rest. From 1024 px the first and last share the left column */}
-      <div className="grid gap-x-14 gap-y-10 lg:grid-cols-[18rem_minmax(0,1fr)] lg:grid-rows-[auto_1fr]">
+      <div className="window-body grid gap-x-12 gap-y-10 lg:grid-cols-[17rem_minmax(0,1fr)] lg:grid-rows-[auto_1fr]">
         <div className="space-y-6">
           <div className="tooltip px-4 py-3.5 text-[0.9375rem]"><ItemCard item={item} bare /></div>
           <Part title={t("item.where")}>
             <p><Sources item={item} /></p>
-            {tokens.map((id) => <p key={id} className="mt-2 text-haze"><TokenNote id={id} /></p>)}
+            {tokens.map((id) => <p key={id} className="mt-2 text-dim"><TokenNote id={id} /></p>)}
           </Part>
         </div>
         <div className="space-y-12 lg:col-start-2 lg:row-span-2 lg:row-start-1">
@@ -69,7 +65,7 @@ function Sheet({ item }: { item: Item }) {
           <Elsewhere item={item} />
         </div>
       </div>
-    </>
+    </div>
   );
 }
 
@@ -77,7 +73,7 @@ function Part({ title, note, children }: { title: string; note?: string; childre
   return (
     <section>
       <h2 className="text-sub">{title}</h2>
-      {note ? <p className="text-[0.875rem] text-haze">{note}</p> : null}
+      {note ? <p className="text-[0.875rem] text-dim">{note}</p> : null}
       <div className="mt-1.5">{children}</div>
     </section>
   );
@@ -104,7 +100,7 @@ function Ranking({ item, want, unknown }: { item: Item; want: Candidate[]; unkno
       <h2 className="text-heading">{t("item.who")}</h2>
       {want.length ? (
         <>
-          <p className="mt-1 max-w-prose text-haze">{t("item.whoNote")}{rankedByLevel(item.id, want, items) ? ` ${t("worth.how")}` : ""}</p>
+          <p className="mt-1 max-w-prose text-dim">{t("item.whoNote")}{rankedByLevel(item.id, want, items) ? ` ${t("worth.how")}` : ""}</p>
           <ol className="rows mt-3">
             {shown.map(({ w, place }) => (raiders.has(w.c) ? <Row key={w.c} itemId={item.id} want={w} place={place} mine={w.c === me} /> : null))}
           </ol>
@@ -112,7 +108,7 @@ function Ranking({ item, want, unknown }: { item: Item; want: Candidate[]; unkno
             <button type="button" className="button button-quiet mt-4" onClick={() => setAll(true)}>{t("list.all", { n: want.length })}</button>
           )}
         </>
-      ) : <p data-no-stats={unknown || undefined} className="mt-2 max-w-prose text-haze">{t(unknown ? "item.noStats" : "item.nobody")}</p>}
+      ) : <p data-no-stats={unknown || undefined} className="mt-2 max-w-prose text-dim">{t(unknown ? "item.noStats" : "item.nobody")}</p>}
     </section>
   );
 }
@@ -123,15 +119,15 @@ function Row({ itemId, want, place, mine }: { itemId: number; want: Candidate; p
   const specName = useSpecName();
   const r = raiders.get(want.c)!;
   return (
-    <li className={`-mx-2 grid grid-cols-[1.5rem_minmax(0,1fr)_auto] items-center gap-x-3 rounded px-2 py-2.5 xl:grid-cols-[1.5rem_minmax(0,1fr)_auto_8.5rem] ${mine ? "bg-panel" : ""}`}>
-      <span className="text-right text-haze">{place}</span>
+    <li className={`-mx-2 grid grid-cols-[1.5rem_minmax(0,1fr)_auto] items-center gap-x-3 rounded px-2 py-2.5 xl:grid-cols-[1.5rem_minmax(0,1fr)_auto_8.5rem] ${mine ? "mine" : ""}`}>
+      <span className="text-right text-dim">{place}</span>
       <RaiderLink raider={r} size={42}>
         {specName(r.specKey, r.classId)}
         {want.piece ? <span className="block">{t("item.takes", { item: pick(items[want.piece]?.name) })}</span> : null}
         {r.recent ? <span className="block">{t("item.recent", { n: r.recent })}</span> : null}
         <Stale raider={r} />
       </RaiderLink>
-      <span className="hidden items-center gap-2 text-[0.9375rem] text-haze xl:flex">
+      <span className="hidden items-center gap-2 text-[0.9375rem] text-dim xl:flex">
         {want.replaces.length ? <>{t("up.replaces")} {want.replaces.map((id) => <ItemMini key={id} id={id} size={32} />)}</> : null}
       </span>
       <span className="flex flex-col items-end gap-x-4 gap-y-0.5 sm:flex-row sm:justify-end">

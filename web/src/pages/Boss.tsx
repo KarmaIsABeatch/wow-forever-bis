@@ -5,7 +5,7 @@ import { useI18n } from "../i18n";
 import { useMe } from "../me";
 import { go, href } from "../router";
 import { findBoss, useSite } from "../site";
-import { Avatar, Empty, fullName, IconChevron, ItemLink, Moon, PageTitle, Rich, Stale, useItemKind, useSpecName, Worth } from "../ui";
+import { Avatar, Empty, fullName, IconChevron, IconSkull, ItemLink, Rich, Stale, Star, useItemKind, useSpecName, Window, Worth } from "../ui";
 import { classColor } from "../../../shared/colors";
 import { bossDemand, rankedByLevel, sortLoot } from "../../../shared/demand";
 import { topShares } from "../../../shared/lists";
@@ -22,10 +22,9 @@ export function Boss({ raidId, bossId }: { raidId: string; bossId: string }) {
   const stats = useMemo(() => new Map(bossDemand(loot, demand).map((b) => [`${b.raid}/${b.boss}`, b])), [loot, demand]);
   if (!found) {
     return (
-      <div data-page="boss" className="page pt-6 lg:pt-10">
-        <PageTitle title={t("boss.unknown")} />
+      <Window page="boss" title={t("boss.unknown")} mark={<IconSkull />}>
         <Empty><p>{t("boss.unknownWhy")}</p><a className="button mt-4" href={href("loot")}>{t("home.allBosses")}</a></Empty>
-      </div>
+      </Window>
     );
   }
   const { raid, boss } = found;
@@ -34,16 +33,22 @@ export function Boss({ raidId, bossId }: { raidId: string; bossId: string }) {
   const want = (id: number) => demand[id]?.want ?? [];
   const { wanted, unknown, nobody } = sortLoot(boss.items, demand, items);
   return (
-    <div data-page="boss" className="page pt-6 lg:pt-10">
-      <PageTitle title={pick(boss.name)}>
-        <a className="link" href={href("loot", raid.id)}>{pick(raid.name)}</a>, {t("boss.place", { i: at + 1, n: raid.bosses.length })}.
-        {s.bis ? <> <span className="font-medium text-moon">{t("bis.pieces", { n: s.bis })}</span> {t("loot.for", { n: s.raiders })}.</> : null}
-      </PageTitle>
+    <Window
+      page="boss"
+      title={pick(boss.name)}
+      mark={<IconSkull />}
+      intro={(
+        <>
+          <a className="link" href={href("loot", raid.id)}>{pick(raid.name)}</a>, {t("boss.place", { i: at + 1, n: raid.bosses.length })}.
+          {s.bis ? <> <span className="font-medium text-gold">{t("bis.pieces", { n: s.bis })}</span> {t("loot.for", { n: s.raiders })}.</> : null}
+        </>
+      )}
+    >
       <JumpTo raidId={raid.id} bossId={boss.id} />
       <div className="grid items-start gap-x-12 lg:grid-cols-[minmax(0,1fr)_15rem]">
         <div>
-          <p className="max-w-prose text-haze">
-            <Rich text={t("boss.how")} parts={{ moon: <Moon value={100} size={14} className="mx-0.5 inline-block align-[-0.1em]" /> }} />
+          <p className="max-w-prose text-dim">
+            <Rich text={t("boss.how")} parts={{ star: <Star size={16} className="mx-0.5 inline-block align-[-0.15em]" /> }} />
             {wanted.some((id) => rankedByLevel(id, want(id), items)) ? ` ${t("worth.how")}` : ""}
           </p>
           <ul className="rows mt-3">
@@ -57,7 +62,7 @@ export function Boss({ raidId, bossId }: { raidId: string; bossId: string }) {
           {unknown.length ? (
             <section data-group="unknown" className="mt-8">
               <h2 className="text-sub">{t("boss.noStats")}</h2>
-              <p className="max-w-prose text-haze">{t("boss.noStatsWhy")}</p>
+              <p className="max-w-prose text-dim">{t("boss.noStatsWhy")}</p>
               <Unranked ids={unknown} seen />
             </section>
           ) : null}
@@ -71,7 +76,7 @@ export function Boss({ raidId, bossId }: { raidId: string; bossId: string }) {
         <RaidBosses raid={raid} current={boss.id} count={(id) => stats.get(`${raid.id}/${id}`)!.bis} />
       </div>
       <Neighbours raid={raid} at={at} />
-    </div>
+    </Window>
   );
 }
 
@@ -115,21 +120,21 @@ function Who({ itemId, want }: { itemId: number; want: Candidate[] }) {
         {shown.map(({ w, place }) => {
           const r = raiders.get(w.c);
           return r ? (
-            <li key={w.c} className={`-mx-2 grid grid-cols-[1.25rem_1.75rem_minmax(0,1fr)_auto_4rem] items-center gap-x-2 rounded px-2 ${w.c === me ? "bg-panel" : ""}`}>
-              <span className="text-haze">{place}</span>
+            <li key={w.c} className={`-mx-2 grid grid-cols-[1.25rem_1.75rem_minmax(0,1fr)_auto_4rem] items-center gap-x-2 rounded px-2 ${w.c === me ? "mine" : ""}`}>
+              <span className="text-dim">{place}</span>
               <Avatar raider={r} size={26} />
               <a href={href("character", r.id)} className="flex min-h-11 flex-col justify-center font-medium leading-tight underline-offset-4 hover:underline lg:min-h-8" style={{ color: classColor(r.classId) }}>
                 <span>{fullName(r)}</span>
                 <Stale raider={r} className="text-[0.8125rem] font-normal" />
               </a>
-              <span>{w.bis ? <><Moon value={100} size={14} /><span className="sr-only">{t("bis.short")}</span></> : null}</span>
+              <span>{w.bis ? <><Star size={16} /><span className="sr-only">{t("bis.short")}</span></> : null}</span>
               <span className="text-right"><Worth want={w} itemId={itemId} short /></span>
             </li>
           ) : null;
         })}
       </ol>
       {more > 0 ? (
-        <a href={href("item", itemId)} className="link ml-7 inline-flex min-h-11 items-center text-[0.9375rem] text-haze lg:min-h-9" aria-label={t("boss.ranking", { item: pick(items[itemId]?.name) })}>
+        <a href={href("item", itemId)} className="link ml-7 inline-flex min-h-11 items-center text-[0.9375rem] text-dim lg:min-h-9" aria-label={t("boss.ranking", { item: pick(items[itemId]?.name) })}>
           {t("boss.more", { n: more })}
         </a>
       ) : null}
@@ -155,7 +160,7 @@ function JumpTo({ raidId, bossId }: { raidId: string; bossId: string }) {
 function RaidBosses({ raid, current, count }: { raid: LootRaid; current: string; count: (id: string) => number }) {
   const { t, pick } = useI18n();
   return (
-    <nav aria-label={t("boss.jump")} className="sticky top-6 hidden rounded-lg bg-panel p-3 lg:block">
+    <nav aria-label={t("boss.jump")} className="well sticky top-6 hidden p-3 lg:block">
       <h2 className="px-2 pb-1 pt-1 text-sub">{pick(raid.name)}</h2>
       <ol>
         {raid.bosses.map((b) => (
@@ -163,10 +168,10 @@ function RaidBosses({ raid, current, count }: { raid: LootRaid; current: string;
             <a
               href={href("loot", raid.id, b.id)}
               aria-current={b.id === current ? "page" : undefined}
-              className="flex min-h-9 items-center justify-between gap-3 rounded px-2 text-[0.9375rem] leading-tight text-haze hover:text-moonlight aria-[current=page]:bg-panel-2 aria-[current=page]:font-medium aria-[current=page]:text-moonlight"
+              className="flex min-h-9 items-center justify-between gap-3 rounded px-2 text-[0.9375rem] leading-tight text-dim hover:text-ink aria-[current=page]:bg-panel-2 aria-[current=page]:font-medium aria-[current=page]:text-gold"
             >
               {pick(b.name)}
-              {count(b.id) ? <span className="text-moon" aria-label={t("bis.pieces", { n: count(b.id) })}>{count(b.id)}</span> : null}
+              {count(b.id) ? <span className="text-ink"><span aria-hidden>{count(b.id)}</span><span className="sr-only">{t("bis.pieces", { n: count(b.id) })}</span></span> : null}
             </a>
           </li>
         ))}
@@ -181,13 +186,13 @@ function Neighbours({ raid, at }: { raid: LootRaid; at: number }) {
   return (
     <div className="mt-10 grid grid-cols-2 gap-3 lg:max-w-2xl">
       {previous ? (
-        <a className="button button-quiet justify-start py-2 leading-tight" href={href("loot", raid.id, previous.id)}>
-          <IconChevron className="rotate-180" /><span><span className="block text-[0.8125rem] font-normal text-haze">{t("boss.previous")}</span>{pick(previous.name)}</span>
+        <a className="button button-quiet justify-start leading-tight" href={href("loot", raid.id, previous.id)}>
+          <IconChevron className="rotate-180" /><span><span className="block font-sans text-[0.8125rem] font-normal text-dim">{t("boss.previous")}</span>{pick(previous.name)}</span>
         </a>
       ) : <span />}
       {next ? (
-        <a className="button button-quiet justify-end py-2 text-right leading-tight" href={href("loot", raid.id, next.id)}>
-          <span><span className="block text-[0.8125rem] font-normal text-haze">{t("boss.next")}</span>{pick(next.name)}</span><IconChevron />
+        <a className="button button-quiet justify-end text-right leading-tight" href={href("loot", raid.id, next.id)}>
+          <span><span className="block font-sans text-[0.8125rem] font-normal text-dim">{t("boss.next")}</span>{pick(next.name)}</span><IconChevron />
         </a>
       ) : null}
     </div>

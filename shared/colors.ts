@@ -5,23 +5,33 @@
 
 import type { Quality } from "./types.js";
 
-/** Theme tokens. Every text colour reads at 4.5:1 or more on night, panel, panel2 and tooltip. */
+/**
+ * Theme tokens: the game's own interface, dark leather and bronze, yellow titles, red buttons. Text colours
+ * read at 4.5:1 or more on ground, panel, panel2 and tooltip.
+ */
 export const THEME = {
-  night: "#0c1024",
-  panel: "#141a36",
-  panel2: "#1c2349",
-  rule: "#2a3160",
-  moonlight: "#e6eaf7",
-  haze: "#a3abcf",
-  moonwell: "#74dccd",
-  moon: "#f3e8c2",
-  gain: "#6be38b",
-  loss: "#ef9a9a",
-  warn: "#e8c25a",
-  tooltip: "#090c1c",
+  ground: "#15110c",
+  panel: "#211910",
+  panel2: "#30251a",
+  rule: "#4a3a24",
+  bronze: "#9a7a45",
+  ink: "#f3ead7",
+  dim: "#bfae90",
+  gold: "#ffd100",
+  gain: "#5fe05f",
+  loss: "#ff7a6b",
+  warn: "#ff9f50",
+  button: "#7a150d",
+  xp: "#6d2b9c",
+  meter: "#6e5212",
+  skill: "#27418f",
+  done: "#1f6b2a",
+  tooltip: "#0c0e20",
+  parchment: "#dcc595",
+  quill: "#2b1a0a",
 } as const;
 
-/** WoW class colours, by class id. Shaman blue is lightened: the game's reads badly on a night sky. */
+/** WoW class colours, by class id. Shaman blue is lightened: the game's reads badly on a dark window. */
 const CLASS_COLORS: Record<number, string> = {
   1: "#c69b6d",
   2: "#f48cba",
@@ -33,7 +43,7 @@ const CLASS_COLORS: Record<number, string> = {
   9: "#9a9bf2",
   11: "#ff7c0a",
 };
-export const classColor = (classId: number) => CLASS_COLORS[classId] ?? THEME.moonlight;
+export const classColor = (classId: number) => CLASS_COLORS[classId] ?? THEME.ink;
 
 /** The game's item quality colours, rare and epic lightened for the same reason. */
 const QUALITY_COLORS: Record<Quality, string> = {
@@ -67,4 +77,12 @@ export function contrastRatio(a: string, b: string): number {
   };
   const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x);
   return (hi + 0.05) / (lo + 0.05);
+}
+
+/** A raid frame's bar in the class colour, as bright as white text on it allows, and what is left of the bar. */
+export function frameColors(classId: number): { full: string; empty: string } {
+  const color = classColor(classId);
+  let alpha = 0.74;
+  while (contrastRatio("#ffffff", mix(color, "#000000", alpha)) < 5) alpha -= 0.02;
+  return { full: mix(color, "#000000", alpha), empty: mix(color, THEME.ground, 0.12) };
 }

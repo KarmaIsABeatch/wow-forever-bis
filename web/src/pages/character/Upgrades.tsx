@@ -17,9 +17,9 @@ export function Upgrades({ character }: { character: CharacterData }) {
   const [all, setAll] = useState(false);
   const list = character.wishlist.filter((w) => place === "all" || fromRaid(items[w.itemId]) === (place === "raid"));
   return (
-    <section className="mt-16">
+    <section className="mt-12">
       <h2 className="text-heading">{t("up.title")}</h2>
-      <p className="mt-1 max-w-prose text-haze">{t("up.how")}</p>
+      <p className="mt-1 max-w-prose text-dim">{t("up.how")}</p>
       <div className="mt-4">
         <Choices label={t("up.place")} value={place} onChange={setPlace} options={PLACES.map((p) => ({ value: p, label: t(`up.${p}`) }))} />
       </div>
@@ -28,7 +28,7 @@ export function Upgrades({ character }: { character: CharacterData }) {
           {(all ? list : list.slice(0, FIRST)).map((w) => (
             <li key={w.itemId} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 py-2.5 lg:grid-cols-[minmax(0,1fr)_11rem_11rem]">
               <ItemLink id={w.itemId} size={42}><span>{t(`slot.${w.slot}`)}. </span><Sources item={items[w.itemId]} /></ItemLink>
-              <span className="hidden items-center gap-2 text-[0.9375rem] text-haze lg:flex">
+              <span className="hidden items-center gap-2 text-[0.9375rem] text-dim lg:flex">
                 {w.replaces.length ? <>{t("up.replaces")} {w.replaces.map((id) => <ItemMini key={id} id={id} size={32} />)}</> : null}
               </span>
               <span className="flex flex-col items-end gap-x-4 gap-y-0.5 text-right sm:flex-row sm:justify-end">

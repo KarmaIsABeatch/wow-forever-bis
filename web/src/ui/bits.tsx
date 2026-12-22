@@ -1,31 +1,12 @@
 /** Small pieces used on several pages: raiders, BiS marks, gains, filters. */
-import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode, type RefObject } from "react";
+import { Fragment, useEffect, useMemo, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import { useI18n } from "../i18n";
 import { href } from "../router";
 import { useSite } from "../site";
 import { classColor } from "../../../shared/colors";
 import { CLASSES } from "../../../shared/gamedata";
 import type { RosterEntry } from "../../../shared/types";
-import { Moon } from "./icons";
-
-/** An element's width, kept up to date: charts draw at the size they are shown. */
-export function useWidth<T extends HTMLElement>(): [RefObject<T | null>, number] {
-  const ref = useRef<T>(null);
-  const [width, setWidth] = useState(0);
-  useLayoutEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const read = () => {
-      const style = getComputedStyle(el);
-      setWidth(Math.floor(el.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)));
-    };
-    read();
-    const watch = new ResizeObserver(read);
-    watch.observe(el);
-    return () => watch.disconnect();
-  }, []);
-  return [ref, width];
-}
+import { Star } from "./icons";
 
 /** True while the screen matches, e.g. "(width >= 64rem)". */
 export function useMedia(query: string): boolean {
@@ -58,7 +39,7 @@ export function Avatar({ raider, size = 32 }: { raider: { name: string; classId:
   const color = classColor(raider.classId);
   return (
     <span
-      className="inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full border bg-panel-2 font-display font-semibold"
+      className="inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full border-[1.5px] bg-panel-2 font-display font-bold shadow-[0_0_0_1px_#000]"
       style={{ width: size, height: size, borderColor: color, color, fontSize: size * 0.5 }}
       aria-hidden
     >
@@ -69,6 +50,14 @@ export function Avatar({ raider, size = 32 }: { raider: { name: string; classId:
       )}
     </span>
   );
+}
+
+/** The same portrait, filling a window's medallion. */
+export function Portrait({ raider }: { raider: { name: string; classId: number; avatar?: string } }) {
+  const [broken, setBroken] = useState(false);
+  return raider.avatar && !broken
+    ? <img src={raider.avatar} alt="" width={84} height={84} decoding="async" onError={() => setBroken(true)} />
+    : <span className="font-display text-[2.25rem] font-bold" style={{ color: classColor(raider.classId) }} aria-hidden>{raider.name.slice(0, 1)}</span>;
 }
 
 /** "Holy Priest" / "Prêtre Sacré". */
@@ -89,7 +78,7 @@ export function RaiderLink({ raider, size, children, className = "tap" }: { raid
       {size ? <Avatar raider={raider} size={size} /> : null}
       <span className="min-w-0">
         <span className="font-medium underline-offset-4 group-hover/raider:underline" style={{ color: classColor(raider.classId) }}>{fullName(raider)}</span>
-        {children ? <span className="block text-[0.875rem] leading-snug text-haze">{children}</span> : null}
+        {children ? <span className="block text-[0.875rem] leading-snug text-dim">{children}</span> : null}
       </span>
     </a>
   );
@@ -103,36 +92,52 @@ export function Stale({ raider, className = "" }: { raider: RosterEntry; classNa
 
 // ---- Best in slot --------------------------------------------------------------------
 
-/** The moon's one meaning on this site. */
+/** The star's one meaning on this site. */
 export function BisMark({ children, className = "" }: { children?: ReactNode; className?: string }) {
   const { t } = useI18n();
   return (
-    <span className={`inline-flex items-center gap-1.5 whitespace-nowrap font-medium text-moon ${className}`}>
-      <Moon value={100} size={13} />
+    <span className={`inline-flex items-center gap-1.5 whitespace-nowrap font-medium text-gold ${className}`}>
+      <Star size={16} />
       {children ?? t("bis.short")}
     </span>
   );
 }
 
-/** "3 / 16 BiS", with the moon lit to match. `bare` leaves out the word, for columns whose title has it. */
-export function BisCount({ worn, total, size = 20, bare = false }: { worn: number; total: number; size?: number; bare?: boolean }) {
+/** "3 / 16 BiS". `bare` leaves out the word, for columns whose title has it. */
+export function BisCount({ worn, total, size = 18, bare = false }: { worn: number; total: number; size?: number; bare?: boolean }) {
   const { t } = useI18n();
   return (
-    <span className="inline-flex items-center gap-2 whitespace-nowrap tabular-nums">
-      <Moon value={total ? (worn / total) * 100 : 0} size={size} />
+    <span className="inline-flex items-center gap-1.5 whitespace-nowrap tabular-nums">
+      <Star size={size} className={worn ? "" : "opacity-35 grayscale"} />
       <span>
-        <span aria-hidden>{worn}<span className="text-haze"> / {total}{bare ? "" : ` ${t("bis.short")}`}</span></span>
+        <span aria-hidden>{worn}<span className="text-dim"> / {total}{bare ? "" : ` ${t("bis.short")}`}</span></span>
         <span className="sr-only">{t("bis.worn", { worn, total })}</span>
       </span>
     </span>
   );
 }
 
-/** How many BiS pieces, against the longest bar of the list. The number is always written beside it. */
-export function Bar({ share }: { share: number }) {
+/** The way to a full set of BiS pieces, as an experience bar. */
+export function XpBar({ worn, total, marks = 20, className = "" }: { worn: number; total: number; marks?: number; className?: string }) {
+  const { t, num } = useI18n();
   return (
-    <span className="block h-2.5 w-full" aria-hidden>
-      <span className="block h-full rounded-r-[4px] bg-moon/85" style={{ width: `max(3px, ${share * 100}%)` }} />
+    <div className={`bar xp ${className}`}>
+      <span className="fill bg-xp" style={{ width: `${total ? (worn / total) * 100 : 0}%` }} aria-hidden />
+      <span className="marks" style={{ "--marks": marks } as CSSProperties} aria-hidden />
+      <span className="text flex min-h-6.5 items-center justify-center gap-1.5 px-2 text-center text-[0.9375rem] font-medium leading-tight">
+        <Star size={16} />
+        {t("bis.worn", { worn: num(worn), total: num(total) })}
+      </span>
+    </div>
+  );
+}
+
+/** A row of a damage meter: the more BiS pieces, the longer the bar. The number is always written beside or on it. */
+export function Meter({ share, children, className = "" }: { share: number; children: ReactNode; className?: string }) {
+  return (
+    <span className={`bar min-h-11 lg:min-h-9 ${className}`}>
+      {share > 0 ? <span className="fill bg-meter" style={{ width: `max(6px, ${share * 100}%)` }} aria-hidden /> : null}
+      <span className="text flex min-h-[inherit] items-center gap-2.5 px-3 py-1 leading-tight">{children}</span>
     </span>
   );
 }
@@ -140,8 +145,8 @@ export function Bar({ share }: { share: number }) {
 /** How much better the whole gear gets. Null: some stats aren't known yet, or (`offHand`) it needs a one-hander first. */
 export function Gain({ value, offHand = false, className = "" }: { value: number | null; offHand?: boolean; className?: string }) {
   const { t, pct } = useI18n();
-  if (value === null) return <span className={`text-haze ${className}`}>{t(offHand ? "gain.offHand" : "gain.unknown")}</span>;
-  if (value <= 0) return <span className={`text-haze ${className}`}>{t("gain.none")}</span>;
+  if (value === null) return <span className={`text-dim ${className}`}>{t(offHand ? "gain.offHand" : "gain.unknown")}</span>;
+  if (value <= 0) return <span className={`text-dim ${className}`}>{t("gain.none")}</span>;
   return <span className={`whitespace-nowrap font-medium tabular-nums text-gain ${className}`}>{pct(value, true)}</span>;
 }
 

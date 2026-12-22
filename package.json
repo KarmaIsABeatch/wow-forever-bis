@@ -34,8 +34,7 @@
   },
   "dependencies": {
     "@fontsource/fira-sans": "^5.3.1",
-    "@fontsource/grenze": "^5.3.1",
-    "@fontsource/grenze-gotisch": "^5.3.1",
+    "@fontsource/quattrocento": "^5.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }

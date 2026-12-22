@@ -11,14 +11,15 @@ import { Raiders } from "./pages/Raiders";
 import { href, useRoute } from "./router";
 import { SearchDialog } from "./Search";
 import { useSiteState } from "./site";
-import { Avatar, Broken, ext, fullName, IconChest, IconHome, IconList, IconSearch, IconUsers, LoadError, Loading, Moon, Rich, TimeAgo } from "./ui";
+import { Avatar, Broken, ext, fullName, IconChest, IconHome, IconSearch, IconStar, IconUsers, LoadError, Loading, Rich, SITE, TimeAgo } from "./ui";
+import hyjal from "./art/hyjal.webp";
 import { classColor } from "../../shared/colors";
 
 const MENU = [
   { key: "home", to: href(), pages: [undefined], Icon: IconHome },
   { key: "raiders", to: href("raiders"), pages: ["raiders", "character"], Icon: IconUsers },
   { key: "loot", to: href("loot"), pages: ["loot", "item"], Icon: IconChest },
-  { key: "bis", to: href("bis"), pages: ["bis"], Icon: IconList },
+  { key: "bis", to: href("bis"), pages: ["bis"], Icon: IconStar },
 ] as const;
 
 /** An address nobody knows shows the home page. */
@@ -78,13 +79,14 @@ export function App() {
   const search = () => setSearching(true);
   return (
     <>
+      <div className="world" data-far={parts.length > 0} aria-hidden><img src={hyjal} alt="" width={2000} height={860} /></div>
       <button type="button" className="button absolute -top-20 left-4 z-50 focus:top-4" onClick={() => main.current?.focus()}>{t("nav.skip")}</button>
-      <div className="lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]">
+      <div className="mx-auto lg:grid lg:max-w-[96rem] lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-10 lg:px-8">
         <SideMenu current={current} onSearch={search} />
         <TopBar onSearch={search} />
-        <div className="min-w-0">
-          <main ref={main} tabIndex={-1} className="min-h-[75vh] pb-12">
-            {typeof site === "string" ? <div className="page">{site === "error" ? <LoadError /> : <Loading />}</div> : <Guard key={path}><Page parts={parts} /></Guard>}
+        <div className="min-w-0 sm:px-7 lg:px-0">
+          <main ref={main} tabIndex={-1} className="min-h-[75vh] sm:pt-8 lg:pt-10">
+            {typeof site === "string" ? <div className="window"><div className="window-body">{site === "error" ? <LoadError /> : <Loading />}</div></div> : <Guard key={path}><Page parts={parts} /></Guard>}
           </main>
           <Footer />
         </div>
@@ -95,49 +97,43 @@ export function App() {
   );
 }
 
+/** As over a character's head: the name, and the guild under it. */
 function Logo() {
   const { t } = useI18n();
   return (
-    <a href={href()} className="tap flex items-center gap-2.5 rounded" aria-label={t("nav.logo")}>
-      <Moon value={22} size={28} />
-      <span className="font-name text-[1.875rem] font-medium leading-none">Minuit</span>
+    <a href={href()} className="tap block rounded leading-none" aria-label={t("nav.logo")}>
+      <span className="block font-display text-[1.375rem] font-bold leading-tight text-gold [text-shadow:1px_1px_0_#000]">{SITE}</span>
+      <span className="block text-[0.9375rem] leading-tight text-dim">&lt;Minuit&gt;</span>
     </a>
   );
 }
 
+/** The game's own menu: a framed column of red buttons. */
 function SideMenu({ current, onSearch }: { current: string; onSearch: () => void }) {
   const { t } = useI18n();
   return (
-    <div data-nav="side" className="sticky top-0 hidden h-dvh flex-col gap-6 overflow-y-auto bg-[#0a0d1d] px-4 py-7 lg:flex">
-      <div className="px-2"><Logo /></div>
-      <button type="button" className="flex h-11 items-center gap-2.5 rounded-lg border border-[#4b568c] px-3 text-haze hover:text-moonlight" onClick={onSearch}>
-        <IconSearch size={18} />
-        <span className="flex-1 text-left">{t("search.open")}</span>
-        <kbd className="rounded border border-rule px-1.5 font-sans text-[0.8125rem] leading-5">/</kbd>
-      </button>
-      <nav aria-label={t("nav.main")} className="flex flex-col gap-1">
-        {MENU.map(({ key, to, Icon }) => (
-          <a
-            key={key}
-            href={to}
-            aria-current={key === current ? "page" : undefined}
-            className="flex h-11 items-center gap-3 rounded-lg px-3 text-haze hover:text-moonlight aria-[current=page]:bg-panel-2 aria-[current=page]:font-medium aria-[current=page]:text-moonlight"
-          >
-            <Icon />
-            {t(`nav.${key}`)}
-          </a>
-        ))}
-      </nav>
-      <MyShortcut />
-      <div className="mt-auto space-y-4 px-2 text-[0.875rem] text-haze">
-        <Freshness />
-        <LangSwitch />
+    <div data-nav="side" className="sticky top-0 -mx-4 hidden h-dvh overflow-y-auto px-6 py-10 lg:block">
+      <div className="window flex flex-col gap-4 px-3 pb-3 pt-4 lg:shadow-[0_6px_14px_rgb(0_0_0/0.5)]">
+        <div className="text-center"><Logo /></div>
+        <button type="button" className="field flex items-center gap-2.5 text-dim hover:text-ink" onClick={onSearch}>
+          <IconSearch size={18} />
+          <span className="flex-1 text-left">{t("search.open")}</span>
+          <kbd className="rounded border border-rule px-1.5 font-sans text-[0.8125rem] leading-5">/</kbd>
+        </button>
+        <nav aria-label={t("nav.main")} className="flex flex-col gap-1.5">
+          {MENU.map(({ key, to }) => <a key={key} href={to} aria-current={key === current ? "page" : undefined} className="button">{t(`nav.${key}`)}</a>)}
+        </nav>
+        <MyShortcut />
+        <div className="border-t border-rule pt-2 text-center text-[0.875rem] text-dim">
+          <Freshness />
+          <LangSwitch />
+        </div>
       </div>
     </div>
   );
 }
 
-/** Once chosen, your own page is one click away from anywhere. */
+/** Once chosen, your own page is one click away from anywhere: your portrait and your bar, as in the game's corner. */
 function MyShortcut() {
   const { t } = useI18n();
   const [me] = useMe();
@@ -145,11 +141,11 @@ function MyShortcut() {
   const raider = typeof site === "string" || me === null ? undefined : site.raiders.get(me);
   if (!raider) return null;
   return (
-    <a href={href("character", raider.id)} className="flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-panel">
-      <Avatar raider={raider} size={36} />
-      <span className="min-w-0 leading-tight">
-        <span className="block text-[0.875rem] text-haze">{t("me.short")}</span>
-        <span className="block truncate font-medium" style={{ color: classColor(raider.classId) }}>{fullName(raider)}</span>
+    <a href={href("character", raider.id)} className="group flex items-center gap-2.5 rounded px-1 py-1 hover:bg-panel-2">
+      <Avatar raider={raider} size={44} />
+      <span className="min-w-0 flex-1 leading-tight">
+        <span className="block text-[0.8125rem] text-dim">{t("me.short")}</span>
+        <span className="block truncate font-medium underline-offset-4 group-hover:underline" style={{ color: classColor(raider.classId) }}>{fullName(raider)}</span>
       </span>
     </a>
   );
@@ -165,9 +161,9 @@ function Freshness() {
 function TopBar({ onSearch }: { onSearch: () => void }) {
   const { t } = useI18n();
   return (
-    <header className="flex items-center gap-1 px-4 pt-3 sm:px-6 lg:hidden">
+    <header className="stone flex items-center gap-1 border-b border-black py-1.5 pl-4 pr-2 shadow-[0_1px_0_var(--color-bronze)] sm:px-6 lg:hidden">
       <div className="mr-auto"><Logo /></div>
-      <button type="button" aria-label={t("search.open")} className="flex h-11 w-11 items-center justify-center rounded-lg text-moonlight" onClick={onSearch}>
+      <button type="button" aria-label={t("search.open")} className="flex h-11 w-11 items-center justify-center rounded text-gold" onClick={onSearch}>
         <IconSearch size={22} />
       </button>
       <LangSwitch />
@@ -175,22 +171,18 @@ function TopBar({ onSearch }: { onSearch: () => void }) {
   );
 }
 
+/** Four slots of an action bar. */
 function BottomBar({ current }: { current: string }) {
   const { t } = useI18n();
   return (
     <nav
       data-nav="bottom"
       aria-label={t("nav.main")}
-      className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-rule bg-[#0a0d1d] pb-[env(safe-area-inset-bottom)] lg:hidden"
+      className="stone fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-black pb-[env(safe-area-inset-bottom)] shadow-[inset_0_1px_0_var(--color-bronze)] lg:hidden"
     >
       {MENU.map(({ key, to, Icon }) => (
-        <a
-          key={key}
-          href={to}
-          aria-current={key === current ? "page" : undefined}
-          className="flex h-15 flex-col items-center justify-center gap-0.5 text-[0.8125rem] text-haze aria-[current=page]:text-moonlight"
-        >
-          <span className="flex h-7 w-14 items-center justify-center rounded-full in-aria-[current=page]:bg-panel-2"><Icon size={21} /></span>
+        <a key={key} href={to} aria-current={key === current ? "page" : undefined} className="group flex h-16 flex-col items-center justify-center gap-1 text-[0.8125rem] leading-none text-dim aria-[current=page]:text-gold">
+          <span className="flex h-8 w-8 items-center justify-center rounded border border-black bg-ground shadow-[0_0_0_1px_var(--color-rule)] group-aria-[current=page]:shadow-[0_0_0_1px_var(--color-gold),inset_0_0_10px_rgb(255_190_40/0.4)]"><Icon size={21} /></span>
           {t(`nav.${key}`)}
         </a>
       ))}
@@ -202,7 +194,7 @@ function LangSwitch() {
   const { lang, setLang, t } = useI18n();
   const other = lang === "fr" ? "en" : "fr";
   return (
-    <button type="button" lang={other} className="flex h-11 items-center rounded-lg px-2 text-haze hover:text-moonlight lg:-ml-2" onClick={() => setLang(other)}>
+    <button type="button" lang={other} className="inline-flex h-11 items-center rounded px-2 text-dim hover:text-ink" onClick={() => setLang(other)}>
       {t("lang.other")}
     </button>
   );
@@ -211,8 +203,8 @@ function LangSwitch() {
 function Footer() {
   const { t } = useI18n();
   return (
-    <footer className="page pb-28 pt-6 text-[0.875rem] text-haze lg:pb-12">
-      <div className="max-w-prose space-y-2 border-t border-rule pt-6">
+    <footer className="pb-24 text-[0.875rem] text-dim sm:pt-8 lg:pb-10">
+      <div className="stone space-y-2 border-t border-black px-4 py-5 sm:rounded sm:border sm:px-6">
         <p>
           <Rich
             text={t("footer.credits")}
