@@ -82,6 +82,7 @@
   "char.unknownWhy": "This character is not among the guild's level 60 members any more, or the link is wrong.",
   "char.all": "See all raiders",
   "char.talents": "Talents: {list}",
+  "char.secondSpec": "Second spec: {spec}",
   "char.stale": "Blizzard couldn't read this character. Gear last seen",
   "char.otherSpecGear": "The gear is for another spec than the talents, so gains can't be told.",
   "char.isMe": "This is me",

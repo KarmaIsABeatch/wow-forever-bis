@@ -48,7 +48,8 @@ const CHECKS = [
   { route: "#/raiders?name=zzzz", page: "raiders", expect: ["[data-empty] button"] },
   { route: "#/character/{raider}", page: "character", expect: ["[data-slot=head]", "[data-targets]"], click: "[data-slot=head]", expectAfter: ["[data-slot-detail=head] [href^='#/item/']"] },
   { route: "#/character/{raider}?slot=trinket_1", page: "character", expect: ["[data-slot-detail=trinket_1]"] },
-  { route: "#/character/{otherSpec}", page: "character", expect: ["[data-other-spec]"] },
+  { route: "#/character/{dualSpec}", page: "character", expect: ["[data-second-spec] a[href^='#/bis/']"] },
+  { route: "#/character/{raider}", page: "character", change: ["characters/{raider}.json", (c) => ({ ...c, otherSpecGear: true })], expect: ["[data-other-spec]"] },
   { route: "#/character/999999", page: "character", expect: ["[data-empty] a"] },
   // A file that is not what the page expects: the page says so, the menu stays
   { route: "#/character/{raider}", page: "character", change: ["characters/{raider}.json", () => ({})], breaks: true, expect: ["main [role=alert] button", "nav [href='#/loot']"] },
@@ -94,7 +95,7 @@ async function known() {
   return {
     raider: roster[0].id, raiderName: roster[0].name, spec: roster[0].specKey, raid: raid.id, boss: boss.id,
     drop: boss.items.find((e) => wanted(e) && !e.tokenFor).itemId,
-    otherSpec: characters.find((c) => c.otherSpecGear)?.id,
+    dualSpec: characters.find((c) => c.otherSpec)?.id,
     // A drop so new that nobody knows its stats
     newDrop: fresh?.id, newBoss: fresh?.at,
     noSpellPower: Object.values(items).find((i) => i.spellPowerUnknown)?.id,

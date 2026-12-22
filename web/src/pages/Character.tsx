@@ -4,7 +4,7 @@ import { useI18n } from "../i18n";
 import { useMe } from "../me";
 import { href, useRoute } from "../router";
 import { useSite } from "../site";
-import { Avatar, Empty, fullName, LoadError, Loading, Moon, PageTitle, TimeAgo, useSpecName, useTitle } from "../ui";
+import { Avatar, Empty, fullName, LoadError, Loading, Moon, PageTitle, Rich, TimeAgo, useSpecName, useTitle } from "../ui";
 import { classColor } from "../../../shared/colors";
 import type { CapStatus, CharacterData, RosterEntry } from "../../../shared/types";
 import { Gear } from "./character/Gear";
@@ -48,6 +48,7 @@ function Sheet({ raider }: { raider: RosterEntry }) {
 
 function Header({ raider, data }: { raider: RosterEntry; data: CharacterData | null }) {
   const { t, pick } = useI18n();
+  const { bis } = useSite();
   const specName = useSpecName();
   const talents = data?.talentPoints.filter((p) => p.points > 0) ?? [];
   return (
@@ -58,6 +59,11 @@ function Header({ raider, data }: { raider: RosterEntry; data: CharacterData | n
           <h1 className="text-title" style={{ color: classColor(raider.classId) }}>{fullName(raider)}</h1>
           <p className="mt-1">{specName(raider.specKey, raider.classId)}{raider.ilvl ? `, ${t("me.level", { n: raider.ilvl })}` : ""}</p>
           {talents.length ? <p className="text-[0.9375rem] text-haze">{t("char.talents", { list: talents.map((p) => `${pick(p.name)} ${p.points}`).join(", ") })}</p> : null}
+          {data?.otherSpec ? (
+            <p data-second-spec className="text-[0.9375rem] text-haze">
+              <Rich text={t("char.secondSpec")} parts={{ spec: <a href={href("bis", data.otherSpec)} className="link tap">{pick(bis[data.otherSpec]?.name)}</a> }} />
+            </p>
+          ) : null}
           {data?.otherSpecGear ? <p data-other-spec className="mt-1 max-w-prose text-[0.9375rem] text-warn">{t("char.otherSpecGear")}</p> : null}
           {raider.stale ? <p className="mt-1 text-[0.9375rem] text-warn">{t("char.stale")} <TimeAgo iso={raider.updatedAt} /></p> : null}
           <ThisIsMe id={raider.id} />

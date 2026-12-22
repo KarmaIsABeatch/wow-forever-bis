@@ -4,13 +4,14 @@
  *   spec    = officer override (config/guild.json) > talent tree with the most points > class default.
  *             When two specs share a tree (Feral Combat: cat and bear), the gear decides:
  *             defense / dodge / parry / block / bonus armor on the gear means a tank.
+ *   setup   = with dual specialization, the active talents, unless the gear is clearly made for the other ones.
  *   talents = names (for talentWeights) and the hit % their texts give (for the hit cap).
  *   caps    = base + talents + gear, compared with the spec's caps from config/stat-weights.json.
  */
 import { l10n } from "./catalog.js";
 import { capAmount, capUnitWeight, type CapState, type Weights } from "./upgrades.js";
 import { CAP_BASE, CLASSES, isFighterStat, isSpellBonus } from "../shared/gamedata.js";
-import type { CapGroup, CapStatus, CatalogItem, EquipSlot, SpecWeights, TalentInfo, WeightsFile } from "../shared/types.js";
+import type { CapGroup, CapStatus, CatalogItem, EquipSlot, RaiderInput, SpecWeights, TalentInfo, TalentSetup, WeightsFile } from "../shared/types.js";
 
 type Json = any; // Raw Blizzard payloads
 
@@ -39,27 +40,37 @@ export function readTalents(group: Json): TalentInfo {
   return info;
 }
 
-/** Defense, avoidance, block and bonus armor on the gear: enough of it means the character tanks. */
-export function looksLikeTank(equipped: Partial<Record<EquipSlot, CatalogItem>>): boolean {
+type Equipped = Partial<Record<EquipSlot, CatalogItem>>;
+
+/** Defense, avoidance, block and bonus armor on the gear. */
+function tankStats(equipped: Equipped): number {
   let n = 0;
   for (const it of Object.values(equipped)) {
     if (!it) continue;
     const s = it.stats;
     n += (s.DEFENSE_SKILL_RATING ?? 0) + (s.DODGE_RATING ?? 0) + (s.PARRY_RATING ?? 0) + (s.BLOCK_RATING ?? 0) + (s.EXTRA_ARMOR ?? 0) / 5;
   }
-  return n >= 25;
+  return n;
 }
+/** Fighters can have this much from a few pieces; our tanks have 60 to 160 (December 2026). */
+const SOME_TANK_STATS = 25;
+const TANK_GEAR = 45;
+
+/** Enough tank stats to tell a bear from a cat. */
+export const looksLikeTank = (equipped: Equipped): boolean => tankStats(equipped) >= SOME_TANK_STATS;
 
 /** Fewer pieces than this say nothing about the spec. */
 const ENOUGH_PIECES = 4;
+const statsWorn = (equipped: Equipped) => Object.values(equipped).map((i) => Object.keys(i?.stats ?? {})).filter((stats) => stats.length);
+const fights = (weights: Weights) => ["STRENGTH", "AGILITY", "ATTACK_POWER"].some((s) => (weights[s] ?? 0) > 0);
 
 /**
  * True when most of the gear is made for casters and healers on a spec that wants fighters' stats, or the other
  * way round, e.g. healing gear with Enhancement talents. Comparing it with the spec's pieces means nothing.
  */
-export function wearsOtherSpec(weights: Weights, equipped: Partial<Record<EquipSlot, CatalogItem>>): boolean {
-  const fighter = ["STRENGTH", "AGILITY", "ATTACK_POWER"].some((s) => (weights[s] ?? 0) > 0);
-  const pieces = Object.values(equipped).map((i) => Object.keys(i?.stats ?? {})).filter((stats) => stats.length);
+export function wearsOtherSpec(weights: Weights, equipped: Equipped): boolean {
+  const fighter = fights(weights);
+  const pieces = statsWorn(equipped);
   const wrong = pieces.filter((stats) => {
     const [forSpells, forFights] = [stats.some((s) => isSpellBonus(s) || s === "MANA_REGENERATION"), stats.some(isFighterStat)];
     return fighter ? forSpells && !forFights : forFights && !forSpells;
@@ -73,7 +84,7 @@ export function chooseSpec(opts: {
   override?: string;
   /** Talent tree with the most points (English name), if any. */
   topTree?: string;
-  equipped: Partial<Record<EquipSlot, CatalogItem>>;
+  equipped: Equipped;
 }): { specKey: string; source: "override" | "talents" | "default" } {
   const { specs, classId } = opts;
   const cls = CLASSES[classId];
@@ -105,6 +116,47 @@ export function chooseSpec(opts: {
   return { specKey: ofClass[0] ?? "", source: "default" };
 }
 
+type Kind = "tank" | "healer" | "caster" | "fighter";
+
+const kindOf = (spec: SpecWeights): Kind =>
+  spec.role === "tank" || spec.role === "healer" ? spec.role : fights(spec.weights) ? "fighter" : "caster";
+
+/** What the gear is made for, when that is clear. Healing pieces also have a little spell damage. */
+function gearKind(equipped: Equipped): Kind | undefined {
+  const pieces = statsWorn(equipped);
+  if (pieces.length < ENOUGH_PIECES) return undefined;
+  const most = (is: (stats: string[]) => boolean) => pieces.filter(is).length > pieces.length / 2;
+  const heals = (stats: string[]) => stats.includes("SPELL_HEALING_DONE");
+  const tank = tankStats(equipped);
+  if (tank >= TANK_GEAR) return "tank";
+  if (most(heals)) return "healer";
+  if (tank >= SOME_TANK_STATS) return undefined; // A fighter with a few tank pieces, or a tank just starting
+  if (most((stats) => stats.some(isFighterStat))) return "fighter";
+  return most((stats) => stats.some(isSpellBonus) && !heals(stats)) ? "caster" : undefined;
+}
+
+/**
+ * The setup and spec the site goes by. People with dual specialization often log out in the gear of one setup
+ * and the talents of the other: gear clearly made for the setup that isn't active wins.
+ */
+export function chooseSetup(r: RaiderInput, specs: WeightsFile["specs"], override: string | undefined, equipped: Equipped) {
+  const read = (setup: TalentSetup, forced?: string) => {
+    const top = [...setup.talentPoints].sort((a, b) => b.points - a.points)[0];
+    return { setup, ...chooseSpec({ specs, classId: r.classId, override: forced, topTree: top?.points > 0 ? top.name.en : undefined, equipped }) };
+  };
+  const [active, second] = [read(r), r.second && read(r.second)];
+  const other = second && second.specKey !== active.specKey ? second : undefined;
+  const result = (played: typeof active, rest?: typeof active) => ({ ...played, ...(rest ? { otherSpec: rest.specKey } : {}) });
+  const forced = read(r, override);
+  if (forced.source === "override") {
+    const own = other?.specKey === forced.specKey ? other : active;
+    return result({ ...forced, setup: own.setup }, [active, other].find((s) => s && s.specKey !== forced.specKey));
+  }
+  const kind = gearKind(equipped);
+  const suits = (s: typeof active) => kindOf(specs[s.specKey]) === kind;
+  return other && kind && !suits(active) && suits(other) ? result(other, active) : result(active, other);
+}
+
 /** The spec's weights, with talentWeights applied for the talents the character has. */
 export function weightsFor(spec: SpecWeights | undefined, talents: TalentInfo): { weights: Weights; applied: string[] } {
   const weights: Weights = { ...(spec?.weights ?? {}) };
@@ -122,7 +174,7 @@ export function weightsFor(spec: SpecWeights | undefined, talents: TalentInfo): 
 export function capsFor(
   spec: SpecWeights | undefined,
   weights: Weights,
-  equipped: Partial<Record<EquipSlot, CatalogItem>>,
+  equipped: Equipped,
   talents: TalentInfo,
 ): { states: CapState[]; status: CapStatus[] } {
   const states: CapState[] = [];

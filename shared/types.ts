@@ -183,6 +183,8 @@ export interface CharacterData {
   /** Key into the stat weights and BiS lists, e.g. "shaman-restoration". */
   specKey: string;
   specSource: "talents" | "override" | "default";
+  /** The spec they switch to with dual specialization, when it is another one. */
+  otherSpec?: string;
   talentPoints: { name: L10n; points: number }[];
   /** Hit / expertise / defense against their caps, for specs that have caps. */
   caps?: CapStatus[];

@@ -8,7 +8,7 @@
 import { effectLines } from "./catalog.js";
 import { addDay, updateHistory, type History } from "./history.js";
 import { allLists, guideItemIds, type Guide } from "./guides.js";
-import { capsFor, chooseSpec, wearsOtherSpec, weightsFor } from "./specs.js";
+import { capsFor, chooseSetup, wearsOtherSpec, weightsFor } from "./specs.js";
 import { popularItems, type TopGearCache } from "./top-gear.js";
 import { byPriority, computeBis, computeWishlist, makeScorer, weightOf, worthOf, type BonusTable, type CharContext, type CuratedBis, type Scorer } from "./upgrades.js";
 import { WCL_SITE } from "./wcl.js";
@@ -210,13 +210,10 @@ function computeRaider(r: RaiderInput, input: BuildInput, pool: CatalogItem[]): 
     const it = catalog.get(g.itemId);
     if (it) equipped[g.slot] = it;
   }
-  const top = [...r.talentPoints].sort((a, b) => b.points - a.points)[0];
-  const { specKey, source: specSource } = chooseSpec({
-    specs, classId: r.classId, override: input.specOverrides[r.slug], topTree: top && top.points > 0 ? top.name.en : undefined, equipped,
-  });
+  const { setup, specKey, source: specSource, otherSpec } = chooseSetup(r, specs, input.specOverrides[r.slug], equipped);
   const spec = specs[specKey];
-  const { weights, applied } = weightsFor(spec, r.talents);
-  const caps = capsFor(spec, weights, equipped, r.talents);
+  const { weights, applied } = weightsFor(spec, setup.talents);
+  const caps = capsFor(spec, weights, equipped, setup.talents);
   const guide = guides[specKey];
   const ctx: CharContext = {
     classId: r.classId, level: r.level, specKey, weights, bonus: input.bonus, equipped, caps: caps.states, shield: !!spec?.shield,
@@ -233,7 +230,7 @@ function computeRaider(r: RaiderInput, input: BuildInput, pool: CatalogItem[]): 
   const levels = Object.values(equipped).map((i) => i?.itemLevel).filter((x): x is number => !!x);
   const character: CharacterData = {
     id: r.id, slug: r.slug, name: r.name, surname: r.surname, level: r.level, rank: r.rank, classId: r.classId,
-    specKey, specSource, talentPoints: r.talentPoints,
+    specKey, specSource, talentPoints: setup.talentPoints, ...(otherSpec ? { otherSpec } : {}),
     ...(caps.status.length ? { caps: caps.status } : {}),
     ...(applied.length ? { talentAdjust: applied } : {}),
     ...(r.avatar ? { avatar: r.avatar } : {}),
