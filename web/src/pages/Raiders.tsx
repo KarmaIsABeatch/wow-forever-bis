@@ -4,7 +4,7 @@ import { useI18n } from "../i18n";
 import { useMe } from "../me";
 import { setQuery, useRoute } from "../router";
 import { useSite } from "../site";
-import { BisCount, Choices, Empty, ItemMini, PageTitle, RaiderLink, TimeAgo, fullName, useSpecName } from "../ui";
+import { BisCount, Choices, Empty, IconUsers, ItemMini, RaiderLink, TimeAgo, Window, fullName, useSpecName } from "../ui";
 import { classColor } from "../../../shared/colors";
 import { CLASSES } from "../../../shared/gamedata";
 import { fold } from "../../../shared/search";
@@ -52,9 +52,7 @@ export function Raiders() {
     ...Object.entries(CLASSES).filter(([id]) => roster.some((r) => r.classId === Number(id))).map(([id, c]) => ({ value: id, label: pick(c.name) })),
   ];
   return (
-    <div data-page="raiders" className="page pt-6 lg:pt-10">
-      <PageTitle title={t("nav.raiders")}>{t("raiders.intro")}</PageTitle>
-
+    <Window page="raiders" title={t("nav.raiders")} mark={<IconUsers />} intro={t("raiders.intro")}>
       <div className="flex flex-wrap items-center gap-x-8 gap-y-3">
         <input
           type="search"
@@ -79,22 +77,22 @@ export function Raiders() {
           onChange={setClass}
           options={classes.map((c) => ({
             value: c.value,
-            label: c.value === "0" ? c.label : <><span className="h-2.5 w-2.5 rounded-full ring-1 ring-night/40" style={{ background: classColor(Number(c.value)) }} />{c.label}</>,
+            label: c.value === "0" ? c.label : <><span className="h-2.5 w-2.5 rounded-full ring-1 ring-black" style={{ background: classColor(Number(c.value)) }} />{c.label}</>,
           }))}
         />
       </div>
 
-      <p role="status" className="mt-6 text-haze">{t("raiders.count", { n: list.length })}</p>
+      <p role="status" className="mt-6 text-dim">{t("raiders.count", { n: list.length })}</p>
 
       {list.length ? (
         <>
           <table className="mt-2 hidden w-full lg:table">
             <thead>
-              <tr className="border-b border-rule text-left text-[0.9375rem] text-haze">
+              <tr className="border-b border-rule text-left text-[0.9375rem] text-dim">
                 {COLUMNS.map((c) => (
                   <th key={c.key} scope="col" className={`font-normal ${c.className ?? ""}`} aria-sort={c.sort === sort ? (sort === "name" ? "ascending" : "descending") : undefined}>
                     {c.sort ? (
-                      <button type="button" className={`min-h-11 underline-offset-4 hover:text-moonlight hover:underline ${c.sort === sort ? "font-medium text-moonlight" : ""}`} onClick={() => sortBy(c.sort!)}>
+                      <button type="button" className={`min-h-11 underline-offset-4 hover:text-gold hover:underline ${c.sort === sort ? "font-medium text-gold" : ""}`} onClick={() => sortBy(c.sort!)}>
                         {t(c.key)}
                       </button>
                     ) : t(c.key)}
@@ -104,7 +102,7 @@ export function Raiders() {
             </thead>
             <tbody className="rows">
               {list.map((r) => (
-                <tr key={r.id} className={r.id === me ? "bg-panel" : ""}>
+                <tr key={r.id} className={r.id === me ? "mine" : ""}>
                   <th scope="row" className="py-2 pl-2 text-left font-normal"><Who raider={r} spec={specName(r.specKey, r.classId)} /></th>
                   <td className="text-right text-[1.0625rem]">{r.ilvl === null ? "" : num(r.ilvl, true)}</td>
                   <td className="pl-12"><BisCount worn={r.bisWorn} total={r.bisTotal} bare /></td>
@@ -116,7 +114,7 @@ export function Raiders() {
           </table>
           <ul className="rows mt-2 lg:hidden">
             {list.map((r) => (
-              <li key={r.id} className={`-mx-2 rounded px-2 py-3 ${r.id === me ? "bg-panel" : ""}`}>
+              <li key={r.id} className={`-mx-2 rounded px-2 py-3 ${r.id === me ? "mine" : ""}`}>
                 <div className="flex items-start justify-between gap-3">
                   <Who raider={r} spec={specName(r.specKey, r.classId)} />
                   <div className="shrink-0 text-right leading-snug">
@@ -135,15 +133,15 @@ export function Raiders() {
           <button type="button" className="button button-quiet mt-4" onClick={() => setQuery({ name: null, role: null, class: null })}>{t("raiders.reset")}</button>
         </Empty>
       )}
-    </div>
+    </Window>
   );
 }
 
 function Pick({ label, value, options, onChange }: { label: string; value: string; options: { value: string; label: string }[]; onChange: (v: string) => void }) {
   return (
-    <label className="block min-w-0 text-[0.875rem] text-haze">
+    <label className="block min-w-0 text-[0.875rem] text-dim">
       {label}
-      <select className="field mt-0.5 text-[1rem] text-moonlight" value={value} onChange={(e) => onChange(e.target.value)}>
+      <select className="field mt-0.5 text-[1rem] text-ink" value={value} onChange={(e) => onChange(e.target.value)}>
         {options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
       </select>
     </label>

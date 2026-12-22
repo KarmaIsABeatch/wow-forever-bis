@@ -3,7 +3,7 @@ import { useMemo } from "react";
 import { useI18n } from "../i18n";
 import { href } from "../router";
 import { useSite } from "../site";
-import { Bar, ItemMini, PageTitle } from "../ui";
+import { IconChest, ItemMini, Meter, Window } from "../ui";
 import { bossDemand, raidBis } from "../../../shared/demand";
 import type { LootBoss } from "../../../shared/types";
 
@@ -19,8 +19,7 @@ export function Loot({ raidId }: { raidId?: string }) {
   const count = (id: number) => demand[id]?.want.filter((w) => w.bis).length ?? 0;
   const wanted = (boss: LootBoss) => boss.items.map((e) => e.itemId).filter(count).sort((a, b) => count(b) - count(a)).slice(0, SHOWN);
   return (
-    <div data-page="loot" className="page pt-6 lg:pt-10">
-      <PageTitle title={chosen ? pick(chosen.name) : t("nav.loot")}>{t("loot.intro")}</PageTitle>
+    <Window page="loot" title={chosen ? pick(chosen.name) : t("nav.loot")} mark={<IconChest />} intro={t("loot.intro")}>
       <nav aria-label={t("loot.raid")} className="flex flex-wrap gap-1.5">
         <a className="chip" href={href("loot")} aria-current={!chosen}>{t("loot.allRaids")}</a>
         {loot.map((r) => <a key={r.id} className="chip" href={href("loot", r.id)} aria-current={r === chosen}>{pick(r.name)}</a>)}
@@ -28,27 +27,28 @@ export function Loot({ raidId }: { raidId?: string }) {
       {(chosen ? [chosen] : loot).map((raid) => (
         <section key={raid.id} className="mt-10">
           {chosen ? null : <h2 className="text-heading">{pick(raid.name)}</h2>}
-          <p className="text-haze">
+          <p className="text-dim">
             {t("loot.bosses", { n: raid.bosses.length })}, {t("bis.pieces", { n: raidBis(raid, demand) })}
           </p>
-          <ol className="rows mt-2">
+          <ol className="mt-3 space-y-1">
             {raid.bosses.map((boss, i) => {
               const s = stats.get(`${raid.id}/${boss.id}`)!;
               return (
-                <li key={boss.id} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-8 lg:grid-cols-[minmax(0,1fr)_12.25rem_9rem]">
-                  <a href={href("loot", raid.id, boss.id)} className="group grid min-h-15 grid-cols-[1.5rem_minmax(0,1fr)] items-center gap-x-2 gap-y-1.5 py-2.5 lg:grid-cols-[1.5rem_14rem_minmax(0,1fr)]">
-                    <span className="text-haze" aria-hidden>{i + 1}</span>
-                    <span className="font-medium leading-snug underline-offset-4 group-hover:underline">{pick(boss.name)}</span>
-                    <span className="col-start-2 lg:col-start-3">{s.bis ? <Bar share={s.bis / most} /> : null}</span>
+                <li key={boss.id} className="grid grid-cols-[minmax(0,1fr)_7rem] items-center gap-x-4 lg:grid-cols-[minmax(0,1fr)_12.25rem_8rem] lg:gap-x-6">
+                  <a href={href("loot", raid.id, boss.id)} className="group block">
+                    <Meter share={s.bis / most} className="lg:min-h-11">
+                      <span className="w-5 text-right" aria-hidden>{i + 1}</span>
+                      <span className="font-medium underline-offset-4 group-hover:underline">{pick(boss.name)}</span>
+                    </Meter>
                   </a>
                   <span className="hidden gap-1.5 lg:flex">{wanted(boss).map((id) => <ItemMini key={id} id={id} size={34} />)}</span>
                   <span className="text-right leading-snug">
                     {s.bis ? (
                       <>
-                        <span className="font-medium text-moon">{t("bis.pieces", { n: s.bis })}</span>
-                        <span className="block text-[0.875rem] text-haze">{t("loot.for", { n: s.raiders })}</span>
+                        <span className="font-medium text-gold">{t("bis.pieces", { n: s.bis })}</span>
+                        <span className="block text-[0.875rem] text-dim">{t("loot.for", { n: s.raiders })}</span>
                       </>
-                    ) : <span className="text-[0.875rem] text-haze">{t("loot.none")}</span>}
+                    ) : <span className="text-[0.875rem] text-dim">{t("loot.none")}</span>}
                   </span>
                 </li>
               );
@@ -56,6 +56,6 @@ export function Loot({ raidId }: { raidId?: string }) {
           </ol>
         </section>
       ))}
-    </div>
+    </Window>
   );
 }

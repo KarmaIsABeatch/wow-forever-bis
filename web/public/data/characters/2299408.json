@@ -49,6 +49,7 @@
   }
  ],
  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/16/2299408-avatar.jpg",
+ "picture": "https://render.worldofwarcraft.com/forever-eu/character/6939/16/2299408-main-raw.png",
  "gear": [
   {
    "slot": "head",
@@ -128,7 +129,7 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 19812
+   "itemId": 22321
   },
   {
    "slot": "trinket_2",
@@ -283,7 +284,7 @@
    "slot": "trinket",
    "gain": 2.8,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": true
   },
@@ -301,7 +302,7 @@
    "slot": "trinket",
    "gain": 2,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": true
   },
@@ -481,7 +482,7 @@
    "slot": "trinket",
    "gain": 1.7,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": false
   },
@@ -508,7 +509,7 @@
    "slot": "trinket",
    "gain": 1.7,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": false
   },
@@ -571,7 +572,7 @@
    "slot": "trinket",
    "gain": 1.2,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": false
   },
@@ -616,7 +617,7 @@
    "slot": "trinket",
    "gain": 1.1,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": false
   },
@@ -643,7 +644,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": false
   },
@@ -652,7 +653,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": false
   },
@@ -670,7 +671,7 @@
    "slot": "trinket",
    "gain": 0.8,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": false
   },
@@ -688,7 +689,7 @@
    "slot": "trinket",
    "gain": 0.8,
    "replaces": [
-    19812
+    22321
    ],
    "isBis": false
   },
@@ -810,6 +811,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T21:52:13.721Z",
+ "updatedAt": "2026-12-22T22:01:52.139Z",
  "stale": false
 }

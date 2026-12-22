@@ -119,11 +119,12 @@ export function readRaider(
   const groups: Json[] = specs?.specialization_groups ?? [];
   const active = groups.find((g) => g.is_active) ?? groups[0];
   const second = groups.filter((g) => g !== active).map(readSetup).find((s) => s.talentPoints.some((t) => t.points > 0));
-  const avatar = media?.assets?.find((a: Json) => a.key === "avatar")?.value;
+  const asset = (key: string): string | undefined => media?.assets?.find((a: Json) => a.key === key)?.value;
+  const [avatar, picture] = [asset("avatar"), asset("main-raw")];
   return {
     id: p.id, slug: ref.slug, name: p.name, surname: p.surname ?? "", level: p.level ?? 60, rank: ref.rank, classId: p.character_class?.id,
     ...readSetup(active), ...(second ? { second } : {}),
-    gear, ...(avatar ? { avatar } : {}), updatedAt: now, stale: false,
+    gear, ...(avatar ? { avatar } : {}), ...(picture ? { picture } : {}), updatedAt: now, stale: false,
   };
 }
 
@@ -162,7 +163,7 @@ export async function fetchGuild(api: GuildApi, cfg: GuildConfig, previous: Raid
     const media = await api.characterMedia(slug);
     payloads.push(equipment.data);
     const r = readRaider(ref, { profile: profile.data, equipment: equipment.data, specs: specs.data, media: media.data }, now);
-    if (!media.ok && before?.avatar) r.avatar = before.avatar;
+    if (!media.ok && before) Object.assign(r, { ...(before.avatar ? { avatar: before.avatar } : {}), ...(before.picture ? { picture: before.picture } : {}) });
     if (!specs.ok) {
       (before ? noTalents : guessed).add(specs.status);
       if (before) Object.assign(r, { talentPoints: before.talentPoints, talents: before.talents, ...(before.second ? { second: before.second } : {}) });

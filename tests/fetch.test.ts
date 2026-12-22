@@ -26,7 +26,7 @@ const SPECS = {
     { is_active: true, specializations: [{ specialization_name: loc("Arms"), spent_points: 31, talents: [{ talent: { name: loc("Deflection") }, talent_rank: 5 }] }] },
   ],
 };
-const MEDIA = { assets: [{ key: "avatar", value: "https://example.test/avatar.jpg" }] };
+const MEDIA = { assets: [{ key: "avatar", value: "https://example.test/avatar.jpg" }, { key: "main-raw", value: "https://example.test/main-raw.png" }] };
 
 /** Blizzard, answering for a guild of three: one raider reads fine, one fails, one is too low a level to raid. */
 function api(over: Partial<GuildApi> = {}): GuildApi {
@@ -55,6 +55,7 @@ test("a raider is read from Blizzard's answers: gear, active talents, portrait",
   assert.deepEqual(r.talents.names, ["Deflection"]);
   assert.deepEqual(r.second?.talentPoints, [{ name: { en: "Fury", fr: "Fury (fr)" }, points: 51 }], "the talents they switch to with dual specialization");
   assert.deepEqual([r.id, r.name, r.surname, r.classId, r.avatar, r.updatedAt, r.stale], [7, "Ana", "Test", 1, "https://example.test/avatar.jpg", NOW, false]);
+  assert.equal(r.picture, "https://example.test/main-raw.png", "from head to foot");
 });
 
 test("a second setup without talents, or none at all, is no dual specialization", () => {
@@ -84,13 +85,13 @@ test("a raider Blizzard can't read keeps what we knew, and no message names them
 });
 
 test("talents or portrait not answered: the raider keeps the earlier ones, and we say so", async () => {
-  const before = raider(7, 1, { head: 11 }, { slug: "ana-test", talentPoints: [{ name: { en: "Fury", fr: "Fureur" }, points: 40 }], talents: { found: true, names: ["Cruelty"], hit: { any: 3, spell: 0, physical: 0 } }, avatar: "https://example.test/old.jpg" });
+  const before = raider(7, 1, { head: 11 }, { slug: "ana-test", talentPoints: [{ name: { en: "Fury", fr: "Fureur" }, points: 40 }], talents: { found: true, names: ["Cruelty"], hit: { any: 3, spell: 0, physical: 0 } }, avatar: "https://example.test/old.jpg", picture: "https://example.test/old.png" });
   const none = { ...CFG, extraRaiders: [], excludeRaiders: ["bob-test"] };
   const down = api({ characterSpecializations: async () => fail(500), characterMedia: async () => fail(500) });
   const read = await fetchGuild(down, none, [before], NOW);
   assert.ok(read.ok);
   const [r] = read.raiders;
-  assert.deepEqual([r.talentPoints[0].name.en, r.talents.names, r.avatar, r.stale], ["Fury", ["Cruelty"], "https://example.test/old.jpg", false]);
+  assert.deepEqual([r.talentPoints[0].name.en, r.talents.names, r.avatar, r.picture, r.stale], ["Fury", ["Cruelty"], "https://example.test/old.jpg", "https://example.test/old.png", false]);
   assert.deepEqual(r.gear.map((g) => g.itemId), [10, 40], "their gear is fresh");
   assert.deepEqual(read.errors, ["The talents of 1 raider could not be read: the site keeps the earlier ones (HTTP 500)"]);
   const first = await fetchGuild(down, none, [], NOW);

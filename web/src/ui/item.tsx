@@ -19,7 +19,7 @@ export function ItemIcon({ item, size = 40, className = "" }: { item?: Item; siz
       {item?.icon && broken !== item.icon ? (
         <img src={item.icon} alt="" width={size} height={size} loading="lazy" decoding="async" onError={() => setBroken(item.icon)} />
       ) : (
-        <IconHelm size={Math.round(size * 0.5)} className="text-haze/60" />
+        <IconHelm size={Math.round(size * 0.5)} className="text-dim/60" />
       )}
     </span>
   );
@@ -104,10 +104,10 @@ export function ItemCard({ item, bare = false }: { item: Item; bare?: boolean })
   return (
     <div className="space-y-0.5">
       {bare ? null : <div className="text-[1.0625rem] font-medium leading-tight" style={{ color: qualityColor(item.quality) }}>{pick(item.name)}</div>}
-      {item.itemLevel ? <div className="text-haze">{t("item.level", { n: item.itemLevel })}</div> : null}
+      {item.itemLevel ? <div className="text-dim">{t("item.level", { n: item.itemLevel })}</div> : null}
       {bare ? null : <div>{kind(item)}</div>}
       {item.weapon ? (
-        <div className="text-haze first-letter:uppercase">
+        <div className="text-dim first-letter:uppercase">
           {item.weapon.max ? <>{t("item.damage", { min: item.weapon.min, max: item.weapon.max })}, </> : null}{t("item.speed", { n: num(item.weapon.speed) })}
           <br />
           {t("item.dps", { n: item.weapon.dps })}
@@ -117,15 +117,15 @@ export function ItemCard({ item, bare = false }: { item: Item; bare?: boolean })
       {Object.entries(item.stats).map(([stat, n]) => (
         <div key={stat}>
           +{num(n)} {statName(stat)}
-          {RATING.test(stat) && !NOT_PERCENT.has(stat) ? <span className="text-haze"> ({pct(n / 10)})</span> : null}
+          {RATING.test(stat) && !NOT_PERCENT.has(stat) ? <span className="text-dim"> ({pct(n / 10)})</span> : null}
         </div>
       ))}
-      {item.statsUnknown ? <div className="pt-1 text-haze">{t("item.unknown")}</div> : null}
-      {item.spellPowerUnknown ? <div data-no-spell-power className="pt-1 text-haze">{t("item.noSpellPower")}</div> : null}
+      {item.statsUnknown ? <div className="pt-1 text-dim">{t("item.unknown")}</div> : null}
+      {item.spellPowerUnknown ? <div data-no-spell-power className="pt-1 text-dim">{t("item.noSpellPower")}</div> : null}
       {item.spells?.map((s, i) => <div key={i} className="pt-1 text-gain">{pick(s)}</div>)}
-      {item.classes?.length ? <div className="pt-1 text-haze">{t("item.classes", { list: item.classes.map((c) => pick(CLASSES[c]?.name)).join(", ") })}</div> : null}
-      {item.uniqueEquipped || item.limitCategory ? <div className="text-haze">{t("item.unique")}</div> : null}
-      {!bare && list.length ? <div className="pt-1.5 text-moonwell">{list.join(t("list.or"))}</div> : null}
+      {item.classes?.length ? <div className="pt-1 text-dim">{t("item.classes", { list: item.classes.map((c) => pick(CLASSES[c]?.name)).join(", ") })}</div> : null}
+      {item.uniqueEquipped || item.limitCategory ? <div className="text-dim">{t("item.unique")}</div> : null}
+      {!bare && list.length ? <div className="pt-1.5 text-gold">{list.join(t("list.or"))}</div> : null}
     </div>
   );
 }
@@ -149,7 +149,7 @@ export function ItemLink({ id, size = 40, children, className = "" }: { id: numb
           <a href={href("item", id)} className="group/item block" {...hover.handlers}>
             <ItemName item={item} fallback={t("item.number", { n: String(id) })} />
           </a>
-          <div className="text-[0.875rem] leading-snug text-haze">{children}</div>
+          <div className="text-[0.875rem] leading-snug text-dim">{children}</div>
         </div>
       ) : null}
       {hover.anchor && item ? <Floating anchor={hover.anchor} onClose={hover.close}><ItemCard item={item} /></Floating> : null}
@@ -180,10 +180,10 @@ export function Worth({ want, itemId, short = false }: { want: Candidate; itemId
   const { items } = useSite();
   if (want.gain !== null) return want.gain > 0 ? <Gain value={want.gain} /> : null;
   if (needsOneHander(want, items[want.piece ?? itemId])) return short ? null : <Gain value={null} offHand />;
-  if (!want.replaces.length) return <span className="text-haze">{t("worth.empty")}</span>;
+  if (!want.replaces.length) return <span className="text-dim">{t("worth.empty")}</span>;
   const levels = want.replaces.map((id) => items[id]?.itemLevel).filter((n): n is number => !!n);
   const n = levels.length ? Math.min(...levels) : "?";
-  return <span className="whitespace-nowrap text-haze" title={t("worth.worn", { n })}><span aria-hidden>{t("worth.level", { n })}</span><span className="sr-only">{t("worth.worn", { n })}</span></span>;
+  return <span className="whitespace-nowrap text-dim" title={t("worth.worn", { n })}><span aria-hidden>{t("worth.level", { n })}</span><span className="sr-only">{t("worth.worn", { n })}</span></span>;
 }
 
 function ItemName({ item, fallback }: { item?: Item; fallback: string }) {

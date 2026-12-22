@@ -35,6 +35,7 @@
   }
  ],
  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/135/10934663-avatar.jpg",
+ "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/135/10934663-main-raw.png",
  "gear": [
   {
    "slot": "head",
@@ -649,6 +650,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T21:52:13.721Z",
+ "updatedAt": "2026-12-22T22:01:52.139Z",
  "stale": false
 }

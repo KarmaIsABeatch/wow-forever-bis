@@ -3,7 +3,7 @@ import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent, type R
 import { useI18n } from "./i18n";
 import { go, href } from "./router";
 import { useSiteState, type Site } from "./site";
-import { Avatar, fullName, IconChest, IconClose, IconSearch, ItemIcon, Moon, useItemKind, useSpecName } from "./ui";
+import { Avatar, fullName, IconClose, IconSearch, IconSkull, ItemIcon, Star, useItemKind, useSpecName } from "./ui";
 import { classColor, qualityColor } from "../../shared/colors";
 import { CLASSES } from "../../shared/gamedata";
 import { search, type SearchEntry } from "../../shared/search";
@@ -70,11 +70,11 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
       aria-label={t("search.title")}
       onClose={onClose}
       onClick={(e) => e.target === dialog.current && onClose()}
-      className="mx-auto mt-0 max-h-[85dvh] w-full max-w-xl overflow-hidden rounded-b-xl bg-panel p-0 text-moonlight shadow-2xl backdrop:bg-night/80 sm:mt-[10vh] sm:rounded-xl"
+      className="window mx-auto mt-0 max-h-[85dvh] w-full max-w-xl p-0 text-ink backdrop:bg-ground/80 sm:mt-[10vh]"
     >
       <div className="flex max-h-[85dvh] flex-col">
         <div className="flex items-center gap-3 border-b border-rule pl-4 pr-2">
-          <IconSearch className="text-haze" />
+          <IconSearch className="text-dim" />
           <input
             autoFocus
             type="text"
@@ -86,7 +86,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
             autoComplete="off"
             enterKeyHint="go"
             placeholder={t("search.placeholder")}
-            className="h-14 min-w-0 flex-1 bg-transparent text-[1.0625rem] outline-none placeholder:text-haze"
+            className="h-14 min-w-0 flex-1 bg-transparent text-[1.0625rem] outline-none placeholder:text-dim"
             value={q}
             onChange={(e) => {
               setQ(e.target.value);
@@ -94,7 +94,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
             }}
             onKeyDown={onKeyDown}
           />
-          <button type="button" aria-label={t("search.close")} className="flex h-11 w-11 items-center justify-center rounded-lg text-haze hover:text-moonlight" onClick={onClose}>
+          <button type="button" aria-label={t("search.close")} className="flex h-11 w-11 items-center justify-center rounded text-dim hover:text-ink" onClick={onClose}>
             <IconClose />
           </button>
         </div>
@@ -106,7 +106,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
                 id={`${list}-${i}`}
                 role="option"
                 aria-selected={i === active}
-                className="flex min-h-12 items-center gap-3 rounded-lg px-2 py-1.5 aria-selected:bg-panel-2"
+                className="flex min-h-12 items-center gap-3 rounded px-2 py-1.5 aria-selected:bg-panel-2"
                 onPointerMove={() => setActive(i)}
                 onClick={() => choose(e)}
               >
@@ -115,7 +115,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
             ))}
           </ul>
         ) : (
-          <p className="p-4 text-haze" role="status">{q.trim() ? t("search.none", { q: q.trim() }) : t("search.hint")}</p>
+          <p className="p-4 text-dim" role="status">{q.trim() ? t("search.none", { q: q.trim() }) : t("search.hint")}</p>
         )}
       </div>
     </dialog>
@@ -137,13 +137,13 @@ function Result({ entry, site }: { entry: SearchEntry; site: Site }) {
   if (entry.kind === "boss") {
     const [raid, boss] = entry.id.split("/");
     const r = site.loot.find((x) => x.id === raid);
-    return <Row mark={<Glyph><IconChest /></Glyph>} name={pick(r?.bosses.find((b) => b.id === boss)?.name)} sub={pick(r?.name)} />;
+    return <Row mark={<Glyph><IconSkull /></Glyph>} name={pick(r?.bosses.find((b) => b.id === boss)?.name)} sub={pick(r?.name)} />;
   }
   const spec = site.bis[entry.id];
-  return <Row mark={<Glyph><Moon value={100} size={18} /></Glyph>} name={specName(entry.id, spec.classId)} color={classColor(spec.classId)} sub={t("search.bisList")} />;
+  return <Row mark={<Glyph><Star size={20} /></Glyph>} name={specName(entry.id, spec.classId)} color={classColor(spec.classId)} sub={t("search.bisList")} />;
 }
 
-const Glyph = ({ children }: { children: ReactNode }) => <span className="flex w-8 shrink-0 justify-center text-haze">{children}</span>;
+const Glyph = ({ children }: { children: ReactNode }) => <span className="flex w-8 shrink-0 justify-center text-dim">{children}</span>;
 
 function Row({ mark, name, color, sub }: { mark: ReactNode; name: string; color?: string; sub: string }) {
   return (
@@ -151,7 +151,7 @@ function Row({ mark, name, color, sub }: { mark: ReactNode; name: string; color?
       {mark}
       <span className="min-w-0 leading-snug">
         <span className="block font-medium" style={{ color }}>{name}</span>
-        <span className="block text-[0.875rem] text-haze">{sub}</span>
+        <span className="block text-[0.875rem] text-dim">{sub}</span>
       </span>
     </>
   );

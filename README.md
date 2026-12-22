@@ -2,7 +2,7 @@
 
 **https://karmaisabeatch.github.io/wow-forever-bis/**, in French and English, free, and up to date by itself.
 
-- **Home**: the guild as a night sky (one star per raider: higher = better gear, bigger = more BiS pieces), your own next pieces, the bosses that give us the most, what is new.
+- **Home**: how far the guild is on its way to BiS, the raid as raid frames (fuller bar = better gear, star = BiS pieces worn), your own next pieces, the bosses that give us the most, what is new.
 - **Raiders**: every level 60 member with item level, BiS pieces worn and next pieces.
 - **Character**: the gear slot by slot, the BiS piece still missing and where it drops, what the best players of the spec wear, the bosses worth the trip.
 - **Loot**: each boss, its items, and who gains the most from them. For the officer who gives the loot.
