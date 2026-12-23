@@ -2,17 +2,17 @@
  "guild": {
   "name": "Minuit",
   "slug": "minuit",
-  "memberCount": 168
+  "memberCount": 169
  },
  "region": "eu",
- "generatedAt": "2026-12-22T22:15:38.567Z",
- "lastSuccessAt": "2026-12-22T22:15:38.567Z",
+ "generatedAt": "2026-12-23T01:24:02.397Z",
+ "lastSuccessAt": "2026-12-23T01:24:02.397Z",
  "raiderCount": 53,
  "staleCount": 0,
  "errors": [
   "1 raider could not be read and has no earlier data (HTTP 404)"
  ],
- "catalogSize": 1206,
+ "catalogSize": 1209,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -31,6 +31,7 @@
   "BONUS_STAT_PHYSICAL_DAMAGE_DONE",
   "BONUS_STAT_SPELL_DAMAGE_VS_BEAST",
   "BONUS_STAT_SPELL_DAMAGE_VS_DEMON",
+  "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN",
   "BONUS_STAT_SPELL_DAMAGE_VS_ELEMENTAL",
   "BONUS_STAT_SPELL_DAMAGE_VS_HUMANOID",
   "BONUS_STAT_SPELL_DAMAGE_VS_UNDEAD",
@@ -56,6 +57,6 @@
   "specs": 28,
   "refreshed": 0,
   "queries": 0,
-  "pointsLeft": 996
+  "pointsLeft": 999
  }
 }

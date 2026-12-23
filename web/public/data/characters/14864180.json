@@ -913,6 +913,15 @@
    "isBis": false
   },
   {
+   "itemId": 12603,
+   "slot": "chest",
+   "gain": 0.8,
+   "replaces": [
+    15064
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278271,
    "slot": "neck",
    "gain": 0.7,
@@ -927,15 +936,6 @@
    "gain": 0.7,
    "replaces": [
     252531
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 287020,
-   "slot": "chest",
-   "gain": 0.7,
-   "replaces": [
-    15064
    ],
    "isBis": false
   },
@@ -1120,6 +1120,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T22:15:38.567Z",
+ "updatedAt": "2026-12-23T01:24:02.397Z",
  "stale": false
 }

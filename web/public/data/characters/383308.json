@@ -121,7 +121,7 @@
   },
   {
    "slot": "ranged",
-   "itemId": 23198
+   "itemId": 22397
   }
  ],
  "bis": [
@@ -222,7 +222,7 @@
    "curated": true
   }
  ],
- "ilvl": 61.5,
+ "ilvl": 61,
  "wishlist": [
   {
    "itemId": 278477,
@@ -355,7 +355,7 @@
    "slot": "ranged",
    "gain": 0,
    "replaces": [
-    23198
+    22397
    ],
    "isBis": true
   },
@@ -873,6 +873,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T22:15:38.567Z",
+ "updatedAt": "2026-12-23T01:24:02.397Z",
  "stale": false
 }

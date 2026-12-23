@@ -631,39 +631,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
  },
- "10837": {
-  "id": 10837,
-  "name": {
-   "en": "Tooth of Eranikus",
-   "fr": "Dent d'Eranikus"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Axe",
-   "fr": "Hache"
-  },
-  "stats": {
-   "STRENGTH": 6,
-   "HIT_RATING": 10
-  },
-  "requiredLevel": 51,
-  "weapon": {
-   "min": 62,
-   "max": 116,
-   "speed": 2.4,
-   "dps": 37.1
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
-  "spells": [
-   {
-    "en": "Equip: Reduces the hit chance of Sleep effects against you by 3%.",
-    "fr": "Equipé : Réduit les chances de toucher des effets de sommeil dont vous êtes la cible de 3 %."
-   }
-  ]
- },
  "11122": {
   "id": 11122,
   "name": {
@@ -874,40 +841,6 @@
   "armor": 190,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
   "itemLevel": 57
- },
- "11809": {
-  "id": 11809,
-  "name": {
-   "en": "Flame Wrath",
-   "fr": "Courroux des flammes"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Polearm",
-   "fr": "Arme d'hast"
-  },
-  "stats": {
-   "STRENGTH": 10,
-   "STAMINA": 17
-  },
-  "requiredLevel": 51,
-  "weapon": {
-   "min": 127,
-   "max": 191,
-   "speed": 3.3,
-   "dps": 48.2
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135124.jpg",
-  "itemLevel": 56,
-  "spells": [
-   {
-    "en": "Chance on hit: Shoots a ring of fire dealing 146 to 193 Fire damage to all nearby enemies, and envelops the caster with a Fire Shield for 15 sec.",
-    "fr": "Chances quand vous touchez : Projette un anneau de feu qui inflige 146 à 193 points de dégâts de feu aux adversaires proches, et entoure le lanceur ou la lanceuse d’un bouclier de feu pendant 15 sec."
-   }
-  ]
  },
  "11815": {
   "id": 11815,
@@ -1468,6 +1401,31 @@
   "armor": 2153,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134966.jpg",
   "itemLevel": 63
+ },
+ "12603": {
+  "id": 12603,
+  "name": {
+   "en": "Nightbrace Tunic",
+   "fr": "Tunique de l'étreinte nocturne"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 6,
+   "STAMINA": 10,
+   "ATTACK_POWER": 50,
+   "FIRE_RESISTANCE": 10,
+   "SHADOW_RESISTANCE": 10
+  },
+  "requiredLevel": 56,
+  "armor": 172,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132741.jpg"
  },
  "12626": {
   "id": 12626,
@@ -3551,6 +3509,36 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132672.jpg"
  },
+ "14487": {
+  "id": 14487,
+  "name": {
+   "en": "Bonechill Hammer",
+   "fr": "Marteau Os-transis"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {},
+  "requiredLevel": 57,
+  "weapon": {
+   "min": 68,
+   "max": 127,
+   "speed": 2.4,
+   "dps": 40.6
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
+  "spells": [
+   {
+    "en": "Chance on hit: Blasts a target for 105 Frost damage.",
+    "fr": "Chances quand vous touchez : Frappe une cible et lui inflige 105 points de dégâts de Givre."
+   }
+  ]
+ },
  "14503": {
   "id": 14503,
   "name": {
@@ -4944,6 +4932,28 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
   "itemLevel": 61
  },
+ "17045": {
+  "id": 17045,
+  "name": {
+   "en": "Blood of the Martyr",
+   "fr": "Sang du Martyr"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "STAMINA": 10,
+   "SPELL_POWER": 12
+  },
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+ },
  "17064": {
   "id": 17064,
   "name": {
@@ -5212,20 +5222,29 @@
   "id": 18048,
   "name": {
    "en": "Mastersmith's Hammer",
-   "fr": "Mastersmith's Hammer"
+   "fr": "Marteau du maître-forgeron"
   },
   "quality": "RARE",
-  "inventoryType": "WEAPON",
+  "inventoryType": "WEAPONMAINHAND",
   "itemClass": 2,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mace",
+   "fr": "Masse"
   },
   "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg"
+  "stats": {
+   "STAMINA": 10,
+   "HIT_RATING": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
+  "requiredLevel": 55,
+  "weapon": {
+   "min": 44,
+   "max": 82,
+   "speed": 2.4,
+   "dps": 26.2
+  }
  },
  "18102": {
   "id": 18102,
@@ -7641,6 +7660,37 @@
   "armor": 195,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132964.jpg"
  },
+ "20503": {
+  "id": 20503,
+  "name": {
+   "en": "Enamored Water Spirit",
+   "fr": "Esprit de l'eau amoureux"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "MANA_REGENERATION": 4,
+   "FROST_RESISTANCE": 15
+  },
+  "classes": [
+   7
+  ],
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135463.jpg",
+  "itemLevel": 52,
+  "spells": [
+   {
+    "en": "Use: Summons a Mana Spring Totem for 24 sec, restoring 33 Mana every 2 sec to party members within 30 yards. (10 Min Cooldown)",
+    "fr": "Utiliser : Vous invoquez un totem Fontaine de mana pendant 24 sec, ce qui rend 33 points de mana toutes les 2 s aux membres de votre groupe à moins de 30 m. (10 min de recharge.)"
+   }
+  ]
+ },
  "20505": {
   "id": 20505,
   "name": {
@@ -8363,6 +8413,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "itemLevel": 63
  },
+ "22331": {
+  "id": 22331,
+  "name": {
+   "en": "Band of the Steadfast Hero",
+   "fr": "Anneau du héros inébranlable"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STRENGTH": 7,
+   "STAMINA": 12,
+   "DEFENSE_SKILL_RATING": 7
+  },
+  "requiredLevel": 57,
+  "uniqueEquipped": true,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133375.jpg"
+ },
  "22332": {
   "id": 22332,
   "name": {
@@ -8436,20 +8510,25 @@
   "id": 22336,
   "name": {
    "en": "Draconian Aegis of the Legion",
-   "fr": "Draconian Aegis of the Legion"
+   "fr": "Egide draconien de la légion"
   },
   "quality": "RARE",
-  "inventoryType": "WEAPONOFFHAND",
-  "itemClass": 2,
-  "itemSubclass": 0,
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Shield",
+   "fr": "Bouclier"
   },
   "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_POWER": 18,
+   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+  "requiredLevel": 58,
+  "armor": 2153
  },
  "22339": {
   "id": 22339,
@@ -14985,6 +15064,33 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
+ },
+ "274386": {
+  "id": 274386,
+  "name": {
+   "en": "Toy Soldier",
+   "fr": "Petit soldat"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "HEALTH_REGEN": 16
+  },
+  "uniqueEquipped": true,
+  "itemLevel": 58,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133070.jpg",
+  "spells": [
+   {
+    "en": "Use: Increases your chance to Dodge by 3% for 20 sec. This effect is doubled in Strongholds and Cities. (5 Min Cooldown)",
+    "fr": "Utiliser : Augmente vos chances d’esquiver de 3 % pendant 20 sec. Cet effet est doublé dans les bastions et les villes. (5 min de recharge.)"
+   }
+  ]
  },
  "274599": {
   "id": 274599,

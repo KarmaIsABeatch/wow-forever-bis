@@ -100,11 +100,11 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 270276
+   "itemId": 19990
   },
   {
    "slot": "trinket_2",
-   "itemId": 19990
+   "itemId": 270276
   },
   {
    "slot": "back",
@@ -927,6 +927,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-22T22:15:38.567Z",
+ "updatedAt": "2026-12-23T01:24:02.397Z",
  "stale": false
 }
