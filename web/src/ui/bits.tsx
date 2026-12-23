@@ -6,7 +6,7 @@ import { useSite } from "../site";
 import { classColor } from "../../../shared/colors";
 import { CLASSES } from "../../../shared/gamedata";
 import type { RosterEntry } from "../../../shared/types";
-import { Star } from "./icons";
+import { MarkUp, Star } from "./icons";
 
 /** True while the screen matches, e.g. "(width >= 64rem)". */
 export function useMedia(query: string): boolean {
@@ -19,6 +19,9 @@ export function useMedia(query: string): boolean {
     () => media.matches,
   );
 }
+
+/** Someone who asked their device for less movement gets none. */
+export const calm = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /** A text whose {blanks} are filled with elements, e.g. links. */
 export function Rich({ text, parts }: { text: string; parts: Record<string, ReactNode> }) {
@@ -39,7 +42,7 @@ export function Avatar({ raider, size = 32 }: { raider: { name: string; classId:
   const color = classColor(raider.classId);
   return (
     <span
-      className="inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full border-[1.5px] bg-panel-2 font-display font-bold shadow-[0_0_0_1px_#000]"
+      className="inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full border-2 bg-item font-medium"
       style={{ width: size, height: size, borderColor: color, color, fontSize: size * 0.5 }}
       aria-hidden
     >
@@ -96,7 +99,7 @@ export function Stale({ raider, className = "" }: { raider: RosterEntry; classNa
 export function BisMark({ children, className = "" }: { children?: ReactNode; className?: string }) {
   const { t } = useI18n();
   return (
-    <span className={`inline-flex items-center gap-1.5 whitespace-nowrap font-medium text-gold ${className}`}>
+    <span className={`inline-flex items-center gap-1.5 whitespace-nowrap font-medium text-star ${className}`}>
       <Star size={16} />
       {children ?? t("bis.short")}
     </span>
@@ -117,17 +120,17 @@ export function BisCount({ worn, total, size = 18, bare = false }: { worn: numbe
   );
 }
 
-/** The way to a full set of BiS pieces, as an experience bar. */
-export function XpBar({ worn, total, marks = 20, className = "" }: { worn: number; total: number; marks?: number; className?: string }) {
+/** The way to a full set: a plate per BiS piece, gold once worn. For a whole guild, a plate per twentieth. */
+export function BisBar({ worn, total, className = "" }: { worn: number; total: number; className?: string }) {
   const { t, num } = useI18n();
+  const plates = Math.min(total, 20);
+  const gold = total ? Math.floor((worn / total) * plates + 1e-9) : 0;
   return (
-    <div className={`bar xp ${className}`}>
-      <span className="fill bg-xp" style={{ width: `${total ? (worn / total) * 100 : 0}%` }} aria-hidden />
-      <span className="marks" style={{ "--marks": marks } as CSSProperties} aria-hidden />
-      <span className="text flex min-h-6.5 items-center justify-center gap-1.5 px-2 text-center text-[0.9375rem] font-medium leading-tight">
-        <Star size={16} />
-        {t("bis.worn", { worn: num(worn), total: num(total) })}
-      </span>
+    <div className={className}>
+      <p className="flex items-center gap-2 text-[1.0625rem]"><Star size={20} />{t("bis.worn", { worn: num(worn), total: num(total) })}</p>
+      <div className="plates mt-2" style={{ "--n": plates } as CSSProperties} aria-hidden>
+        {Array.from({ length: plates }, (_, i) => <i key={i} data-worn={i < gold || undefined} />)}
+      </div>
     </div>
   );
 }
@@ -136,7 +139,7 @@ export function XpBar({ worn, total, marks = 20, className = "" }: { worn: numbe
 export function Meter({ share, children, className = "" }: { share: number; children: ReactNode; className?: string }) {
   return (
     <span className={`bar min-h-11 lg:min-h-9 ${className}`}>
-      {share > 0 ? <span className="fill bg-meter" style={{ width: `max(6px, ${share * 100}%)` }} aria-hidden /> : null}
+      {share > 0 ? <span className="fill bg-metal" style={{ width: `max(6px, ${share * 100}%)` }} aria-hidden /> : null}
       <span className="text flex min-h-[inherit] items-center gap-2.5 px-3 py-1 leading-tight">{children}</span>
     </span>
   );
@@ -145,9 +148,9 @@ export function Meter({ share, children, className = "" }: { share: number; chil
 /** How much better the whole gear gets. Null: some stats aren't known yet, or (`offHand`) it needs a one-hander first. */
 export function Gain({ value, offHand = false, className = "" }: { value: number | null; offHand?: boolean; className?: string }) {
   const { t, pct } = useI18n();
-  if (value === null) return <span className={`text-dim ${className}`}>{t(offHand ? "gain.offHand" : "gain.unknown")}</span>;
-  if (value <= 0) return <span className={`text-dim ${className}`}>{t("gain.none")}</span>;
-  return <span className={`whitespace-nowrap font-medium tabular-nums text-gain ${className}`}>{pct(value, true)}</span>;
+  if (value === null) return <span className={`whitespace-nowrap text-dim ${className}`}>{t(offHand ? "gain.offHand" : "gain.unknown")}</span>;
+  if (value <= 0) return <span className={`whitespace-nowrap text-dim ${className}`}>{t("gain.none")}</span>;
+  return <span className={`inline-flex items-center gap-1 whitespace-nowrap font-medium text-gain ${className}`}><MarkUp />{pct(value, true)}</span>;
 }
 
 // ---- Choices --------------------------------------------------------------------------

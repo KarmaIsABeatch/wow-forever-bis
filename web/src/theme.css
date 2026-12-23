@@ -1,0 +1,164 @@
+/*
+ * The two factions. Everything that makes the site Horde or Alliance is in this file: colours, letters,
+ * borders, the shape of corners, what the header and the raider's stage are made of. The other styles only
+ * use the names below, so one change here changes every page. <html data-faction="..."> says which set is
+ * worn; web/index.html names our guild's.
+ *
+ * The two banners and their emblems are drawings: web/src/ui/Banner.tsx. The colours are mirrored in
+ * shared/colors.ts, where a test checks that every text can be read.
+ */
+
+/* ============================================================================================
+ * ALLIANCE: a castle hall. Cut stone, steel, gold trim. Everything is straight and symmetrical.
+ * ========================================================================================== */
+[data-faction="alliance"] {
+  /* Colours */
+  --ground: #14203a;
+  --panel: #1b2a4a;
+  --panel-2: #26385f;
+  --rule: #3b4f7d;
+  --ink: #eef1f6;
+  --dim: #b7c2d8;
+  --trim: #e3bc5a;
+  --metal: #8b9dbf;
+  --banner: #1d4c9a;
+  --banner-lit: #2a5db5;
+
+  /* Letters */
+  --display: "Marcellus", "Palatino Linotype", Georgia, serif;
+  --display-weight: 400;
+  --title: clamp(1.75rem, 1.3rem + 1.9vw, 2.875rem);
+  --heading: 1.5rem;
+  --sub: 1.25rem;
+  --nav: 1.125rem;
+
+  /* Small boxes: corners cut at the same angle, one fine line around them */
+  --cut: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+  --cut-2: var(--cut);
+  --cut-3: var(--cut);
+  --edge: 1px;
+  --edge-color: #5d719c;
+
+  /* Large windows: a double gold line around cut stone */
+  --frame-border: 8px;
+  --frame: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' fill='none' stroke='%23e3bc5a'><path d='M17 1H79L95 17V79L79 95H17L1 79V17Z' fill='%230f192e' stroke-width='1.6'/><path d='M19.300 6.500H76.700L89.500 19.300V76.700L76.700 89.500H19.300L6.500 76.700V19.300Z' fill='%231b2a4a' stroke-opacity='.75'/></svg>") 28 fill / 28px stretch;
+
+  /* The header: a lintel of stone blocks over the double line */
+  --beam: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='288' height='60'><path fill='%2322345a' d='M0 0h288v60H0z'/><path fill='%2325395f' d='M72 0h144v29H72zM0 31h143v29H0z'/><path stroke='%23142139' stroke-width='2' d='M0 30h288M72 0v30M216 0v30M0 30v30M144 30v30M288 30v30'/><path stroke='%23344b7a' d='M0 31.500h288M73.500 0v29M217.500 0v29M1.500 32v28M145.500 32v28'/></svg>") 0 0 / auto 100%;
+  --beam-foot: linear-gradient(#e3bc5a 0 2px, #0f192e 2px 5px, #e3bc5a 5px 6px, transparent 6px);
+  --beam-foot-size: 6px;
+
+  /* The bar that counts BiS pieces: slanted gold plates */
+  --plate: polygon(5px 0, 100% 0, calc(100% - 5px) 100%, 0 100%);
+  --plate-2: var(--plate);
+
+  /* Where the raider stands: an arch of the hall, a tall window behind */
+  --stage: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 600' preserveAspectRatio='none' fill='none'><path fill='%230f192e' d='M2 598V126L74 38 160 4l86 34 72 88v472z'/><path fill='%23182747' d='M22 598V138L86 58l74-30 74 30 64 80v460z'/><path fill='%23274a8c' d='M98 400V196l62-78 62 78v204z'/><path stroke='%23182747' stroke-width='7' d='M160 118v282M98 262h124M98 334h124'/><path fill='%2326385f' d='M2 598v-52l62-58h192l62 58v52z'/><path stroke='%231b2a4a' stroke-width='2' d='M64 488h192M34 516h252M8 546h304M160 488v110M112 488 60 598M208 488l52 110'/><path stroke='%23e3bc5a' stroke-width='1.600' vector-effect='non-scaling-stroke' d='M2 598V126L74 38 160 4l86 34 72 88v472z'/><path stroke='%23e3bc5a' stroke-opacity='.7' vector-effect='non-scaling-stroke' d='M9 598V130L78 45l82-33 82 33 69 85v468'/></svg>") 0 0 / 100% 100% no-repeat;
+}
+
+/* ============================================================================================
+ * HORDE: a war camp at night. Iron, hide, rough wood. Nothing is quite straight.
+ * ========================================================================================== */
+[data-faction="horde"] {
+  /* Colours */
+  --ground: #231512;
+  --panel: #2e1d17;
+  --panel-2: #3f2a20;
+  --rule: #5a4032;
+  --ink: #eadcc3;
+  --dim: #c4ae90;
+  --trim: #c9a66b;
+  --metal: #8a7f76;
+  --banner: #8e1b1b;
+  --banner-lit: #a82a24;
+
+  /* Letters */
+  --display: "Grenze Gotisch", "Old English Text MT", Georgia, serif;
+  --display-weight: 700;
+  --title: clamp(2.25rem, 1.75rem + 2.2vw, 3.625rem);
+  --heading: 1.9375rem;
+  --sub: 1.5625rem;
+  --nav: 1.4375rem;
+
+  /* Small boxes: hacked out of a sheet of iron. Three shapes, so neighbours don't look alike */
+  --cut: polygon(0 12px, 8px 0, calc(100% - 5px) 3px, 100% 9px, calc(100% - 3px) calc(100% - 14px), calc(100% - 13px) 100%, 4px calc(100% - 3px), 2px calc(100% - 10px));
+  --cut-2: polygon(3px 4px, 13px 0, calc(100% - 16px) 2px, 100% 13px, calc(100% - 2px) calc(100% - 4px), calc(100% - 7px) 100%, 11px calc(100% - 2px), 0 calc(100% - 13px));
+  --cut-3: polygon(0 5px, 5px 2px, calc(100% - 10px) 0, calc(100% - 2px) 14px, 100% calc(100% - 9px), calc(100% - 8px) calc(100% - 2px), 15px 100%, 3px calc(100% - 11px));
+  --edge: 3px;
+  --edge-color: #73685e;
+
+  /* Large windows: a thick iron band, riveted at the corners, around hide */
+  --frame-border: 12px;
+  --frame: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none'><path d='M2 24 9 8 25 2 80 3 98 2 113 6 118 20V80L119 95 107 113 94 118H40L15 117 5 109 1 94V40Z' fill='%234d453f' stroke='%23100907' stroke-width='2'/><path d='M3.500 78V41L4 25 10.500 9.500 25.500 4 80 4.800 97.500 4 111.500 7.500' stroke='%238a7f76' stroke-width='1.300'/><path d='M12 29 17 17 29 12 78 13 96 12 106 15 109 26V78L109 90 101 104 90 109H42L20 108 13 102 11 92V42Z' fill='%232e1d17' stroke='%23100907' stroke-width='2'/><g fill='%23a3978d' stroke='%231a1210'><circle cx='24' cy='7.500' r='2.600'/><circle cx='7' cy='30' r='2.600'/><circle cx='95' cy='7' r='2.600'/><circle cx='113.500' cy='26' r='2.600'/><circle cx='113.500' cy='88' r='2.600'/><circle cx='90' cy='113.500' r='2.600'/><circle cx='22' cy='112.500' r='2.600'/><circle cx='6' cy='90' r='2.600'/></g></svg>") 36 fill / 36px stretch;
+
+  /* The header: a rough beam, an iron strap hammered along its foot */
+  --beam: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='60' fill='none'><path fill='%233b2519' d='M0 0h520v60H0z'/><path fill='%2333200f' fill-opacity='.55' d='M0 22c90-5 170 6 260 1s180 4 260-1v15c-80 5-170-5-260 0S90 34 0 37z'/><path stroke='%2324150d' stroke-width='2' d='M0 8c70 4 120-3 200 1s190-5 320-1M0 22c90-5 170 6 260 1s180 4 260-1M0 49c80-6 150 4 250-1s180 5 270 1'/><path stroke='%23553828' stroke-width='1.200' d='M0 11c70 4 120-3 200 1s190-5 320-1M0 30c60 3 90-4 118-4 16 0 18 9 34 9 40 0 60-7 128-5s150 4 240 0M0 41c90 4 160-4 240 0s200 3 280 0M0 55c100-3 210 3 300 0s160 2 220 0'/><path stroke='%2324150d' stroke-width='1.500' d='M124 30c0-3 13-3 13 0s-13 3-13 0zM412 45c0-3 11-3 11 0s-11 3-11 0z'/></svg>") 0 0 / auto 100%;
+  --beam-foot: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='16'><path d='M-4 -2H364V11.500H360L338 13 310 11 264 14 226 10.500 182 13 152 11 100 14 60 11.500 34 13 0 11.500H-4Z' fill='%234d453f' stroke='%23100907' stroke-width='2'/><path d='M0 2h360' stroke='%238a7f76' stroke-width='1.300'/><g fill='%23a3978d' stroke='%231a1210'><circle cx='36' cy='6.500' r='2.400'/><circle cx='156' cy='6' r='2.400'/><circle cx='276' cy='6.500' r='2.400'/></g></svg>") 0 0 / 360px 16px;
+  --beam-foot-size: 16px;
+
+  /* The bar that counts BiS pieces: plates that never fit */
+  --plate: polygon(0 12%, 94% 0, 100% 86%, 5% 100%);
+  --plate-2: polygon(4% 0, 100% 14%, 95% 100%, 0 90%);
+
+  /* Where the raider stands: the opening of a tent, a palisade behind, a fire somewhere near */
+  --stage: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 600' preserveAspectRatio='none' fill='none'><path fill='%23150c0a' d='M6 598 12 232 118 44l88-10 98 190 12 374z'/><path fill='%23381714' d='m60 470 20-170 80-60 84 66 18 164z' opacity='.75'/><path fill='%23100907' d='M12 470V330l12-22 13 24 11-30 14 33 13-22 14 28 13-36 13 34 13-22 14 25 13-33 14 31 13-24 13 28 13-35 14 34 13-24 13 26 12-31 14 28 12-20 14 24v148z'/><path stroke='%23100907' stroke-width='6' d='M12 388h296'/><path fill='%23332018' d='M4 598v-96l70-36 90 8 86-10 66 40v94z'/><path fill='%232a1913' d='m40 540 60-14 40 10-52 14zM196 566l58-12 34 10-40 12z'/><g stroke-linejoin='round'><path stroke='%23100907' stroke-width='15' d='M3 600 15 226 134 6M317 600l-12-380L188 10'/><path stroke='%235a3a28' stroke-width='10' d='M3 600 15 226 134 6M317 600l-12-380L188 10'/><path stroke='%23100907' stroke-width='14' d='m84 58 156-10'/><path stroke='%23694530' stroke-width='9' d='m84 58 156-10'/><path stroke='%23c9a66b' stroke-width='3.500' d='m100 46 10 22M107 45l10 22M212 38l10 22M219 38l9 21'/></g></svg>") 0 0 / 100% 100% no-repeat;
+}
+
+/* ============================================================================================
+ * BOTH: what doesn't change sides
+ * ========================================================================================== */
+:root {
+  /* Items always lie on this neutral dark, never on the faction's red or blue */
+  --item: #1c1b1a;
+  --item-2: #2a2826;
+  --item-rule: #4a4641;
+  --item-ink: #f0ece5;
+  --item-dim: #b9b2a8;
+
+  --star: #ffd100;
+  --gain: #6fdc6f;
+  --loss: #f0a860;
+  --warn: #ffb454;
+
+  --body: "Fira Sans", "Segoe UI", system-ui, sans-serif;
+
+  /* The header's height and the banner's size: every page keeps room for them */
+  --beam-h: 3.5rem;
+  --flag-w: 5.75rem;
+  --flag-h: 8.25rem;
+}
+@media (width >= 64rem) {
+  :root { --beam-h: 3.75rem; --flag-w: 11rem; --flag-h: 15.5rem; }
+}
+
+/* The same names as Tailwind classes: bg-panel, text-dim, font-display, text-heading... */
+@theme inline {
+  --color-ground: var(--ground);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-rule: var(--rule);
+  --color-ink: var(--ink);
+  --color-dim: var(--dim);
+  --color-trim: var(--trim);
+  --color-metal: var(--metal);
+  --color-banner: var(--banner);
+  --color-item: var(--item);
+  --color-item-2: var(--item-2);
+  --color-item-rule: var(--item-rule);
+  --color-star: var(--star);
+  --color-gain: var(--gain);
+  --color-loss: var(--loss);
+  --color-warn: var(--warn);
+
+  --font-display: var(--display);
+  --font-sans: var(--body);
+
+  --text-title: var(--title);
+  --text-title--line-height: 1.05;
+  --text-heading: var(--heading);
+  --text-heading--line-height: 1.15;
+  --text-sub: var(--sub);
+  --text-sub--line-height: 1.2;
+  --text-nav: var(--nav);
+  --text-nav--line-height: 1;
+}

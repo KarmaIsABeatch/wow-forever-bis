@@ -5,7 +5,7 @@ import { useI18n } from "../i18n";
 import { useMe } from "../me";
 import { href } from "../router";
 import { findBoss, useSite } from "../site";
-import { BisMark, fullName, IconDamage, IconHealer, IconTank, ItemLink, Meter, Portrait, Quest, RaiderLink, Sources, Star, TitleBar, useDate, useSpecName, useTitle, XpBar } from "../ui";
+import { BisBar, BisMark, fullName, IconDamage, IconHealer, IconTank, ItemLink, Meter, Portrait, Quest, RaiderLink, Sources, Star, TitleBar, useDate, useSpecName, useTitle } from "../ui";
 import { classColor, frameColors } from "../../../shared/colors";
 import { bossDemand, mostWanted, targetsFor } from "../../../shared/demand";
 import { CLASSES } from "../../../shared/gamedata";
@@ -52,7 +52,7 @@ function Arrival() {
     <header className="arrival">
       <h1 className="zone">{t("home.title")}</h1>
       <p className="mt-3 text-[1.125rem]">{level === null ? t("raiders.count", { n: roster.length }) : t("home.summary", { n: roster.length, level: num(level, true) })}</p>
-      <XpBar worn={sum((r) => r.bisWorn)} total={sum((r) => r.bisTotal)} className="mt-4 max-w-2xl" />
+      <BisBar worn={sum((r) => r.bisWorn)} total={sum((r) => r.bisTotal)} className="mt-4 max-w-2xl" />
     </header>
   );
 }
@@ -156,7 +156,7 @@ function MyNext({ raider, onChange }: { raider: RosterEntry; onChange: () => voi
         <p>{specName(raider.specKey, raider.classId)}{raider.ilvl ? `, ${t("me.level", { n: raider.ilvl })}` : ""}</p>
       </TitleBar>
       <div className="window-body">
-        <XpBar worn={raider.bisWorn} total={raider.bisTotal} marks={raider.bisTotal} />
+        <BisBar worn={raider.bisWorn} total={raider.bisTotal} />
         <div className="mt-6 grid gap-x-10 gap-y-8 lg:grid-cols-2">
           <div>
             <h3 className="text-sub">{t("me.next")}</h3>

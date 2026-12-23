@@ -1,51 +1,20 @@
 @import "tailwindcss";
+@import "./theme.css";
 
 /*
- * World of Warcraft: Forever, as its own interface looks since 2004: leather and stone windows in bronze
- * frames, a round portrait on their corner, yellow titles, red buttons, floating over Mount Hyjal. The gold
- * star means one thing only: best in slot. Items keep the game's quality colours, raiders their class
- * colours. Values are mirrored in shared/colors.ts (a test keeps them equal and readable).
+ * The pieces the pages are made of. No colour, letter or corner is decided here: they come from the faction
+ * worn (theme.css). Items always lie on the neutral dark (`.slot`, `.neutral`), never on red or blue.
  */
-@theme {
-  --color-ground: #15110c;
-  --color-panel: #211910;
-  --color-panel-2: #30251a;
-  --color-rule: #4a3a24;
-  --color-bronze: #9a7a45;
-  --color-ink: #f3ead7;
-  --color-dim: #bfae90;
-  --color-gold: #ffd100;
-  --color-gain: #5fe05f;
-  --color-loss: #ff7a6b;
-  --color-warn: #ff9f50;
-  --color-button: #7a150d;
-  --color-xp: #6d2b9c;
-  --color-meter: #6e5212;
-  --color-skill: #27418f;
-  --color-done: #1b6126;
-  --color-tooltip: #0c0e20;
-  --color-parchment: #dcc595;
-  --color-quill: #2b1a0a;
-
-  /* Titles and buttons in a face close to the game's; everything else in one made for screens */
-  --font-display: "Quattrocento", Georgia, serif;
-  --font-sans: "Fira Sans", "Segoe UI", system-ui, sans-serif;
-
-  --text-title: clamp(1.625rem, 1.35rem + 1.3vw, 2.25rem);
-  --text-title--line-height: 1.12;
-  --text-heading: 1.4375rem;
-  --text-heading--line-height: 1.2;
-  --text-sub: 1.1875rem;
-  --text-sub--line-height: 1.3;
-}
 
 @layer base {
   html {
-    background: var(--color-ground);
-    color: var(--color-ink);
-    scrollbar-color: var(--color-bronze) var(--color-ground);
+    background: var(--ground);
+    color: var(--ink);
+    scrollbar-color: var(--metal) var(--ground);
     -webkit-text-size-adjust: 100%;
+    scroll-padding: 1rem 0 5.5rem;
   }
+  @media (width >= 64rem) { html { scroll-padding: calc(var(--beam-h) + 2rem) 0 1rem; } }
   body {
     min-height: 100vh;
     font-size: 1rem;
@@ -55,167 +24,174 @@
     overflow-wrap: break-word;
   }
   h1, h2, h3 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    color: var(--color-gold);
-    text-shadow: 1px 1px 0 #000;
+    font-family: var(--display);
+    font-weight: var(--display-weight);
+    color: var(--trim);
     text-wrap: balance;
-    font-variant-numeric: lining-nums;
   }
   button, summary, [role="option"] { cursor: pointer; }
   :focus-visible {
-    outline: 2px solid var(--color-gold);
+    outline: 3px solid var(--ink);
     outline-offset: 2px;
   }
   main:focus { outline: none; }
-  ::selection { background: rgb(255 209 0 / 0.3); }
+  ::selection { background: var(--banner); color: var(--ink); }
 }
 
 @layer components {
-  /* ---- The world, behind every window ---- */
-  .world {
-    position: absolute;
-    inset: 3.5rem 0 auto;
-    z-index: -1;
-    height: 34rem;
+  /* ---- The header: a beam, and the war banner hanging from it ---- */
+  .beam {
+    position: relative;
+    z-index: 20;
+    height: var(--beam-h);
+    background: var(--beam);
   }
-  .world img { width: 100%; height: 100%; object-fit: cover; object-position: 67% 50%; }
-  .world::after {
+  .beam::after {
     content: "";
     position: absolute;
-    inset: 0;
-    background: linear-gradient(transparent 60%, var(--color-ground));
+    inset: 100% 0 auto;
+    height: var(--beam-foot-size);
+    margin-top: -1px;
+    background: var(--beam-foot);
   }
-  /* Where windows leave room around them, it stays in place while they move over it */
-  @media (width >= 40rem) {
-    .world { position: fixed; top: 0; height: 100lvh; }
-    .world::after { background: linear-gradient(95deg, rgb(21 17 12 / 0.62), rgb(21 17 12 / 0.4) 34%, transparent 62%), linear-gradient(transparent 55%, rgb(21 17 12 / 0.75)); }
-  }
-  .world[data-far="true"]::after { background: rgb(21 17 12 / 0.62); }
-
-  /* The place you enter, written over the world */
-  .zone {
-    font-size: clamp(2.375rem, 1.5rem + 3.9vw, 4.25rem);
-    line-height: 1.04;
-    text-shadow: 0 0 3px #000, 1.5px 1.5px 0 #000, -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 0 5px 14px rgb(0 0 0 / 0.75);
-  }
-
-  .arrival {
+  .beam-in {
+    position: relative;
+    margin-inline: auto;
     display: flex;
-    min-height: clamp(18rem, 50vh, 31rem);
-    flex-direction: column;
+    height: 100%;
+    max-width: 80rem;
+    align-items: center;
     justify-content: flex-end;
-    padding: 2rem 1rem 1.25rem;
-    text-shadow: 0 1px 2px #000, 0 0 12px rgb(0 0 0 / 0.8);
-    background: linear-gradient(transparent 35%, rgb(21 17 12 / 0.7) 75%);
+    padding-inline: 0.75rem;
   }
-  @media (width >= 40rem) {
-    .arrival { position: relative; isolation: isolate; padding: 0 0 0.25rem; background: none; }
-    /* A soft shade behind the words, gone before its own edges */
-    .arrival::before {
-      content: "";
-      position: absolute;
-      inset: auto auto -9rem -14rem;
-      z-index: -1;
-      width: 60rem;
-      max-width: calc(100% + 14rem);
-      height: 27rem;
-      background: radial-gradient(closest-side, rgb(21 17 12 / 0.72), rgb(21 17 12 / 0.5) 45%, transparent);
+  .flag {
+    position: absolute;
+    top: 0;
+    left: 0.75rem;
+    z-index: 21;
+    width: var(--flag-w);
+    height: var(--flag-h);
+    filter: drop-shadow(0 5px 5px rgb(0 0 0 / 0.45));
+  }
+  @media (width >= 40rem) { .beam-in { padding-inline: 1.5rem; } .flag { left: 1.5rem; } }
+  /* On a computer the menu follows you down the page; the banner stays where it hangs */
+  @media (width >= 64rem) {
+    .beam { position: sticky; top: 0; }
+    .beam-in { justify-content: space-between; padding-inline: 2rem; }
+    .flag { left: calc(50% - var(--flag-w) / 2); }
+  }
+
+  .beam-link {
+    position: relative;
+    display: inline-flex;
+    height: 2.75rem;
+    align-items: center;
+    padding-inline: 0.875rem;
+    font-family: var(--display);
+    font-weight: var(--display-weight);
+    font-size: var(--nav);
+    color: var(--ink);
+  }
+  .beam-link:first-child { margin-left: -0.875rem; }
+  .beam-link:hover { color: var(--trim); }
+  .beam-link[aria-current="page"] { color: var(--trim); }
+  .beam-link[aria-current="page"]::after {
+    content: "";
+    position: absolute;
+    inset: auto 0.875rem 0.25rem;
+    height: 3px;
+    clip-path: var(--plate);
+    background: var(--trim);
+  }
+
+  /* The head of a page: its title beside the banner on a phone, on both sides of it on a computer */
+  .head {
+    display: grid;
+    grid-template: ". title" minmax(calc(var(--flag-h) - var(--beam-h) - 1rem), auto) "aside aside" auto / var(--flag-w) minmax(0, 1fr);
+    gap: 0.625rem 1rem;
+    padding: 1rem 0.75rem 1.25rem;
+  }
+  .head > .title { grid-area: title; align-self: center; }
+  .head > .aside { grid-area: aside; }
+  @media (width >= 40rem) { .head { padding-inline: 1.5rem; } }
+  @media (width >= 64rem) {
+    .head {
+      grid-template: "title . aside" minmax(calc(var(--flag-h) - var(--beam-h) - 0.75rem), auto) / minmax(0, 1fr) var(--flag-w) minmax(0, 1fr);
+      column-gap: 2.5rem;
+      padding: 0.75rem 0 1.25rem;
     }
+    .head > .aside { align-self: center; }
   }
 
   /* ---- Windows ---- */
-  .stone {
-    background: url("./art/stone.webp") 0 0 / 24rem var(--color-panel);
-    background-blend-mode: soft-light;
-  }
   .window {
     position: relative;
-    background: url("./art/stone.webp") 0 0 / 24rem var(--color-panel);
-    background-blend-mode: soft-light;
-    border-block: 1px solid #000;
-    box-shadow: inset 0 1px 0 var(--color-bronze), inset 0 -1px 0 var(--color-rule);
+    margin-inline: 0.375rem;
+    border: var(--frame-border) solid transparent;
+    border-image: var(--frame);
+    background: var(--panel) padding-box;
+    padding: 0.75rem 0.5rem;
   }
-  /* The bronze frame needs room: on a phone a window goes from edge to edge */
-  @media (width >= 40rem) {
-    .window {
-      border: 1px solid transparent;
-      border-image: url("./art/frame.svg") 30 / 22px / 8px stretch;
-      box-shadow: 0 18px 44px 6px rgb(0 0 0 / 0.55);
-    }
-  }
-  .window-body { padding: 1.25rem 1rem 1.75rem; }
-  @media (width >= 40rem) { .window-body { padding: 1.5rem 1.5rem 2rem; } }
-  @media (width >= 64rem) { .window-body { padding: 1.75rem 2rem 2.25rem; } }
+  @media (width >= 40rem) { .window { margin-inline: 1.5rem; padding: 1.25rem; } }
+  @media (width >= 64rem) { .window { margin-inline: 0; } }
 
-  .titlebar {
+  /* ---- Small boxes in the faction's shape. The shape is drawn behind, so a focus ring is never cut off ---- */
+  .button, .chip, .slot, .cut {
     position: relative;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    border-bottom: 1px solid #000;
-    background: url("./art/stone.webp") 0 0 / 24rem, linear-gradient(#46371f, #2b2013);
-    background-blend-mode: soft-light, normal;
-    box-shadow: inset 0 1px 0 rgb(255 226 160 / 0.16), 0 1px 0 var(--color-bronze), 0 6px 14px rgb(0 0 0 / 0.35);
-    padding: 0.875rem 1rem;
+    isolation: isolate;
   }
-  @media (width >= 40rem) { .titlebar { min-height: 5rem; padding: 0.875rem 1.5rem 0.875rem 6.25rem; } }
-  @media (width >= 64rem) { .titlebar { padding-right: 2rem; } }
+  .button::before, .button::after, .chip::before, .chip::after, .slot::before, .slot::after, .cut::before, .cut::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    clip-path: var(--shape, var(--cut));
+  }
+  .button::before, .chip::before, .slot::before, .cut::before { inset: 0; background: var(--line, var(--edge-color)); }
+  .button::after, .chip::after, .slot::after, .cut::after { inset: var(--edge); background: var(--fill); }
+  .cut { --fill: var(--panel-2); }
 
-  .titlebar.plain { padding-left: 1rem; }
-  @media (width >= 40rem) { .titlebar.plain { padding-left: 1.5rem; } }
-  @media (width >= 64rem) { .titlebar.plain { padding-left: 2rem; } }
-  .titlebar.slim { min-height: 0; padding: 0.625rem 1rem; }
-  @media (width >= 40rem) { .titlebar.slim { padding-inline: 1.5rem; } }
-  @media (width >= 64rem) { .titlebar.slim { padding-inline: 2rem; } }
-
-  /* The round portrait on a window's corner */
-  .medallion {
-    display: flex;
-    width: 3.75rem;
-    height: 3.75rem;
-    flex-shrink: 0;
+  .button {
+    --fill: var(--banner);
+    --line: var(--trim);
+    display: inline-flex;
+    min-height: 2.75rem;
     align-items: center;
     justify-content: center;
-    border-radius: 50%;
-    border: 4px solid transparent;
-    background: radial-gradient(circle at 40% 30%, #5b4526, #1b130a 72%) padding-box, conic-gradient(from 210deg, #6b4f25, #f0dba6, #a98546, #4b371a, #c9a566, #6b4f25) border-box;
-    box-shadow: 0 0 0 1.5px #090603, inset 0 0 0 1.5px #090603, inset 0 2px 9px #000, 0 4px 12px rgb(0 0 0 / 0.6);
-    color: var(--color-gold);
-    overflow: hidden;
+    gap: 0.5rem;
+    padding: 0.25rem 1.375rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--ink);
   }
-  .medallion img { width: 100%; height: 100%; object-fit: cover; }
-  .medallion svg { width: 54%; height: 54%; }
-  @media (width >= 40rem) {
-    .titlebar > .medallion { position: absolute; left: -1.25rem; top: -1.25rem; width: 6.5rem; height: 6.5rem; border-width: 6px; }
-  }
+  .button:hover { --fill: var(--banner-lit); }
+  .button-quiet { --fill: var(--panel-2); --line: var(--edge-color); }
+  .button-quiet:hover { --fill: var(--panel); --line: var(--trim); }
 
-  /* A darker recess inside a window */
-  .well {
-    border-radius: 5px;
-    border: 1px solid #000;
-    background: rgb(15 11 7 / 0.72);
-    box-shadow: inset 0 0 0 1px var(--color-rule), inset 0 3px 12px rgb(0 0 0 / 0.6);
+  /* One of a few choices; the chosen one flies the banner's colour */
+  .chip {
+    --fill: var(--panel);
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0 1rem;
+    color: var(--dim);
   }
+  .chip:hover { --line: var(--trim); color: var(--ink); }
+  .side-pick { width: 2.75rem; justify-content: center; padding: 0; }
+  .chip[aria-pressed="true"], .chip[aria-selected="true"], .chip[aria-current="true"] { --fill: var(--banner); --line: var(--trim); color: var(--ink); }
 
-  /* Where the raider stands */
-  .stage {
-    position: relative;
-    height: 25rem;
-    overflow: hidden;
-    background: linear-gradient(rgb(21 17 12 / 0.1), rgb(21 17 12 / 0.15) 60%, rgb(21 17 12 / 0.75)), url("./art/hyjal.webp") 58% 100% / auto 135%;
+  .field {
+    min-height: 2.75rem;
+    width: 100%;
+    border: var(--edge) solid var(--edge-color);
+    background: var(--item);
+    color: var(--item-ink);
+    padding: 0 0.875rem;
   }
-  .stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  select.field { padding: 0 0.375rem 0 0.625rem; }
+  .field::placeholder { color: var(--item-dim); opacity: 1; }
 
-  /* A quest: ink on parchment */
-  .parchment {
-    background: radial-gradient(120% 140% at 50% 40%, transparent 55%, rgb(92 58 20 / 0.42)), url("./art/stone.webp") 0 0 / 24rem var(--color-parchment);
-    background-blend-mode: normal, soft-light;
-    color: var(--color-quill);
-  }
-  .parchment h2 { color: var(--color-quill); text-shadow: none; }
-
-  /* ---- What you can act on ---- */
   /* A finger needs 44 px: what answers it goes past what is drawn */
   .tap { position: relative; }
   .tap::after {
@@ -223,124 +199,132 @@
     position: absolute;
     inset: min(0px, (100% - 2.75rem) / 2);
   }
-
   .link {
     color: inherit;
     text-decoration: underline;
-    text-decoration-color: rgb(191 174 144 / 0.55);
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
     text-underline-offset: 0.2em;
   }
-  .link:hover { color: var(--color-gold); text-decoration-color: currentColor; }
+  .link:hover { color: var(--trim); text-decoration-color: currentColor; }
 
-  .button {
-    display: inline-flex;
-    min-height: 2.75rem;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    border: 1px solid #1a0502;
-    border-radius: 5px;
-    background: linear-gradient(#8e1c12, #70100a 46%, #4e0804 54%, #610c06);
-    box-shadow: 0 0 0 2px #8d7a5a, 0 0 0 3px #120c07, inset 0 1px 0 rgb(226 120 96 / 0.5);
-    margin: 3px;
-    padding: 0.25rem 1.25rem;
-    font-family: var(--font-display);
-    font-weight: 700;
-    line-height: 1.2;
-    color: var(--color-gold);
-    text-shadow: 1px 1px 0 #000;
+  /* ---- Items: the neutral dark ---- */
+  .neutral, .list {
+    --ink: var(--item-ink);
+    --dim: var(--item-dim);
+    --rule: var(--item-rule);
+    background: var(--item);
+    color: var(--ink);
   }
-  .button:hover, .button[aria-current="page"] {
-    background: linear-gradient(#a92a1d, #861810 46%, #640d07 54%, #7a140c);
-    box-shadow: 0 0 0 2px #cfae6c, 0 0 0 3px #120c07, inset 0 1px 0 rgb(255 170 140 / 0.55), inset 0 0 14px rgb(255 160 60 / 0.35);
-  }
-  .button:active { background: linear-gradient(#4e0804, #70100a); }
-  .button-quiet { background: linear-gradient(#463826, #2f2517 46%, #1f170d 54%, #2a2014); color: var(--color-ink); }
-  .button-quiet:hover { background: linear-gradient(#57472f, #3b2e1c 46%, #2a2012 54%, #382b1a); }
-  .button-quiet:active { background: linear-gradient(#1f170d, #2f2517); }
-
-  /* One of a few choices; the chosen one is lit */
-  .chip {
-    display: inline-flex;
-    min-height: 2.75rem;
-    align-items: center;
-    gap: 0.5rem;
-    border: 1px solid #000;
-    border-radius: 4px;
-    background: linear-gradient(#3a2d1d, #251b10);
-    box-shadow: inset 0 0 0 1px var(--color-rule);
-    padding: 0 0.875rem;
-    color: var(--color-dim);
-  }
-  .chip:hover { color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-bronze); }
-  .chip[aria-pressed="true"], .chip[aria-selected="true"], .chip[aria-current="true"] {
-    background: linear-gradient(#5a4520, #3a2b12);
-    box-shadow: inset 0 0 0 1px var(--color-gold), inset 0 0 12px rgb(255 190 40 / 0.28);
-    color: var(--color-gold);
-  }
-  @media (width >= 64rem) {
-    .chip { min-height: 2.25rem; padding: 0 0.75rem; font-size: 0.9375rem; }
-  }
-
-  .field {
-    min-height: 2.75rem;
-    width: 100%;
-    border-radius: 4px;
-    border: 1px solid var(--color-bronze);
-    background: var(--color-ground);
-    box-shadow: inset 0 2px 8px #000;
-    color: var(--color-ink);
-    padding: 0 0.875rem;
-  }
-  select.field { padding: 0 0.375rem 0 0.625rem; }
-  .field::placeholder { color: var(--color-dim); opacity: 1; }
-
-  /* ---- Bars ---- */
-  .bar {
-    position: relative;
-    display: block;
-    overflow: hidden;
-    border: 1px solid #000;
-    border-radius: 3px;
-    background: rgb(10 7 4 / 0.8);
-  }
-  .bar > .fill { position: absolute; inset: 0 auto 0 0; }
-  /* The game's bars shine on their upper half */
-  .bar > .fill::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(255 255 255 / 0.17), rgb(255 255 255 / 0.03) 48%, rgb(0 0 0 / 0.2) 54%, rgb(0 0 0 / 0.06)); }
-  .bar > .text { position: relative; text-shadow: 1px 1px 1px #000; }
-
-  /* The experience bar: twenty marks, or one per piece */
-  .xp { border-color: #000; border-radius: 5px; box-shadow: 0 0 0 2px #8d7a5a, 0 0 0 3px #120c07; margin: 3px; }
-  .xp > .marks {
-    position: absolute;
-    inset: 0;
-    background: repeating-linear-gradient(90deg, transparent 0 calc(100% / var(--marks) - 1.5px), rgb(0 0 0 / 0.75) calc(100% / var(--marks) - 1.5px) calc(100% / var(--marks)));
-  }
-
-  /* ---- Items ---- */
+  .list { border: var(--edge) solid var(--edge-color); }
   .item-icon {
     display: inline-flex;
     flex-shrink: 0;
     align-items: center;
     justify-content: center;
     overflow: hidden;
-    border: 1.5px solid;
-    border-radius: 4px;
-    background: var(--color-tooltip);
-    box-shadow: 0 0 0 1px #000, 0 2px 4px rgb(0 0 0 / 0.5);
+    border: 2px solid;
+    background: #100f0e;
   }
   .item-icon img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); }
-
   .tooltip {
-    border: 1px solid #a5a5ad;
-    border-radius: 6px;
-    background: linear-gradient(#141833, var(--color-tooltip));
-    box-shadow: 0 0 0 1px #000, 0 12px 32px rgb(0 0 0 / 0.6);
+    --ink: var(--item-ink);
+    --dim: var(--item-dim);
+    border: 2px solid var(--metal);
+    background: var(--item);
+    color: var(--ink);
+    box-shadow: 0 10px 28px rgb(0 0 0 / 0.55);
   }
 
-  /* Lists: an engraved line between two rows, your own row lit */
-  .rows > * + * { border-top: 1px solid rgb(0 0 0 / 0.6); box-shadow: inset 0 1px 0 rgb(255 226 160 / 0.07); }
-  .mine { background: rgb(255 209 0 / 0.1); box-shadow: inset 2px 0 0 var(--color-gold); }
+  /* ---- A raider's sheet, as in the game ---- */
+  .slot {
+    --fill: var(--item);
+    --ink: var(--item-ink);
+    --dim: var(--item-dim);
+    display: flex;
+    width: 100%;
+    min-height: 5rem;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+    color: var(--ink);
+  }
+  .slot:nth-child(3n + 2), li:nth-child(3n + 2) > .slot { --shape: var(--cut-2); }
+  .slot:nth-child(3n), li:nth-child(3n) > .slot { --shape: var(--cut-3); }
+  button.slot:hover { --fill: var(--item-2); }
+  .slot[aria-expanded="true"] { --fill: var(--item-2); --line: var(--trim); }
+
+  /* Eight rows shared by both sides, so that each slot faces another; the weapons under the three columns */
+  .sheet {
+    display: grid;
+    grid-template: repeat(8, minmax(5rem, auto)) auto / minmax(0, 1fr) clamp(16rem, 25vw, 20rem) minmax(0, 1fr);
+    gap: 0.5rem 1rem;
+  }
+  .sheet > .side { display: grid; grid-area: 1 / 1 / span 8; grid-template-rows: subgrid; }
+  .sheet > .side:nth-child(3) { grid-column: 3; }
+  .sheet > .middle { position: relative; grid-area: 1 / 2 / span 8; }
+  .sheet > .arms { display: grid; grid-area: 9 / 1 / auto / -1; grid-template-columns: subgrid; }
+  .sheet > ul > li { display: flex; min-width: 0; }
+  .sheet .numbers { grid-row: span 2; align-items: center; padding-inline: 0.25rem; }
+  .sheet .numbers > * { width: 100%; }
+
+  .stage {
+    position: relative;
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: var(--stage);
+  }
+  .stage > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+  /* The raider between two columns of icons, on a phone */
+  .doll {
+    display: grid;
+    grid-template: "left stage right" auto "arms arms arms" auto / 3rem minmax(0, 1fr) 3rem;
+    gap: 0.75rem 0.5rem;
+    max-width: 30rem;
+    margin-inline: auto;
+  }
+  .doll > ul { display: flex; flex-direction: column; gap: 0.375rem; }
+  .doll > ul:last-child { flex-direction: row; justify-content: center; gap: 0.75rem; }
+
+  /* ---- How far along: one plate per BiS piece ---- */
+  .plates { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 3px; height: 1rem; }
+  .plates > i { clip-path: var(--plate); background: var(--panel-2); }
+  .plates > i:nth-child(even) { clip-path: var(--plate-2); }
+  .plates > i[data-worn] { background: var(--star); }
+  .neutral .plates > i:not([data-worn]), .slot .plates > i:not([data-worn]) { background: var(--item-rule); }
+
+  /* A plain bar: how much of a limit is reached */
+  .bar { position: relative; display: block; overflow: hidden; background: #100f0e; }
+  .bar > .fill { position: absolute; inset: 0 auto 0 0; background: var(--metal); }
+  .bar > .text { position: relative; }
+
+  /* Lists: a line between two rows, your own row marked */
+  .rows > * + * { border-top: 1px solid var(--rule); }
+  .mine { background: color-mix(in srgb, var(--trim) 14%, transparent); box-shadow: inset 3px 0 0 var(--trim); }
+
+  /* The four pages, under the thumb */
+  .shelf {
+    background: var(--panel);
+    border-top: 2px solid var(--trim);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .shelf a {
+    position: relative;
+    display: flex;
+    height: 4rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3125rem;
+    font-size: 0.8125rem;
+    line-height: 1;
+    color: var(--dim);
+  }
+  .shelf a[aria-current="page"] { background: var(--banner); color: var(--ink); }
 }
 
 details > summary { list-style: none; }

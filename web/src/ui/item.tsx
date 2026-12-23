@@ -8,18 +8,25 @@ import { needsOneHander } from "../../../shared/demand";
 import { CLASSES, slotGroupOf } from "../../../shared/gamedata";
 import type { Candidate, Item, ItemSource } from "../../../shared/types";
 import { Gain } from "./bits";
-import { IconHelm } from "./icons";
+import { SlotGlyph } from "./icons";
 import { Floating, useHover } from "./overlay";
 
-/** The game's square icon, framed in the item's quality colour. */
-export function ItemIcon({ item, size = 40, className = "" }: { item?: Item; size?: number; className?: string }) {
+/** What stands in for the icon of an item: the shape of its slot. */
+function glyphOf(item: Item | undefined): string {
+  if (item?.inventoryType === "SHIELD" || item?.inventoryType === "HOLDABLE" || item?.inventoryType === "WEAPONOFFHAND") return "off_hand";
+  const group = item && slotGroupOf(item.inventoryType);
+  return group === "weapons" ? "main_hand" : (group ?? "trinket");
+}
+
+/** The game's square icon, framed in the item's quality colour. `slot`: which shape to show where nothing is worn. */
+export function ItemIcon({ item, slot, size = 40, className = "" }: { item?: Item; slot?: string; size?: number; className?: string }) {
   const [broken, setBroken] = useState<string>();
   return (
-    <span className={`item-icon ${className}`} style={{ width: size, height: size, borderColor: item ? qualityColor(item.quality) : "var(--color-rule)" }}>
+    <span className={`item-icon ${className}`} style={{ width: size, height: size, borderColor: item ? qualityColor(item.quality) : "var(--item-rule)" }}>
       {item?.icon && broken !== item.icon ? (
         <img src={item.icon} alt="" width={size} height={size} loading="lazy" decoding="async" onError={() => setBroken(item.icon)} />
       ) : (
-        <IconHelm size={Math.round(size * 0.5)} className="text-dim/60" />
+        <SlotGlyph slot={slot ?? glyphOf(item)} size={Math.round(size * 0.62)} className="text-item-rule" />
       )}
     </span>
   );
@@ -125,7 +132,7 @@ export function ItemCard({ item, bare = false }: { item: Item; bare?: boolean })
       {item.spells?.map((s, i) => <div key={i} className="pt-1 text-gain">{pick(s)}</div>)}
       {item.classes?.length ? <div className="pt-1 text-dim">{t("item.classes", { list: item.classes.map((c) => pick(CLASSES[c]?.name)).join(", ") })}</div> : null}
       {item.uniqueEquipped || item.limitCategory ? <div className="text-dim">{t("item.unique")}</div> : null}
-      {!bare && list.length ? <div className="pt-1.5 text-gold">{list.join(t("list.or"))}</div> : null}
+      {!bare && list.length ? <div className="pt-1.5 text-star">{list.join(t("list.or"))}</div> : null}
     </div>
   );
 }

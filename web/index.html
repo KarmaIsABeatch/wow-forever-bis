@@ -1,14 +1,22 @@
 <!doctype html>
-<html lang="fr">
+<!-- data-faction: our guild's side, "alliance" or "horde". The site opens in its colours. -->
+<html lang="fr" data-faction="alliance">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#15110c" />
+    <meta name="theme-color" content="#14203a" />
     <!-- Blizzard's image server refuses requests sent from other sites, so send no referrer -->
     <meta name="referrer" content="no-referrer" />
     <title>Forever BiS</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><path d=%22M12 1.900l3 6.700 7.300.8-5.400 4.900 1.500 7.200L12 17.900l-6.400 3.600 1.500-7.200L1.700 9.400l7.300-.8z%22 fill=%22%23ffd100%22 stroke=%22%232a1800%22 stroke-width=%221.600%22 stroke-linejoin=%22round%22/></svg>" />
+    <!-- The visitor's own choice of a side, before anything is painted -->
+    <script>
+      try {
+        const side = localStorage.getItem("faction");
+        if (side === "horde" || side === "alliance") document.documentElement.dataset.faction = side;
+      } catch {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

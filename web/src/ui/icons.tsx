@@ -3,20 +3,9 @@ import { useId, type ReactNode } from "react";
 
 /** The gold star raiders put over a target. Here it means best in slot, and nothing else. */
 export function Star({ size = 22, className = "" }: { size?: number; className?: string }) {
-  const id = useId();
   return (
     <svg viewBox="0 0 24 24" width={size} height={size} className={`shrink-0 ${className}`} aria-hidden>
-      <defs>
-        <linearGradient id={id} x1="0.3" y1="0" x2="0.65" y2="1">
-          <stop offset="0" stopColor="#fff6b8" />
-          <stop offset="0.42" stopColor="var(--color-gold)" />
-          <stop offset="1" stopColor="#c67f05" />
-        </linearGradient>
-      </defs>
-      <path
-        d="M12 1.9l3 6.7 7.3.8-5.4 4.9 1.5 7.2L12 17.9l-6.4 3.6 1.5-7.2L1.700 9.400l7.300-.8z"
-        fill={`url(#${id})`} stroke="#2a1800" strokeWidth="1.6" strokeLinejoin="round" paintOrder="stroke"
-      />
+      <path d="m12 1.500 3.200 6.800 7.300.9-5.400 5.100 1.400 7.400L12 18.100l-6.500 3.600 1.400-7.400L1.500 9.200l7.300-.9z" fill="var(--star)" />
     </svg>
   );
 }
@@ -119,9 +108,58 @@ export const IconChevron = (p: IconProps) => (
     <path d="m9 6 6 6-6 6" />
   </Icon>
 );
-/** Stands in for an item or a slot without a picture. */
-export const IconHelm = (p: IconProps) => (
+/** Better, worse, careful: shapes, so that no colour has to say it alone. */
+export const MarkUp = ({ size = 10 }: IconProps) => <svg viewBox="0 0 10 10" width={size} height={size} className="inline-block shrink-0" aria-hidden><path d="M5 1 9.500 9h-9z" fill="currentColor" /></svg>;
+export const MarkDown = ({ size = 10 }: IconProps) => <svg viewBox="0 0 10 10" width={size} height={size} className="inline-block shrink-0" aria-hidden><path d="M5 9 .5 1h9z" fill="currentColor" /></svg>;
+export const IconCareful = (p: IconProps) => (
   <Icon {...p}>
-    <path d="M5 20v-8a7 7 0 0 1 14 0v8h-4.5v-6h-5v6z" />
+    <path d="M12 3.500 22 20.500H2z" />
+    <path d="M12 10v4.500M12 17.500v.1" />
   </Icon>
 );
+
+/** The shape of what belongs in a slot, as the game shows an empty one. By slot, without its number. */
+const SLOTS: Record<string, string> = {
+  head: "M4.500 21v-9.500C4.500 6.500 7.500 3 12 3s7.500 3.500 7.500 8.500V21h-5v-6.500h2.700V12H6.800v2.500h2.700V21z",
+  neck: "M4 2.500h2.400c0 5 2 8.500 5.600 8.500s5.600-3.500 5.600-8.500H20c0 5.800-2.300 9.600-6 10.700l2.500 3.300L12 22l-4.500-5.500L10 13.200C6.300 12.100 4 8.300 4 2.500z",
+  shoulder: "M2.500 17.500C2.500 10 7 5.500 13 5.500c5 0 8.500 3.500 8.500 9.500l-4 1.500c-.4-2.500-1.800-4-4-4-3 0-5 2.500-5 7zM6 4l3.500 1.500L6.500 8z",
+  back: "M8 2.500h8l1.500 3.500 3.500 15-4.500-1.500L12 21.500l-4.500-2L3 21 6.500 6z",
+  chest: "M7 2.500 9.500 5h5L17 2.500l5 4L19 11v10.500H5V11L2 6.500z",
+  wrist: "M7 3h10l2 18H5zM7.200 7.500l-.3 2.500h10.200l-.3-2.500zM6.500 14l-.3 2.500h11.600l-.3-2.500z",
+  hands: "M7.500 21.500v-4.500L3.500 11.500l2-1.500 2.500 2V4.500h2.500V10h.7V2.500h2.600V10h.7V3.500H17V10.500h.7V6H20v9l-2.500 6.500z",
+  waist: "M1.500 8.500H8V6.500h8v2h6.500v7H16v2H8v-2H1.500zM10.200 9v6h3.600V9z",
+  legs: "M5.500 2.500h13L20.500 21.500h-5.700L12 10.500 9.200 21.500H3.500z",
+  feet: "M7 2.500h7.500V13l5.500 3.500c1 .7 1.500 1.700 1.500 5H7z",
+  finger: "M8.500 2h7l2.200 3.200-2.200 2.700a7.200 7.200 0 1 1-7 0L6.300 5.200zM12 9.700a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9z",
+  trinket: "M12 1.500 15 6l5.500.5-1.500 5.500 1.500 5.500L15 18l-3 4.500L9 18l-5.500-.5L5 12 3.500 6.500 9 6zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z",
+  main_hand: "m21.500 2.500-.8 5-9.500 9.500 1.800 1.800-1.700 1.700-2.600-2.600-3.900 3.900-2.700-2.700L6 15.200l-2.600-2.600 1.700-1.700 1.900 1.800 9.500-9.500z",
+  off_hand: "M12 2l8.500 3v6.500c0 5-3.500 8.500-8.500 10.500-5-2-8.500-5.500-8.500-10.500V5zM12 5.200v13.400c3.400-1.600 5.500-4 5.500-7.300V7.100z",
+  ranged: "M5 2.500C14 3.500 20.500 10 21.500 19l-2.300.3c-.4-3-1.500-5.700-3.300-8L6.500 20.700l1 1-1.500 1.500-3.700-1.500L.8 18l1.500-1.500 1 1 9.400-9.400C10.400 6.300 7.700 5.200 4.700 4.800z",
+};
+export function SlotGlyph({ slot, size = 24, className = "" }: IconProps & { slot: string }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} className={`shrink-0 ${className}`} fill="currentColor" fillRule="evenodd" aria-hidden>
+      <path d={SLOTS[slot.replace(/_\d$/, "")] ?? SLOTS.trinket} />
+    </svg>
+  );
+}
+
+/** One sign per class, for a raider the game gives no picture of. Drawn here, by class id. */
+const CLASS_SIGNS: Record<number, string> = {
+  1: "M2 2l3.500.7L12 9.200l6.500-6.500L22 2l-.7 3.500L14.800 12l3 3 1.700-1 1 1-2 2.300 2.700 2.700-1.500 1.500-2.700-2.700-2.300 2-1-1 1-1.700-2.700-2.700-2.700 2.700 1 1.700-1 1-2.300-2-2.700 2.700L2.800 20l2.700-2.700-2-2.300 1-1 1.700 1 3-3L2.700 5.500z",
+  2: "M5.500 2.500h13L21 6.500l-2.500 4h-5V22h-3V10.500h-5L3 6.500z",
+  3: "M5 2.500C14 3.500 20.500 10 21.500 19l-2.300.3c-.4-3-1.500-5.700-3.300-8L6.500 20.700l1 1-1.500 1.500-3.700-1.500L.8 18l1.500-1.500 1 1 9.400-9.400C10.400 6.300 7.700 5.200 4.700 4.800z",
+  4: "M12 22.500 8.800 17V8h6.400v9zM5.500 5.500h13V8h-13zM10.800 1h2.400v4.500h-2.400z",
+  5: "M12 1l2.300 8.700L23 12l-8.700 2.300L12 23l-2.300-8.700L1 12l8.700-2.300z",
+  7: "M14 1.500 4.500 13.500h6L9 22.500l10.500-13h-6.800z",
+  8: "M12.500 1.500c.5 4.500 6 6.500 6 13a6.500 6.500 0 0 1-13 0c0-3 1.700-4.700 2.800-6.500.4 1.700 1 2.700 2.200 3.200C10 7.500 10.500 4.500 12.500 1.500zM12 14c-1.300 1.300-2 2.200-2 3.600a2 2 0 0 0 4 0c0-1.400-.7-2.300-2-3.600z",
+  9: "M2 2c.5 4 2.500 5.500 5 6 1.500-.7 3-1 5-1s3.500.3 5 1c2.500-.5 4.500-2 5-6 1 5.500-.5 9-3.500 10.500L17 17l-2 1v3.500H9V18l-2-1-1.500-4.500C2.500 11 1 7.500 2 2zM8 11.500l.7 2.500 2.300.5zM16 11.500l-3 3 2.300-.5z",
+  11: "M12 11.500c3.500 0 6.500 3.500 6.500 7 0 2-1.500 3-3.200 3-1.300 0-2-.6-3.300-.6s-2 .6-3.300.6c-1.700 0-3.200-1-3.200-3 0-3.500 3-7 6.500-7zM3.700 8.500c1.400 0 2.500 1.500 2.500 3.200S5.300 14.500 4 14.500s-2.500-1.400-2.500-3.100 1-2.900 2.200-2.900zM20.300 8.500c1.200 0 2.200 1.200 2.200 2.900s-1.200 3.100-2.500 3.100-2.200-1.100-2.200-2.800 1.100-3.200 2.500-3.200zM8.700 2.500c1.500 0 2.600 1.700 2.600 3.700s-1 3.300-2.400 3.300-2.700-1.600-2.700-3.600 1.100-3.400 2.500-3.400zM15.300 2.500c1.400 0 2.500 1.400 2.500 3.400s-1.300 3.600-2.700 3.600-2.400-1.300-2.400-3.300 1.100-3.700 2.600-3.700z",
+};
+export function ClassSign({ classId, size = 24, className = "" }: IconProps & { classId: number }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} className={`shrink-0 ${className}`} fill="currentColor" fillRule="evenodd" aria-hidden>
+      <path d={CLASS_SIGNS[classId] ?? CLASS_SIGNS[1]} />
+    </svg>
+  );
+}
