@@ -913,6 +913,15 @@
    "isBis": false
   },
   {
+   "itemId": 275837,
+   "slot": "ranged",
+   "gain": 0.9,
+   "replaces": [
+    22254
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278921,
    "slot": "finger",
    "gain": 0.5,
@@ -940,6 +949,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T07:25:59.172Z",
+ "updatedAt": "2026-12-23T10:02:05.507Z",
  "stale": false
 }

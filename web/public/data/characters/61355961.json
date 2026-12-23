@@ -675,6 +675,15 @@
    "isBis": false
   },
   {
+   "itemId": 10769,
+   "slot": "neck",
+   "gain": 1,
+   "replaces": [
+    10829
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278226,
    "slot": "ranged",
    "gain": 0.9,
@@ -811,6 +820,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T07:25:59.172Z",
+ "updatedAt": "2026-12-23T10:02:05.507Z",
  "stale": false
 }

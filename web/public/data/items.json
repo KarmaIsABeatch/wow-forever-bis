@@ -278,6 +278,28 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133146.jpg"
  },
+ "4744": {
+  "id": 4744,
+  "name": {
+   "en": "Arcane Runed Bracers",
+   "fr": "Brassards runiques des arcanes"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 1,
+   "SPELL_POWER": 9
+  },
+  "armor": 23,
+  "itemLevel": 39,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
+ },
  "6622": {
   "id": 6622,
   "name": {
@@ -338,6 +360,28 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133489.jpg"
  },
+ "9470": {
+  "id": 9470,
+  "name": {
+   "en": "Bad Mojo Mask",
+   "fr": "Masque du grand mojo"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 21,
+   "SPELL_DAMAGE_SHADOW": 20
+  },
+  "requiredLevel": 44,
+  "armor": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132482.jpg"
+ },
  "9533": {
   "id": 9533,
   "name": {
@@ -379,6 +423,30 @@
   },
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
+ },
+ "9623": {
+  "id": 9623,
+  "name": {
+   "en": "Civinad Robes",
+   "fr": "Robe civinade"
+  },
+  "quality": "RARE",
+  "inventoryType": "ROBE",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_DAMAGE_DONE": 9,
+   "SPELL_HEALING_DONE": 26,
+   "SPIRIT": 12
+  },
+  "armor": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
+  "itemLevel": 37
  },
  "10136": {
   "id": 10136,
@@ -583,6 +651,29 @@
    }
   ]
  },
+ "10769": {
+  "id": 10769,
+  "name": {
+   "en": "Glowing Eye of Mordresh",
+   "fr": "Oeil luminescent de Mordresh"
+  },
+  "quality": "RARE",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 8,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 20
+  },
+  "requiredLevel": 36,
+  "itemLevel": 41,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134335.jpg"
+ },
  "10829": {
   "id": 10829,
   "name": {
@@ -630,6 +721,31 @@
   "armor": 271,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
+ },
+ "10843": {
+  "id": 10843,
+  "name": {
+   "en": "Featherskin Cape",
+   "fr": "Cape Peau-de-plume"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 4,
+   "SPELL_DAMAGE_DONE": 3,
+   "SPELL_HEALING_DONE": 9,
+   "SPIRIT": 15
+  },
+  "requiredLevel": 49,
+  "armor": 39,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
  },
  "11122": {
   "id": 11122,
@@ -1080,6 +1196,30 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
   "itemLevel": 60
+ },
+ "11929": {
+  "id": 11929,
+  "name": {
+   "en": "Haunting Specter Leggings",
+   "fr": "Jambières du spectre frappeur"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "SPIRIT": 26,
+   "SPELL_DAMAGE_SHADOW": 11
+  },
+  "requiredLevel": 52,
+  "armor": 71,
+  "itemLevel": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
  },
  "11991": {
   "id": 11991,
@@ -3640,6 +3780,29 @@
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg"
  },
+ "14549": {
+  "id": 14549,
+  "name": {
+   "en": "Boots of Avoidance",
+   "fr": "Bottes d'esquive"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 6,
+   "STAMINA": 11,
+   "DODGE_RATING": 18
+  },
+  "requiredLevel": 40,
+  "armor": 360,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132586.jpg"
+ },
  "14552": {
   "id": 14552,
   "name": {
@@ -3737,20 +3900,25 @@
   "id": 14620,
   "name": {
    "en": "Deathbone Girdle",
-   "fr": "Deathbone Girdle"
+   "fr": "Ceinturon des ossements"
   },
   "quality": "RARE",
   "inventoryType": "WAIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
+  "stats": {
+   "INTELLECT": 11,
+   "STAMINA": 15,
+   "DEFENSE_SKILL_RATING": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
+  "requiredLevel": 56,
+  "armor": 358
  },
  "14621": {
   "id": 14621,
@@ -3847,6 +4015,31 @@
   "armor": 637,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132637.jpg",
   "itemLevel": 61
+ },
+ "14631": {
+  "id": 14631,
+  "name": {
+   "en": "Necropile Boots",
+   "fr": "Bottes nécropile"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "STAMINA": 15,
+   "SPELL_POWER": 13,
+   "SPIRIT": 9
+  },
+  "requiredLevel": 56,
+  "armor": 60,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
  },
  "15056": {
   "id": 15056,
@@ -5189,6 +5382,31 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg"
  },
+ "17774": {
+  "id": 17774,
+  "name": {
+   "en": "Mark of the Chosen",
+   "fr": "Marque de l'Elu"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+  "itemLevel": 48,
+  "spells": [
+   {
+    "en": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
+    "fr": "Equipé : Confère 2 % de chances lorsque vous vous faites toucher en combat d’augmenter le score de toutes vos caractéristiques de 21 pendant 1 min."
+   }
+  ]
+ },
  "17904": {
   "id": 17904,
   "name": {
@@ -5245,6 +5463,32 @@
    "speed": 2.4,
    "dps": 26.2
   }
+ },
+ "18083": {
+  "id": 18083,
+  "name": {
+   "en": "Jumanza Grips",
+   "fr": "Poignes de Jumanza"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 7,
+   "STAMINA": 10,
+   "SPELL_DAMAGE_DONE": 6,
+   "SPELL_HEALING_DONE": 18,
+   "MANA_REGENERATION": 4
+  },
+  "requiredLevel": 43,
+  "armor": 43,
+  "itemLevel": 48,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132943.jpg"
  },
  "18102": {
   "id": 18102,
@@ -5555,6 +5799,40 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133290.jpg"
  },
+ "18321": {
+  "id": 18321,
+  "name": {
+   "en": "Energetic Rod",
+   "fr": "Bâtonnet énergétique"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "INTELLECT": 5
+  },
+  "requiredLevel": 54,
+  "weapon": {
+   "min": 41,
+   "max": 78,
+   "speed": 2.3,
+   "dps": 25.9
+  },
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
+  "spellPowerUnknown": true,
+  "spells": [
+   {
+    "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
+    "fr": "Equipé : Un sort de dégâts réussi confère une chance de récupérer 48 points de mana."
+   }
+  ]
+ },
  "18323": {
   "id": 18323,
   "name": {
@@ -5816,6 +6094,37 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg"
+ },
+ "18396": {
+  "id": 18396,
+  "name": {
+   "en": "Mind Carver",
+   "fr": "Découpe-esprit"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 7,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Epée"
+  },
+  "stats": {},
+  "requiredLevel": 57,
+  "weapon": {
+   "min": 38,
+   "max": 71,
+   "speed": 2,
+   "dps": 27.3
+  },
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135658.jpg",
+  "spells": [
+   {
+    "en": "Equip: Chance on landing a damaging spell to assault the target's mind, increasing the casting time of all spells by 10% for 30 sec. Stacks up to 5 times.",
+    "fr": "Equipé : Un sort de dégâts réussi confère une chance d’agresser l’esprit de la cible, ce qui augmente le temps d’incantation de tous les sorts de 10 % pendant 30 sec. Cumulable jusqu’à 5 fois."
+   }
+  ]
  },
  "18404": {
   "id": 18404,
@@ -14854,6 +15163,30 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135059.jpg"
  },
+ "273031": {
+  "id": 273031,
+  "name": {
+   "en": "Runemender's Seal",
+   "fr": "Sceau de répare-runes"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 6,
+   "SPELL_DAMAGE_DONE": 3,
+   "SPELL_HEALING_DONE": 9,
+   "SPIRIT": 6
+  },
+  "requiredLevel": 27,
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133370.jpg"
+ },
  "273355": {
   "id": 273355,
   "name": {
@@ -15065,6 +15398,30 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
  },
+ "274295": {
+  "id": 274295,
+  "name": {
+   "en": "Band of Crimson Light",
+   "fr": "Bague de la lueur cramoisie"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "SPELL_DAMAGE_DONE": 6,
+   "SPELL_HEALING_DONE": 18,
+   "SPELL_PENETRATION": 3
+  },
+  "requiredLevel": 37,
+  "uniqueEquipped": true,
+  "itemLevel": 42,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+ },
  "274386": {
   "id": 274386,
   "name": {
@@ -15139,6 +15496,40 @@
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg"
  },
+ "274647": {
+  "id": 274647,
+  "name": {
+   "en": "Farraki Kris",
+   "fr": "Kriss farraki"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dague"
+  },
+  "stats": {
+   "SPELL_PENETRATION": 2
+  },
+  "requiredLevel": 42,
+  "weapon": {
+   "min": 23,
+   "max": 44,
+   "speed": 1.6,
+   "dps": 20.9
+  },
+  "itemLevel": 47,
+  "spellPowerUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg",
+  "spells": [
+   {
+    "en": "Equip: Chance on harmful spell cast to afflict the target with a draining ritual, leeching 20 health every 2 sec for 6 sec.",
+    "fr": "Equipé : Un sort néfaste lancé confère une chance d’infliger un rituel de drain à la cible, ponctionnant 20 points de vie toutes les 2 s pendant 6 sec."
+   }
+  ]
+ },
  "274998": {
   "id": 274998,
   "name": {
@@ -15166,6 +15557,32 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135656.jpg",
   "spellPowerUnknown": true
+ },
+ "275630": {
+  "id": 275630,
+  "name": {
+   "en": "Depleted Eye of Influence",
+   "fr": "Œil d’influence épuisé"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "HOLDABLE",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "SPELL_POWER": 12
+  },
+  "itemLevel": 58,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134132.jpg",
+  "spells": [
+   {
+    "en": "Equip: Chance on harmful spell cast to reduce target's attack power by 60 for 30 sec.\r\n",
+    "fr": "Equipé : Un sort néfaste lancé confère une chance de réduire la puissance d’attaque de la cible de 60 pendant 30 sec.\r\n"
+   }
+  ]
  },
  "275711": {
   "id": 275711,
@@ -15306,20 +15723,28 @@
   "id": 275837,
   "name": {
    "en": "Felflick's Fire Flicker",
-   "fr": "Felflick's Fire Flicker"
+   "fr": "Allumette de Gangrechique"
   },
   "quality": "UNCOMMON",
-  "inventoryType": "RANGED",
+  "inventoryType": "RANGEDRIGHT",
   "itemClass": 2,
-  "itemSubclass": 0,
+  "itemSubclass": 19,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Wand",
+   "fr": "Baguette"
   },
   "itemLevel": 58,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135473.jpg"
+  "stats": {
+   "SPELL_POWER": 8,
+   "SPELL_PENETRATION": 1
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135473.jpg",
+  "weapon": {
+   "min": 86,
+   "max": 160,
+   "speed": 2.4,
+   "dps": 51.2
+  }
  },
  "275970": {
   "id": 275970,
@@ -15602,6 +16027,29 @@
     "fr": "Utiliser : Effraie tous les démons à moins de 15 m pendant 6 sec. (5 min de recharge.)"
    }
   ]
+ },
+ "276394": {
+  "id": 276394,
+  "name": {
+   "en": "Luxurious Smoking Jacket",
+   "fr": "Veste luxueuse fumante"
+  },
+  "quality": "RARE",
+  "inventoryType": "ROBE",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 18,
+   "SPELL_POWER": 17,
+   "FIRE_RESISTANCE": 20
+  },
+  "requiredLevel": 54,
+  "armor": 84,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132688.jpg"
  },
  "276396": {
   "id": 276396,
