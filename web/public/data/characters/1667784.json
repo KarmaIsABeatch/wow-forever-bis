@@ -6,7 +6,7 @@
  "level": 60,
  "rank": 6,
  "classId": 3,
- "specKey": "hunter-beast-mastery",
+ "specKey": "hunter-marksmanship",
  "specSource": "talents",
  "talentPoints": [
   {
@@ -14,23 +14,30 @@
     "en": "Beast Mastery",
     "fr": "Maîtrise des bêtes"
    },
-   "points": 31
+   "points": 7
   },
   {
    "name": {
     "en": "Marksmanship",
     "fr": "Précision"
    },
-   "points": 20
+   "points": 39
+  },
+  {
+   "name": {
+    "en": "Survival",
+    "fr": "Survie"
+   },
+   "points": 5
   }
  ],
- "otherSpec": "hunter-marksmanship",
+ "otherSpec": "hunter-beast-mastery",
  "caps": [
   {
    "group": "HIT",
-   "value": 6.3,
+   "value": 5.6,
    "cap": 8,
-   "gear": 6.3,
+   "gear": 5.6,
    "talent": 0
   }
  ],
@@ -98,7 +105,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 270275
+   "itemId": 13209
   },
   {
    "slot": "back",
@@ -219,12 +226,12 @@
    "curated": true
   }
  ],
- "ilvl": 61.1,
+ "ilvl": 61.7,
  "wishlist": [
   {
    "itemId": 278219,
    "slot": "ranged",
-   "gain": 6.2,
+   "gain": 6.3,
    "replaces": [
     19107
    ],
@@ -233,7 +240,7 @@
   {
    "itemId": 278436,
    "slot": "legs",
-   "gain": 4.8,
+   "gain": 4.9,
    "replaces": [
     15062
    ],
@@ -242,7 +249,7 @@
   {
    "itemId": 278308,
    "slot": "waist",
-   "gain": 3.4,
+   "gain": 3.5,
    "replaces": [
     272397
    ],
@@ -251,7 +258,7 @@
   {
    "itemId": 278669,
    "slot": "weapons",
-   "gain": 2.9,
+   "gain": 3,
    "replaces": [
     279910
    ],
@@ -269,7 +276,7 @@
   {
    "itemId": 280897,
    "slot": "shoulder",
-   "gain": 2.7,
+   "gain": 2.8,
    "replaces": [
     18686
    ],
@@ -287,7 +294,7 @@
   {
    "itemId": 278433,
    "slot": "finger",
-   "gain": 2.3,
+   "gain": 2.4,
    "replaces": [
     272408
    ],
@@ -323,16 +330,16 @@
   {
    "itemId": 22321,
    "slot": "trinket",
-   "gain": -2.1,
+   "gain": 0,
    "replaces": [
-    270275
+    13209
    ],
    "isBis": true
   },
   {
    "itemId": 278666,
    "slot": "ranged",
-   "gain": 9,
+   "gain": 9.2,
    "replaces": [
     19107
    ],
@@ -341,7 +348,7 @@
   {
    "itemId": 278614,
    "slot": "weapons",
-   "gain": 2.7,
+   "gain": 2.8,
    "replaces": [
     279910
    ],
@@ -353,6 +360,33 @@
    "gain": 2.2,
    "replaces": [
     18686
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278939,
+   "slot": "trinket",
+   "gain": 2.2,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 270275,
+   "slot": "trinket",
+   "gain": 2.1,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278304,
+   "slot": "trinket",
+   "gain": 2,
+   "replaces": [
+    13209
    ],
    "isBis": false
   },
@@ -375,6 +409,15 @@
    "isBis": false
   },
   {
+   "itemId": 13213,
+   "slot": "trinket",
+   "gain": 1.6,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278553,
    "slot": "legs",
    "gain": 1.5,
@@ -384,11 +427,38 @@
    "isBis": false
   },
   {
+   "itemId": 13968,
+   "slot": "trinket",
+   "gain": 1.5,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278962,
    "slot": "back",
    "gain": 1.2,
    "replaces": [
     13340
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18473,
+   "slot": "trinket",
+   "gain": 1.2,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 276337,
+   "slot": "trinket",
+   "gain": 1.2,
+   "replaces": [
+    13209
    ],
    "isBis": false
   },
@@ -404,16 +474,25 @@
   {
    "itemId": 278215,
    "slot": "back",
-   "gain": 0.9,
+   "gain": 1,
    "replaces": [
     13340
    ],
    "isBis": false
   },
   {
+   "itemId": 19992,
+   "slot": "trinket",
+   "gain": 0.9,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278426,
    "slot": "finger",
-   "gain": 0.7,
+   "gain": 0.8,
    "replaces": [
     272408
    ],
@@ -422,7 +501,7 @@
   {
    "itemId": 278311,
    "slot": "finger",
-   "gain": 0.6,
+   "gain": 0.7,
    "replaces": [
     272408
    ],
@@ -501,6 +580,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T13:17:47.962Z",
+ "updatedAt": "2026-12-23T16:00:05.419Z",
  "stale": false
 }

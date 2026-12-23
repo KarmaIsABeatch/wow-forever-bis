@@ -8755,30 +8755,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "itemLevel": 63
  },
- "22331": {
-  "id": 22331,
-  "name": {
-   "en": "Band of the Steadfast Hero",
-   "fr": "Anneau du héros inébranlable"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STRENGTH": 7,
-   "STAMINA": 12,
-   "DEFENSE_SKILL_RATING": 7
-  },
-  "requiredLevel": 57,
-  "uniqueEquipped": true,
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133375.jpg"
- },
  "22332": {
   "id": 22332,
   "name": {
@@ -8901,20 +8877,24 @@
   "id": 22340,
   "name": {
    "en": "Pendant of Celerity",
-   "fr": "Pendant of Celerity"
+   "fr": "Pendentif de célérité"
   },
   "quality": "RARE",
   "inventoryType": "NECK",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
   "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
+  "stats": {
+   "AGILITY": 10,
+   "HIT_RATING": 10,
+   "FROST_RESISTANCE": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
+  "requiredLevel": 58
  },
  "22342": {
   "id": 22342,
@@ -15017,33 +14997,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
- "272739": {
-  "id": 272739,
-  "name": {
-   "en": "Premier Plate Chestguard",
-   "fr": "Corselet de qualité en plaques"
-  },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 11,
-   "STAMINA": 25,
-   "CRIT_RATING": 14
-  },
-  "requiredLevel": 55,
-  "armor": 627,
-  "classes": [
-   1
-  ],
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132751.jpg"
- },
  "272741": {
   "id": 272741,
   "name": {
@@ -15428,33 +15381,6 @@
   "uniqueEquipped": true,
   "itemLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
- },
- "274386": {
-  "id": 274386,
-  "name": {
-   "en": "Toy Soldier",
-   "fr": "Petit soldat"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "HEALTH_REGEN": 16
-  },
-  "uniqueEquipped": true,
-  "itemLevel": 58,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133070.jpg",
-  "spells": [
-   {
-    "en": "Use: Increases your chance to Dodge by 3% for 20 sec. This effect is doubled in Strongholds and Cities. (5 Min Cooldown)",
-    "fr": "Utiliser : Augmente vos chances d’esquiver de 3 % pendant 20 sec. Cet effet est doublé dans les bastions et les villes. (5 min de recharge.)"
-   }
-  ]
  },
  "274599": {
   "id": 274599,

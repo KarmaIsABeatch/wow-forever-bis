@@ -76,7 +76,11 @@
   },
   {
    "slot": "hands",
-   "itemId": 226777
+   "itemId": 226777,
+   "enchant": {
+    "en": "Enchanted: Lotus Claw",
+    "fr": "Enchanté : Griffe du lotus"
+   }
   },
   {
    "slot": "finger_1",
@@ -681,6 +685,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T13:17:47.962Z",
+ "updatedAt": "2026-12-23T16:00:05.419Z",
  "stale": false
 }
