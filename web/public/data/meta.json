@@ -5,8 +5,8 @@
   "memberCount": 169
  },
  "region": "eu",
- "generatedAt": "2026-12-23T04:03:08.815Z",
- "lastSuccessAt": "2026-12-23T04:03:08.815Z",
+ "generatedAt": "2026-12-23T04:05:01.815Z",
+ "lastSuccessAt": "2026-12-23T04:05:01.815Z",
  "raiderCount": 53,
  "staleCount": 0,
  "errors": [
@@ -57,6 +57,6 @@
   "specs": 28,
   "refreshed": 0,
   "queries": 0,
-  "pointsLeft": 999
+  "pointsLeft": 998
  }
 }
