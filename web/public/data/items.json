@@ -1886,6 +1886,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
  },
+ "12960": {
+  "id": 12960,
+  "name": {
+   "en": "Tribal War Feathers of Fire Resistance",
+   "fr": "Coiffure de plumes tribale de résistance au feu"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 15,
+   "STAMINA": 12,
+   "SPELL_DAMAGE_DONE": 11,
+   "SPELL_HEALING_DONE": 33,
+   "FIRE_RESISTANCE": 15
+  },
+  "requiredLevel": 55,
+  "armor": 137,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
+  "itemLevel": 60
+ },
  "12965": {
   "id": 12965,
   "name": {
@@ -4697,20 +4723,27 @@
   "id": 16702,
   "name": {
    "en": "Dreadmist Belt",
-   "fr": "Dreadmist Belt"
+   "fr": "Ceinture de Brume-funeste"
   },
   "quality": "RARE",
   "inventoryType": "WAIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 58,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
+  "stats": {
+   "INTELLECT": 14,
+   "STAMINA": 10,
+   "SPELL_POWER": 9,
+   "SPELL_PENETRATION": 1,
+   "SPIRIT": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
+  "requiredLevel": 53,
+  "armor": 46
  },
  "16703": {
   "id": 16703,
@@ -5946,12 +5979,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132489.jpg",
   "itemLevel": 61,
-  "spells": [
-   {
-    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
-    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
-   }
-  ],
   "sources": [
    {
     "type": "dungeon",
@@ -5959,6 +5986,12 @@
      "en": "Dire Maul West, Magister Kalendris",
      "fr": "Hache-tripes ouest, Magistère Kalendris"
     }
+   }
+  ],
+  "spells": [
+   {
+    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
+    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
    }
   ]
  },
@@ -9130,32 +9163,6 @@
    "dps": 63.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
-  "itemLevel": 63
- },
- "22409": {
-  "id": 22409,
-  "name": {
-   "en": "Tunic of the Crescent Moon",
-   "fr": "Tunique du croissant de lune"
-  },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "STAMINA": 14,
-   "CRIT_RATING": 14,
-   "SPELL_POWER": 15,
-   "SPIRIT": 11
-  },
-  "requiredLevel": 58,
-  "armor": 176,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
   "itemLevel": 63
  },
  "22411": {
@@ -14468,16 +14475,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/463485.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Increases the duration of your Insect Swarm ability by 2 sec.",
     "fr": "Equipé : Augmente la durée de votre technique Essaim d’insectes de 2 s."
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -15521,8 +15528,8 @@
    "dps": 20.9
   },
   "itemLevel": 47,
-  "spellPowerUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg",
+  "spellPowerUnknown": true,
   "spells": [
    {
     "en": "Equip: Chance on harmful spell cast to afflict the target with a draining ritual, leeching 20 health every 2 sec for 6 sec.",
@@ -15974,6 +15981,31 @@
   "requiredLevel": 54,
   "armor": 501,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg"
+ },
+ "276072": {
+  "id": 276072,
+  "name": {
+   "en": "Soulwoven Drape",
+   "fr": "Drapé tissâme"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 20,
+   "SPIRIT": 12
+  },
+  "requiredLevel": 56,
+  "armor": 43,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
  },
  "276073": {
   "id": 276073,
