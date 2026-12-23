@@ -87,9 +87,9 @@
   --edge: 3px;
   --edge-color: #73685e;
 
-  /* Large windows: a thick iron band, riveted at the corners, around hide */
-  --frame-border: 12px;
-  --frame: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none'><path d='M2 24 9 8 25 2 80 3 98 2 113 6 118 20V80L119 95 107 113 94 118H40L15 117 5 109 1 94V40Z' fill='%234d453f' stroke='%23100907' stroke-width='2'/><path d='M3.500 78V41L4 25 10.500 9.500 25.500 4 80 4.800 97.500 4 111.500 7.500' stroke='%238a7f76' stroke-width='1.300'/><path d='M12 29 17 17 29 12 78 13 96 12 106 15 109 26V78L109 90 101 104 90 109H42L20 108 13 102 11 92V42Z' fill='%232e1d17' stroke='%23100907' stroke-width='2'/><g fill='%23a3978d' stroke='%231a1210'><circle cx='24' cy='7.500' r='2.600'/><circle cx='7' cy='30' r='2.600'/><circle cx='95' cy='7' r='2.600'/><circle cx='113.500' cy='26' r='2.600'/><circle cx='113.500' cy='88' r='2.600'/><circle cx='90' cy='113.500' r='2.600'/><circle cx='22' cy='112.500' r='2.600'/><circle cx='6' cy='90' r='2.600'/></g></svg>") 36 fill / 36px stretch;
+  /* Large windows: a thick iron band, riveted at the corners, around hide (--iron: how thick, below) */
+  --frame-border: var(--iron);
+  --frame: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none'><path d='M2 24 9 8 25 2 80 3 98 2 113 6 118 20V80L119 95 107 113 94 118H40L15 117 5 109 1 94V40Z' fill='%234d453f' stroke='%23100907' stroke-width='2'/><path d='M3.500 78V41L4 25 10.500 9.500 25.500 4 80 4.800 97.500 4 111.500 7.500' stroke='%238a7f76' stroke-width='1.300'/><path d='M12 29 17 17 29 12 78 13 96 12 106 15 109 26V78L109 90 101 104 90 109H42L20 108 13 102 11 92V42Z' fill='%232e1d17' stroke='%23100907' stroke-width='2'/><g fill='%23a3978d' stroke='%231a1210'><circle cx='24' cy='7.500' r='2.600'/><circle cx='7' cy='30' r='2.600'/><circle cx='95' cy='7' r='2.600'/><circle cx='113.500' cy='26' r='2.600'/><circle cx='113.500' cy='88' r='2.600'/><circle cx='90' cy='113.500' r='2.600'/><circle cx='22' cy='112.500' r='2.600'/><circle cx='6' cy='90' r='2.600'/></g></svg>") 36 fill / calc(var(--iron) * 3) stretch;
 
   /* The header: a rough beam, an iron strap hammered along its foot */
   --beam: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='60' fill='none'><path fill='%233b2519' d='M0 0h520v60H0z'/><path fill='%2333200f' fill-opacity='.55' d='M0 22c90-5 170 6 260 1s180 4 260-1v15c-80 5-170-5-260 0S90 34 0 37z'/><path stroke='%2324150d' stroke-width='2' d='M0 8c70 4 120-3 200 1s190-5 320-1M0 22c90-5 170 6 260 1s180 4 260-1M0 49c80-6 150 4 250-1s180 5 270 1'/><path stroke='%23553828' stroke-width='1.200' d='M0 11c70 4 120-3 200 1s190-5 320-1M0 30c60 3 90-4 118-4 16 0 18 9 34 9 40 0 60-7 128-5s150 4 240 0M0 41c90 4 160-4 240 0s200 3 280 0M0 55c100-3 210 3 300 0s160 2 220 0'/><path stroke='%2324150d' stroke-width='1.500' d='M124 30c0-3 13-3 13 0s-13 3-13 0zM412 45c0-3 11-3 11 0s-11 3-11 0z'/></svg>") 0 0 / auto 100%;
@@ -126,9 +126,10 @@
   --beam-h: 3.5rem;
   --flag-w: 5.75rem;
   --flag-h: 8.25rem;
+  --iron: 12px;
 }
 @media (width >= 64rem) {
-  :root { --beam-h: 3.75rem; --flag-w: 11rem; --flag-h: 15.5rem; }
+  :root { --beam-h: 3.75rem; --flag-w: 11rem; --flag-h: 15.5rem; --iron: 16px; }
 }
 
 /* The same names as Tailwind classes: bg-panel, text-dim, font-display, text-heading... */

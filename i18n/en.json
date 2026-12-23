@@ -97,7 +97,7 @@
   "gear.title": "Gear",
   "gear.how": "Each slot shows the piece worn, then with a star the BiS piece still missing and how much better it makes the whole gear. Choose a slot to see where the piece drops and what else would help.",
   "gear.picture": "{name} in the game",
-  "gear.missing": "BiS piece still missing:",
+  "gear.missing": "BiS piece still missing",
   "gear.close": "Close this slot",
   "gear.empty": "Nothing worn",
   "gear.worn": "Worn now",

@@ -94,19 +94,19 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
             }}
             onKeyDown={onKeyDown}
           />
-          <button type="button" aria-label={t("search.close")} className="flex h-11 w-11 items-center justify-center rounded text-dim hover:text-ink" onClick={onClose}>
+          <button type="button" aria-label={t("search.close")} className="flex h-11 w-11 items-center justify-center text-dim hover:text-ink" onClick={onClose}>
             <IconClose />
           </button>
         </div>
         {typeof site !== "string" && found.length ? (
-          <ul id={list} role="listbox" aria-label={t("search.results")} className="overflow-y-auto p-2">
+          <ul id={list} role="listbox" aria-label={t("search.results")} className="neutral overflow-y-auto p-2">
             {found.map((e, i) => (
               <li
                 key={`${e.kind}-${e.id}`}
                 id={`${list}-${i}`}
                 role="option"
                 aria-selected={i === active}
-                className="flex min-h-12 items-center gap-3 rounded px-2 py-1.5 aria-selected:bg-panel-2"
+                className="flex min-h-12 items-center gap-3 px-3 py-1.5 aria-selected:bg-item-2 aria-selected:shadow-[inset_3px_0_0_var(--trim)]"
                 onPointerMove={() => setActive(i)}
                 onClick={() => choose(e)}
               >

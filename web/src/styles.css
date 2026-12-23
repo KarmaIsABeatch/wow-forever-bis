@@ -277,7 +277,8 @@
     overflow: hidden;
     background: var(--stage);
   }
-  .stage > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  /* Standing on the floor, with some of the arch over their head */
+  .stage > img { position: absolute; inset: auto 0 0; width: 100%; height: 90%; object-fit: cover; }
 
   /* The raider between two columns of icons, on a phone */
   .doll {

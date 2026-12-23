@@ -97,7 +97,7 @@
   "gear.title": "Équipement",
   "gear.how": "Chaque emplacement montre la pièce portée, puis avec une étoile la pièce BiS qui manque et ce qu'elle apporte à tout l'équipement. Choisis un emplacement pour voir où elle tombe et ce qui aiderait aussi.",
   "gear.picture": "{name} en jeu",
-  "gear.missing": "Pièce BiS qui manque :",
+  "gear.missing": "Pièce BiS qui manque",
   "gear.close": "Fermer cet emplacement",
   "gear.empty": "Rien de porté",
   "gear.worn": "Porté actuellement",

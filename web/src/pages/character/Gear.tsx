@@ -161,7 +161,7 @@ function SlotCard({ character, slot, open, onOpen, mirrored = false }: { charact
         {done ? <span className={line}><BisMark>{t("bis.long")}</BisMark></span> : next ? (
           <span className={line}>
             <Star size={16} />
-            <span className="sr-only">{t("gear.missing")} </span>
+            <span className="sr-only">{t("gear.missing")}: </span>
             <span className="line-clamp-2 min-w-0" style={{ color: qualityColor(next.quality) }}>{pick(next.name)}</span>
           </span>
         ) : null}
@@ -197,13 +197,14 @@ function SlotDetail({ character, slot }: { character: CharacterData; slot: Equip
   const guide = pick(bis[character.specKey]?.name);
   return (
     <div data-slot-detail={slot} className="space-y-6">
-      <h2 className="text-sub">{t(slotKey(slot))}</h2>
+      {/* On a phone the slot itself is right above */}
+      <h2 className="text-sub max-lg:sr-only">{t(slotKey(slot))}</h2>
       <Block title={t("gear.worn")}>
         {worn ? <ItemLink id={worn.itemId}>{item?.itemLevel ? t("item.level", { n: item.itemLevel }) : null}{worn.enchant ? <span className="block text-gain">{pick(worn.enchant)}</span> : null}</ItemLink> : <p className="text-dim">{t("gear.empty")}</p>}
         {done ? <p className="mt-2 flex gap-1.5 font-medium text-star"><Star size={16} className="mt-1" />{t("gear.done")}</p> : null}
       </Block>
       {target && next ? (
-        <Block title={<BisMark>{t("bis.long")}</BisMark>}>
+        <Block title={<BisMark>{t("gear.missing")}</BisMark>}>
           <ItemLink id={next.id}><Sources item={next} /></ItemLink>
           {target.curated ? null : <p className="mt-2 text-[0.9375rem] text-dim">{t("gear.ourPick", { spec: guide })}</p>}
           {elsewhere ? <p className="mt-2 text-[0.9375rem] text-dim">{t("gear.inPlaceOf", { item: new Intl.ListFormat(lang).format(replaced.map((i) => pick(i.name))) })}</p> : null}
