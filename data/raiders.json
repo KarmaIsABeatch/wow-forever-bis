@@ -213,7 +213,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/76/383308-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6841/76/383308-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -391,7 +391,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/209/420049-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6841/209/420049-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -543,7 +543,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/168/458920-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6941/168/458920-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -762,7 +762,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/5/538629-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6941/5/538629-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -959,7 +959,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/63/550719-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6937/63/550719-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -1167,7 +1167,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/140/601228-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6947/140/601228-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -1372,7 +1372,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/31/675615-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6949/31/675615-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -1572,7 +1572,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/94/904798-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/94/904798-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -1747,7 +1747,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/23/1242391-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/23/1242391-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -1971,7 +1971,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/12/1441804-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6937/12/1441804-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -1985,45 +1985,52 @@
   "talentPoints": [
    {
     "name": {
+     "en": "Holy",
+     "fr": "Sacré"
+    },
+    "points": 31
+   },
+   {
+    "name": {
      "en": "Protection",
      "fr": "Protection"
     },
-    "points": 35
+    "points": 7
    },
    {
     "name": {
      "en": "Retribution",
      "fr": "Vindicte"
     },
-    "points": 16
+    "points": 13
    }
   ],
   "talents": {
    "found": true,
    "names": [
-    "Redoubt",
-    "Precision",
+    "Spiritual Focus",
+    "Healing Light",
+    "Reverence",
+    "Purifying Power",
+    "Divine Favor",
+    "Illumination",
+    "Divine Precision",
+    "Infusion of Light",
+    "Oath of Light",
+    "Holy Shock",
+    "Boundless Light",
+    "Holy Power",
+    "Light's Vigil",
+    "Divine Intellect",
     "Sacred Duty",
-    "Templar's Bulwark",
-    "Shield Specialization",
-    "Toughness",
-    "Swift Judgement",
-    "Improved Righteous Fury",
-    "Anticipation",
-    "Holy Shield",
-    "Reckoning",
-    "Iron Creed",
-    "Shieldsworn",
-    "Deflection",
-    "Improved Judgement",
+    "Benediction",
     "Conviction",
     "Sanctified Judgement",
-    "Pursuit of Justice",
-    "Sacred Arbiter"
+    "Pursuit of Justice"
    ],
    "hit": {
-    "any": 3,
-    "spell": 0,
+    "any": 0,
+    "spell": 4,
     "physical": 0
    }
   },
@@ -2031,52 +2038,45 @@
    "talentPoints": [
     {
      "name": {
-      "en": "Holy",
-      "fr": "Sacré"
-     },
-     "points": 31
-    },
-    {
-     "name": {
       "en": "Protection",
       "fr": "Protection"
      },
-     "points": 7
+     "points": 35
     },
     {
      "name": {
       "en": "Retribution",
       "fr": "Vindicte"
      },
-     "points": 13
+     "points": 16
     }
    ],
    "talents": {
     "found": true,
     "names": [
-     "Spiritual Focus",
-     "Healing Light",
-     "Reverence",
-     "Purifying Power",
-     "Divine Favor",
-     "Illumination",
-     "Divine Precision",
-     "Infusion of Light",
-     "Oath of Light",
-     "Holy Shock",
-     "Boundless Light",
-     "Holy Power",
-     "Light's Vigil",
-     "Divine Intellect",
+     "Redoubt",
+     "Precision",
      "Sacred Duty",
-     "Benediction",
+     "Templar's Bulwark",
+     "Shield Specialization",
+     "Toughness",
+     "Swift Judgement",
+     "Improved Righteous Fury",
+     "Anticipation",
+     "Holy Shield",
+     "Reckoning",
+     "Iron Creed",
+     "Shieldsworn",
+     "Deflection",
+     "Improved Judgement",
      "Conviction",
      "Sanctified Judgement",
-     "Pursuit of Justice"
+     "Pursuit of Justice",
+     "Sacred Arbiter"
     ],
     "hit": {
-     "any": 0,
-     "spell": 4,
+     "any": 3,
+     "spell": 0,
      "physical": 0
     }
    }
@@ -2084,80 +2084,96 @@
   "gear": [
    {
     "slot": "head",
-    "itemId": 226989
+    "itemId": 280936
    },
    {
     "slot": "neck",
-    "itemId": 12103
+    "itemId": 18723,
+    "enchant": {
+     "en": "Enchanted: Healing Spells +11, Damage Spells +4",
+     "fr": "Enchanté : Sorts de soins +11, sorts de dégâts +4"
+    }
    },
    {
     "slot": "shoulder",
-    "itemId": 226987
+    "itemId": 278425
    },
    {
     "slot": "chest",
-    "itemId": 226992
+    "itemId": 226984
    },
    {
     "slot": "waist",
-    "itemId": 226986
+    "itemId": 226978
    },
    {
     "slot": "legs",
-    "itemId": 226988
+    "itemId": 226980,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
    },
    {
     "slot": "feet",
-    "itemId": 226991,
+    "itemId": 226983,
     "enchant": {
-     "en": "Enchanted: Mithril Spurs",
-     "fr": "Enchanté : Eperons en mithril"
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
     }
    },
    {
     "slot": "wrist",
-    "itemId": 226985
+    "itemId": 226977
    },
    {
     "slot": "hands",
-    "itemId": 226990
+    "itemId": 226982,
+    "enchant": {
+     "en": "Enchanted: Spell Power +5 and Armor +32",
+     "fr": "Enchanté : Puissance des sorts +32 et Armure +5"
+    }
    },
    {
     "slot": "finger_1",
-    "itemId": 19325
+    "itemId": 275970
    },
    {
     "slot": "finger_2",
-    "itemId": 11669
+    "itemId": 16058
    },
    {
     "slot": "trinket_1",
-    "itemId": 20512
+    "itemId": 18472
    },
    {
     "slot": "trinket_2",
-    "itemId": 13965
+    "itemId": 20512
    },
    {
     "slot": "back",
-    "itemId": 272411
+    "itemId": 272413
    },
    {
     "slot": "main_hand",
-    "itemId": 18396
+    "itemId": 276404,
+    "enchant": {
+     "en": "Enchanted: Revelation",
+     "fr": "Enchanté : Révélation"
+    }
    },
    {
     "slot": "off_hand",
-    "itemId": 276456
+    "itemId": 13205
    },
    {
     "slot": "ranged",
-    "itemId": 23201
+    "itemId": 272436
    }
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/43/1552683-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/43/1552683-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -2349,7 +2365,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/241/1597425-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6939/241/1597425-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -2565,7 +2581,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/62/1647678-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6939/62/1647678-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -2752,7 +2768,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/1667784-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/1667784-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -2947,7 +2963,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/224/2205664-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6841/224/2205664-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -3127,7 +3143,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/99/2210403-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6841/99/2210403-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -3331,7 +3347,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/200/2253256-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6937/200/2253256-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -3555,7 +3571,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/18/2276882-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6841/18/2276882-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -3572,38 +3588,38 @@
      "en": "Protection",
      "fr": "Protection"
     },
-    "points": 32
+    "points": 35
    },
    {
     "name": {
      "en": "Retribution",
      "fr": "Vindicte"
     },
-    "points": 19
+    "points": 16
    }
   ],
   "talents": {
    "found": true,
    "names": [
-    "Divine Intellect",
     "Redoubt",
     "Precision",
     "Sacred Duty",
     "Templar's Bulwark",
     "Shield Specialization",
+    "Toughness",
     "Swift Judgement",
     "Improved Righteous Fury",
+    "Anticipation",
     "Holy Shield",
     "Reckoning",
     "Iron Creed",
     "Shieldsworn",
     "Deflection",
-    "Benediction",
     "Improved Judgement",
+    "Conviction",
     "Sanctified Judgement",
     "Pursuit of Justice",
-    "Sacred Arbiter",
-    "Two-Handed Weapon Specialization"
+    "Sacred Arbiter"
    ],
    "hit": {
     "any": 3,
@@ -3618,38 +3634,38 @@
       "en": "Protection",
       "fr": "Protection"
      },
-     "points": 35
+     "points": 32
     },
     {
      "name": {
       "en": "Retribution",
       "fr": "Vindicte"
      },
-     "points": 16
+     "points": 19
     }
    ],
    "talents": {
     "found": true,
     "names": [
+     "Divine Intellect",
      "Redoubt",
      "Precision",
      "Sacred Duty",
      "Templar's Bulwark",
      "Shield Specialization",
-     "Toughness",
      "Swift Judgement",
      "Improved Righteous Fury",
-     "Anticipation",
      "Holy Shield",
      "Reckoning",
      "Iron Creed",
      "Shieldsworn",
      "Deflection",
+     "Benediction",
      "Improved Judgement",
-     "Conviction",
      "Sanctified Judgement",
      "Pursuit of Justice",
-     "Sacred Arbiter"
+     "Sacred Arbiter",
+     "Two-Handed Weapon Specialization"
     ],
     "hit": {
      "any": 3,
@@ -3669,10 +3685,10 @@
    },
    {
     "slot": "neck",
-    "itemId": 22149,
+    "itemId": 275736,
     "enchant": {
-     "en": "Enchanted: +6 Spell Power",
-     "fr": "Enchanté : +6 à la puissance des sorts"
+     "en": "Enchanted: Defense +5",
+     "fr": "Enchanté : Défense +5"
     }
    },
    {
@@ -3693,7 +3709,7 @@
    },
    {
     "slot": "waist",
-    "itemId": 226986
+    "itemId": 226971
    },
    {
     "slot": "legs",
@@ -3733,22 +3749,22 @@
    },
    {
     "slot": "finger_2",
-    "itemId": 279512
+    "itemId": 275975
    },
    {
     "slot": "trinket_1",
-    "itemId": 19812
+    "itemId": 272440
    },
    {
     "slot": "trinket_2",
-    "itemId": 20512
+    "itemId": 291869
    },
    {
     "slot": "back",
-    "itemId": 13376,
+    "itemId": 272415,
     "enchant": {
-     "en": "Enchanted: Armor +60",
-     "fr": "Enchanté : Armure +60"
+     "en": "Enchanted: Armor +70",
+     "fr": "Enchanté : Armure +70"
     }
    },
    {
@@ -3761,10 +3777,10 @@
    },
    {
     "slot": "off_hand",
-    "itemId": 1168,
+    "itemId": 12602,
     "enchant": {
-     "en": "Enchanted: Thorium Spike (20-30)",
-     "fr": "Enchanté : Pointe en thorium (20-30)"
+     "en": "Enchanted: Stamina +9",
+     "fr": "Enchanté : Endurance +9"
     }
    },
    {
@@ -3774,7 +3790,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/16/2299408-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6939/16/2299408-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -3996,7 +4012,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/14/2468366-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6937/14/2468366-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -4174,7 +4190,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/110/2558830-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6949/110/2558830-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -4378,7 +4394,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/210/2877906-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6947/210/2877906-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -4509,7 +4525,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/189/2938045-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/189/2938045-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -4701,7 +4717,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/163/3112611-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6947/163/3112611-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -4909,7 +4925,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/232/3729640-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6939/232/3729640-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -5119,7 +5135,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/150/4358550-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/150/4358550-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -5331,7 +5347,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/164/4914340-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/164/4914340-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -5540,7 +5556,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/78/5528398-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6947/78/5528398-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -5667,7 +5683,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/222/6732254-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6941/222/6732254-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -5886,7 +5902,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/202/6736842-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6949/202/6736842-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -6115,7 +6131,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/206/6760398-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/206/6760398-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -6340,7 +6356,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/107/6858091-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/107/6858091-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -6522,7 +6538,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/174/6887342-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6949/174/6887342-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -6685,7 +6701,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/201/7185609-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6939/201/7185609-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -6879,7 +6895,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/81/7578449-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/81/7578449-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -7083,7 +7099,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/8266037-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/8266037-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -7288,7 +7304,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/58/8708666-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6939/58/8708666-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -7475,7 +7491,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/149/10144149-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6941/149/10144149-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -7605,7 +7621,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/13/10485005-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/13/10485005-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -7823,7 +7839,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/135/10934663-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/135/10934663-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -7990,7 +8006,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/12995893-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/12995893-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -8164,7 +8180,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/238/14158830-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/238/14158830-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -8380,7 +8396,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/52/14864180-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6941/52/14864180-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -8533,7 +8549,183 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/223/15740127-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6841/223/15740127-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "stale": false
+ },
+ {
+  "id": 15985321,
+  "slug": "artheker-steeldrink",
+  "name": "Artheker",
+  "surname": "Steeldrink",
+  "level": 59,
+  "rank": 6,
+  "classId": 1,
+  "talentPoints": [
+   {
+    "name": {
+     "en": "Arms",
+     "fr": "Armes"
+    },
+    "points": 32
+   },
+   {
+    "name": {
+     "en": "Fury",
+     "fr": "Fureur"
+    },
+    "points": 18
+   }
+  ],
+  "talents": {
+   "found": true,
+   "names": [
+    "Improved Heroic Strike",
+    "Improved Rend",
+    "Improved Tactical Mastery",
+    "Improved Overpower",
+    "Anger Management",
+    "Deep Wounds",
+    "Spearing Strike",
+    "Two-Handed Weapon Specialization",
+    "Impale",
+    "Bloodthrill",
+    "Sweeping Strikes",
+    "Weaponmaster",
+    "Improved Slam",
+    "Mortal Strike",
+    "Cruelty",
+    "Unbridled Wrath",
+    "Enrage",
+    "Reckless Swings",
+    "Improved Execute"
+   ],
+   "hit": {
+    "any": 0,
+    "spell": 0,
+    "physical": 0
+   }
+  },
+  "second": {
+   "talentPoints": [
+    {
+     "name": {
+      "en": "Arms",
+      "fr": "Armes"
+     },
+     "points": 4
+    },
+    {
+     "name": {
+      "en": "Fury",
+      "fr": "Fureur"
+     },
+     "points": 15
+    },
+    {
+     "name": {
+      "en": "Protection",
+      "fr": "Protection"
+     },
+     "points": 31
+    }
+   ],
+   "talents": {
+    "found": true,
+    "names": [
+     "Deflection",
+     "Cruelty",
+     "Unbridled Wrath",
+     "Enrage",
+     "Improved Bloodrage",
+     "Shield Specialization",
+     "Improved Revenge",
+     "Improved Thunder Clap",
+     "Last Stand",
+     "Master of Defense",
+     "Improved Sunder Armor",
+     "Vanguard",
+     "Improved Shield Wall",
+     "Concussion Blow",
+     "Focused Rage",
+     "Bastion",
+     "Shield Slam"
+    ],
+    "hit": {
+     "any": 0,
+     "spell": 0,
+     "physical": 0
+    }
+   }
+  },
+  "gear": [
+   {
+    "slot": "head",
+    "itemId": 20521
+   },
+   {
+    "slot": "neck",
+    "itemId": 12025
+   },
+   {
+    "slot": "shoulder",
+    "itemId": 20517
+   },
+   {
+    "slot": "chest",
+    "itemId": 16730
+   },
+   {
+    "slot": "waist",
+    "itemId": 13142
+   },
+   {
+    "slot": "legs",
+    "itemId": 12935
+   },
+   {
+    "slot": "feet",
+    "itemId": 12021
+   },
+   {
+    "slot": "wrist",
+    "itemId": 16735
+   },
+   {
+    "slot": "hands",
+    "itemId": 16737
+   },
+   {
+    "slot": "finger_1",
+    "itemId": 22255
+   },
+   {
+    "slot": "finger_2",
+    "itemId": 12548
+   },
+   {
+    "slot": "trinket_1",
+    "itemId": 20130
+   },
+   {
+    "slot": "trinket_2",
+    "itemId": 270275
+   },
+   {
+    "slot": "back",
+    "itemId": 276901
+   },
+   {
+    "slot": "main_hand",
+    "itemId": 13163
+   },
+   {
+    "slot": "ranged",
+    "itemId": 274604
+   }
+  ],
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/169/15985321-avatar.jpg",
+  "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/169/15985321-main-raw.png",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -8658,7 +8850,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/0/16488960-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6937/0/16488960-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -8837,7 +9029,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/18/17976082-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/18/17976082-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -9029,7 +9221,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/171/18495659-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6947/171/18495659-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -9198,7 +9390,7 @@
    },
    {
     "slot": "trinket_2",
-    "itemId": 12846
+    "itemId": 13209
    },
    {
     "slot": "back",
@@ -9219,7 +9411,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/90/19246938-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6941/90/19246938-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -9418,7 +9610,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/20273096-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/20273096-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -9642,7 +9834,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/231/36572135-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6947/231/36572135-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -9821,7 +10013,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/178/58302386-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6841/178/58302386-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -9955,7 +10147,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/61355961-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/61355961-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -10149,7 +10341,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/126/88659326-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6949/126/88659326-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  },
  {
@@ -10326,7 +10518,7 @@
   ],
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/196/177545668-avatar.jpg",
   "picture": "https://render.worldofwarcraft.com/forever-eu/character/6945/196/177545668-main-raw.png",
-  "updatedAt": "2026-12-23T19:08:53.469Z",
+  "updatedAt": "2026-12-23T21:53:11.513Z",
   "stale": false
  }
 ]

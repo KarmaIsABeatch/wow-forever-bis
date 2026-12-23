@@ -772,6 +772,27 @@
    }
   ]
  },
+ "11262": {
+  "id": 11262,
+  "name": {
+   "en": "Orb of Lorica",
+   "fr": "Orbe de Lorica"
+  },
+  "quality": "RARE",
+  "inventoryType": "HOLDABLE",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "SPELL_DAMAGE_DONE": 6,
+   "SPELL_HEALING_DONE": 18
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134333.jpg"
+ },
  "11623": {
   "id": 11623,
   "name": {
@@ -1250,6 +1271,50 @@
   },
   "requiredLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
+ },
+ "12021": {
+  "id": 12021,
+  "name": {
+   "en": "Shieldplate Sabatons",
+   "fr": "Bottillons renforcés"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 12,
+   "STAMINA": 15,
+   "SPIRIT": 9
+  },
+  "armor": 390,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg"
+ },
+ "12025": {
+  "id": 12025,
+  "name": {
+   "en": "Selenium Chain of the Wolf",
+   "fr": "Collier de sélénium du loup"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "AGILITY": 9,
+   "SPIRIT": 9
+  },
+  "requiredLevel": 49,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
  },
  "12082": {
   "id": 12082,
@@ -1845,6 +1910,31 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133292.jpg",
   "itemLevel": 61
  },
+ "12935": {
+  "id": 12935,
+  "name": {
+   "en": "Warmaster Legguards",
+   "fr": "Jambières du Chef de guerre"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 13,
+   "STAMINA": 16,
+   "DODGE_RATING": 24,
+   "PARRY_RATING": 6
+  },
+  "requiredLevel": 58,
+  "armor": 575,
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
+ },
  "12936": {
   "id": 12936,
   "name": {
@@ -2234,6 +2324,37 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
   "itemLevel": 61
  },
+ "13163": {
+  "id": 13163,
+  "name": {
+   "en": "Relentless Scythe",
+   "fr": "Grande fossoyeuse"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 8,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Epée"
+  },
+  "stats": {
+   "AGILITY": 9,
+   "STRENGTH": 20,
+   "STAMINA": 11,
+   "PARRY_RATING": 15,
+   "EXPERTISE_RATING": 10
+  },
+  "requiredLevel": 57,
+  "weapon": {
+   "min": 140,
+   "max": 210,
+   "speed": 3.3,
+   "dps": 53
+  },
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135316.jpg"
+ },
  "13166": {
   "id": 13166,
   "name": {
@@ -2350,6 +2471,30 @@
   "armor": 43,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133771.jpg",
   "itemLevel": 60
+ },
+ "13205": {
+  "id": 13205,
+  "name": {
+   "en": "Rhombeard Protector",
+   "fr": "Protecteur de Rhombeard"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "INTELLECT": 14,
+   "SPELL_POWER": 12,
+   "SPIRIT": 7
+  },
+  "requiredLevel": 56,
+  "armor": 2089,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg",
+  "itemLevel": 61
  },
  "13206": {
   "id": 13206,
@@ -5145,20 +5290,26 @@
   "id": 16730,
   "name": {
    "en": "Breastplate of Valor",
-   "fr": "Breastplate of Valor"
+   "fr": "Cuirasse de vaillance"
   },
   "quality": "RARE",
   "inventoryType": "CHEST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg"
+  "stats": {
+   "AGILITY": 10,
+   "STRENGTH": 15,
+   "STAMINA": 24,
+   "SPIRIT": 12
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
+  "requiredLevel": 58,
+  "armor": 657
  },
  "16734": {
   "id": 16734,
@@ -5184,6 +5335,32 @@
   "armor": 424,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
   "itemLevel": 59
+ },
+ "16735": {
+  "id": 16735,
+  "name": {
+   "en": "Bracers of Valor",
+   "fr": "Brassards de vaillance"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "AGILITY": 3,
+   "STRENGTH": 7,
+   "STAMINA": 14,
+   "DEFENSE_SKILL_RATING": 2,
+   "SPIRIT": 2
+  },
+  "requiredLevel": 52,
+  "armor": 261,
+  "itemLevel": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
  },
  "16737": {
   "id": 16737,
@@ -6164,37 +6341,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg"
- },
- "18396": {
-  "id": 18396,
-  "name": {
-   "en": "Mind Carver",
-   "fr": "Découpe-esprit"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 7,
-  "subclassName": {
-   "en": "Sword",
-   "fr": "Epée"
-  },
-  "stats": {},
-  "requiredLevel": 57,
-  "weapon": {
-   "min": 38,
-   "max": 71,
-   "speed": 2,
-   "dps": 27.3
-  },
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135658.jpg",
-  "spells": [
-   {
-    "en": "Equip: Chance on landing a damaging spell to assault the target's mind, increasing the casting time of all spells by 10% for 30 sec. Stacks up to 5 times.",
-    "fr": "Equipé : Un sort de dégâts réussi confère une chance d’agresser l’esprit de la cible, ce qui augmente le temps d’incantation de tous les sorts de 10 % pendant 30 sec. Cumulable jusqu’à 5 fois."
-   }
-  ]
  },
  "18404": {
   "id": 18404,
@@ -7958,6 +8104,33 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135471.jpg",
   "itemLevel": 52
  },
+ "20130": {
+  "id": 20130,
+  "name": {
+   "en": "Diamond Flask",
+   "fr": "Flacon de diamant"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "classes": [
+   1
+  ],
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132788.jpg",
+  "spells": [
+   {
+    "en": "Use: Restores 1,120 Health over 5 sec. This healing is strongest at first. If finished, gain 20 Strength for 1 min. (6 Min Cooldown)",
+    "fr": "Utiliser : Rend 1120 points de vie en 5 sec. Cet effet de soins est plus efficace au début. Une fois l’effet terminé, votre Force est augmentée de 20 pendant 1 min. (6 min de recharge.)"
+   }
+  ]
+ },
  "20133": {
   "id": 20133,
   "name": {
@@ -8103,6 +8276,35 @@
    {
     "en": "Use: Restores 319 to 361 Mana. This effect is doubled in Wasteland and Haunted areas. (5 Min Cooldown)",
     "fr": "Utiliser : Rend 319 à 361 points de mana. Cet effet est doublé dans les zones désertiques et hantées. (5 min de recharge.)"
+   }
+  ]
+ },
+ "20517": {
+  "id": 20517,
+  "name": {
+   "en": "Razorsteel Shoulders",
+   "fr": "Epaulières d'acier-rasoir"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 10,
+   "STAMINA": 10,
+   "HIT_RATING": 10
+  },
+  "armor": 410,
+  "itemLevel": 52,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135047.jpg",
+  "spells": [
+   {
+    "en": "Equip: When struck in combat, inflicts 3 Physical damage to the attacker.",
+    "fr": "Equipé : Un coup qui vous touche en combat inflige 3 points de dégâts physiques au personnage assaillant."
    }
   ]
  },
@@ -14942,6 +15144,33 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
+ "272739": {
+  "id": 272739,
+  "name": {
+   "en": "Premier Plate Chestguard",
+   "fr": "Corselet de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 11,
+   "STAMINA": 25,
+   "CRIT_RATING": 14
+  },
+  "requiredLevel": 55,
+  "armor": 627,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132751.jpg"
+ },
  "272741": {
   "id": 272741,
   "name": {
@@ -15330,6 +15559,33 @@
   "armor": 52,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg"
  },
+ "274604": {
+  "id": 274604,
+  "name": {
+   "en": "Frosty Blunderbuss",
+   "fr": "Tromblon glacial"
+  },
+  "quality": "RARE",
+  "inventoryType": "RANGEDRIGHT",
+  "itemClass": 2,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Gun",
+   "fr": "Arme à feu"
+  },
+  "stats": {
+   "STAMINA": 4,
+   "ATTACK_POWER": 10
+  },
+  "requiredLevel": 35,
+  "weapon": {
+   "min": 41,
+   "max": 78,
+   "speed": 2.8,
+   "dps": 21.2
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135612.jpg"
+ },
  "274613": {
   "id": 274613,
   "name": {
@@ -15606,6 +15862,31 @@
    "dps": 51.2
   }
  },
+ "275970": {
+  "id": 275970,
+  "name": {
+   "en": "Initiate's Signet of Resolve",
+   "fr": "Chevalière de détermination d’initiation"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "itemLevel": 63,
+  "stats": {
+   "STAMINA": 10,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 22,
+   "SPIRIT": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg",
+  "requiredLevel": 60,
+  "limitCategory": "Unique-Equipped: Watcher's Ring (1)"
+ },
  "275971": {
   "id": 275971,
   "name": {
@@ -15678,20 +15959,25 @@
   "id": 275975,
   "name": {
    "en": "Tracker's Signet of Vigilance",
-   "fr": "Tracker's Signet of Vigilance"
+   "fr": "Chevalière de vigilance de traque"
   },
   "quality": "RARE",
   "inventoryType": "FINGER",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
   "itemLevel": 68,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg"
+  "stats": {
+   "STAMINA": 14,
+   "DEFENSE_SKILL_RATING": 7,
+   "EXPERTISE_RATING": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg",
+  "requiredLevel": 60,
+  "limitCategory": "Unique-Equipped: Watcher's Ring (1)"
  },
  "275982": {
   "id": 275982,
@@ -16032,30 +16318,6 @@
    }
   ]
  },
- "276456": {
-  "id": 276456,
-  "name": {
-   "en": "Plague Defiled Buckler",
-   "fr": "Targe profanée de peste"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 8,
-   "SPELL_POWER": 13,
-   "NATURE_RESISTANCE": 10
-  },
-  "requiredLevel": 55,
-  "armor": 2057,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134955.jpg"
- },
  "276632": {
   "id": 276632,
   "name": {
@@ -16248,6 +16510,28 @@
   },
   "itemLevel": 38,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
+ },
+ "276901": {
+  "id": 276901,
+  "name": {
+   "en": "Uncle's Heroism",
+   "fr": "Héroïsme avunculaire"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STRENGTH": 10,
+   "SPIRIT": 6
+  },
+  "armor": 35,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
  },
  "277254": {
   "id": 277254,
@@ -28834,23 +29118,23 @@
   "id": 280936,
   "name": {
    "en": "Justice Headpiece",
-   "fr": "Justice Headpiece"
+   "fr": "Chapel de la justice"
   },
   "quality": "EPIC",
   "inventoryType": "HEAD",
   "itemClass": 4,
   "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "stats": {
    "INTELLECT": 21,
-   "NATURE_RESISTANCE": 10,
-   "SPELL_HEALING_DONE": 41,
-   "SPIRIT": 15,
    "STAMINA": 22,
-   "SPELL_DAMAGE_DONE": 14
+   "SPELL_DAMAGE_DONE": 14,
+   "SPELL_HEALING_DONE": 41,
+   "NATURE_RESISTANCE": 10,
+   "SPIRIT": 15
   },
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -30370,28 +30654,6 @@
    }
   ]
  },
- "281637": {
-  "id": 281637,
-  "name": {
-   "en": "Antique Bulwark",
-   "fr": "Rempart antique"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 13,
-   "DEFENSE_SKILL_RATING": 8
-  },
-  "armor": 1994,
-  "itemLevel": 58,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
- },
  "286428": {
   "id": 286428,
   "name": {
@@ -30562,20 +30824,24 @@
   "id": 291869,
   "name": {
    "en": "Wild God's Blessing",
-   "fr": "Wild God's Blessing"
+   "fr": "Bénédiction du dieu sauvage"
   },
   "quality": "EPIC",
   "inventoryType": "TRINKET",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "NATURE_RESISTANCE": 20,
+   "BONUS_STAT_SPELL_DAMAGE_VS_BEAST": 53
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/666950.jpg",
   "itemLevel": 72,
+  "requiredLevel": 60,
+  "limitCategory": "Unique-Equipped: Gift of the Wild Gods (1)",
   "sources": [
    {
     "type": "raid",

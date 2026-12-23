@@ -1,0 +1,1160 @@
+{
+ "id": 15985321,
+ "slug": "artheker-steeldrink",
+ "name": "Artheker",
+ "surname": "Steeldrink",
+ "level": 59,
+ "rank": 6,
+ "classId": 1,
+ "specKey": "warrior-protection",
+ "specSource": "talents",
+ "talentPoints": [
+  {
+   "name": {
+    "en": "Arms",
+    "fr": "Armes"
+   },
+   "points": 4
+  },
+  {
+   "name": {
+    "en": "Fury",
+    "fr": "Fureur"
+   },
+   "points": 15
+  },
+  {
+   "name": {
+    "en": "Protection",
+    "fr": "Protection"
+   },
+   "points": 31
+  }
+ ],
+ "otherSpec": "warrior-arms",
+ "caps": [
+  {
+   "group": "EXPERTISE",
+   "value": 1,
+   "cap": 6.5,
+   "gear": 1,
+   "talent": 0
+  },
+  {
+   "group": "HIT",
+   "value": 3.7,
+   "cap": 8,
+   "gear": 3.7,
+   "talent": 0
+  },
+  {
+   "group": "DEFENSE",
+   "value": 306,
+   "cap": 440,
+   "gear": 6,
+   "talent": 0
+  }
+ ],
+ "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/169/15985321-avatar.jpg",
+ "picture": "https://render.worldofwarcraft.com/forever-eu/character/6855/169/15985321-main-raw.png",
+ "gear": [
+  {
+   "slot": "head",
+   "itemId": 20521
+  },
+  {
+   "slot": "neck",
+   "itemId": 12025
+  },
+  {
+   "slot": "shoulder",
+   "itemId": 20517
+  },
+  {
+   "slot": "chest",
+   "itemId": 16730
+  },
+  {
+   "slot": "waist",
+   "itemId": 13142
+  },
+  {
+   "slot": "legs",
+   "itemId": 12935
+  },
+  {
+   "slot": "feet",
+   "itemId": 12021
+  },
+  {
+   "slot": "wrist",
+   "itemId": 16735
+  },
+  {
+   "slot": "hands",
+   "itemId": 16737
+  },
+  {
+   "slot": "finger_1",
+   "itemId": 22255
+  },
+  {
+   "slot": "finger_2",
+   "itemId": 12548
+  },
+  {
+   "slot": "trinket_1",
+   "itemId": 20130
+  },
+  {
+   "slot": "trinket_2",
+   "itemId": 270275
+  },
+  {
+   "slot": "back",
+   "itemId": 276901
+  },
+  {
+   "slot": "main_hand",
+   "itemId": 13163
+  },
+  {
+   "slot": "ranged",
+   "itemId": 274604
+  }
+ ],
+ "bis": [
+  {
+   "slot": "head",
+   "itemId": 280910,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "neck",
+   "itemId": 278475,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "shoulder",
+   "itemId": 280909,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "back",
+   "itemId": 278412,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "chest",
+   "itemId": 280902,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "wrist",
+   "itemId": 278549,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "hands",
+   "itemId": 280899,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "waist",
+   "itemId": 278303,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "legs",
+   "itemId": 280907,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "feet",
+   "itemId": 280906,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "ranged",
+   "itemId": 278666,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "finger_1",
+   "itemId": 19325,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "finger_2",
+   "itemId": 278426,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "trinket_1",
+   "itemId": 272437,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "trinket_2",
+   "itemId": 18466,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "main_hand",
+   "itemId": 280207,
+   "worn": false,
+   "curated": true
+  },
+  {
+   "slot": "off_hand",
+   "itemId": 278216,
+   "worn": false,
+   "curated": true
+  }
+ ],
+ "ilvl": 57.5,
+ "wishlist": [
+  {
+   "itemId": 280910,
+   "slot": "head",
+   "gain": 9.6,
+   "replaces": [
+    20521
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280902,
+   "slot": "chest",
+   "gain": 7.4,
+   "replaces": [
+    16730
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280909,
+   "slot": "shoulder",
+   "gain": 6.7,
+   "replaces": [
+    20517
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280906,
+   "slot": "feet",
+   "gain": 6.3,
+   "replaces": [
+    12021
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278475,
+   "slot": "neck",
+   "gain": 6,
+   "replaces": [
+    12025
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278412,
+   "slot": "back",
+   "gain": 5.1,
+   "replaces": [
+    276901
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278426,
+   "slot": "finger",
+   "gain": 3.4,
+   "replaces": [
+    22255
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278666,
+   "slot": "ranged",
+   "gain": 3.1,
+   "replaces": [
+    274604
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 19325,
+   "slot": "finger",
+   "gain": 2.6,
+   "replaces": [
+    22255
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 272437,
+   "slot": "trinket",
+   "gain": 2,
+   "replaces": [
+    20130
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278303,
+   "slot": "waist",
+   "gain": 2,
+   "replaces": [
+    13142
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280907,
+   "slot": "legs",
+   "gain": null,
+   "replaces": [
+    12935
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278216,
+   "slot": "weapons",
+   "gain": null,
+   "replaces": [],
+   "isBis": true
+  },
+  {
+   "itemId": 280207,
+   "slot": "weapons",
+   "gain": null,
+   "replaces": [
+    13163
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280899,
+   "slot": "hands",
+   "gain": null,
+   "replaces": [
+    16737
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278549,
+   "slot": "wrist",
+   "gain": null,
+   "replaces": [
+    16735
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 18466,
+   "slot": "trinket",
+   "gain": null,
+   "replaces": [
+    20130
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278315,
+   "slot": "head",
+   "gain": 8.7,
+   "replaces": [
+    20521
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280908,
+   "slot": "chest",
+   "gain": 6.5,
+   "replaces": [
+    16730
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278297,
+   "slot": "shoulder",
+   "gain": 6.5,
+   "replaces": [
+    20517
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278550,
+   "slot": "back",
+   "gain": 6.5,
+   "replaces": [
+    276901
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 226869,
+   "slot": "head",
+   "gain": 6.3,
+   "replaces": [
+    20521
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278258,
+   "slot": "head",
+   "gain": 6.2,
+   "replaces": [
+    20521
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280904,
+   "slot": "head",
+   "gain": 5.8,
+   "replaces": [
+    20521
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278432,
+   "slot": "head",
+   "gain": 5.6,
+   "replaces": [
+    20521
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280903,
+   "slot": "shoulder",
+   "gain": 5.2,
+   "replaces": [
+    20517
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278439,
+   "slot": "feet",
+   "gain": 5,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278962,
+   "slot": "back",
+   "gain": 5,
+   "replaces": [
+    276901
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 22411,
+   "slot": "head",
+   "gain": 5,
+   "replaces": [
+    20521
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18204,
+   "slot": "back",
+   "gain": 4.8,
+   "replaces": [
+    276901
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272415,
+   "slot": "back",
+   "gain": 4.8,
+   "replaces": [
+    276901
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278538,
+   "slot": "neck",
+   "gain": 4.7,
+   "replaces": [
+    12025
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278961,
+   "slot": "feet",
+   "gain": 4.7,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 226871,
+   "slot": "feet",
+   "gain": 4.7,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278960,
+   "slot": "head",
+   "gain": 4.6,
+   "replaces": [
+    20521
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18404,
+   "slot": "neck",
+   "gain": 4.3,
+   "replaces": [
+    12025
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278215,
+   "slot": "back",
+   "gain": 4.3,
+   "replaces": [
+    276901
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 275736,
+   "slot": "neck",
+   "gain": 4.3,
+   "replaces": [
+    12025
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 275984,
+   "slot": "finger",
+   "gain": 4.2,
+   "replaces": [
+    22255
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278207,
+   "slot": "chest",
+   "gain": 4.1,
+   "replaces": [
+    16730
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278418,
+   "slot": "hands",
+   "gain": 4.1,
+   "replaces": [
+    16737
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278267,
+   "slot": "legs",
+   "gain": 4,
+   "replaces": [
+    12935
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 12640,
+   "slot": "head",
+   "gain": 4,
+   "replaces": [
+    20521
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 279486,
+   "slot": "chest",
+   "gain": 3.9,
+   "replaces": [
+    16730
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278500,
+   "slot": "chest",
+   "gain": 3.8,
+   "replaces": [
+    16730
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278277,
+   "slot": "hands",
+   "gain": 3.8,
+   "replaces": [
+    16737
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280900,
+   "slot": "feet",
+   "gain": 3.8,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13397,
+   "slot": "back",
+   "gain": 3.7,
+   "replaces": [
+    276901
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272414,
+   "slot": "back",
+   "gain": 3.6,
+   "replaces": [
+    276901
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278208,
+   "slot": "trinket",
+   "gain": 3.6,
+   "replaces": [
+    20130
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278260,
+   "slot": "ranged",
+   "gain": 3.5,
+   "replaces": [
+    274604
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278933,
+   "slot": "neck",
+   "gain": 3.5,
+   "replaces": [
+    12025
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278514,
+   "slot": "back",
+   "gain": 3.4,
+   "replaces": [
+    276901
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 19491,
+   "slot": "neck",
+   "gain": 3.3,
+   "replaces": [
+    12025
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 22328,
+   "slot": "legs",
+   "gain": 3.3,
+   "replaces": [
+    12935
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278920,
+   "slot": "legs",
+   "gain": 3.2,
+   "replaces": [
+    12935
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 22150,
+   "slot": "neck",
+   "gain": 3.2,
+   "replaces": [
+    12025
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278394,
+   "slot": "shoulder",
+   "gain": 3.1,
+   "replaces": [
+    20517
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 275975,
+   "slot": "finger",
+   "gain": 3.1,
+   "replaces": [
+    22255
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 12103,
+   "slot": "neck",
+   "gain": 3,
+   "replaces": [
+    12025
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278939,
+   "slot": "trinket",
+   "gain": 2.9,
+   "replaces": [
+    20130
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 226862,
+   "slot": "chest",
+   "gain": 2.9,
+   "replaces": [
+    16730
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278526,
+   "slot": "shoulder",
+   "gain": 2.8,
+   "replaces": [
+    20517
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278445,
+   "slot": "wrist",
+   "gain": 2.6,
+   "replaces": [
+    16735
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 226867,
+   "slot": "shoulder",
+   "gain": 2.5,
+   "replaces": [
+    20517
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278311,
+   "slot": "finger",
+   "gain": 2.5,
+   "replaces": [
+    22255
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 279493,
+   "slot": "hands",
+   "gain": 2.4,
+   "replaces": [
+    16737
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13091,
+   "slot": "neck",
+   "gain": 2.4,
+   "replaces": [
+    12025
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278269,
+   "slot": "finger",
+   "gain": 2.3,
+   "replaces": [
+    22255
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278214,
+   "slot": "feet",
+   "gain": 2.3,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 17904,
+   "slot": "trinket",
+   "gain": 2.2,
+   "replaces": [
+    20130
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272440,
+   "slot": "trinket",
+   "gain": 2.1,
+   "replaces": [
+    20130
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 275971,
+   "slot": "finger",
+   "gain": 2.1,
+   "replaces": [
+    22255
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 226870,
+   "slot": "hands",
+   "gain": 2.1,
+   "replaces": [
+    16737
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278304,
+   "slot": "trinket",
+   "gain": 2,
+   "replaces": [
+    20130
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13166,
+   "slot": "shoulder",
+   "gain": 2,
+   "replaces": [
+    20517
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13259,
+   "slot": "feet",
+   "gain": 1.9,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272716,
+   "slot": "feet",
+   "gain": 1.8,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 16734,
+   "slot": "feet",
+   "gain": 1.8,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13213,
+   "slot": "trinket",
+   "gain": 1.7,
+   "replaces": [
+    20130
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272791,
+   "slot": "waist",
+   "gain": 1.6,
+   "replaces": [
+    13142
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272408,
+   "slot": "finger",
+   "gain": 1.6,
+   "replaces": [
+    22255
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280020,
+   "slot": "ranged",
+   "gain": 1.6,
+   "replaces": [
+    274604
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18738,
+   "slot": "ranged",
+   "gain": 1.5,
+   "replaces": [
+    274604
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13373,
+   "slot": "finger",
+   "gain": 1.5,
+   "replaces": [
+    22255
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280015,
+   "slot": "finger",
+   "gain": 1.4,
+   "replaces": [
+    22255
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280024,
+   "slot": "legs",
+   "gain": 1.4,
+   "replaces": [
+    12935
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13380,
+   "slot": "ranged",
+   "gain": 1.4,
+   "replaces": [
+    274604
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272741,
+   "slot": "shoulder",
+   "gain": 1.4,
+   "replaces": [
+    20517
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278240,
+   "slot": "waist",
+   "gain": 1.2,
+   "replaces": [
+    13142
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278513,
+   "slot": "waist",
+   "gain": 1.1,
+   "replaces": [
+    13142
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13162,
+   "slot": "hands",
+   "gain": 1,
+   "replaces": [
+    16737
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 12651,
+   "slot": "ranged",
+   "gain": 1,
+   "replaces": [
+    274604
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 276743,
+   "slot": "trinket",
+   "gain": 1,
+   "replaces": [
+    20130
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13965,
+   "slot": "trinket",
+   "gain": 0.8,
+   "replaces": [
+    20130
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 14623,
+   "slot": "legs",
+   "gain": 0.7,
+   "replaces": [
+    12935
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18503,
+   "slot": "chest",
+   "gain": 0.6,
+   "replaces": [
+    16730
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 14622,
+   "slot": "hands",
+   "gain": 0.6,
+   "replaces": [
+    16737
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 19107,
+   "slot": "ranged",
+   "gain": 0.3,
+   "replaces": [
+    274604
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13498,
+   "slot": "legs",
+   "gain": 0.2,
+   "replaces": [
+    12935
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18680,
+   "slot": "ranged",
+   "gain": 0.1,
+   "replaces": [
+    274604
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272739,
+   "slot": "chest",
+   "gain": 0.1,
+   "replaces": [
+    16730
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 277254,
+   "slot": "ranged",
+   "gain": 0.1,
+   "replaces": [
+    274604
+   ],
+   "isBis": false
+  }
+ ],
+ "updatedAt": "2026-12-23T21:53:11.513Z",
+ "stale": false
+}

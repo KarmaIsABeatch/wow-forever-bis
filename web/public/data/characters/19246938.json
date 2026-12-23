@@ -106,7 +106,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 12846
+   "itemId": 13209
   },
   {
    "slot": "back",
@@ -229,7 +229,7 @@
    "curated": true
   }
  ],
- "ilvl": 57.9,
+ "ilvl": 61.7,
  "wishlist": [
   {
    "itemId": 17068,
@@ -943,6 +943,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T19:08:53.469Z",
+ "updatedAt": "2026-12-23T21:53:11.513Z",
  "stale": false
 }
