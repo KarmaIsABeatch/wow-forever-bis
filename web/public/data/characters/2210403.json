@@ -95,7 +95,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 12846
+   "itemId": 11122
   },
   {
    "slot": "back",
@@ -212,7 +212,7 @@
    "curated": true
   }
  ],
- "ilvl": 47.7,
+ "ilvl": 50.9,
  "wishlist": [
   {
    "itemId": 278463,
@@ -282,7 +282,7 @@
    "slot": "trinket",
    "gain": 9.3,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": true
   },
@@ -291,7 +291,7 @@
    "slot": "trinket",
    "gain": 9.3,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": true
   },
@@ -661,7 +661,7 @@
    "slot": "trinket",
    "gain": 7.8,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": false
   },
@@ -689,6 +689,15 @@
    "gain": 7.5,
    "replaces": [
     9623
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 12103,
+   "slot": "neck",
+   "gain": 7.3,
+   "replaces": [
+    10769
    ],
    "isBis": false
   },
@@ -733,7 +742,7 @@
    "slot": "trinket",
    "gain": 7,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": false
   },
@@ -814,7 +823,7 @@
    "slot": "trinket",
    "gain": 5.7,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": false
   },
@@ -922,7 +931,7 @@
    "slot": "trinket",
    "gain": 4.1,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": false
   },
@@ -931,7 +940,7 @@
    "slot": "trinket",
    "gain": 4.1,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": false
   },
@@ -1089,15 +1098,6 @@
    "isBis": false
   },
   {
-   "itemId": 279833,
-   "slot": "neck",
-   "gain": 1.6,
-   "replaces": [
-    10769
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 20082,
    "slot": "ranged",
    "gain": 1.6,
@@ -1138,7 +1138,7 @@
    "slot": "trinket",
    "gain": 1.2,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": false
   },
@@ -1147,7 +1147,7 @@
    "slot": "trinket",
    "gain": 1.2,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": false
   },
@@ -1156,7 +1156,7 @@
    "slot": "trinket",
    "gain": 1.2,
    "replaces": [
-    12846
+    11122
    ],
    "isBis": false
   },
@@ -1206,6 +1206,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }

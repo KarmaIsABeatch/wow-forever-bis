@@ -666,6 +666,15 @@
    "isBis": false
   },
   {
+   "itemId": 12103,
+   "slot": "neck",
+   "gain": 0.2,
+   "replaces": [
+    18691
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278221,
    "slot": "weapons",
    "gain": null,
@@ -675,6 +684,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }

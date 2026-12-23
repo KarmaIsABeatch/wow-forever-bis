@@ -77,15 +77,27 @@
   },
   {
    "slot": "feet",
-   "itemId": 226831
+   "itemId": 226831,
+   "enchant": {
+    "en": "Enchanted: Speed Increase",
+    "fr": "Enchanté : Vitesse augmentée"
+   }
   },
   {
    "slot": "wrist",
-   "itemId": 226830
+   "itemId": 226830,
+   "enchant": {
+    "en": "Enchanted: +9 Agility",
+    "fr": "Enchanté : +9 à l’Agilité"
+   }
   },
   {
    "slot": "hands",
-   "itemId": 226828
+   "itemId": 226828,
+   "enchant": {
+    "en": "Enchanted: Agility +10",
+    "fr": "Enchanté : Agilité +10"
+   }
   },
   {
    "slot": "finger_1",
@@ -105,11 +117,19 @@
   },
   {
    "slot": "back",
-   "itemId": 272414
+   "itemId": 272414,
+   "enchant": {
+    "en": "Enchanted: +5 Agility",
+    "fr": "Enchanté : +5 à l’Agilité"
+   }
   },
   {
    "slot": "main_hand",
-   "itemId": 280021
+   "itemId": 280021,
+   "enchant": {
+    "en": "Enchanted: Crusader",
+    "fr": "Enchanté : Croisé"
+   }
   },
   {
    "slot": "off_hand",
@@ -812,6 +832,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }

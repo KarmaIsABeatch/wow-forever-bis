@@ -62,7 +62,11 @@
   },
   {
    "slot": "neck",
-   "itemId": 22403
+   "itemId": 22403,
+   "enchant": {
+    "en": "Enchanted: +6 Spell Power",
+    "fr": "Enchanté : +6 à la puissance des sorts"
+   }
   },
   {
    "slot": "shoulder",
@@ -70,7 +74,11 @@
   },
   {
    "slot": "chest",
-   "itemId": 280928
+   "itemId": 280928,
+   "enchant": {
+    "en": "Enchanted: All Stats +3",
+    "fr": "Enchanté : Toutes les caractéristiques +3"
+   }
   },
   {
    "slot": "waist",
@@ -88,17 +96,25 @@
    "slot": "feet",
    "itemId": 226974,
    "enchant": {
-    "en": "Enchanted: Mithril Spurs",
-    "fr": "Enchanté : Eperons en mithril"
+    "en": "Enchanted: Agility +5",
+    "fr": "Enchanté : Agilité +5"
    }
   },
   {
    "slot": "wrist",
-   "itemId": 226970
+   "itemId": 226970,
+   "enchant": {
+    "en": "Enchanted: Strength +7",
+    "fr": "Enchanté : Force +7"
+   }
   },
   {
    "slot": "hands",
-   "itemId": 226975
+   "itemId": 226975,
+   "enchant": {
+    "en": "Enchanted: Haste +1%",
+    "fr": "Enchanté : Hâte +1 %"
+   }
   },
   {
    "slot": "finger_1",
@@ -118,7 +134,11 @@
   },
   {
    "slot": "back",
-   "itemId": 272411
+   "itemId": 272411,
+   "enchant": {
+    "en": "Enchanted: Agility +3",
+    "fr": "Enchanté : Agilité +3"
+   }
   },
   {
    "slot": "main_hand",
@@ -666,6 +686,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }

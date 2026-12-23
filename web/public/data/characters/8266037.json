@@ -711,6 +711,15 @@
    "isBis": false
   },
   {
+   "itemId": 12103,
+   "slot": "neck",
+   "gain": 0.4,
+   "replaces": [
+    18289
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 11832,
    "slot": "trinket",
    "gain": 0.4,
@@ -756,6 +765,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }

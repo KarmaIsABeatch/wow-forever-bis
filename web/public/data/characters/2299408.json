@@ -129,7 +129,7 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 22321
+   "itemId": 19812
   },
   {
    "slot": "trinket_2",
@@ -284,7 +284,7 @@
    "slot": "trinket",
    "gain": 2.8,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": true
   },
@@ -302,7 +302,7 @@
    "slot": "trinket",
    "gain": 2,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": true
   },
@@ -482,7 +482,7 @@
    "slot": "trinket",
    "gain": 1.7,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -509,7 +509,7 @@
    "slot": "trinket",
    "gain": 1.7,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -581,7 +581,7 @@
    "slot": "trinket",
    "gain": 1.2,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -626,7 +626,7 @@
    "slot": "trinket",
    "gain": 1.1,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -653,7 +653,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -662,7 +662,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -680,7 +680,7 @@
    "slot": "trinket",
    "gain": 0.8,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -698,7 +698,7 @@
    "slot": "trinket",
    "gain": 0.8,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -730,6 +730,15 @@
    "isBis": false
   },
   {
+   "itemId": 13243,
+   "slot": "weapons",
+   "gain": 0.6,
+   "replaces": [
+    1168
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 22403,
    "slot": "neck",
    "gain": 0.6,
@@ -739,7 +748,7 @@
    "isBis": false
   },
   {
-   "itemId": 13243,
+   "itemId": 276456,
    "slot": "weapons",
    "gain": 0.6,
    "replaces": [
@@ -762,15 +771,6 @@
    "gain": 0.5,
    "replaces": [
     22149
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 13529,
-   "slot": "weapons",
-   "gain": 0.5,
-   "replaces": [
-    1168
    ],
    "isBis": false
   },
@@ -820,6 +820,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }

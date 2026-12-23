@@ -681,15 +681,6 @@
    "isBis": false
   },
   {
-   "itemId": 13954,
-   "slot": "feet",
-   "gain": 0.2,
-   "replaces": [
-    18507
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 226984,
    "slot": "chest",
    "gain": 0.1,
@@ -708,6 +699,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }

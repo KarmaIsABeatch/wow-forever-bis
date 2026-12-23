@@ -481,6 +481,15 @@
    "isBis": false
   },
   {
+   "itemId": 12103,
+   "slot": "neck",
+   "gain": 1.5,
+   "replaces": [
+    20037
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 22339,
    "slot": "finger",
    "gain": 1.3,
@@ -607,6 +616,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }

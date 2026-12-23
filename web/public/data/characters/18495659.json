@@ -221,7 +221,7 @@
    "curated": true
   }
  ],
- "ilvl": 56.2,
+ "ilvl": 55.5,
  "wishlist": [
   {
    "itemId": 278463,
@@ -639,6 +639,15 @@
    "isBis": false
   },
   {
+   "itemId": 12103,
+   "slot": "neck",
+   "gain": 3.6,
+   "replaces": [
+    279833
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 13213,
    "slot": "trinket",
    "gain": 3.6,
@@ -945,6 +954,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T16:00:05.419Z",
+ "updatedAt": "2026-12-23T19:08:53.469Z",
  "stale": false
 }
