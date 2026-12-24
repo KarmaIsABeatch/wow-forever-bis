@@ -15100,6 +15100,39 @@
    1
   ]
  },
+ "272717": {
+  "id": 272717,
+  "name": {
+   "en": "Premier Plate Gauntlets",
+   "fr": "Gantelets de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "AGILITY": 10,
+   "STRENGTH": 10,
+   "STAMINA": 19
+  },
+  "requiredLevel": 55,
+  "armor": 392,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132957.jpg",
+  "spells": [
+   {
+    "en": "Equip: Hamstring Rage cost reduced by 3.",
+    "fr": "Equipé : Le coût en rage de Brise-genou est réduit de 3."
+   }
+  ]
+ },
  "272736": {
   "id": 272736,
   "name": {
@@ -15206,6 +15239,32 @@
     "fr": "Equipé : Augmente les points de dégâts infligés par votre sort Flèches multiples de 4%."
    }
   ]
+ },
+ "272790": {
+  "id": 272790,
+  "name": {
+   "en": "Premier Knight-Captain's Plate Bracers",
+   "fr": "Brassards de qualité de chevalier-capitaine en plaques"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 13,
+   "STAMINA": 22
+  },
+  "requiredLevel": 60,
+  "armor": 337,
+  "classes": [
+   1
+  ],
+  "itemLevel": 68,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
  },
  "272791": {
   "id": 272791,
@@ -15511,6 +15570,31 @@
   "uniqueEquipped": true,
   "itemLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+ },
+ "274445": {
+  "id": 274445,
+  "name": {
+   "en": "Greater Insignia of the Alliance",
+   "fr": "Insigne supérieur de l’Alliance"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "uniqueEquipped": true,
+  "itemLevel": 1,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+  "spells": [
+   {
+    "en": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
+    "fr": "Utiliser : Dissipe tous les effets affectant le déplacement et ceux provoquant une perte du contrôle du personnage. (5 min de recharge.)"
+   }
+  ]
  },
  "274599": {
   "id": 274599,
@@ -24992,6 +25076,7 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135341.jpg",
+  "itemLevel": 70,
   "sources": [
    {
     "type": "raid",

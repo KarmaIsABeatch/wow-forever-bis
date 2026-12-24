@@ -5,14 +5,14 @@
   "memberCount": 173
  },
  "region": "eu",
- "generatedAt": "2026-12-24T04:05:10.936Z",
- "lastSuccessAt": "2026-12-24T04:05:10.936Z",
+ "generatedAt": "2026-12-24T07:26:26.147Z",
+ "lastSuccessAt": "2026-12-24T07:26:26.147Z",
  "raiderCount": 55,
  "staleCount": 0,
  "errors": [
   "1 raider could not be read and has no earlier data (HTTP 404)"
  ],
- "catalogSize": 1250,
+ "catalogSize": 1252,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
