@@ -514,7 +514,8 @@
   },
   "requiredLevel": 56,
   "armor": 107,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
+  "itemLevel": 61
  },
  "10147": {
   "id": 10147,
@@ -574,25 +575,6 @@
   "requiredLevel": 52,
   "armor": 37,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
- },
- "10248": {
-  "id": 10248,
-  "name": {
-   "en": "Master's Bracers",
-   "fr": "Master's Bracers"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 62,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
  },
  "10256": {
   "id": 10256,
@@ -827,7 +809,8 @@
   },
   "requiredLevel": 48,
   "armor": 218,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
+  "itemLevel": 53
  },
  "11662": {
   "id": 11662,
@@ -1324,25 +1307,6 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
   "itemLevel": 60
- },
- "12544": {
-  "id": 12544,
-  "name": {
-   "en": "Thrall's Resolve",
-   "fr": "Thrall's Resolve"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg"
  },
  "12545": {
   "id": 12545,
@@ -2080,25 +2044,6 @@
    }
   ]
  },
- "13023": {
-  "id": 13023,
-  "name": {
-   "en": "Eaglehorn Long Bow",
-   "fr": "Eaglehorn Long Bow"
-  },
-  "quality": "RARE",
-  "inventoryType": "RANGED",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135499.jpg"
- },
  "13091": {
   "id": 13091,
   "name": {
@@ -2165,7 +2110,8 @@
   },
   "requiredLevel": 52,
   "armor": 92,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
+  "itemLevel": 57
  },
  "13141": {
   "id": 13141,
@@ -2338,7 +2284,8 @@
    "DODGE_RATING": 12
   },
   "requiredLevel": 55,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg",
+  "itemLevel": 60
  },
  "13178": {
   "id": 13178,
@@ -2837,33 +2784,6 @@
   "itemLevel": 63,
   "spellPowerUnknown": true
  },
- "13368": {
-  "id": 13368,
-  "name": {
-   "en": "Bonescraper",
-   "fr": "Lacéreuse"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "stats": {
-   "ATTACK_POWER": 30
-  },
-  "requiredLevel": 57,
-  "weapon": {
-   "min": 40,
-   "max": 74,
-   "speed": 1.4,
-   "dps": 40.7
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
-  "itemLevel": 62
- },
  "13369": {
   "id": 13369,
   "name": {
@@ -3283,25 +3203,6 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132603.jpg",
   "armor": 37
- },
- "13959": {
-  "id": 13959,
-  "name": {
-   "en": "Omokk's Girth Restrainer",
-   "fr": "Omokk's Girth Restrainer"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132502.jpg"
  },
  "13960": {
   "id": 13960,
@@ -4266,43 +4167,24 @@
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg"
  },
- "15066": {
-  "id": 15066,
+ "15296": {
+  "id": 15296,
   "name": {
-   "en": "Ironfeather Breastplate",
-   "fr": "Ironfeather Breastplate"
+   "en": "Hawkeye Bow",
+   "fr": "Hawkeye Bow"
   },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
+  "quality": "UNCOMMON",
+  "inventoryType": "RANGED",
+  "itemClass": 2,
   "itemSubclass": 0,
   "subclassName": {
    "en": "",
    "fr": ""
   },
-  "itemLevel": 58,
+  "itemLevel": 63,
   "stats": {},
   "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132721.jpg"
- },
- "15067": {
-  "id": 15067,
-  "name": {
-   "en": "Ironfeather Shoulders",
-   "fr": "Ironfeather Shoulders"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 54,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135500.jpg"
  },
  "15411": {
   "id": 15411,
@@ -4537,25 +4419,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg"
  },
- "16687": {
-  "id": 16687,
-  "name": {
-   "en": "Magister's Leggings",
-   "fr": "Magister's Leggings"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
- },
  "16689": {
   "id": 16689,
   "name": {
@@ -4579,25 +4442,6 @@
   "armor": 64,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
   "itemLevel": 60
- },
- "16690": {
-  "id": 16690,
-  "name": {
-   "en": "Devout Robe",
-   "fr": "Devout Robe"
-  },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132652.jpg"
  },
  "16691": {
   "id": 16691,
@@ -5252,28 +5096,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
   "itemLevel": 61
  },
- "17045": {
-  "id": 17045,
-  "name": {
-   "en": "Blood of the Martyr",
-   "fr": "Sang du Martyr"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "INTELLECT": 10,
-   "STAMINA": 10,
-   "SPELL_POWER": 12
-  },
-  "itemLevel": 61,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
- },
  "17064": {
   "id": 17064,
   "name": {
@@ -5591,34 +5413,6 @@
     "fr": "Utiliser : Vous renvoie au sanctuaire de Dun Baldar. (1 s de recharge.)"
    }
   ]
- },
- "18048": {
-  "id": 18048,
-  "name": {
-   "en": "Mastersmith's Hammer",
-   "fr": "Marteau du maître-forgeron"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "itemLevel": 60,
-  "stats": {
-   "STAMINA": 10,
-   "HIT_RATING": 10
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
-  "requiredLevel": 55,
-  "weapon": {
-   "min": 44,
-   "max": 82,
-   "speed": 2.4,
-   "dps": 26.2
-  }
  },
  "18083": {
   "id": 18083,
@@ -5955,40 +5749,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133290.jpg"
  },
- "18321": {
-  "id": 18321,
-  "name": {
-   "en": "Energetic Rod",
-   "fr": "Bâtonnet énergétique"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "stats": {
-   "INTELLECT": 5
-  },
-  "requiredLevel": 54,
-  "weapon": {
-   "min": 41,
-   "max": 78,
-   "speed": 2.3,
-   "dps": 25.9
-  },
-  "itemLevel": 59,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
-  "spellPowerUnknown": true,
-  "spells": [
-   {
-    "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
-    "fr": "Equipé : Un sort de dégâts réussi confère une chance de récupérer 48 points de mana."
-   }
-  ]
- },
  "18323": {
   "id": 18323,
   "name": {
@@ -6250,6 +6010,25 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg"
+ },
+ "18393": {
+  "id": 18393,
+  "name": {
+   "en": "Warpwood Binding",
+   "fr": "Warpwood Binding"
+  },
+  "quality": "RARE",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 61,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132523.jpg"
  },
  "18395": {
   "id": 18395,
@@ -9035,30 +8814,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
- "22336": {
-  "id": 22336,
-  "name": {
-   "en": "Draconian Aegis of the Legion",
-   "fr": "Egide draconien de la légion"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "itemLevel": 63,
-  "stats": {
-   "STAMINA": 7,
-   "SPELL_POWER": 18,
-   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
-  "requiredLevel": 58,
-  "armor": 2153
- },
  "22339": {
   "id": 22339,
   "name": {
@@ -9458,6 +9213,25 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
   "itemLevel": 63
+ },
+ "23197": {
+  "id": 23197,
+  "name": {
+   "en": "Idol of the Moon",
+   "fr": "Idol of the Moon"
+  },
+  "quality": "RARE",
+  "inventoryType": "RANGED",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 65,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg"
  },
  "23198": {
   "id": 23198,
@@ -10201,34 +9975,6 @@
    11
   ]
  },
- "226791": {
-  "id": 226791,
-  "name": {
-   "en": "Feralheart Trousers",
-   "fr": "Chausses Cœur-Farouche"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "itemLevel": 66,
-  "stats": {
-   "INTELLECT": 12,
-   "AGILITY": 10,
-   "STRENGTH": 16,
-   "STAMINA": 17,
-   "SPIRIT": 9
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
-  "armor": 160,
-  "classes": [
-   11
-  ]
- },
  "226792": {
   "id": 226792,
   "name": {
@@ -10817,25 +10563,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135061.jpg"
- },
- "226859": {
-  "id": 226859,
-  "name": {
-   "en": "Legplates of Heroism",
-   "fr": "Legplates of Heroism"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 66,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
  },
  "226860": {
   "id": 226860,
@@ -13604,25 +13331,6 @@
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132715.jpg"
  },
- "252485": {
-  "id": 252485,
-  "name": {
-   "en": "Warbear Helm",
-   "fr": "Warbear Helm"
-  },
-  "quality": "EPIC",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133133.jpg"
- },
  "252486": {
   "id": 252486,
   "name": {
@@ -15040,6 +14748,25 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
  },
+ "272555": {
+  "id": 272555,
+  "name": {
+   "en": "Premier Legionnaire's Felweave Bracers",
+   "fr": "Premier Legionnaire's Felweave Bracers"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 68,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
+ },
  "272604": {
   "id": 272604,
   "name": {
@@ -15102,25 +14829,6 @@
   "name": {
    "en": "Premier Chain Shoulders",
    "fr": "Premier Chain Shoulders"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg"
- },
- "272678": {
-  "id": 272678,
-  "name": {
-   "en": "Premier Mooncloth Mantle",
-   "fr": "Premier Mooncloth Mantle"
   },
   "quality": "RARE",
   "inventoryType": "SHOULDER",
@@ -15232,6 +14940,33 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
+ },
+ "272738": {
+  "id": 272738,
+  "name": {
+   "en": "Premier Plate Helm",
+   "fr": "Heaume de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 16,
+   "STAMINA": 25,
+   "CRIT_RATING": 7
+  },
+  "requiredLevel": 55,
+  "armor": 509,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
  },
  "272739": {
   "id": 272739,
@@ -15496,11 +15231,11 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
  },
- "273443": {
-  "id": 273443,
+ "273365": {
+  "id": 273365,
   "name": {
-   "en": "Premier Mooncloth Boots",
-   "fr": "Premier Mooncloth Boots"
+   "en": "Premier Luminous Sabatons",
+   "fr": "Premier Luminous Sabatons"
   },
   "quality": "RARE",
   "inventoryType": "FEET",
@@ -15513,7 +15248,7 @@
   "itemLevel": 60,
   "stats": {},
   "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg"
  },
  "273800": {
   "id": 273800,
@@ -15535,6 +15270,25 @@
   },
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg"
+ },
+ "273916": {
+  "id": 273916,
+  "name": {
+   "en": "Justice Legguards",
+   "fr": "Justice Legguards"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699057.jpg"
  },
  "273940": {
   "id": 273940,
@@ -15593,25 +15347,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135035.jpg"
  },
- "274247": {
-  "id": 274247,
-  "name": {
-   "en": "Premier Lamellar Shoulders",
-   "fr": "Premier Lamellar Shoulders"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135059.jpg"
- },
  "274256": {
   "id": 274256,
   "name": {
@@ -15654,6 +15389,31 @@
   "uniqueEquipped": true,
   "itemLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+ },
+ "274445": {
+  "id": 274445,
+  "name": {
+   "en": "Greater Insignia of the Alliance",
+   "fr": "Insigne supérieur de l’Alliance"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "uniqueEquipped": true,
+  "itemLevel": 1,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+  "spells": [
+   {
+    "en": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
+    "fr": "Utiliser : Dissipe tous les effets affectant le déplacement et ceux provoquant une perte du contrôle du personnage. (5 min de recharge.)"
+   }
+  ]
  },
  "274599": {
   "id": 274599,
@@ -26978,25 +26738,6 @@
    }
   ]
  },
- "280045": {
-  "id": 280045,
-  "name": {
-   "en": "Regal Direhorn Drape",
-   "fr": "Regal Direhorn Drape"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg"
- },
  "280057": {
   "id": 280057,
   "name": {
@@ -27020,44 +26761,6 @@
   "armor": 84,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg",
   "itemLevel": 59
- },
- "280059": {
-  "id": 280059,
-  "name": {
-   "en": "Tuskblade Halberd",
-   "fr": "Tuskblade Halberd"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135131.jpg"
- },
- "280061": {
-  "id": 280061,
-  "name": {
-   "en": "Spike Crested Bracers",
-   "fr": "Spike Crested Bracers"
-  },
-  "quality": "RARE",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132607.jpg"
  },
  "280065": {
   "id": 280065,
@@ -30513,7 +30216,7 @@
   "id": 280991,
   "name": {
    "en": "Grovekeeper Gauntlets",
-   "fr": "Grovekeeper Gauntlets"
+   "fr": "Gantelets de gardien du bosquet"
   },
   "quality": "EPIC",
   "inventoryType": "HAND",
@@ -30521,12 +30224,22 @@
   "itemSubclass": 2,
   "subclassName": {
    "en": "Leather",
-   "fr": "Leather"
+   "fr": "Cuir"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "STRENGTH": 17,
+   "STAMINA": 21,
+   "DEFENSE_SKILL_RATING": 9,
+   "EXPERTISE_RATING": 11,
+   "NATURE_RESISTANCE": 8
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699545.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "armor": 131,
+  "classes": [
+   11
+  ],
   "sources": [
    {
     "type": "raid",

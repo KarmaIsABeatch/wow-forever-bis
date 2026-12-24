@@ -14,30 +14,31 @@
     "en": "Assassination",
     "fr": "Assassinat"
    },
-   "points": 16
+   "points": 12
   },
   {
    "name": {
     "en": "Combat",
     "fr": "Combat"
    },
-   "points": 7
+   "points": 8
   },
   {
    "name": {
     "en": "Subtlety",
     "fr": "Finesse"
    },
-   "points": 28
+   "points": 31
   }
  ],
  "caps": [
   {
    "group": "HIT",
-   "value": 3.8,
+   "value": 6.8,
    "cap": 8,
    "gear": 3.8,
-   "talent": 0
+   "talent": 3,
+   "talentSource": "talents"
   },
   {
    "group": "EXPERTISE",
@@ -104,7 +105,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 260205
+   "itemId": 13209
   },
   {
    "slot": "back",
@@ -112,11 +113,19 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278555
+   "itemId": 278555,
+   "enchant": {
+    "en": "Instant Poison VI (237 |4Charge:Charges;)",
+    "fr": "Poison instantané VI (237 |4charge:charges;)"
+   }
   },
   {
    "slot": "off_hand",
-   "itemId": 280012
+   "itemId": 280012,
+   "enchant": {
+    "en": "Deadly Poison IV (234 |4Charge:Charges;)",
+    "fr": "Poison mortel IV (234 |4charge:charges;)"
+   }
   },
   {
    "slot": "ranged",
@@ -227,7 +236,7 @@
    "curated": true
   }
  ],
- "ilvl": 61.8,
+ "ilvl": 62.2,
  "wishlist": [
   {
    "itemId": 18202,
@@ -403,7 +412,7 @@
   {
    "itemId": 278461,
    "slot": "weapons",
-   "gain": 4.9,
+   "gain": 4.8,
    "replaces": [
     280012
    ],
@@ -446,24 +455,6 @@
    "isBis": false
   },
   {
-   "itemId": 280877,
-   "slot": "head",
-   "gain": 3.7,
-   "replaces": [
-    16707
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 272395,
-   "slot": "waist",
-   "gain": 3.7,
-   "replaces": [
-    16713
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278227,
    "slot": "weapons",
    "gain": 3.5,
@@ -475,9 +466,27 @@
   {
    "itemId": 278962,
    "slot": "back",
-   "gain": 3.5,
+   "gain": 3.4,
    "replaces": [
     13203
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280877,
+   "slot": "head",
+   "gain": 3.1,
+   "replaces": [
+    16707
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272395,
+   "slot": "waist",
+   "gain": 2.8,
+   "replaces": [
+    16713
    ],
    "isBis": false
   },
@@ -563,15 +572,6 @@
    "isBis": false
   },
   {
-   "itemId": 13404,
-   "slot": "head",
-   "gain": 2,
-   "replaces": [
-    16707
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278939,
    "slot": "trinket",
    "gain": 1.9,
@@ -595,15 +595,6 @@
    "gain": 1.8,
    "replaces": [
     19289
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278426,
-   "slot": "finger",
-   "gain": 1.8,
-   "replaces": [
-    13098
    ],
    "isBis": false
   },
@@ -667,6 +658,15 @@
    "gain": 1.5,
    "replaces": [
     19107
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278426,
+   "slot": "finger",
+   "gain": 1.5,
+   "replaces": [
+    13098
    ],
    "isBis": false
   },
@@ -797,6 +797,15 @@
    "isBis": false
   },
   {
+   "itemId": 13404,
+   "slot": "head",
+   "gain": 1,
+   "replaces": [
+    16707
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 19984,
    "slot": "head",
    "gain": 0.9,
@@ -806,20 +815,20 @@
    "isBis": false
   },
   {
-   "itemId": 278319,
-   "slot": "legs",
-   "gain": 0.8,
-   "replaces": [
-    15062
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278503,
    "slot": "feet",
    "gain": 0.7,
    "replaces": [
     16711
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278319,
+   "slot": "legs",
+   "gain": 0.7,
+   "replaces": [
+    15062
    ],
    "isBis": false
   },
@@ -932,6 +941,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-24T15:59:49.854Z",
+ "updatedAt": "2026-12-24T19:02:06.537Z",
  "stale": false
 }
