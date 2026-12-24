@@ -45,7 +45,7 @@
         {
           "id": "umbrinoth",
           "name": {"en": "Umbrinoth", "fr": "Umbrinoth"},
-          "items": [278685, 278913, 278946, 278971, 278986, 278970, 278951, 278988, 278973, 278926]
+          "items": [278685, 278913, 278946, 278971, 278986, 278970, 278951, 278988, 278973, 278926, 278917, 278923, 278985]
         }
       ]
     },
@@ -125,6 +125,8 @@
     "278685": {"name": "Armplates of Dominion", "slot": "Wrist, Plate"},
     "278913": {"name": "Umbrinoth's Heart", "slot": "Neck"},
     "278916": {"name": "Waistguard of Hidden Splendor", "slot": "Waist, Plate"},
+    "278917": {"name": "Drape of the Black March", "slot": "Back"},
+    "278923": {"name": "Grips of Tortured Worlds", "slot": "Hands, Cloth"},
     "278926": {"name": "Fallen World Girdle", "slot": "Waist, Plate"},
     "278928": {"name": "Manaflow Bracers", "slot": "Wrist, Cloth"},
     "278929": {"name": "Moonmist Mask", "slot": "Head, Leather"},
@@ -147,6 +149,7 @@
     "278973": {"name": "Warhide Vest", "slot": "Chest, Mail"},
     "278977": {"name": "Nightwarden Bindings", "slot": "Wrist"},
     "278981": {"name": "Signet of Darkhallow", "slot": "Finger"},
+    "278985": {"name": "Felbrand", "slot": "Main Hand, Sword"},
     "278986": {"name": "Defiance Waistcord", "slot": "Waist, Cloth"},
     "278988": {"name": "Legionmaster's Handgrips", "slot": "Hands, Mail"},
     "279034": {"name": "Corrupted Gloves of the Warden", "slot": "Tier Token"},

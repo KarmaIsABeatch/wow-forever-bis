@@ -5,32 +5,32 @@
     "name": "Icy Veins",
     "list": "Full Raid Best in Slot",
     "url": "https://www.icy-veins.com/wow-forever/holy-paladin-healer-pve-gear-best-in-slot",
-    "updated": "2026-12-16"
+    "updated": "2026-12-22"
   },
   "slots": {
     "head": [278247],
     "neck": [278913],
     "shoulder": [278263],
-    "back": [278317],
+    "back": [278917],
     "chest": [278422],
     "wrist": [278321],
-    "hands": [278407],
+    "hands": [278923],
     "waist": [278392],
     "legs": [278967],
     "feet": [279496],
     "finger": [278519, 278498],
     "trinket": [270276, 11832],
-    "weapons": [278551, 279262],
+    "weapons": [278985, 279262],
     "ranged": [272436]
   },
   "names": {
     "278247": "Hood of Twisted Renewal",
     "278913": "Umbrinoth's Heart",
     "278263": "Spritewing Mantle",
-    "278317": "Shroud of Vitality",
+    "278917": "Drape of the Black March",
     "278422": "Gloomhide Chestguard",
     "278321": "Snowdrift Bindings",
-    "278407": "Gloves of Flourishing Grace",
+    "278923": "Grips of Tortured Worlds",
     "278392": "Grovemender's Cinch",
     "278967": "Kilt of Eternal Devotion",
     "279496": "Broodweaver's Sabatons",
@@ -38,7 +38,7 @@
     "278498": "Astraea's Promise",
     "270276": "Cleansed Vilebranch Icon",
     "11832": "Burst of Knowledge",
-    "278551": "Matron's Call",
+    "278985": "Felbrand",
     "279262": "Evergreen Shield",
     "272436": "Libram of Economy"
   }
