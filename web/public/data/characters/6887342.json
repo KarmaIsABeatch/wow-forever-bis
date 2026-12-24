@@ -405,6 +405,15 @@
    "isBis": false
   },
   {
+   "itemId": 272394,
+   "slot": "waist",
+   "gain": 2.8,
+   "replaces": [
+    16696
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 11819,
    "slot": "trinket",
    "gain": 2.7,
@@ -684,6 +693,15 @@
    "isBis": false
   },
   {
+   "itemId": 22234,
+   "slot": "shoulder",
+   "gain": 0.7,
+   "replaces": [
+    16695
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 254061,
    "slot": "wrist",
    "gain": 0.7,
@@ -820,6 +838,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-24T10:02:16.082Z",
+ "updatedAt": "2026-12-24T13:16:31.237Z",
  "stale": false
 }

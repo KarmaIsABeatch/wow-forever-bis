@@ -327,28 +327,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133489.jpg"
  },
- "9470": {
-  "id": 9470,
-  "name": {
-   "en": "Bad Mojo Mask",
-   "fr": "Masque du grand mojo"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 21,
-   "SPELL_DAMAGE_SHADOW": 20
-  },
-  "requiredLevel": 44,
-  "armor": 57,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132482.jpg"
- },
  "9533": {
   "id": 9533,
   "name": {
@@ -435,6 +413,28 @@
   },
   "requiredLevel": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg"
+ },
+ "10065": {
+  "id": 10065,
+  "name": {
+   "en": "Duskwoven Robe of Healing",
+   "fr": "Robe tissée de crépuscule de guérison"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "ROBE",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "SPELL_DAMAGE_DONE": 18,
+   "SPELL_HEALING_DONE": 53
+  },
+  "requiredLevel": 50,
+  "armor": 71,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132687.jpg"
  },
  "10136": {
   "id": 10136,
@@ -553,6 +553,27 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
+ },
+ "10224": {
+  "id": 10224,
+  "name": {
+   "en": "Nightshade Cloak of Holy Wrath",
+   "fr": "Cape de la belladone de courroux sacré"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "SPELL_DAMAGE_HOLY": 20
+  },
+  "requiredLevel": 52,
+  "armor": 37,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
  },
  "10248": {
   "id": 10248,
@@ -709,31 +730,6 @@
   "armor": 271,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
- },
- "10843": {
-  "id": 10843,
-  "name": {
-   "en": "Featherskin Cape",
-   "fr": "Cape Peau-de-plume"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STAMINA": 4,
-   "SPELL_DAMAGE_DONE": 3,
-   "SPELL_HEALING_DONE": 9,
-   "SPIRIT": 15
-  },
-  "requiredLevel": 49,
-  "armor": 39,
-  "itemLevel": 54,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
  },
  "11122": {
   "id": 11122,
@@ -1237,30 +1233,6 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
   "itemLevel": 60
- },
- "11929": {
-  "id": 11929,
-  "name": {
-   "en": "Haunting Specter Leggings",
-   "fr": "Jambières du spectre frappeur"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "SPIRIT": 26,
-   "SPELL_DAMAGE_SHADOW": 11
-  },
-  "requiredLevel": 52,
-  "armor": 71,
-  "itemLevel": 57,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
  },
  "11991": {
   "id": 11991,
@@ -5325,6 +5297,28 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
   "itemLevel": 61
  },
+ "17045": {
+  "id": 17045,
+  "name": {
+   "en": "Blood of the Martyr",
+   "fr": "Sang du Martyr"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "STAMINA": 10,
+   "SPELL_POWER": 12
+  },
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+ },
  "17064": {
   "id": 17064,
   "name": {
@@ -5515,6 +5509,35 @@
   },
   "itemLevel": 43,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135614.jpg"
+ },
+ "17710": {
+  "id": 17710,
+  "name": {
+   "en": "Charstone Dirk",
+   "fr": "Miséricorde de calcinite"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dague"
+  },
+  "stats": {
+   "INTELLECT": 11,
+   "MANA_REGENERATION": 2
+  },
+  "requiredLevel": 49,
+  "weapon": {
+   "min": 26,
+   "max": 50,
+   "speed": 1.6,
+   "dps": 23.8
+  },
+  "itemLevel": 54,
+  "spellPowerUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg"
  },
  "17713": {
   "id": 17713,
@@ -5976,6 +5999,40 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133290.jpg"
+ },
+ "18321": {
+  "id": 18321,
+  "name": {
+   "en": "Energetic Rod",
+   "fr": "Bâtonnet énergétique"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "INTELLECT": 5
+  },
+  "requiredLevel": 54,
+  "weapon": {
+   "min": 41,
+   "max": 78,
+   "speed": 2.3,
+   "dps": 25.9
+  },
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
+  "spellPowerUnknown": true,
+  "spells": [
+   {
+    "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
+    "fr": "Equipé : Un sort de dégâts réussi confère une chance de récupérer 48 points de mana."
+   }
+  ]
  },
  "18323": {
   "id": 18323,
@@ -8506,20 +8563,27 @@
   "id": 22234,
   "name": {
    "en": "Mantle of Lost Hope",
-   "fr": "Mantle of Lost Hope"
+   "fr": "Mantelet de l'espoir perdu"
   },
   "quality": "RARE",
   "inventoryType": "SHOULDER",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 53,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135040.jpg"
+  "stats": {
+   "INTELLECT": 11,
+   "STAMINA": 5,
+   "SPELL_DAMAGE_DONE": 9,
+   "SPELL_HEALING_DONE": 26,
+   "MANA_REGENERATION": 4
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135040.jpg",
+  "requiredLevel": 48,
+  "armor": 57
  },
  "22240": {
   "id": 22240,
@@ -13936,6 +14000,28 @@
    }
   ]
  },
+ "270099": {
+  "id": 270099,
+  "name": {
+   "en": "Magister Cowl",
+   "fr": "Capuche de magistère"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "MANA_REGENERATION": 8,
+   "SPELL_POWER": 18
+  },
+  "armor": 57,
+  "itemLevel": 49,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg"
+ },
  "270112": {
   "id": 270112,
   "name": {
@@ -14182,20 +14268,29 @@
   "id": 272394,
   "name": {
    "en": "Penitent's Cinch",
-   "fr": "Penitent's Cinch"
+   "fr": "Cordelière de pénitence"
   },
   "quality": "EPIC",
   "inventoryType": "WAIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/236896.jpg"
+  "stats": {
+   "STAMINA": 14,
+   "SPELL_DAMAGE_DONE": 8,
+   "SPELL_HEALING_DONE": 23,
+   "SPIRIT": 24
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/236896.jpg",
+  "requiredLevel": 60,
+  "armor": 52,
+  "classes": [
+   5
+  ]
  },
  "272395": {
   "id": 272395,
@@ -15152,6 +15247,33 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
+ "272738": {
+  "id": 272738,
+  "name": {
+   "en": "Premier Plate Helm",
+   "fr": "Heaume de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 16,
+   "STAMINA": 25,
+   "CRIT_RATING": 7
+  },
+  "requiredLevel": 55,
+  "armor": 509,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
+ },
  "272739": {
   "id": 272739,
   "name": {
@@ -15330,30 +15452,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135059.jpg"
- },
- "273031": {
-  "id": 273031,
-  "name": {
-   "en": "Runemender's Seal",
-   "fr": "Sceau de répare-runes"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "INTELLECT": 6,
-   "SPELL_DAMAGE_DONE": 3,
-   "SPELL_HEALING_DONE": 9,
-   "SPIRIT": 6
-  },
-  "requiredLevel": 27,
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133370.jpg"
  },
  "273355": {
   "id": 273355,
@@ -15645,40 +15743,6 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135612.jpg"
  },
- "274647": {
-  "id": 274647,
-  "name": {
-   "en": "Farraki Kris",
-   "fr": "Kriss farraki"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "stats": {
-   "SPELL_PENETRATION": 2
-  },
-  "requiredLevel": 42,
-  "weapon": {
-   "min": 23,
-   "max": 44,
-   "speed": 1.6,
-   "dps": 20.9
-  },
-  "itemLevel": 47,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg",
-  "spellPowerUnknown": true,
-  "spells": [
-   {
-    "en": "Equip: Chance on harmful spell cast to afflict the target with a draining ritual, leeching 20 health every 2 sec for 6 sec.",
-    "fr": "Equipé : Un sort néfaste lancé confère une chance d’infliger un rituel de drain à la cible, ponctionnant 20 points de vie toutes les 2 s pendant 6 sec."
-   }
-  ]
- },
  "274998": {
   "id": 274998,
   "name": {
@@ -15733,6 +15797,29 @@
     "fr": "Equipé : Un sort néfaste lancé confère une chance de réduire la puissance d’attaque de la cible de 60 pendant 30 sec.\r\n"
    }
   ]
+ },
+ "275685": {
+  "id": 275685,
+  "name": {
+   "en": "Stormwind Intelligence Seal",
+   "fr": "Sceau du Service de Renseignement de Hurlevent"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 8,
+   "AGILITY": 9,
+   "SPELL_DAMAGE_DONE": 4,
+   "SPELL_HEALING_DONE": 11
+  },
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133368.jpg"
  },
  "275711": {
   "id": 275711,
@@ -16185,6 +16272,28 @@
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg"
  },
+ "276336": {
+  "id": 276336,
+  "name": {
+   "en": "Yashiro's Spirit Bead",
+   "fr": "Perles d’esprit de Yashiro"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "HOLDABLE",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "SPELL_DAMAGE_DONE": 5,
+   "SPELL_HEALING_DONE": 15,
+   "SPIRIT": 12
+  },
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134337.jpg"
+ },
  "276337": {
   "id": 276337,
   "name": {
@@ -16213,30 +16322,6 @@
     "fr": "Utiliser : Effraie tous les démons à moins de 15 m pendant 6 sec. (5 min de recharge.)"
    }
   ]
- },
- "276394": {
-  "id": 276394,
-  "name": {
-   "en": "Luxurious Smoking Jacket",
-   "fr": "Veste luxueuse fumante"
-  },
-  "quality": "RARE",
-  "inventoryType": "ROBE",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 18,
-   "SPELL_POWER": 17,
-   "FIRE_RESISTANCE": 20
-  },
-  "requiredLevel": 54,
-  "armor": 84,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132688.jpg",
-  "itemLevel": 59
  },
  "276396": {
   "id": 276396,
@@ -16389,29 +16474,6 @@
     "fr": "Equipé : Les attaques en mêlée ont 15 % de chances de conférer un état d’Idées claires, réduisant le coût en mana de votre prochain sort de dégâts de 100 %."
    }
   ]
- },
- "276741": {
-  "id": 276741,
-  "name": {
-   "en": "Defias Enforcer's Shoulderpads",
-   "fr": "Protège-épaules de massacreur défias"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "STAMINA": 13,
-   "CRIT_RATING": 7,
-   "ATTACK_POWER": 28
-  },
-  "requiredLevel": 48,
-  "armor": 115,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg"
  },
  "276743": {
   "id": 276743,
