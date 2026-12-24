@@ -64,7 +64,7 @@
   },
   {
    "slot": "wrist",
-   "itemId": 12626
+   "itemId": 226977
   },
   {
    "slot": "hands",
@@ -203,7 +203,7 @@
    "curated": true
   }
  ],
- "ilvl": 61.7,
+ "ilvl": 62.1,
  "wishlist": [
   {
    "itemId": 278422,
@@ -300,7 +300,7 @@
    "slot": "wrist",
    "gain": null,
    "replaces": [
-    12626
+    226977
    ],
    "isBis": true
   },
@@ -532,7 +532,7 @@
    "slot": "wrist",
    "gain": 1.7,
    "replaces": [
-    12626
+    226977
    ],
    "isBis": false
   },
@@ -568,7 +568,7 @@
    "slot": "wrist",
    "gain": 1.5,
    "replaces": [
-    12626
+    226977
    ],
    "isBis": false
   },
@@ -667,7 +667,7 @@
    "slot": "wrist",
    "gain": 0.7,
    "replaces": [
-    12626
+    226977
    ],
    "isBis": false
   },
@@ -717,6 +717,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-24T13:16:31.237Z",
+ "updatedAt": "2026-12-24T15:59:49.854Z",
  "stale": false
 }

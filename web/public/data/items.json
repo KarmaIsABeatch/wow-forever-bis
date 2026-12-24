@@ -756,27 +756,6 @@
    }
   ]
  },
- "11262": {
-  "id": 11262,
-  "name": {
-   "en": "Orb of Lorica",
-   "fr": "Orbe de Lorica"
-  },
-  "quality": "RARE",
-  "inventoryType": "HOLDABLE",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "INTELLECT": 10,
-   "SPELL_DAMAGE_DONE": 6,
-   "SPELL_HEALING_DONE": 18
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134333.jpg"
- },
  "11623": {
   "id": 11623,
   "name": {
@@ -2407,30 +2386,6 @@
   "armor": 43,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133771.jpg",
   "itemLevel": 60
- },
- "13205": {
-  "id": 13205,
-  "name": {
-   "en": "Rhombeard Protector",
-   "fr": "Protecteur de Rhombeard"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "INTELLECT": 14,
-   "SPELL_POWER": 12,
-   "SPIRIT": 7
-  },
-  "requiredLevel": 56,
-  "armor": 2089,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg",
-  "itemLevel": 61
  },
  "13206": {
   "id": 13206,
@@ -5536,8 +5491,8 @@
    "dps": 23.8
   },
   "itemLevel": 54,
-  "spellPowerUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg",
+  "spellPowerUnknown": true
  },
  "17713": {
   "id": 17713,
@@ -6314,6 +6269,37 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg"
+ },
+ "18396": {
+  "id": 18396,
+  "name": {
+   "en": "Mind Carver",
+   "fr": "Découpe-esprit"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 7,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Epée"
+  },
+  "stats": {},
+  "requiredLevel": 57,
+  "weapon": {
+   "min": 38,
+   "max": 71,
+   "speed": 2,
+   "dps": 27.3
+  },
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135658.jpg",
+  "spells": [
+   {
+    "en": "Equip: Chance on landing a damaging spell to assault the target's mind, increasing the casting time of all spells by 10% for 30 sec. Stacks up to 5 times.",
+    "fr": "Equipé : Un sort de dégâts réussi confère une chance d’agresser l’esprit de la cible, ce qui augmente le temps d’incantation de tous les sorts de 10 % pendant 30 sec. Cumulable jusqu’à 5 fois."
+   }
+  ]
  },
  "18404": {
   "id": 18404,
@@ -15247,33 +15233,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
- "272738": {
-  "id": 272738,
-  "name": {
-   "en": "Premier Plate Helm",
-   "fr": "Heaume de qualité en plaques"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 16,
-   "STAMINA": 25,
-   "CRIT_RATING": 7
-  },
-  "requiredLevel": 55,
-  "armor": 509,
-  "classes": [
-   1
-  ],
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
- },
  "272739": {
   "id": 272739,
   "name": {
@@ -15414,6 +15373,33 @@
   ],
   "itemLevel": 68,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132516.jpg"
+ },
+ "272792": {
+  "id": 272792,
+  "name": {
+   "en": "Premier Knight-Champion's Plate Boots",
+   "fr": "Bottes de qualité de chevalier-champion en plaques"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "AGILITY": 12,
+   "STRENGTH": 13,
+   "STAMINA": 29
+  },
+  "requiredLevel": 60,
+  "armor": 530,
+  "classes": [
+   1
+  ],
+  "itemLevel": 68,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132590.jpg"
  },
  "272794": {
   "id": 272794,
@@ -15668,31 +15654,6 @@
   "uniqueEquipped": true,
   "itemLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
- },
- "274445": {
-  "id": 274445,
-  "name": {
-   "en": "Greater Insignia of the Alliance",
-   "fr": "Insigne supérieur de l’Alliance"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "uniqueEquipped": true,
-  "itemLevel": 1,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
-  "spells": [
-   {
-    "en": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
-    "fr": "Utiliser : Dissipe tous les effets affectant le déplacement et ceux provoquant une perte du contrôle du personnage. (5 min de recharge.)"
-   }
-  ]
  },
  "274599": {
   "id": 274599,
@@ -16436,6 +16397,30 @@
     "fr": "Chances quand vous touchez : Châtie une cible et lui inflige 105 points de dégâts du sacré. Inflige 2 fois plus de dégâts aux cibles mortes-vivantes."
    }
   ]
+ },
+ "276456": {
+  "id": 276456,
+  "name": {
+   "en": "Plague Defiled Buckler",
+   "fr": "Targe profanée de peste"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_POWER": 13,
+   "NATURE_RESISTANCE": 10
+  },
+  "requiredLevel": 55,
+  "armor": 2057,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134955.jpg"
  },
  "276632": {
   "id": 276632,
@@ -28327,22 +28312,22 @@
   "id": 280903,
   "name": {
    "en": "Shoulders of Glory",
-   "fr": "Shoulders of Glory"
+   "fr": "Épaulières de gloire"
   },
   "quality": "EPIC",
   "inventoryType": "SHOULDER",
   "itemClass": 4,
   "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "stats": {
-   "STRENGTH": 19,
    "AGILITY": 13,
+   "STRENGTH": 19,
    "STAMINA": 19,
-   "NATURE_RESISTANCE": 8,
-   "EXPERTISE_RATING": 10
+   "EXPERTISE_RATING": 10,
+   "NATURE_RESISTANCE": 8
   },
   "itemLevel": 70,
   "requiredLevel": 60,

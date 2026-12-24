@@ -432,6 +432,15 @@
    "isBis": false
   },
   {
+   "itemId": 272792,
+   "slot": "feet",
+   "gain": 4.1,
+   "replaces": [
+    12021
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278439,
    "slot": "feet",
    "gain": 4,
@@ -936,15 +945,6 @@
    "isBis": false
   },
   {
-   "itemId": 16734,
-   "slot": "feet",
-   "gain": 1.5,
-   "replaces": [
-    12021
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 17904,
    "slot": "trinket",
    "gain": 1.4,
@@ -1242,6 +1242,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-24T13:16:31.237Z",
+ "updatedAt": "2026-12-24T15:59:49.854Z",
  "stale": false
 }
