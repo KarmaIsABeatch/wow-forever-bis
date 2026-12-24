@@ -929,6 +929,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
   "itemLevel": 57
  },
+ "11802": {
+  "id": 11802,
+  "name": {
+   "en": "Lavacrest Leggings",
+   "fr": "Jambières de force volcanique"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 27,
+   "STAMINA": 12,
+   "SPIRIT": 5
+  },
+  "requiredLevel": 53,
+  "armor": 531,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
+  "itemLevel": 58
+ },
  "11810": {
   "id": 11810,
   "name": {
@@ -14994,6 +15018,33 @@
   ],
   "itemLevel": 60,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132751.jpg"
+ },
+ "272740": {
+  "id": 272740,
+  "name": {
+   "en": "Premier Plate Leggings",
+   "fr": "Jambières de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "AGILITY": 9,
+   "STRENGTH": 15,
+   "STAMINA": 25
+  },
+  "requiredLevel": 55,
+  "armor": 548,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
  },
  "272741": {
   "id": 272741,
