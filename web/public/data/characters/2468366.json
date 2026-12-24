@@ -260,6 +260,15 @@
    "isBis": true
   },
   {
+   "itemId": 278971,
+   "slot": "hands",
+   "gain": 3.5,
+   "replaces": [
+    13253
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 19595,
    "slot": "wrist",
    "gain": 2.8,
@@ -347,15 +356,6 @@
    "replaces": [
     287034,
     22329
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278971,
-   "slot": "hands",
-   "gain": null,
-   "replaces": [
-    13253
    ],
    "isBis": true
   },
@@ -684,6 +684,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T21:53:11.513Z",
+ "updatedAt": "2026-12-24T01:22:08.044Z",
  "stale": false
 }

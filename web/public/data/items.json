@@ -94,39 +94,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
- "1168": {
-  "id": 1168,
-  "name": {
-   "en": "Skullflame Shield",
-   "fr": "Bouclier flamboyant"
-  },
-  "quality": "EPIC",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "FIRE_RESISTANCE": 10,
-   "SHADOW_RESISTANCE": 10
-  },
-  "requiredLevel": 54,
-  "armor": 2256,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134947.jpg",
-  "itemLevel": 59,
-  "spells": [
-   {
-    "en": "Equip: When struck in melee combat, has a 3% chance of stealing 270 life from target enemy.",
-    "fr": "Equipé : Lorsqu’un coup vous touche en combat en mêlée, vous avez 3 % de chances de voler 270 points de vie à la cible adverse."
-   },
-   {
-    "en": "Equip: When struck in combat has a 2% chance of dealing 90 to 140 Fire damage to all targets around you.",
-    "fr": "Equipé : Lorsqu’un coup vous touche en combat, vous avez 2 % de chances d’infliger 90 à 140 points de dégâts de feu à toutes les cibles qui vous entourent."
-   }
-  ]
- },
  "1443": {
   "id": 1443,
   "name": {
@@ -447,6 +414,27 @@
   "armor": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
   "itemLevel": 37
+ },
+ "9641": {
+  "id": 9641,
+  "name": {
+   "en": "Lifeblood Amulet",
+   "fr": "Amulette vampire"
+  },
+  "quality": "RARE",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 14,
+   "HEALTH_REGEN": 8
+  },
+  "requiredLevel": 45,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg"
  },
  "10136": {
   "id": 10136,
@@ -911,9 +899,32 @@
   "spells": [
    {
     "en": "Equip: When struck in combat inflicts 3 Arcane damage to the attacker.",
-    "fr": "Equipé : Lorsque vous êtes touchée en combat, vous infligez 3 points de dégâts des Arcanes à l'adversaire."
+    "fr": "Equipé : Lorsque vous êtes touché en combat, vous infligez 3 points de dégâts des Arcanes à l'adversaire."
    }
   ]
+ },
+ "11746": {
+  "id": 11746,
+  "name": {
+   "en": "Golem Skull Helm",
+   "fr": "Heaume du crâne de golem"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 18,
+   "STAMINA": 18,
+   "DEFENSE_SKILL_RATING": 8
+  },
+  "requiredLevel": 51,
+  "armor": 477,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg"
  },
  "11782": {
   "id": 11782,
@@ -1294,27 +1305,6 @@
   "armor": 390,
   "itemLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg"
- },
- "12025": {
-  "id": 12025,
-  "name": {
-   "en": "Selenium Chain of the Wolf",
-   "fr": "Collier de sélénium du loup"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "NECK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "AGILITY": 9,
-   "SPIRIT": 9
-  },
-  "requiredLevel": 49,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
  },
  "12082": {
   "id": 12082,
@@ -2034,32 +2024,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
  },
- "12960": {
-  "id": 12960,
-  "name": {
-   "en": "Tribal War Feathers of Fire Resistance",
-   "fr": "Coiffure de plumes tribale de résistance au feu"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "INTELLECT": 15,
-   "STAMINA": 12,
-   "SPELL_DAMAGE_DONE": 11,
-   "SPELL_HEALING_DONE": 33,
-   "FIRE_RESISTANCE": 15
-  },
-  "requiredLevel": 55,
-  "armor": 137,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
-  "itemLevel": 60
- },
  "12965": {
   "id": 12965,
   "name": {
@@ -2133,6 +2097,37 @@
   "armor": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
   "itemLevel": 63
+ },
+ "12969": {
+  "id": 12969,
+  "name": {
+   "en": "Seeping Willow",
+   "fr": "Masse suintante"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 5,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {},
+  "requiredLevel": 58,
+  "weapon": {
+   "min": 155,
+   "max": 233,
+   "speed": 3.6,
+   "dps": 53.9
+  },
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133054.jpg",
+  "spells": [
+   {
+    "en": "Chance on hit: Deals 51 Nature damage every 2 sec to all enemies within an 8 yard radius of the caster for 10 sec.",
+    "fr": "Chances quand vous touchez : Inflige 51points de dégâts de nature toutes les 2 s. aux adversaires à moins de 8 m du lanceur ou de la lanceuse pendant 10 sec."
+   }
+  ]
  },
  "13023": {
   "id": 13023,
@@ -2323,37 +2318,6 @@
   "armor": 398,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
   "itemLevel": 61
- },
- "13163": {
-  "id": 13163,
-  "name": {
-   "en": "Relentless Scythe",
-   "fr": "Grande fossoyeuse"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 8,
-  "subclassName": {
-   "en": "Sword",
-   "fr": "Epée"
-  },
-  "stats": {
-   "AGILITY": 9,
-   "STRENGTH": 20,
-   "STAMINA": 11,
-   "PARRY_RATING": 15,
-   "EXPERTISE_RATING": 10
-  },
-  "requiredLevel": 57,
-  "weapon": {
-   "min": 140,
-   "max": 210,
-   "speed": 3.3,
-   "dps": 53
-  },
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135316.jpg"
  },
  "13166": {
   "id": 13166,
@@ -2891,20 +2855,30 @@
   "id": 13349,
   "name": {
    "en": "Scepter of the Unholy",
-   "fr": "Scepter of the Unholy"
+   "fr": "Sceptre de l'Impie"
   },
   "quality": "RARE",
-  "inventoryType": "WEAPON",
+  "inventoryType": "WEAPONMAINHAND",
   "itemClass": 2,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mace",
+   "fr": "Masse"
   },
   "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133482.jpg"
+  "stats": {
+   "STAMINA": 5,
+   "SHADOW_RESISTANCE": 13,
+   "SPELL_DAMAGE_SHADOW": 88
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133482.jpg",
+  "requiredLevel": 58,
+  "weapon": {
+   "min": 46,
+   "max": 86,
+   "speed": 2.4,
+   "dps": 27.5
+  }
  },
  "13360": {
   "id": 13360,
@@ -3856,36 +3830,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132672.jpg"
  },
- "14487": {
-  "id": 14487,
-  "name": {
-   "en": "Bonechill Hammer",
-   "fr": "Marteau Os-transis"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "stats": {},
-  "requiredLevel": 57,
-  "weapon": {
-   "min": 68,
-   "max": 127,
-   "speed": 2.4,
-   "dps": 40.6
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
-  "spells": [
-   {
-    "en": "Chance on hit: Blasts a target for 105 Frost damage.",
-    "fr": "Chances quand vous touchez : Frappe une cible et lui inflige 105 points de dégâts de Givre."
-   }
-  ]
- },
  "14503": {
   "id": 14503,
   "name": {
@@ -3961,31 +3905,6 @@
   "armor": 66,
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg"
- },
- "14548": {
-  "id": 14548,
-  "name": {
-   "en": "Royal Cap Spaulders",
-   "fr": "Spallières royales"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Mail",
-   "fr": "Mailles"
-  },
-  "stats": {
-   "STAMINA": 15,
-   "SPELL_DAMAGE_DONE": 9,
-   "SPELL_HEALING_DONE": 26,
-   "SPIRIT": 13
-  },
-  "requiredLevel": 57,
-  "armor": 274,
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg"
  },
  "14549": {
   "id": 14549,
@@ -4479,6 +4398,28 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
   "itemLevel": 63
  },
+ "15789": {
+  "id": 15789,
+  "name": {
+   "en": "Deep River Cloak",
+   "fr": "Cape du fleuve profond"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "AGILITY": 11,
+   "STAMINA": 7
+  },
+  "armor": 36,
+  "itemLevel": 56,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg"
+ },
  "15805": {
   "id": 15805,
   "name": {
@@ -4912,31 +4853,6 @@
   "armor": 35,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132520.jpg",
   "itemLevel": 57
- },
- "16699": {
-  "id": 16699,
-  "name": {
-   "en": "Dreadmist Leggings",
-   "fr": "Jambières de Brume-funeste"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 14,
-   "STAMINA": 15,
-   "SPELL_POWER": 12,
-   "SPIRIT": 21
-  },
-  "requiredLevel": 56,
-  "armor": 76,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
-  "itemLevel": 61
  },
  "16702": {
   "id": 16702,
@@ -6174,6 +6090,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132489.jpg",
   "itemLevel": 61,
+  "spells": [
+   {
+    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
+    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -6181,12 +6103,6 @@
      "en": "Dire Maul West, Magister Kalendris",
      "fr": "Hache-tripes ouest, Magistère Kalendris"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
-    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
    }
   ]
  },
@@ -7381,6 +7297,35 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134592.jpg"
  },
+ "18737": {
+  "id": 18737,
+  "name": {
+   "en": "Bone Slicing Hatchet",
+   "fr": "Hachette tranche-os"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Axe",
+   "fr": "Hache"
+  },
+  "stats": {
+   "AGILITY": 13,
+   "STAMINA": 5,
+   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 9
+  },
+  "requiredLevel": 57,
+  "weapon": {
+   "min": 48,
+   "max": 90,
+   "speed": 1.7,
+   "dps": 40.6
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132402.jpg",
+  "itemLevel": 62
+ },
  "18738": {
   "id": 18738,
   "name": {
@@ -7912,6 +7857,29 @@
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133301.jpg"
  },
+ "19507": {
+  "id": 19507,
+  "name": {
+   "en": "Inquisitor's Shawl",
+   "fr": "Châle d'inquisiteur"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 13,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 22
+  },
+  "requiredLevel": 37,
+  "armor": 46,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135058.jpg"
+ },
  "19595": {
   "id": 19595,
   "name": {
@@ -8103,33 +8071,6 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135471.jpg",
   "itemLevel": 52
- },
- "20130": {
-  "id": 20130,
-  "name": {
-   "en": "Diamond Flask",
-   "fr": "Flacon de diamant"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "classes": [
-   1
-  ],
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132788.jpg",
-  "spells": [
-   {
-    "en": "Use: Restores 1,120 Health over 5 sec. This healing is strongest at first. If finished, gain 20 Strength for 1 min. (6 Min Cooldown)",
-    "fr": "Utiliser : Rend 1120 points de vie en 5 sec. Cet effet de soins est plus efficace au début. Une fois l’effet terminé, votre Force est augmentée de 20 pendant 1 min. (6 min de recharge.)"
-   }
-  ]
  },
  "20133": {
   "id": 20133,
@@ -8975,30 +8916,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "itemLevel": 63
  },
- "22331": {
-  "id": 22331,
-  "name": {
-   "en": "Band of the Steadfast Hero",
-   "fr": "Anneau du héros inébranlable"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STRENGTH": 7,
-   "STAMINA": 12,
-   "DEFENSE_SKILL_RATING": 7
-  },
-  "requiredLevel": 57,
-  "uniqueEquipped": true,
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133375.jpg"
- },
  "22332": {
   "id": 22332,
   "name": {
@@ -9144,20 +9061,25 @@
   "id": 22342,
   "name": {
    "en": "Leggings of Torment",
-   "fr": "Leggings of Torment"
+   "fr": "Jambières de tourment"
   },
   "quality": "RARE",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg"
+  "stats": {
+   "INTELLECT": 16,
+   "STAMINA": 16,
+   "SPELL_DAMAGE_SHADOW": 34
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg",
+  "requiredLevel": 58,
+  "armor": 78
  },
  "22383": {
   "id": 22383,
@@ -9387,6 +9309,32 @@
    "dps": 63.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
+  "itemLevel": 63
+ },
+ "22409": {
+  "id": 22409,
+  "name": {
+   "en": "Tunic of the Crescent Moon",
+   "fr": "Tunique du croissant de lune"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "STAMINA": 14,
+   "CRIT_RATING": 14,
+   "SPELL_POWER": 15,
+   "SPIRIT": 11
+  },
+  "requiredLevel": 58,
+  "armor": 176,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
   "itemLevel": 63
  },
  "22411": {
@@ -9855,6 +9803,33 @@
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
   "itemLevel": 65
+ },
+ "226779": {
+  "id": 226779,
+  "name": {
+   "en": "Feralheart Kilt",
+   "fr": "Kilt Cœur-Farouche"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 16,
+   "STAMINA": 13,
+   "SPELL_POWER": 25,
+   "SPIRIT": 11
+  },
+  "armor": 160,
+  "classes": [
+   11
+  ],
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+  "itemLevel": 66
  },
  "226780": {
   "id": 226780,
@@ -14621,16 +14596,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/463485.jpg",
-  "spells": [
-   {
-    "en": "Equip: Increases the duration of your Insect Swarm ability by 2 sec.",
-    "fr": "Equipé : Augmente la durée de votre technique Essaim d’insectes de 2 s."
-   }
-  ],
   "sources": [
    {
     "type": "vendor",
     "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: Increases the duration of your Insect Swarm ability by 2 sec.",
+    "fr": "Equipé : Augmente la durée de votre technique Essaim d’insectes de 2 s."
    }
   ]
  },
@@ -15586,31 +15561,6 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135612.jpg"
  },
- "274613": {
-  "id": 274613,
-  "name": {
-   "en": "Priestess Cloak",
-   "fr": "Cape de prêtresse"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 9,
-   "SPELL_DAMAGE_DONE": 4,
-   "SPELL_HEALING_DONE": 11,
-   "MANA_REGENERATION": 4
-  },
-  "requiredLevel": 35,
-  "armor": 29,
-  "itemLevel": 40,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg"
- },
  "274647": {
   "id": 274647,
   "name": {
@@ -16510,28 +16460,6 @@
   },
   "itemLevel": 38,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
- },
- "276901": {
-  "id": 276901,
-  "name": {
-   "en": "Uncle's Heroism",
-   "fr": "Héroïsme avunculaire"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STRENGTH": 10,
-   "SPIRIT": 6
-  },
-  "armor": 35,
-  "itemLevel": 54,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
  },
  "277254": {
   "id": 277254,
@@ -22892,21 +22820,21 @@
   "id": 278555,
   "name": {
    "en": "Deepscar Knucklebreaker",
-   "fr": "Deepscar Knucklebreaker"
+   "fr": "Casse-phalange de Balafre-Profonde"
   },
   "quality": "EPIC",
   "inventoryType": "WEAPON",
   "itemClass": 2,
   "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mace",
+   "fr": "Masse"
   },
   "stats": {
-   "ATTACK_POWER": 18,
-   "CRIT_RATING": 7,
    "STAMINA": 5,
-   "ATTACK_POWER_VS_HUMANOID": 42
+   "CRIT_RATING": 7,
+   "ATTACK_POWER": 18,
+   "BONUS_STAT_ATTACK_POWER_VS_HUMANOID": 42
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/8095489.jpg",
   "sources": [
@@ -22919,8 +22847,8 @@
   "itemLevel": 70,
   "requiredLevel": 60,
   "weapon": {
-   "min": 0,
-   "max": 0,
+   "min": 97,
+   "max": 181,
    "speed": 2.7,
    "dps": 51.5
   },
@@ -23122,20 +23050,20 @@
   "id": 278656,
   "name": {
    "en": "Snowrunners",
-   "fr": "Snowrunners"
+   "fr": "Bottes de neige"
   },
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
   "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mailles"
   },
   "stats": {
    "INTELLECT": 13,
-   "SPELL_POWER": 21,
-   "STAMINA": 16
+   "STAMINA": 16,
+   "SPELL_POWER": 21
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132573.jpg",
   "sources": [
@@ -23147,7 +23075,13 @@
   ],
   "itemLevel": 65,
   "requiredLevel": 60,
-  "armor": 286
+  "armor": 286,
+  "spells": [
+   {
+    "en": "Equip: Increases damage and healing done by up to 21 for all magical spells and effects. This effect is doubled in Snowy areas.",
+    "fr": "Equipé : Augmente de 21 au maximum les dégâts et les soins produits par les sorts et effets magiques. Cet effet est doublé dans les zones enneigées."
+   }
+  ]
  },
  "278657": {
   "id": 278657,
@@ -23186,20 +23120,20 @@
   "id": 278658,
   "name": {
    "en": "Crystalline Rampart",
-   "fr": "Crystalline Rampart"
+   "fr": "Rempart cristallin"
   },
   "quality": "EPIC",
   "inventoryType": "SHIELD",
   "itemClass": 4,
   "itemSubclass": 6,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Shield",
+   "fr": "Bouclier"
   },
   "stats": {
    "INTELLECT": 11,
-   "HIT_RATING": 10,
    "STAMINA": 11,
+   "HIT_RATING": 10,
    "SPELL_POWER": 19
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7869438.jpg",
@@ -23569,7 +23503,7 @@
   "id": 278670,
   "name": {
    "en": "Edge of Obsession",
-   "fr": "Edge of Obsession"
+   "fr": "Tranchant d’obsession"
   },
   "quality": "EPIC",
   "inventoryType": "WEAPON",
@@ -23577,12 +23511,22 @@
   "itemSubclass": 15,
   "subclassName": {
    "en": "Dagger",
-   "fr": "Dagger"
+   "fr": "Dague"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "AGILITY": 14,
+   "STAMINA": 6,
+   "BONUS_STAT_ATTACK_POWER_VS_DEMON": 33
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7869437.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "weapon": {
+   "min": 65,
+   "max": 121,
+   "speed": 1.8,
+   "dps": 51.7
+  },
   "sources": [
    {
     "type": "raid",
@@ -24302,21 +24246,21 @@
   "id": 278942,
   "name": {
    "en": "Gravesilk Mantle",
-   "fr": "Gravesilk Mantle"
+   "fr": "Mantelet en soie tombale"
   },
   "quality": "EPIC",
   "inventoryType": "SHOULDER",
   "itemClass": 4,
   "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mailles"
   },
   "stats": {
    "INTELLECT": 15,
-   "SPELL_HEALING_DONE": 33,
    "STAMINA": 21,
    "SPELL_DAMAGE_DONE": 11,
+   "SPELL_HEALING_DONE": 33,
    "MANA_REGENERATION": 4
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133732.jpg",
@@ -24335,20 +24279,25 @@
   "id": 278945,
   "name": {
    "en": "The Uncertain Circle",
-   "fr": "The Uncertain Circle"
+   "fr": "Le cercle incertain"
   },
   "quality": "EPIC",
   "inventoryType": "FINGER",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "AGILITY": 20,
+   "STAMINA": 12,
+   "EXPERTISE_RATING": 9
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "uniqueEquipped": true,
   "sources": [
    {
     "type": "raid",
@@ -24851,20 +24800,25 @@
   "id": 278971,
   "name": {
    "en": "Gloves of Distant Self",
-   "fr": "Gloves of Distant Self"
+   "fr": "Gants d’attitude distante"
   },
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "INTELLECT": 16,
+   "CRIT_RATING": 21,
+   "SPELL_POWER": 25
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132954.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "armor": 67,
   "sources": [
    {
     "type": "raid",
@@ -26351,6 +26305,29 @@
    }
   ]
  },
+ "279831": {
+  "id": 279831,
+  "name": {
+   "en": "Fatebound Buckler",
+   "fr": "Targe de prédestination"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "AGILITY": 5,
+   "STRENGTH": 8,
+   "STAMINA": 9,
+   "BLOCK_VALUE": 12
+  },
+  "armor": 1898,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
+ },
  "279833": {
   "id": 279833,
   "name": {
@@ -26727,6 +26704,35 @@
   "armor": 657,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132744.jpg",
   "itemLevel": 63
+ },
+ "280029": {
+  "id": 280029,
+  "name": {
+   "en": "Cinderedge Crescent",
+   "fr": "Croissant cendreffilé"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Axe",
+   "fr": "Hache"
+  },
+  "stats": {
+   "STAMINA": 10,
+   "CRIT_RATING": 7,
+   "ATTACK_POWER": 14
+  },
+  "requiredLevel": 58,
+  "weapon": {
+   "min": 69,
+   "max": 129,
+   "speed": 2.4,
+   "dps": 41.3
+  },
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg"
  },
  "280032": {
   "id": 280032,
@@ -30654,6 +30660,28 @@
    }
   ]
  },
+ "281637": {
+  "id": 281637,
+  "name": {
+   "en": "Antique Bulwark",
+   "fr": "Rempart antique"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 13,
+   "DEFENSE_SKILL_RATING": 8
+  },
+  "armor": 1994,
+  "itemLevel": 58,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
+ },
  "286428": {
   "id": 286428,
   "name": {
@@ -30727,30 +30755,6 @@
   "armor": 124,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg",
   "itemLevel": 53
- },
- "287020": {
-  "id": 287020,
-  "name": {
-   "en": "Defias Enforcer's Chest",
-   "fr": "Plastron de massacreur défias"
-  },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "AGILITY": 22,
-   "STRENGTH": 14,
-   "STAMINA": 11
-  },
-  "requiredLevel": 49,
-  "armor": 156,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
-  "itemLevel": 54
  },
  "287022": {
   "id": 287022,

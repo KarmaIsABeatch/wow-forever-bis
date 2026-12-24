@@ -7,7 +7,7 @@
   "specKey": "druid-feral-tank",
   "role": "tank",
   "rank": 3,
-  "ilvl": 62.3,
+  "ilvl": 62.7,
   "bisWorn": 1,
   "bisTotal": 16,
   "next": [
@@ -16,7 +16,7 @@
    278300
   ],
   "recent": 8,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/76/383308-avatar.jpg"
  },
@@ -28,16 +28,16 @@
   "specKey": "druid-restoration",
   "role": "healer",
   "rank": 6,
-  "ilvl": 63.1,
-  "bisWorn": 1,
+  "ilvl": 64.2,
+  "bisWorn": 2,
   "bisTotal": 16,
   "next": [
    278272,
    278317,
    275983
   ],
-  "recent": 2,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 3,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/209/420049-avatar.jpg"
  },
@@ -58,7 +58,7 @@
    278272
   ],
   "recent": 2,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/168/458920-avatar.jpg"
  },
@@ -79,7 +79,7 @@
    278304
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/5/538629-avatar.jpg"
  },
@@ -91,16 +91,16 @@
   "specKey": "paladin-protection",
   "role": "tank",
   "rank": 6,
-  "ilvl": 61.4,
+  "ilvl": 61.9,
   "bisWorn": 1,
   "bisTotal": 17,
   "next": [
-   278216,
    280939,
-   280942
+   280942,
+   280940
   ],
-  "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 2,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/63/550719-avatar.jpg"
  },
@@ -121,7 +121,7 @@
    278308
   ],
   "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/140/601228-avatar.jpg"
  },
@@ -133,16 +133,16 @@
   "specKey": "paladin-protection",
   "role": "tank",
   "rank": 6,
-  "ilvl": 59.2,
+  "ilvl": 59.8,
   "bisWorn": 1,
   "bisTotal": 17,
   "next": [
-   278216,
    280940,
-   280937
+   280937,
+   280939
   ],
-  "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 1,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/31/675615-avatar.jpg"
  },
@@ -154,7 +154,7 @@
   "specKey": "shaman-restoration",
   "role": "healer",
   "rank": 6,
-  "ilvl": 62.1,
+  "ilvl": 62.9,
   "bisWorn": 2,
   "bisTotal": 16,
   "next": [
@@ -162,8 +162,8 @@
    278272,
    278947
   ],
-  "recent": 5,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 7,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/94/904798-avatar.jpg"
  },
@@ -184,7 +184,7 @@
    280929
   ],
   "recent": 2,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/23/1242391-avatar.jpg"
  },
@@ -205,7 +205,7 @@
    278395
   ],
   "recent": 4,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/12/1441804-avatar.jpg"
  },
@@ -226,7 +226,7 @@
    278519
   ],
   "recent": 6,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/43/1552683-avatar.jpg"
  },
@@ -238,8 +238,8 @@
   "specKey": "hunter-marksmanship",
   "role": "dps",
   "rank": 5,
-  "ilvl": 62.6,
-  "bisWorn": 3,
+  "ilvl": 63.3,
+  "bisWorn": 4,
   "bisTotal": 16,
   "next": [
    278436,
@@ -247,7 +247,7 @@
    252605
   ],
   "recent": 3,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/241/1597425-avatar.jpg"
  },
@@ -268,7 +268,7 @@
    278395
   ],
   "recent": 3,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/62/1647678-avatar.jpg"
  },
@@ -281,15 +281,15 @@
   "role": "dps",
   "rank": 6,
   "ilvl": 61.7,
-  "bisWorn": 4,
+  "bisWorn": 5,
   "bisTotal": 16,
   "next": [
    278219,
    278436,
    278308
   ],
-  "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 2,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/1667784-avatar.jpg"
  },
@@ -301,7 +301,7 @@
   "specKey": "shaman-enhancement",
   "role": "dps",
   "rank": 6,
-  "ilvl": 62,
+  "ilvl": 62.3,
   "bisWorn": 2,
   "bisTotal": 16,
   "next": [
@@ -310,7 +310,7 @@
    278308
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/224/2205664-avatar.jpg"
  },
@@ -327,11 +327,11 @@
   "bisTotal": 16,
   "next": [
    278463,
-   278541,
-   278270
+   278971,
+   278541
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/99/2210403-avatar.jpg"
  },
@@ -352,7 +352,7 @@
    278236
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/200/2253256-avatar.jpg"
  },
@@ -364,16 +364,16 @@
   "specKey": "priest-shadow",
   "role": "dps",
   "rank": 3,
-  "ilvl": 62.6,
-  "bisWorn": 1,
+  "ilvl": 62.8,
+  "bisWorn": 2,
   "bisTotal": 16,
   "next": [
    278463,
-   272438,
+   278971,
    18405
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/18/2276882-avatar.jpg"
  },
@@ -385,16 +385,16 @@
   "specKey": "paladin-protection",
   "role": "tank",
   "rank": 6,
-  "ilvl": 65.5,
+  "ilvl": 64.9,
   "bisWorn": 6,
   "bisTotal": 17,
   "next": [
-   278216,
    278208,
-   278240
+   278240,
+   280942
   ],
-  "recent": 4,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 5,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/16/2299408-avatar.jpg"
  },
@@ -411,11 +411,11 @@
   "bisTotal": 16,
   "next": [
    278463,
-   19595,
-   18467
+   278971,
+   19595
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/14/2468366-avatar.jpg"
  },
@@ -427,16 +427,16 @@
   "specKey": "priest-shadow",
   "role": "dps",
   "rank": 8,
-  "ilvl": 55.7,
+  "ilvl": 58.4,
   "bisWorn": 0,
   "bisTotal": 16,
   "next": [
    278463,
-   18405,
-   278270
+   278229,
+   18405
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/110/2558830-avatar.jpg"
  },
@@ -457,7 +457,7 @@
    278205
   ],
   "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/210/2877906-avatar.jpg"
  },
@@ -478,7 +478,7 @@
    278263
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/189/2938045-avatar.jpg"
  },
@@ -490,16 +490,16 @@
   "specKey": "druid-feral-tank",
   "role": "tank",
   "rank": 6,
-  "ilvl": 61.6,
+  "ilvl": 61.4,
   "bisWorn": 1,
   "bisTotal": 16,
   "next": [
    278228,
-   280990,
-   280988
+   280987,
+   278300
   ],
   "recent": 2,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/163/3112611-avatar.jpg"
  },
@@ -520,7 +520,7 @@
    275983
   ],
   "recent": 6,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/232/3729640-avatar.jpg"
  },
@@ -541,7 +541,7 @@
    278519
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/150/4358550-avatar.jpg"
  },
@@ -562,7 +562,7 @@
    280929
   ],
   "recent": 8,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/164/4914340-avatar.jpg"
  },
@@ -583,7 +583,7 @@
    278308
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/78/5528398-avatar.jpg"
  },
@@ -604,7 +604,7 @@
    278308
   ],
   "recent": 2,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/222/6732254-avatar.jpg"
  },
@@ -625,7 +625,7 @@
    280906
   ],
   "recent": 3,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/202/6736842-avatar.jpg"
  },
@@ -646,7 +646,7 @@
    280879
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/206/6760398-avatar.jpg"
  },
@@ -664,10 +664,10 @@
   "next": [
    278463,
    18467,
-   19595
+   278971
   ],
   "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/107/6858091-avatar.jpg"
  },
@@ -688,7 +688,7 @@
    280917
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/174/6887342-avatar.jpg"
  },
@@ -709,7 +709,7 @@
    278433
   ],
   "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/201/7185609-avatar.jpg"
  },
@@ -721,8 +721,8 @@
   "specKey": "warrior-arms",
   "role": "dps",
   "rank": 8,
-  "ilvl": 61.9,
-  "bisWorn": 1,
+  "ilvl": 62.1,
+  "bisWorn": 0,
   "bisTotal": 16,
   "next": [
    272604,
@@ -730,7 +730,7 @@
    278239
   ],
   "recent": 3,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/81/7578449-avatar.jpg"
  },
@@ -751,7 +751,7 @@
    278414
   ],
   "recent": 3,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/8266037-avatar.jpg"
  },
@@ -763,16 +763,16 @@
   "specKey": "warlock-demonology",
   "role": "dps",
   "rank": 6,
-  "ilvl": 61.2,
-  "bisWorn": 0,
+  "ilvl": 62.1,
+  "bisWorn": 1,
   "bisTotal": 16,
   "next": [
    280883,
    278463,
    278210
   ],
-  "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 1,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/58/8708666-avatar.jpg"
  },
@@ -781,19 +781,19 @@
   "name": "Safiras",
   "surname": "Morningstar",
   "classId": 11,
-  "specKey": "druid-restoration",
-  "role": "healer",
+  "specKey": "druid-balance",
+  "role": "dps",
   "rank": 2,
-  "ilvl": 62.5,
-  "bisWorn": 1,
+  "ilvl": 63.4,
+  "bisWorn": 2,
   "bisTotal": 16,
   "next": [
-   278272,
-   275983,
-   278519
+   278414,
+   278307,
+   278274
   ],
   "recent": 2,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/149/10144149-avatar.jpg"
  },
@@ -805,7 +805,7 @@
   "specKey": "rogue-combat",
   "role": "dps",
   "rank": 6,
-  "ilvl": 61.5,
+  "ilvl": 61.6,
   "bisWorn": 1,
   "bisTotal": 17,
   "next": [
@@ -814,7 +814,7 @@
    280879
   ],
   "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/13/10485005-avatar.jpg"
  },
@@ -835,7 +835,7 @@
    272438
   ],
   "recent": 2,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/135/10934663-avatar.jpg"
  },
@@ -847,16 +847,16 @@
   "specKey": "mage-arcane",
   "role": "dps",
   "rank": 6,
-  "ilvl": 61.1,
-  "bisWorn": 1,
+  "ilvl": 61.6,
+  "bisWorn": 2,
   "bisTotal": 16,
   "next": [
    18405,
    280454,
    278395
   ],
-  "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 2,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/53/12995893-avatar.jpg"
  },
@@ -868,7 +868,7 @@
   "specKey": "priest-shadow",
   "role": "dps",
   "rank": 8,
-  "ilvl": 61,
+  "ilvl": 60.4,
   "bisWorn": 0,
   "bisTotal": 16,
   "next": [
@@ -877,7 +877,7 @@
    278270
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/238/14158830-avatar.jpg"
  },
@@ -898,7 +898,7 @@
    280879
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/52/14864180-avatar.jpg"
  },
@@ -916,10 +916,10 @@
   "next": [
    278463,
    19595,
-   278280
+   278971
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/223/15740127-avatar.jpg"
  },
@@ -931,16 +931,16 @@
   "specKey": "warrior-protection",
   "role": "tank",
   "rank": 6,
-  "ilvl": 57.5,
+  "ilvl": 58.5,
   "bisWorn": 0,
   "bisTotal": 17,
   "next": [
-   280910,
+   278216,
    280902,
-   280909
+   280910
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/169/15985321-avatar.jpg"
  },
@@ -961,7 +961,7 @@
    252605
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/0/16488960-avatar.jpg"
  },
@@ -982,7 +982,7 @@
    280988
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/18/17976082-avatar.jpg"
  },
@@ -999,11 +999,11 @@
   "bisTotal": 16,
   "next": [
    278463,
-   18405,
-   278270
+   278971,
+   18405
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/171/18495659-avatar.jpg"
  },
@@ -1012,19 +1012,19 @@
   "name": "Ciaoxan",
   "surname": "Ouaiouai",
   "classId": 4,
-  "specKey": "rogue-subtlety",
+  "specKey": "rogue-combat",
   "role": "dps",
   "rank": 8,
-  "ilvl": 61.7,
+  "ilvl": 61.8,
   "bisWorn": 0,
   "bisTotal": 17,
   "next": [
-   17068,
-   18202,
-   278308
+   278218,
+   278308,
+   18204
   ],
-  "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 1,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/90/19246938-avatar.jpg"
  },
@@ -1040,12 +1040,12 @@
   "bisWorn": 0,
   "bisTotal": 16,
   "next": [
+   278971,
    278463,
-   14153,
-   19595
+   14153
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/200/20273096-avatar.jpg"
  },
@@ -1057,16 +1057,16 @@
   "specKey": "rogue-subtlety",
   "role": "dps",
   "rank": 3,
-  "ilvl": 62.3,
+  "ilvl": 62.9,
   "bisWorn": 1,
   "bisTotal": 17,
   "next": [
-   18202,
-   17068,
-   280876
+   278945,
+   280876,
+   278308
   ],
-  "recent": 2,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 3,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/231/36572135-avatar.jpg"
  },
@@ -1078,16 +1078,16 @@
   "specKey": "warrior-arms",
   "role": "dps",
   "rank": 6,
-  "ilvl": 60,
+  "ilvl": 61.3,
   "bisWorn": 1,
   "bisTotal": 16,
   "next": [
    272604,
-   278311,
-   280900
+   280900,
+   280903
   ],
-  "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "recent": 1,
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/178/58302386-avatar.jpg"
  },
@@ -1099,16 +1099,16 @@
   "specKey": "priest-discipline",
   "role": "healer",
   "rank": 8,
-  "ilvl": 60.9,
+  "ilvl": 60.8,
   "bisWorn": 2,
   "bisTotal": 16,
   "next": [
    278272,
    278448,
-   280914
+   280917
   ],
   "recent": 3,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/61355961-avatar.jpg"
  },
@@ -1126,10 +1126,10 @@
   "next": [
    278477,
    272105,
-   278488
+   278945
   ],
   "recent": 1,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/126/88659326-avatar.jpg"
  },
@@ -1150,7 +1150,7 @@
    278300
   ],
   "recent": 0,
-  "updatedAt": "2026-12-23T21:53:11.513Z",
+  "updatedAt": "2026-12-24T01:22:08.044Z",
   "stale": false,
   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/196/177545668-avatar.jpg"
  }

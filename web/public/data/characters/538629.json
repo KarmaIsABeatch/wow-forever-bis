@@ -450,6 +450,15 @@
    "isBis": false
   },
   {
+   "itemId": 278971,
+   "slot": "hands",
+   "gain": 2.8,
+   "replaces": [
+    226930
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 276744,
    "slot": "trinket",
    "gain": 2.4,
@@ -693,6 +702,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T21:53:11.513Z",
+ "updatedAt": "2026-12-24T01:22:08.044Z",
  "stale": false
 }

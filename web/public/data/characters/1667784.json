@@ -105,7 +105,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 13209
+   "itemId": 22321
   },
   {
    "slot": "back",
@@ -216,7 +216,7 @@
   {
    "slot": "trinket_2",
    "itemId": 22321,
-   "worn": false,
+   "worn": true,
    "curated": true
   },
   {
@@ -328,15 +328,6 @@
    "isBis": true
   },
   {
-   "itemId": 22321,
-   "slot": "trinket",
-   "gain": 0,
-   "replaces": [
-    13209
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278666,
    "slot": "ranged",
    "gain": 9.2,
@@ -364,33 +355,6 @@
    "isBis": false
   },
   {
-   "itemId": 278939,
-   "slot": "trinket",
-   "gain": 2.2,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 270275,
-   "slot": "trinket",
-   "gain": 2.1,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278304,
-   "slot": "trinket",
-   "gain": 2,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278271,
    "slot": "neck",
    "gain": 1.8,
@@ -409,15 +373,6 @@
    "isBis": false
   },
   {
-   "itemId": 13213,
-   "slot": "trinket",
-   "gain": 1.6,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278553,
    "slot": "legs",
    "gain": 1.5,
@@ -427,38 +382,11 @@
    "isBis": false
   },
   {
-   "itemId": 13968,
-   "slot": "trinket",
-   "gain": 1.5,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278962,
    "slot": "back",
    "gain": 1.2,
    "replaces": [
     13340
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 18473,
-   "slot": "trinket",
-   "gain": 1.2,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 276337,
-   "slot": "trinket",
-   "gain": 1.2,
-   "replaces": [
-    13209
    ],
    "isBis": false
   },
@@ -477,15 +405,6 @@
    "gain": 1,
    "replaces": [
     13340
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 19992,
-   "slot": "trinket",
-   "gain": 0.9,
-   "replaces": [
-    13209
    ],
    "isBis": false
   },
@@ -580,6 +499,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T21:53:11.513Z",
+ "updatedAt": "2026-12-24T01:22:08.044Z",
  "stale": false
 }

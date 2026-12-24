@@ -234,6 +234,15 @@
  "ilvl": 60,
  "wishlist": [
   {
+   "itemId": 278971,
+   "slot": "hands",
+   "gain": 9.8,
+   "replaces": [
+    18693
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278463,
    "slot": "feet",
    "gain": 9.6,
@@ -348,15 +357,6 @@
    "replaces": [
     13964,
     22253
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278971,
-   "slot": "hands",
-   "gain": null,
-   "replaces": [
-    18693
    ],
    "isBis": true
   },
@@ -555,6 +555,15 @@
    "gain": 3.4,
    "replaces": [
     20530
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 22342,
+   "slot": "legs",
+   "gain": 3.1,
+   "replaces": [
+    12965
    ],
    "isBis": false
   },
@@ -829,6 +838,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T21:53:11.513Z",
+ "updatedAt": "2026-12-24T01:22:08.044Z",
  "stale": false
 }

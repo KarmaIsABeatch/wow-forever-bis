@@ -108,7 +108,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 11122
+   "itemId": 22321
   },
   {
    "slot": "back",
@@ -219,7 +219,7 @@
   {
    "slot": "trinket_2",
    "itemId": 22321,
-   "worn": false,
+   "worn": true,
    "curated": true
   },
   {
@@ -229,7 +229,7 @@
    "curated": true
   }
  ],
- "ilvl": 62.6,
+ "ilvl": 63.3,
  "wishlist": [
   {
    "itemId": 278436,
@@ -322,15 +322,6 @@
    "isBis": true
   },
   {
-   "itemId": 22321,
-   "slot": "trinket",
-   "gain": 0,
-   "replaces": [
-    11122
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278219,
    "slot": "ranged",
    "gain": -1.8,
@@ -385,15 +376,6 @@
    "isBis": false
   },
   {
-   "itemId": 278939,
-   "slot": "trinket",
-   "gain": 2,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 15411,
    "slot": "neck",
    "gain": 1.8,
@@ -439,15 +421,6 @@
    "isBis": false
   },
   {
-   "itemId": 13968,
-   "slot": "trinket",
-   "gain": 1.4,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278266,
    "slot": "feet",
    "gain": 1.2,
@@ -462,24 +435,6 @@
    "gain": 1.2,
    "replaces": [
     276746
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 18473,
-   "slot": "trinket",
-   "gain": 1.2,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 276337,
-   "slot": "trinket",
-   "gain": 1.2,
-   "replaces": [
-    11122
    ],
    "isBis": false
   },
@@ -507,15 +462,6 @@
    "gain": 1,
    "replaces": [
     22340
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 270275,
-   "slot": "trinket",
-   "gain": 1,
-   "replaces": [
-    11122
    ],
    "isBis": false
   },
@@ -552,24 +498,6 @@
    "gain": 0.9,
    "replaces": [
     13963
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 11815,
-   "slot": "trinket",
-   "gain": 0.8,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 19992,
-   "slot": "trinket",
-   "gain": 0.8,
-   "replaces": [
-    11122
    ],
    "isBis": false
   },
@@ -628,11 +556,11 @@
    "isBis": false
   },
   {
-   "itemId": 17064,
-   "slot": "trinket",
+   "itemId": 278945,
+   "slot": "finger",
    "gain": 0.2,
    "replaces": [
-    11122
+    272408
    ],
    "isBis": false
   },
@@ -691,6 +619,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-23T21:53:11.513Z",
+ "updatedAt": "2026-12-24T01:22:08.044Z",
  "stale": false
 }
