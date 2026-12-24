@@ -434,7 +434,7 @@
    "name": "Icy Veins",
    "list": "Full Raid Best in Slot",
    "url": "https://www.icy-veins.com/wow-forever/holy-paladin-healer-pve-gear-best-in-slot",
-   "updated": "2026-12-16"
+   "updated": "2026-12-22"
   },
   "lists": [
    {
@@ -457,7 +457,7 @@
      },
      {
       "slot": "back",
-      "itemId": 278317
+      "itemId": 278917
      },
      {
       "slot": "chest",
@@ -469,7 +469,7 @@
      },
      {
       "slot": "hands",
-      "itemId": 278407
+      "itemId": 278923
      },
      {
       "slot": "waist",
@@ -501,7 +501,7 @@
      },
      {
       "slot": "main_hand",
-      "itemId": 278551
+      "itemId": 278985
      },
      {
       "slot": "off_hand",

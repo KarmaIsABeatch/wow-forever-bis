@@ -23402,7 +23402,7 @@
   "id": 278667,
   "name": {
    "en": "Sorrow's Reflection",
-   "fr": "Sorrow's Reflection"
+   "fr": "Reflet du chagrin"
   },
   "quality": "EPIC",
   "inventoryType": "RANGEDRIGHT",
@@ -23410,12 +23410,23 @@
   "itemSubclass": 19,
   "subclassName": {
    "en": "Wand",
-   "fr": "Wand"
+   "fr": "Baguette"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "STAMINA": 4,
+   "CRIT_RATING": 7,
+   "SPELL_DAMAGE_DONE": 8,
+   "SPELL_HEALING_DONE": 24
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816757.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "weapon": {
+   "min": 107,
+   "max": 201,
+   "speed": 1.8,
+   "dps": 85.6
+  },
   "sources": [
    {
     "type": "raid",
@@ -23670,6 +23681,31 @@
    }
   ]
  },
+ "278917": {
+  "id": 278917,
+  "name": {
+   "en": "Drape of the Black March",
+   "fr": "Drape of the Black March"
+  },
+  "quality": "EPIC",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699043.jpg",
+  "sources": [
+   {
+    "type": "raid",
+    "raid": "barrow-deeps",
+    "boss": "umbrinoth"
+   }
+  ]
+ },
  "278918": {
   "id": 278918,
   "name": {
@@ -23799,6 +23835,31 @@
   "itemLevel": 65,
   "requiredLevel": 60,
   "uniqueEquipped": true
+ },
+ "278923": {
+  "id": 278923,
+  "name": {
+   "en": "Grips of Tortured Worlds",
+   "fr": "Grips of Tortured Worlds"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Cloth"
+  },
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
+  "sources": [
+   {
+    "type": "raid",
+    "raid": "barrow-deeps",
+    "boss": "umbrinoth"
+   }
+  ]
  },
  "278926": {
   "id": 278926,
@@ -24911,6 +24972,31 @@
     "type": "raid",
     "raid": "barrow-deeps",
     "boss": "sonya-darkhallow"
+   }
+  ]
+ },
+ "278985": {
+  "id": 278985,
+  "name": {
+   "en": "Felbrand",
+   "fr": "Felbrand"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 7,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Sword"
+  },
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135341.jpg",
+  "sources": [
+   {
+    "type": "raid",
+    "raid": "barrow-deeps",
+    "boss": "umbrinoth"
    }
   ]
  },

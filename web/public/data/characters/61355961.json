@@ -250,6 +250,15 @@
    "isBis": true
   },
   {
+   "itemId": 278667,
+   "slot": "ranged",
+   "gain": 2.3,
+   "replaces": [
+    13938
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278519,
    "slot": "finger",
    "gain": 1.9,
@@ -301,15 +310,6 @@
    "replaces": [
     13360,
     15805
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278667,
-   "slot": "ranged",
-   "gain": null,
-   "replaces": [
-    13938
    ],
    "isBis": true
   },
@@ -738,6 +738,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-24T01:22:08.044Z",
+ "updatedAt": "2026-12-24T04:05:10.936Z",
  "stale": false
 }
