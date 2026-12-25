@@ -929,30 +929,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
   "itemLevel": 57
  },
- "11802": {
-  "id": 11802,
-  "name": {
-   "en": "Lavacrest Leggings",
-   "fr": "Jambières de force volcanique"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 27,
-   "STAMINA": 12,
-   "SPIRIT": 5
-  },
-  "requiredLevel": 53,
-  "armor": 531,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
-  "itemLevel": 58
- },
  "11810": {
   "id": 11810,
   "name": {
@@ -1963,6 +1939,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
  },
+ "12960": {
+  "id": 12960,
+  "name": {
+   "en": "Tribal War Feathers of Fire Resistance",
+   "fr": "Coiffure de plumes tribale de résistance au feu"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 15,
+   "STAMINA": 12,
+   "SPELL_DAMAGE_DONE": 11,
+   "SPELL_HEALING_DONE": 33,
+   "FIRE_RESISTANCE": 15
+  },
+  "requiredLevel": 55,
+  "armor": 137,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
+  "itemLevel": 60
+ },
  "12965": {
   "id": 12965,
   "name": {
@@ -2036,37 +2038,6 @@
   "armor": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
   "itemLevel": 63
- },
- "12969": {
-  "id": 12969,
-  "name": {
-   "en": "Seeping Willow",
-   "fr": "Masse suintante"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 5,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "stats": {},
-  "requiredLevel": 58,
-  "weapon": {
-   "min": 155,
-   "max": 233,
-   "speed": 3.6,
-   "dps": 53.9
-  },
-  "itemLevel": 63,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133054.jpg",
-  "spells": [
-   {
-    "en": "Chance on hit: Deals 51 Nature damage every 2 sec to all enemies within an 8 yard radius of the caster for 10 sec.",
-    "fr": "Chances quand vous touchez : Inflige 51points de dégâts de nature toutes les 2 s. aux adversaires à moins de 8 m du lanceur ou de la lanceuse pendant 10 sec."
-   }
-  ]
  },
  "13091": {
   "id": 13091,
@@ -2537,6 +2508,32 @@
     "fr": "Equipé : Un coup qui vous touche en combat a des chances d’augmenter vos chances de bloquer de 18 % pendant 10 sec. Cet effet a 2 fois plus de chances de s’activer lorsqu’un personnage mort-vivant vous touche."
    }
   ]
+ },
+ "13244": {
+  "id": 13244,
+  "name": {
+   "en": "Gilded Gauntlets",
+   "fr": "Gantelets dorés"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "STAMINA": 14,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 22,
+   "MANA_REGENERATION": 4
+  },
+  "requiredLevel": 55,
+  "armor": 221,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
  },
  "13252": {
   "id": 13252,
@@ -12705,39 +12702,57 @@
   "id": 227011,
   "name": {
    "en": "Mantle of The Five Thunders",
-   "fr": "Mantle of The Five Thunders"
+   "fr": "Mantelet des Cinq tonnerres"
   },
   "quality": "RARE",
   "inventoryType": "SHOULDER",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mailles"
   },
   "itemLevel": 65,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg"
+  "stats": {
+   "INTELLECT": 13,
+   "STAMINA": 12,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 22,
+   "SPIRIT": 12
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg",
+  "armor": 286,
+  "classes": [
+   7
+  ]
  },
  "227012": {
   "id": 227012,
   "name": {
    "en": "Leggings of The Five Thunders",
-   "fr": "Leggings of The Five Thunders"
+   "fr": "Jambières des Cinq tonnerres"
   },
   "quality": "RARE",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mailles"
   },
   "itemLevel": 66,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
+  "stats": {
+   "INTELLECT": 16,
+   "STAMINA": 15,
+   "SPELL_DAMAGE_DONE": 10,
+   "SPELL_HEALING_DONE": 31,
+   "SPIRIT": 18
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
+  "armor": 339,
+  "classes": [
+   7
+  ]
  },
  "227013": {
   "id": 227013,
@@ -12790,20 +12805,30 @@
   "id": 227015,
   "name": {
    "en": "Greaves of The Five Thunders",
-   "fr": "Greaves of The Five Thunders"
+   "fr": "Grèves des Cinq tonnerres"
   },
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mailles"
   },
   "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132592.jpg"
+  "stats": {
+   "INTELLECT": 13,
+   "STAMINA": 11,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 20,
+   "MANA_REGENERATION": 2,
+   "SPIRIT": 20
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132592.jpg",
+  "armor": 266,
+  "classes": [
+   7
+  ]
  },
  "227016": {
   "id": 227016,
@@ -13718,6 +13743,27 @@
    }
   ]
  },
+ "270081": {
+  "id": 270081,
+  "name": {
+   "en": "Purified Ring",
+   "fr": "Anneau purifié"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "SPELL_POWER": 5
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+  "itemLevel": 44
+ },
  "270099": {
   "id": 270099,
   "name": {
@@ -14459,16 +14505,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/1020304.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Your Lightning Bolt ability can now also trigger the Maelstrom Weapon talent, but with a 50% reduced chance.",
     "fr": "Equipé : Votre technique Éclair peut désormais également déclencher le talent Arme du Maelström, mais avec 50 % de chances en moins."
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -14965,33 +15011,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
- "272738": {
-  "id": 272738,
-  "name": {
-   "en": "Premier Plate Helm",
-   "fr": "Heaume de qualité en plaques"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 16,
-   "STAMINA": 25,
-   "CRIT_RATING": 7
-  },
-  "requiredLevel": 55,
-  "armor": 509,
-  "classes": [
-   1
-  ],
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
- },
  "272739": {
   "id": 272739,
   "name": {
@@ -15440,31 +15459,6 @@
   "uniqueEquipped": true,
   "itemLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
- },
- "274445": {
-  "id": 274445,
-  "name": {
-   "en": "Greater Insignia of the Alliance",
-   "fr": "Insigne supérieur de l’Alliance"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "uniqueEquipped": true,
-  "itemLevel": 1,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
-  "spells": [
-   {
-    "en": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
-    "fr": "Utiliser : Dissipe tous les effets affectant le déplacement et ceux provoquant une perte du contrôle du personnage. (5 min de recharge.)"
-   }
-  ]
  },
  "274599": {
   "id": 274599,

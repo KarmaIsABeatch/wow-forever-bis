@@ -449,6 +449,15 @@
    "isBis": false
   },
   {
+   "itemId": 227012,
+   "slot": "legs",
+   "gain": 1.6,
+   "replaces": [
+    14522
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278519,
    "slot": "finger",
    "gain": 1.6,
@@ -472,6 +481,15 @@
    "gain": 1.5,
    "replaces": [
     227014
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 227015,
+   "slot": "feet",
+   "gain": 1.4,
+   "replaces": [
+    278656
    ],
    "isBis": false
   },
@@ -639,6 +657,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-24T21:51:44.271Z",
+ "updatedAt": "2026-12-25T01:23:08.454Z",
  "stale": false
 }

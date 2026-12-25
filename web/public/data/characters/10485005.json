@@ -102,19 +102,11 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 13286,
-   "enchant": {
-    "en": "Sharpened +8",
-    "fr": "Arme aiguisée +8"
-   }
+   "itemId": 13286
   },
   {
    "slot": "off_hand",
-   "itemId": 278447,
-   "enchant": {
-    "en": "Sharpened +8",
-    "fr": "Arme aiguisée +8"
-   }
+   "itemId": 278447
   },
   {
    "slot": "ranged",
@@ -876,6 +868,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-24T21:51:44.271Z",
+ "updatedAt": "2026-12-25T01:23:08.454Z",
  "stale": false
 }
