@@ -43,8 +43,8 @@
    "slot": "chest",
    "itemId": 13346,
    "enchant": {
-    "en": "Enchanted: Intellect +2",
-    "fr": "Enchanté : Intelligence +2"
+    "en": "Enchanted: Minor Absorption",
+    "fr": "Enchanté : Absorption mineure"
    }
   },
   {
@@ -89,7 +89,11 @@
   },
   {
    "slot": "back",
-   "itemId": 18510
+   "itemId": 18510,
+   "enchant": {
+    "en": "Enchanted: Armor +10",
+    "fr": "Enchanté : Armure +10"
+   }
   },
   {
    "slot": "main_hand",
@@ -738,6 +742,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T13:08:02.529Z",
+ "updatedAt": "2026-12-25T15:55:46.507Z",
  "stale": false
 }

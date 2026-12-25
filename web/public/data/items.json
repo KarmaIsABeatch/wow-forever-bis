@@ -245,28 +245,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133146.jpg"
  },
- "4744": {
-  "id": 4744,
-  "name": {
-   "en": "Arcane Runed Bracers",
-   "fr": "Brassards runiques des arcanes"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STAMINA": 1,
-   "SPELL_POWER": 9
-  },
-  "armor": 23,
-  "itemLevel": 39,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
- },
  "6622": {
   "id": 6622,
   "name": {
@@ -712,6 +690,31 @@
   "armor": 271,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
+ },
+ "10843": {
+  "id": 10843,
+  "name": {
+   "en": "Featherskin Cape",
+   "fr": "Cape Peau-de-plume"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 4,
+   "SPELL_DAMAGE_DONE": 3,
+   "SPELL_HEALING_DONE": 9,
+   "SPIRIT": 15
+  },
+  "requiredLevel": 49,
+  "armor": 39,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
  },
  "11122": {
   "id": 11122,
@@ -1479,19 +1482,27 @@
   "id": 12590,
   "name": {
    "en": "Felstriker",
-   "fr": "Felstriker"
+   "fr": "Trucidante"
   },
   "quality": "EPIC",
-  "inventoryType": "WEAPONOFFHAND",
+  "inventoryType": "WEAPON",
   "itemClass": 2,
-  "itemSubclass": 0,
+  "itemSubclass": 15,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Dagger",
+   "fr": "Dague"
   },
   "stats": {},
-  "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
+  "requiredLevel": 58,
+  "weapon": {
+   "min": 54,
+   "max": 101,
+   "speed": 1.7,
+   "dps": 45.6
+  },
+  "uniqueEquipped": true,
+  "itemLevel": 63,
   "sources": [
    {
     "type": "dungeon",
@@ -1499,6 +1510,12 @@
      "en": "Upper Blackrock Spire, Warchief Rend Blackhand",
      "fr": "Sommet du pic Rochenoire, Chef de guerre Rend Main-Noire"
     }
+   }
+  ],
+  "spells": [
+   {
+    "en": "Chance on hit: All attacks are guaranteed to land and will be critical strikes for the next 3 sec.",
+    "fr": "Chances quand vous touchez : Toutes vos attaques touchent et sont des coups critiques pendant 3 sec."
    }
   ]
  },
@@ -3018,6 +3035,32 @@
   "armor": 132,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
   "itemLevel": 57
+ },
+ "13409": {
+  "id": 13409,
+  "name": {
+   "en": "Tearfall Bracers of the Prophet",
+   "fr": "Brassards des larmes de prophétie"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "SPELL_DAMAGE_DONE": 3,
+   "SPELL_HEALING_DONE": 9,
+   "SHADOW_RESISTANCE": 11,
+   "SPIRIT": 5
+  },
+  "requiredLevel": 52,
+  "armor": 35,
+  "itemLevel": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
  },
  "13498": {
   "id": 13498,
@@ -5117,6 +5160,28 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
   "itemLevel": 61
  },
+ "17045": {
+  "id": 17045,
+  "name": {
+   "en": "Blood of the Martyr",
+   "fr": "Sang du Martyr"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "STAMINA": 10,
+   "SPELL_POWER": 12
+  },
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+ },
  "17064": {
   "id": 17064,
   "name": {
@@ -5769,6 +5834,40 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133290.jpg"
+ },
+ "18321": {
+  "id": 18321,
+  "name": {
+   "en": "Energetic Rod",
+   "fr": "Bâtonnet énergétique"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "INTELLECT": 5
+  },
+  "requiredLevel": 54,
+  "weapon": {
+   "min": 41,
+   "max": 78,
+   "speed": 2.3,
+   "dps": 25.9
+  },
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
+  "spellPowerUnknown": true,
+  "spells": [
+   {
+    "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
+    "fr": "Equipé : Un sort de dégâts réussi confère une chance de récupérer 48 points de mana."
+   }
+  ]
  },
  "18323": {
   "id": 18323,

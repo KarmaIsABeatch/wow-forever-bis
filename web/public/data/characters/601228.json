@@ -301,6 +301,15 @@
    "isBis": true
   },
   {
+   "itemId": 12590,
+   "slot": "weapons",
+   "gain": 0.9,
+   "replaces": [
+    280021
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278260,
    "slot": "ranged",
    "gain": 0.8,
@@ -387,15 +396,6 @@
    "gain": 0,
    "replaces": [
     260205
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 12590,
-   "slot": "weapons",
-   "gain": null,
-   "replaces": [
-    22322
    ],
    "isBis": true
   },
@@ -913,6 +913,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T13:08:02.529Z",
+ "updatedAt": "2026-12-25T15:55:46.507Z",
  "stale": false
 }
