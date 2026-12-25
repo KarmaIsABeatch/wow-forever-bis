@@ -554,25 +554,6 @@
   "armor": 37,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
  },
- "10256": {
-  "id": 10256,
-  "name": {
-   "en": "Adventurer's Bracers",
-   "fr": "Adventurer's Bracers"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
- },
  "10281": {
   "id": 10281,
   "name": {
@@ -690,31 +671,6 @@
   "armor": 271,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
- },
- "10843": {
-  "id": 10843,
-  "name": {
-   "en": "Featherskin Cape",
-   "fr": "Cape Peau-de-plume"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STAMINA": 4,
-   "SPELL_DAMAGE_DONE": 3,
-   "SPELL_HEALING_DONE": 9,
-   "SPIRIT": 15
-  },
-  "requiredLevel": 49,
-  "armor": 39,
-  "itemLevel": 54,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
  },
  "11122": {
   "id": 11122,
@@ -863,6 +819,25 @@
     "fr": "Equipé : Lorsque vous êtes touché en combat, vous infligez 3 points de dégâts des Arcanes à l'adversaire."
    }
   ]
+ },
+ "11684": {
+  "id": 11684,
+  "name": {
+   "en": "Ironfoe",
+   "fr": "Ironfoe"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135847.jpg"
  },
  "11746": {
   "id": 11746,
@@ -3036,32 +3011,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
   "itemLevel": 57
  },
- "13409": {
-  "id": 13409,
-  "name": {
-   "en": "Tearfall Bracers of the Prophet",
-   "fr": "Brassards des larmes de prophétie"
-  },
-  "quality": "RARE",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 10,
-   "SPELL_DAMAGE_DONE": 3,
-   "SPELL_HEALING_DONE": 9,
-   "SHADOW_RESISTANCE": 11,
-   "SPIRIT": 5
-  },
-  "requiredLevel": 52,
-  "armor": 35,
-  "itemLevel": 57,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
- },
  "13498": {
   "id": 13498,
   "name": {
@@ -4231,25 +4180,6 @@
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg"
  },
- "15296": {
-  "id": 15296,
-  "name": {
-   "en": "Hawkeye Bow",
-   "fr": "Hawkeye Bow"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "RANGED",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135500.jpg"
- },
  "15411": {
   "id": 15411,
   "name": {
@@ -4506,6 +4436,25 @@
   "armor": 64,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
   "itemLevel": 60
+ },
+ "16690": {
+  "id": 16690,
+  "name": {
+   "en": "Devout Robe",
+   "fr": "Devout Robe"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 63,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132652.jpg"
  },
  "16691": {
   "id": 16691,
@@ -5373,35 +5322,6 @@
   "itemLevel": 43,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135614.jpg"
  },
- "17710": {
-  "id": 17710,
-  "name": {
-   "en": "Charstone Dirk",
-   "fr": "Miséricorde de calcinite"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "stats": {
-   "INTELLECT": 11,
-   "MANA_REGENERATION": 2
-  },
-  "requiredLevel": 49,
-  "weapon": {
-   "min": 26,
-   "max": 50,
-   "speed": 1.6,
-   "dps": 23.8
-  },
-  "itemLevel": 54,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg",
-  "spellPowerUnknown": true
- },
  "17713": {
   "id": 17713,
   "name": {
@@ -6149,25 +6069,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132523.jpg"
- },
- "18395": {
-  "id": 18395,
-  "name": {
-   "en": "Emerald Flame Ring",
-   "fr": "Emerald Flame Ring"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 62,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg"
  },
  "18396": {
   "id": 18396,
@@ -10683,6 +10584,25 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135061.jpg"
+ },
+ "226859": {
+  "id": 226859,
+  "name": {
+   "en": "Legplates of Heroism",
+   "fr": "Legplates of Heroism"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 66,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
  },
  "226860": {
   "id": 226860,
@@ -26905,6 +26825,44 @@
   "armor": 84,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg",
   "itemLevel": 59
+ },
+ "280059": {
+  "id": 280059,
+  "name": {
+   "en": "Tuskblade Halberd",
+   "fr": "Tuskblade Halberd"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135131.jpg"
+ },
+ "280061": {
+  "id": 280061,
+  "name": {
+   "en": "Spike Crested Bracers",
+   "fr": "Spike Crested Bracers"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132607.jpg"
  },
  "280065": {
   "id": 280065,

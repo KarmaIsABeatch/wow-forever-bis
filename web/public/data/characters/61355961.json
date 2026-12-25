@@ -43,8 +43,8 @@
    "slot": "chest",
    "itemId": 13346,
    "enchant": {
-    "en": "Enchanted: Minor Absorption",
-    "fr": "Enchanté : Absorption mineure"
+    "en": "Enchanted: Stamina +4",
+    "fr": "Enchanté : Endurance +4"
    }
   },
   {
@@ -57,7 +57,11 @@
   },
   {
    "slot": "feet",
-   "itemId": 16691
+   "itemId": 16691,
+   "enchant": {
+    "en": "Enchanted: Stamina +3",
+    "fr": "Enchanté : Endurance +3"
+   }
   },
   {
    "slot": "wrist",
@@ -91,8 +95,8 @@
    "slot": "back",
    "itemId": 18510,
    "enchant": {
-    "en": "Enchanted: Armor +10",
-    "fr": "Enchanté : Armure +10"
+    "en": "Enchanted: Armor +20",
+    "fr": "Enchanté : Armure +20"
    }
   },
   {
@@ -742,6 +746,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T15:55:46.507Z",
+ "updatedAt": "2026-12-25T18:59:29.922Z",
  "stale": false
 }
