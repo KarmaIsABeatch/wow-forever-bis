@@ -75,7 +75,11 @@
   },
   {
    "slot": "wrist",
-   "itemId": 226953
+   "itemId": 226953,
+   "enchant": {
+    "en": "Enchanted: Stamina +7",
+    "fr": "Enchanté : Endurance +7"
+   }
   },
   {
    "slot": "hands",
@@ -936,6 +940,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T07:26:44.727Z",
+ "updatedAt": "2026-12-25T09:59:07.989Z",
  "stale": false
 }
