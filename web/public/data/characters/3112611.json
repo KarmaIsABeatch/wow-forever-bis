@@ -132,7 +132,11 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278991
+   "itemId": 278991,
+   "enchant": {
+    "en": "Enchanted: Crusader",
+    "fr": "Enchanté : Croisé"
+   }
   },
   {
    "slot": "ranged",
@@ -897,6 +901,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T01:23:08.454Z",
+ "updatedAt": "2026-12-25T04:07:15.851Z",
  "stale": false
 }
