@@ -2,11 +2,11 @@
  "guild": {
   "name": "Minuit",
   "slug": "minuit",
-  "memberCount": 174
+  "memberCount": 175
  },
  "region": "eu",
- "generatedAt": "2026-12-25T18:59:29.922Z",
- "lastSuccessAt": "2026-12-25T18:59:29.922Z",
+ "generatedAt": "2026-12-25T21:50:02.100Z",
+ "lastSuccessAt": "2026-12-25T21:50:02.100Z",
  "raiderCount": 55,
  "staleCount": 0,
  "errors": [
@@ -55,8 +55,8 @@
  },
  "topGear": {
   "specs": 28,
-  "refreshed": 28,
-  "queries": 56,
+  "refreshed": 0,
+  "queries": 0,
   "pointsLeft": 999
  }
 }

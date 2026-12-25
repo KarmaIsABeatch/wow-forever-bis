@@ -94,6 +94,39 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
+ "1168": {
+  "id": 1168,
+  "name": {
+   "en": "Skullflame Shield",
+   "fr": "Bouclier flamboyant"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "FIRE_RESISTANCE": 10,
+   "SHADOW_RESISTANCE": 10
+  },
+  "requiredLevel": 54,
+  "armor": 2256,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134947.jpg",
+  "itemLevel": 59,
+  "spells": [
+   {
+    "en": "Equip: When struck in melee combat, has a 3% chance of stealing 270 life from target enemy.",
+    "fr": "Equipé : Lorsqu’un coup vous touche en combat en mêlée, vous avez 3 % de chances de voler 270 points de vie à la cible adverse."
+   },
+   {
+    "en": "Equip: When struck in combat has a 2% chance of dealing 90 to 140 Fire damage to all targets around you.",
+    "fr": "Equipé : Lorsqu’un coup vous touche en combat, vous avez 2 % de chances d’infliger 90 à 140 points de dégâts de feu à toutes les cibles qui vous entourent."
+   }
+  ]
+ },
  "1443": {
   "id": 1443,
   "name": {
@@ -1478,6 +1511,12 @@
   },
   "uniqueEquipped": true,
   "itemLevel": 63,
+  "spells": [
+   {
+    "en": "Chance on hit: All attacks are guaranteed to land and will be critical strikes for the next 3 sec.",
+    "fr": "Chances quand vous touchez : Toutes vos attaques touchent et sont des coups critiques pendant 3 sec."
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -1485,12 +1524,6 @@
      "en": "Upper Blackrock Spire, Warchief Rend Blackhand",
      "fr": "Sommet du pic Rochenoire, Chef de guerre Rend Main-Noire"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Chance on hit: All attacks are guaranteed to land and will be critical strikes for the next 3 sec.",
-    "fr": "Chances quand vous touchez : Toutes vos attaques touchent et sont des coups critiques pendant 3 sec."
    }
   ]
  },
@@ -1930,32 +1963,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
- },
- "12960": {
-  "id": 12960,
-  "name": {
-   "en": "Tribal War Feathers of Fire Resistance",
-   "fr": "Coiffure de plumes tribale de résistance au feu"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "INTELLECT": 15,
-   "STAMINA": 12,
-   "SPELL_DAMAGE_DONE": 11,
-   "SPELL_HEALING_DONE": 33,
-   "FIRE_RESISTANCE": 15
-  },
-  "requiredLevel": 55,
-  "armor": 137,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
-  "itemLevel": 60
  },
  "12965": {
   "id": 12965,
@@ -2500,32 +2507,6 @@
     "fr": "Equipé : Un coup qui vous touche en combat a des chances d’augmenter vos chances de bloquer de 18 % pendant 10 sec. Cet effet a 2 fois plus de chances de s’activer lorsqu’un personnage mort-vivant vous touche."
    }
   ]
- },
- "13244": {
-  "id": 13244,
-  "name": {
-   "en": "Gilded Gauntlets",
-   "fr": "Gantelets dorés"
-  },
-  "quality": "RARE",
-  "inventoryType": "HAND",
-  "itemClass": 4,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Mail",
-   "fr": "Mailles"
-  },
-  "stats": {
-   "INTELLECT": 10,
-   "STAMINA": 14,
-   "SPELL_DAMAGE_DONE": 7,
-   "SPELL_HEALING_DONE": 22,
-   "MANA_REGENERATION": 4
-  },
-  "requiredLevel": 55,
-  "armor": 221,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
  },
  "13252": {
   "id": 13252,
@@ -8835,6 +8816,30 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
+ "22336": {
+  "id": 22336,
+  "name": {
+   "en": "Draconian Aegis of the Legion",
+   "fr": "Egide draconien de la légion"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "itemLevel": 63,
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_POWER": 18,
+   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+  "requiredLevel": 58,
+  "armor": 2153
+ },
  "22339": {
   "id": 22339,
   "name": {
@@ -13762,27 +13767,6 @@
    }
   ]
  },
- "270081": {
-  "id": 270081,
-  "name": {
-   "en": "Purified Ring",
-   "fr": "Anneau purifié"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "SPELL_POWER": 5
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
-  "itemLevel": 44
- },
  "270099": {
   "id": 270099,
   "name": {
@@ -14524,16 +14508,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/1020304.jpg",
-  "spells": [
-   {
-    "en": "Equip: Your Lightning Bolt ability can now also trigger the Maelstrom Weapon talent, but with a 50% reduced chance.",
-    "fr": "Equipé : Votre technique Éclair peut désormais également déclencher le talent Arme du Maelström, mais avec 50 % de chances en moins."
-   }
-  ],
   "sources": [
    {
     "type": "vendor",
     "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: Your Lightning Bolt ability can now also trigger the Maelstrom Weapon talent, but with a 50% reduced chance.",
+    "fr": "Equipé : Votre technique Éclair peut désormais également déclencher le talent Arme du Maelström, mais avec 50 % de chances en moins."
    }
   ]
  },
@@ -29596,23 +29580,23 @@
   "id": 280953,
   "name": {
    "en": "Spiritcaller Treads",
-   "fr": "Spiritcaller Treads"
+   "fr": "Bottines de mande-esprit"
   },
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
   "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mailles"
   },
   "stats": {
    "INTELLECT": 10,
    "STRENGTH": 17,
-   "CRIT_RATING": 14,
    "STAMINA": 11,
-   "NATURE_RESISTANCE": 8,
-   "SPELL_POWER": 15
+   "CRIT_RATING": 14,
+   "SPELL_POWER": 15,
+   "NATURE_RESISTANCE": 8
   },
   "itemLevel": 70,
   "requiredLevel": 60,
