@@ -909,6 +909,15 @@
    "isBis": false
   },
   {
+   "itemId": 1490,
+   "slot": "trinket",
+   "gain": 0.2,
+   "replaces": [
+    20512
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278945,
    "slot": "finger",
    "gain": 0.1,
@@ -954,6 +963,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T18:57:41.084Z",
+ "updatedAt": "2026-12-26T21:47:58.071Z",
  "stale": false
 }

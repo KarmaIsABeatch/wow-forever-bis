@@ -146,6 +146,31 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133276.jpg"
  },
+ "1490": {
+  "id": 1490,
+  "name": {
+   "en": "Guardian Talisman",
+   "fr": "Talisman de gardien"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133438.jpg",
+  "spells": [
+   {
+    "en": "Use: Reduces the range enemies detect you by 10 yds for 15 sec. (15 Min Cooldown)",
+    "fr": "Utiliser : Réduit la distance à laquelle les adversaires vous détectent de 10 m pendant 15 sec. (15 min de recharge.)"
+   }
+  ]
+ },
  "1713": {
   "id": 1713,
   "name": {
@@ -8146,6 +8171,33 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135471.jpg",
   "itemLevel": 52
+ },
+ "20130": {
+  "id": 20130,
+  "name": {
+   "en": "Diamond Flask",
+   "fr": "Flacon de diamant"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "classes": [
+   1
+  ],
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132788.jpg",
+  "spells": [
+   {
+    "en": "Use: Restores 1,120 Health over 5 sec. This healing is strongest at first. If finished, gain 20 Strength for 1 min. (6 Min Cooldown)",
+    "fr": "Utiliser : Rend 1120 points de vie en 5 sec. Cet effet de soins est plus efficace au début. Une fois l’effet terminé, votre Force est augmentée de 20 pendant 1 min. (6 min de recharge.)"
+   }
+  ]
  },
  "20133": {
   "id": 20133,
