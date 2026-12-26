@@ -639,6 +639,15 @@
    "isBis": false
   },
   {
+   "itemId": 254137,
+   "slot": "head",
+   "gain": 1.2,
+   "replaces": [
+    16693
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 11832,
    "slot": "trinket",
    "gain": 1.2,
@@ -684,7 +693,25 @@
    "isBis": false
   },
   {
+   "itemId": 279511,
+   "slot": "wrist",
+   "gain": 0.9,
+   "replaces": [
+    16697
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 280921,
+   "slot": "feet",
+   "gain": 0.7,
+   "replaces": [
+    16691
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 254107,
    "slot": "feet",
    "gain": 0.7,
    "replaces": [
@@ -838,6 +865,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T01:19:37.948Z",
+ "updatedAt": "2026-12-26T03:58:58.951Z",
  "stale": false
 }

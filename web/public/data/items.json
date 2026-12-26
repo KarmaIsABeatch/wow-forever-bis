@@ -705,6 +705,31 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
  },
+ "10843": {
+  "id": 10843,
+  "name": {
+   "en": "Featherskin Cape",
+   "fr": "Cape Peau-de-plume"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 4,
+   "SPELL_DAMAGE_DONE": 3,
+   "SPELL_HEALING_DONE": 9,
+   "SPIRIT": 15
+  },
+  "requiredLevel": 49,
+  "armor": 39,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
+ },
  "11122": {
   "id": 11122,
   "name": {
@@ -729,6 +754,51 @@
     "fr": "Equipé : Vitesse de monture augmentée de 3%."
    }
   ]
+ },
+ "11123": {
+  "id": 11123,
+  "name": {
+   "en": "Rainstrider Leggings",
+   "fr": "Jambières de cavalier de la pluie"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_DAMAGE_DONE": 6,
+   "SPELL_HEALING_DONE": 18,
+   "SPIRIT": 26
+  },
+  "armor": 69,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg"
+ },
+ "11262": {
+  "id": 11262,
+  "name": {
+   "en": "Orb of Lorica",
+   "fr": "Orbe de Lorica"
+  },
+  "quality": "RARE",
+  "inventoryType": "HOLDABLE",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "SPELL_DAMAGE_DONE": 6,
+   "SPELL_HEALING_DONE": 18
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134333.jpg"
  },
  "11623": {
   "id": 11623,
@@ -3437,29 +3507,6 @@
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132650.jpg"
  },
- "14107": {
-  "id": 14107,
-  "name": {
-   "en": "Felcloth Pants",
-   "fr": "Pantalon en gangrétoffe"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "SPELL_DAMAGE_SHADOW": 26
-  },
-  "requiredLevel": 50,
-  "armor": 62,
-  "itemLevel": 55,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
- },
  "14111": {
   "id": 14111,
   "name": {
@@ -5303,6 +5350,30 @@
   "itemLevel": 43,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135614.jpg"
  },
+ "17707": {
+  "id": 17707,
+  "name": {
+   "en": "Gemshard Heart",
+   "fr": "Coeur d'éclat de gemme"
+  },
+  "quality": "RARE",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 9,
+   "STAMINA": 10,
+   "SPELL_DAMAGE_DONE": 5,
+   "SPELL_HEALING_DONE": 15
+  },
+  "requiredLevel": 49,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135227.jpg"
+ },
  "17713": {
   "id": 17713,
   "name": {
@@ -5327,14 +5398,14 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
   "itemLevel": 54
  },
- "17768": {
-  "id": 17768,
+ "17903": {
+  "id": 17903,
   "name": {
-   "en": "Woodseed Hoop",
-   "fr": "Anneau Woodseed"
+   "en": "Stormpike Insignia Rank 5",
+   "fr": "Insigne foudrepique grade 5"
   },
-  "quality": "UNCOMMON",
-  "inventoryType": "FINGER",
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
@@ -5342,10 +5413,19 @@
    "fr": "Divers"
   },
   "stats": {
-   "INTELLECT": 10,
-   "SPELL_POWER": 6
+   "DODGE_RATING": 12,
+   "HEALTH_REGEN": 25,
+   "FROST_RESISTANCE": 10
   },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg"
+  "uniqueEquipped": true,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133432.jpg",
+  "spells": [
+   {
+    "en": "Use: Returns you to the sanctuary of Dun Baldar. (2 Min Cooldown)",
+    "fr": "Utiliser : Vous renvoie au sanctuaire de Dun Baldar. (2 min de recharge.)"
+   }
+  ]
  },
  "17904": {
   "id": 17904,
@@ -13555,14 +13635,14 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
  },
- "254073": {
-  "id": 254073,
+ "254107": {
+  "id": 254107,
   "name": {
-   "en": "Ghostweave Cord",
-   "fr": "Corde en tisse-fantôme"
+   "en": "Gilded Sandals",
+   "fr": "Sandales ambrées"
   },
-  "quality": "UNCOMMON",
-  "inventoryType": "WAIST",
+  "quality": "RARE",
+  "inventoryType": "FEET",
   "itemClass": 4,
   "itemSubclass": 1,
   "subclassName": {
@@ -13570,13 +13650,15 @@
    "fr": "Tissu"
   },
   "stats": {
-   "SPELL_POWER": 14,
-   "SPIRIT": 11
+   "INTELLECT": 9,
+   "STAMINA": 13,
+   "SPELL_DAMAGE_DONE": 11,
+   "SPELL_HEALING_DONE": 31
   },
-  "requiredLevel": 47,
-  "armor": 38,
-  "itemLevel": 52,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
+  "requiredLevel": 50,
+  "armor": 54,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132563.jpg"
  },
  "254113": {
   "id": 254113,
@@ -13602,6 +13684,30 @@
   "itemLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
  },
+ "254121": {
+  "id": 254121,
+  "name": {
+   "en": "Earthenweave Vest",
+   "fr": "Gilet en tisse-terrestre"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "SPELL_DAMAGE_DONE": 14,
+   "SPELL_HEALING_DONE": 40,
+   "SPIRIT": 17
+  },
+  "requiredLevel": 54,
+  "armor": 76,
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132661.jpg"
+ },
  "254123": {
   "id": 254123,
   "name": {
@@ -13624,6 +13730,30 @@
   "armor": 32,
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
+ },
+ "254137": {
+  "id": 254137,
+  "name": {
+   "en": "Earthenweave Crown",
+   "fr": "Couronne en tisse-terrestre"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "SPELL_DAMAGE_DONE": 14,
+   "SPELL_HEALING_DONE": 40,
+   "SPIRIT": 18
+  },
+  "requiredLevel": 56,
+  "armor": 64,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132768.jpg"
  },
  "260205": {
   "id": 260205,
@@ -15438,6 +15568,31 @@
   "itemLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
  },
+ "274445": {
+  "id": 274445,
+  "name": {
+   "en": "Greater Insignia of the Alliance",
+   "fr": "Insigne supérieur de l’Alliance"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "uniqueEquipped": true,
+  "itemLevel": 1,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+  "spells": [
+   {
+    "en": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
+    "fr": "Utiliser : Dissipe tous les effets affectant le déplacement et ceux provoquant une perte du contrôle du personnage. (5 min de recharge.)"
+   }
+  ]
+ },
  "274599": {
   "id": 274599,
   "name": {
@@ -15487,6 +15642,31 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135612.jpg"
  },
+ "274605": {
+  "id": 274605,
+  "name": {
+   "en": "Briny Sash",
+   "fr": "Écharpe saumâtre"
+  },
+  "quality": "RARE",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 9,
+   "SPELL_DAMAGE_DONE": 9,
+   "SPELL_HEALING_DONE": 26,
+   "EXTRA_ARMOR": 30
+  },
+  "requiredLevel": 35,
+  "armor": 33,
+  "itemLevel": 40,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg"
+ },
  "274648": {
   "id": 274648,
   "name": {
@@ -15511,35 +15691,6 @@
     "fr": "Equipé : Augmente la vitesse de la monture de 7 % dans les zones de désert."
    }
   ]
- },
- "274998": {
-  "id": 274998,
-  "name": {
-   "en": "Shadowlight Athame",
-   "fr": "Athamé lumière-d’ombre"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "stats": {
-   "INTELLECT": 5,
-   "STAMINA": 9
-  },
-  "requiredLevel": 40,
-  "weapon": {
-   "min": 25,
-   "max": 48,
-   "speed": 1.8,
-   "dps": 20.3
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135656.jpg",
-  "itemLevel": 45,
-  "spellPowerUnknown": true
  },
  "275630": {
   "id": 275630,
@@ -26187,20 +26338,27 @@
   "id": 279511,
   "name": {
    "en": "Rootsilk Cuffs",
-   "fr": "Rootsilk Cuffs"
+   "fr": "Crispins en soie racinaire"
   },
   "quality": "EPIC",
   "inventoryType": "WRIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 65,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
+  "stats": {
+   "INTELLECT": 12,
+   "STAMINA": 13,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 22,
+   "EXTRA_ARMOR": 110
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+  "requiredLevel": 60,
+  "armor": 44
  },
  "279512": {
   "id": 279512,
@@ -30662,6 +30820,28 @@
   "armor": 1994,
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
+ },
+ "284715": {
+  "id": 284715,
+  "name": {
+   "en": "First Mate Band",
+   "fr": "Bague de second"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STRENGTH": 4,
+   "STAMINA": 5
+  },
+  "requiredLevel": 17,
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
  },
  "286428": {
   "id": 286428,
