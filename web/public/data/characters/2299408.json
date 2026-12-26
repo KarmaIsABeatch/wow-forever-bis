@@ -115,8 +115,8 @@
    "slot": "hands",
    "itemId": 226990,
    "enchant": {
-    "en": "Enchanted: Defense +4 and Stamina +10",
-    "fr": "Enchanté : Défense +4 et endurance +10"
+    "en": "Enchanted: Lotus Claw",
+    "fr": "Enchanté : Griffe du lotus"
    }
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 22321
+   "itemId": 19812
   },
   {
    "slot": "trinket_2",
@@ -284,7 +284,7 @@
    "slot": "trinket",
    "gain": 2.8,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": true
   },
@@ -302,7 +302,7 @@
    "slot": "trinket",
    "gain": 2,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": true
   },
@@ -482,7 +482,7 @@
    "slot": "trinket",
    "gain": 1.7,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -509,7 +509,7 @@
    "slot": "trinket",
    "gain": 1.7,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -581,7 +581,7 @@
    "slot": "trinket",
    "gain": 1.2,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -626,7 +626,7 @@
    "slot": "trinket",
    "gain": 1.1,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -644,7 +644,7 @@
    "slot": "trinket",
    "gain": 1.1,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -671,7 +671,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -680,7 +680,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -698,7 +698,7 @@
    "slot": "trinket",
    "gain": 0.8,
    "replaces": [
-    22321
+    19812
    ],
    "isBis": false
   },
@@ -829,6 +829,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T15:47:44.726Z",
+ "updatedAt": "2026-12-26T18:57:41.084Z",
  "stale": false
 }

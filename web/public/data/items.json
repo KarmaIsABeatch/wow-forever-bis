@@ -445,7 +445,8 @@
    "HEALTH_REGEN": 8
   },
   "requiredLevel": 45,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
+  "itemLevel": 50
  },
  "10136": {
   "id": 10136,
@@ -587,6 +588,25 @@
   "armor": 39,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
+ },
+ "10256": {
+  "id": 10256,
+  "name": {
+   "en": "Adventurer's Bracers",
+   "fr": "Adventurer's Bracers"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 61,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
  },
  "10281": {
   "id": 10281,
@@ -920,7 +940,7 @@
   "spells": [
    {
     "en": "Equip: When struck in combat inflicts 3 Arcane damage to the attacker.",
-    "fr": "Equipé : Lorsque vous êtes touché en combat, vous infligez 3 points de dégâts des Arcanes à l'adversaire."
+    "fr": "Equipé : Lorsque vous êtes touchée en combat, vous infligez 3 points de dégâts des Arcanes à l'adversaire."
    }
   ]
  },
@@ -942,29 +962,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135847.jpg"
- },
- "11746": {
-  "id": 11746,
-  "name": {
-   "en": "Golem Skull Helm",
-   "fr": "Heaume du crâne de golem"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 18,
-   "STAMINA": 18,
-   "DEFENSE_SKILL_RATING": 8
-  },
-  "requiredLevel": 51,
-  "armor": 477,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg"
  },
  "11782": {
   "id": 11782,
@@ -1369,6 +1366,27 @@
   "armor": 390,
   "itemLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg"
+ },
+ "12025": {
+  "id": 12025,
+  "name": {
+   "en": "Selenium Chain of the Wolf",
+   "fr": "Collier de sélénium du loup"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "AGILITY": 9,
+   "SPIRIT": 9
+  },
+  "requiredLevel": 49,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
  },
  "12082": {
   "id": 12082,
@@ -2083,6 +2101,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
  },
+ "12960": {
+  "id": 12960,
+  "name": {
+   "en": "Tribal War Feathers of Fire Resistance",
+   "fr": "Coiffure de plumes tribale de résistance au feu"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 15,
+   "STAMINA": 12,
+   "SPELL_DAMAGE_DONE": 11,
+   "SPELL_HEALING_DONE": 33,
+   "FIRE_RESISTANCE": 15
+  },
+  "requiredLevel": 55,
+  "armor": 137,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
+  "itemLevel": 60
+ },
  "12965": {
   "id": 12965,
   "name": {
@@ -2156,6 +2200,25 @@
   "armor": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
   "itemLevel": 63
+ },
+ "13023": {
+  "id": 13023,
+  "name": {
+   "en": "Eaglehorn Long Bow",
+   "fr": "Eaglehorn Long Bow"
+  },
+  "quality": "RARE",
+  "inventoryType": "RANGED",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 63,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135499.jpg"
  },
  "13091": {
   "id": 13091,
@@ -2328,6 +2391,37 @@
   "armor": 398,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
   "itemLevel": 61
+ },
+ "13163": {
+  "id": 13163,
+  "name": {
+   "en": "Relentless Scythe",
+   "fr": "Grande fossoyeuse"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 8,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Epée"
+  },
+  "stats": {
+   "AGILITY": 9,
+   "STRENGTH": 20,
+   "STAMINA": 11,
+   "PARRY_RATING": 15,
+   "EXPERTISE_RATING": 10
+  },
+  "requiredLevel": 57,
+  "weapon": {
+   "min": 140,
+   "max": 210,
+   "speed": 3.3,
+   "dps": 53
+  },
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135316.jpg"
  },
  "13166": {
   "id": 13166,
@@ -4286,6 +4380,25 @@
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg"
  },
+ "15067": {
+  "id": 15067,
+  "name": {
+   "en": "Ironfeather Shoulders",
+   "fr": "Ironfeather Shoulders"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 54,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg"
+ },
  "15291": {
   "id": 15291,
   "name": {
@@ -4334,28 +4447,6 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
   "itemLevel": 63
- },
- "15789": {
-  "id": 15789,
-  "name": {
-   "en": "Deep River Cloak",
-   "fr": "Cape du fleuve profond"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "AGILITY": 11,
-   "STAMINA": 7
-  },
-  "armor": 36,
-  "itemLevel": 56,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg"
  },
  "15805": {
   "id": 15805,
@@ -5950,25 +6041,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135491.jpg"
  },
- "18327": {
-  "id": 18327,
-  "name": {
-   "en": "Whipvine Cord",
-   "fr": "Whipvine Cord"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 59,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132506.jpg"
- },
  "18350": {
   "id": 18350,
   "name": {
@@ -6044,12 +6116,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132489.jpg",
   "itemLevel": 61,
-  "spells": [
-   {
-    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
-    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
-   }
-  ],
   "sources": [
    {
     "type": "dungeon",
@@ -6057,6 +6123,12 @@
      "en": "Dire Maul West, Magister Kalendris",
      "fr": "Hache-tripes ouest, Magistère Kalendris"
     }
+   }
+  ],
+  "spells": [
+   {
+    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
+    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
    }
   ]
  },
@@ -6192,25 +6264,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg"
- },
- "18393": {
-  "id": 18393,
-  "name": {
-   "en": "Warpwood Binding",
-   "fr": "Warpwood Binding"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132523.jpg"
  },
  "18396": {
   "id": 18396,
@@ -9338,32 +9391,6 @@
    "dps": 63.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
-  "itemLevel": 63
- },
- "22409": {
-  "id": 22409,
-  "name": {
-   "en": "Tunic of the Crescent Moon",
-   "fr": "Tunique du croissant de lune"
-  },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "STAMINA": 14,
-   "CRIT_RATING": 14,
-   "SPELL_POWER": 15,
-   "SPIRIT": 11
-  },
-  "requiredLevel": 58,
-  "armor": 176,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
   "itemLevel": 63
  },
  "22411": {
@@ -13190,6 +13217,25 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg",
   "itemLevel": 65
  },
+ "227020": {
+  "id": 227020,
+  "name": {
+   "en": "Legplates of The Five Thunders",
+   "fr": "Legplates of The Five Thunders"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 66,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
+ },
  "227021": {
   "id": 227021,
   "name": {
@@ -14490,6 +14536,25 @@
    }
   ]
  },
+ "272405": {
+  "id": 272405,
+  "name": {
+   "en": "Redeemer's Waistcord",
+   "fr": "Redeemer's Waistcord"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg"
+ },
  "272406": {
   "id": 272406,
   "name": {
@@ -14746,16 +14811,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/463485.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Increases the duration of your Insect Swarm ability by 2 sec.",
     "fr": "Equipé : Augmente la durée de votre technique Essaim d’insectes de 2 s."
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -15658,25 +15723,6 @@
   },
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg"
- },
- "273916": {
-  "id": 273916,
-  "name": {
-   "en": "Justice Legguards",
-   "fr": "Justice Legguards"
-  },
-  "quality": "EPIC",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699057.jpg"
  },
  "273940": {
   "id": 273940,
@@ -16676,6 +16722,28 @@
   },
   "itemLevel": 38,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
+ },
+ "276901": {
+  "id": 276901,
+  "name": {
+   "en": "Uncle's Heroism",
+   "fr": "Héroïsme avunculaire"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STRENGTH": 10,
+   "SPIRIT": 6
+  },
+  "armor": 35,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
  },
  "277254": {
   "id": 277254,
@@ -23914,6 +23982,7 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699043.jpg",
+  "itemLevel": 72,
   "sources": [
    {
     "type": "raid",
@@ -27165,40 +27234,6 @@
    {
     "type": "dungeon",
     "note": "Blackmaw Hold"
-   }
-  ]
- },
- "280068": {
-  "id": 280068,
-  "name": {
-   "en": "Bloody Claws of Attack",
-   "fr": "Griffes d’attaque ensanglantées"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 13,
-  "subclassName": {
-   "en": "Fist Weapon",
-   "fr": "Arme de pugilat"
-  },
-  "stats": {
-   "CRIT_RATING": 7,
-   "ATTACK_POWER": 8
-  },
-  "requiredLevel": 56,
-  "weapon": {
-   "min": 73,
-   "max": 136,
-   "speed": 2.6,
-   "dps": 40.2
-  },
-  "itemLevel": 61,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
-  "spells": [
-   {
-    "en": "Equip: Increased Fist Weapons +1.",
-    "fr": "Equipé : Armes de pugilat augmentées +1."
    }
   ]
  },

@@ -269,6 +269,15 @@
    "isBis": true
   },
   {
+   "itemId": 278917,
+   "slot": "back",
+   "gain": null,
+   "replaces": [
+    272413
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278392,
    "slot": "waist",
    "gain": null,
@@ -309,15 +318,6 @@
    "slot": "weapons",
    "gain": null,
    "replaces": [],
-   "isBis": true
-  },
-  {
-   "itemId": 278917,
-   "slot": "back",
-   "gain": null,
-   "replaces": [
-    272413
-   ],
    "isBis": true
   },
   {
@@ -717,6 +717,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T15:47:44.726Z",
+ "updatedAt": "2026-12-26T18:57:41.084Z",
  "stale": false
 }
