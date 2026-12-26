@@ -113,11 +113,19 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278555
+   "itemId": 278555,
+   "enchant": {
+    "en": "Deadly Poison IV (240 |4Charge:Charges;)",
+    "fr": "Poison mortel IV (240 |4charge:charges;)"
+   }
   },
   {
    "slot": "off_hand",
-   "itemId": 280012
+   "itemId": 280012,
+   "enchant": {
+    "en": "Crippling Poison II",
+    "fr": "Poison affaiblissant II"
+   }
   },
   {
    "slot": "ranged",
@@ -816,6 +824,15 @@
    "isBis": false
   },
   {
+   "itemId": 275972,
+   "slot": "finger",
+   "gain": 0.8,
+   "replaces": [
+    13098
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278503,
    "slot": "feet",
    "gain": 0.7,
@@ -942,6 +959,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T09:51:15.068Z",
+ "updatedAt": "2026-12-26T13:03:04.716Z",
  "stale": false
 }

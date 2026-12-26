@@ -378,6 +378,15 @@
    "isBis": false
   },
   {
+   "itemId": 18469,
+   "slot": "trinket",
+   "gain": 4,
+   "replaces": [
+    19812
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 280213,
    "slot": "finger",
    "gain": 3.5,
@@ -801,6 +810,15 @@
    "isBis": false
   },
   {
+   "itemId": 226957,
+   "slot": "head",
+   "gain": 0.3,
+   "replaces": [
+    16693
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 226958,
    "slot": "hands",
    "gain": 0.3,
@@ -815,15 +833,6 @@
    "gain": 0.2,
    "replaces": [
     16695
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 13965,
-   "slot": "trinket",
-   "gain": 0.2,
-   "replaces": [
-    19812
    ],
    "isBis": false
   },
@@ -865,6 +874,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T09:51:15.068Z",
+ "updatedAt": "2026-12-26T13:03:04.716Z",
  "stale": false
 }

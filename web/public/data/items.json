@@ -2727,20 +2727,26 @@
   "id": 13314,
   "name": {
    "en": "Alanna's Embrace",
-   "fr": "Alanna's Embrace"
+   "fr": "Etreinte d'Alanna"
   },
   "quality": "EPIC",
-  "inventoryType": "CHEST",
+  "inventoryType": "ROBE",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 62,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132653.jpg"
+  "stats": {
+   "INTELLECT": 20,
+   "STAMINA": 20,
+   "SPELL_POWER": 23,
+   "SPELL_PENETRATION": 5
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132653.jpg",
+  "requiredLevel": 57,
+  "armor": 96
  },
  "13340": {
   "id": 13340,
@@ -6391,20 +6397,33 @@
   "id": 18469,
   "name": {
    "en": "Royal Seal of Eldre'Thalas",
-   "fr": "Royal Seal of Eldre'Thalas"
+   "fr": "Sceau royal d'Eldre'Thalas"
   },
   "quality": "RARE",
   "inventoryType": "TRINKET",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
   "itemLevel": 62,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg"
+  "stats": {
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 22,
+   "NATURE_RESISTANCE": 15
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
+  "classes": [
+   5
+  ],
+  "uniqueEquipped": true,
+  "spells": [
+   {
+    "en": "Equip: Increases Spirit by 16 in Cavernous or Underground areas.",
+    "fr": "Equipé : Augmente l’Esprit de 16 dans les zones caverneuses ou souterraines."
+   }
+  ]
  },
  "18470": {
   "id": 18470,
@@ -11803,20 +11822,29 @@
   "id": 226957,
   "name": {
    "en": "Virtuous Cowl",
-   "fr": "Virtuous Cowl"
+   "fr": "Capuche vertueuse"
   },
   "quality": "EPIC",
   "inventoryType": "HEAD",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg"
+  "stats": {
+   "INTELLECT": 18,
+   "STAMINA": 15,
+   "CRIT_RATING": 14,
+   "SPELL_POWER": 26,
+   "SPIRIT": 12
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg",
+  "armor": 75,
+  "classes": [
+   5
+  ]
  },
  "226958": {
   "id": 226958,
@@ -11871,6 +11899,33 @@
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "itemLevel": 60
+ },
+ "226960": {
+  "id": 226960,
+  "name": {
+   "en": "Virtuous Gown",
+   "fr": "Robe vertueuse"
+  },
+  "quality": "EPIC",
+  "inventoryType": "ROBE",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 18,
+   "STAMINA": 17,
+   "SPELL_POWER": 26,
+   "SPIRIT": 18
+  },
+  "armor": 93,
+  "classes": [
+   5
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132652.jpg"
  },
  "226969": {
   "id": 226969,
@@ -15718,31 +15773,6 @@
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg"
  },
- "274648": {
-  "id": 274648,
-  "name": {
-   "en": "The Desert Rose",
-   "fr": "La rose des sables"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "requiredLevel": 42,
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134128.jpg",
-  "spells": [
-   {
-    "en": "Equip: Increases mount speed by 7% in Desert areas.",
-    "fr": "Equipé : Augmente la vitesse de la monture de 7 % dans les zones de désert."
-   }
-  ]
- },
  "275630": {
   "id": 275630,
   "name": {
@@ -15936,20 +15966,25 @@
   "id": 275972,
   "name": {
    "en": "Tracker's Signet of Ferocity",
-   "fr": "Tracker's Signet of Ferocity"
+   "fr": "Chevalière de férocité de traque"
   },
   "quality": "RARE",
   "inventoryType": "FINGER",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
   "itemLevel": 68,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+  "stats": {
+   "STAMINA": 11,
+   "HIT_RATING": 10,
+   "ATTACK_POWER": 24
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg",
+  "requiredLevel": 60,
+  "limitCategory": "Unique-Equipped: Watcher's Ring (1)"
  },
  "275974": {
   "id": 275974,

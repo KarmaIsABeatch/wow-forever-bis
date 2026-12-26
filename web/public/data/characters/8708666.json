@@ -488,6 +488,15 @@
    "isBis": false
   },
   {
+   "itemId": 13314,
+   "slot": "chest",
+   "gain": 3.1,
+   "replaces": [
+    14136
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 22253,
    "slot": "weapons",
    "gain": 3,
@@ -731,6 +740,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T09:51:15.068Z",
+ "updatedAt": "2026-12-26T13:03:04.716Z",
  "stale": false
 }
