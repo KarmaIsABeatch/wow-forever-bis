@@ -104,16 +104,16 @@
    "slot": "main_hand",
    "itemId": 13286,
    "enchant": {
-    "en": "Sharpened +8",
-    "fr": "Arme aiguisée +8"
+    "en": "Instant Poison VI (189 |4Charge:Charges;)",
+    "fr": "Poison instantané VI (189 |4charge:charges;)"
    }
   },
   {
    "slot": "off_hand",
    "itemId": 278447,
    "enchant": {
-    "en": "Sharpened +8",
-    "fr": "Arme aiguisée +8"
+    "en": "Deadly Poison IV (200 |4Charge:Charges;)",
+    "fr": "Poison mortel IV (200 |4charge:charges;)"
    }
   },
   {
@@ -876,6 +876,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T13:03:04.716Z",
+ "updatedAt": "2026-12-26T15:47:44.726Z",
  "stale": false
 }

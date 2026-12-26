@@ -338,6 +338,28 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133489.jpg"
  },
+ "9470": {
+  "id": 9470,
+  "name": {
+   "en": "Bad Mojo Mask",
+   "fr": "Masque du grand mojo"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 21,
+   "SPELL_DAMAGE_SHADOW": 20
+  },
+  "requiredLevel": 44,
+  "armor": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132482.jpg"
+ },
  "9533": {
   "id": 9533,
   "name": {
@@ -424,28 +446,6 @@
   },
   "requiredLevel": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg"
- },
- "10065": {
-  "id": 10065,
-  "name": {
-   "en": "Duskwoven Robe of Healing",
-   "fr": "Robe tissée de crépuscule de guérison"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "ROBE",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "SPELL_DAMAGE_DONE": 18,
-   "SPELL_HEALING_DONE": 53
-  },
-  "requiredLevel": 50,
-  "armor": 71,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132687.jpg"
  },
  "10136": {
   "id": 10136,
@@ -566,11 +566,11 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
  },
- "10224": {
-  "id": 10224,
+ "10249": {
+  "id": 10249,
   "name": {
-   "en": "Nightshade Cloak of Holy Wrath",
-   "fr": "Cape de la belladone de courroux sacré"
+   "en": "Master's Cloak of Arcane Wrath",
+   "fr": "Cape de maître de colère des arcanes"
   },
   "quality": "UNCOMMON",
   "inventoryType": "CLOAK",
@@ -581,11 +581,12 @@
    "fr": "Tissu"
   },
   "stats": {
-   "SPELL_DAMAGE_HOLY": 20
+   "SPELL_DAMAGE_ARCANE": 21
   },
-  "requiredLevel": 52,
-  "armor": 37,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
+  "requiredLevel": 56,
+  "armor": 39,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
  },
  "10281": {
   "id": 10281,
@@ -1300,6 +1301,30 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
   "itemLevel": 60
+ },
+ "11929": {
+  "id": 11929,
+  "name": {
+   "en": "Haunting Specter Leggings",
+   "fr": "Jambières du spectre frappeur"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "SPIRIT": 26,
+   "SPELL_DAMAGE_SHADOW": 11
+  },
+  "requiredLevel": 52,
+  "armor": 71,
+  "itemLevel": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
  },
  "11991": {
   "id": 11991,
@@ -3537,6 +3562,29 @@
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132650.jpg"
  },
+ "14107": {
+  "id": 14107,
+  "name": {
+   "en": "Felcloth Pants",
+   "fr": "Pantalon en gangrétoffe"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "SPELL_DAMAGE_SHADOW": 26
+  },
+  "requiredLevel": 50,
+  "armor": 62,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
+ },
  "14111": {
   "id": 14111,
   "name": {
@@ -4237,6 +4285,34 @@
   "armor": 142,
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg"
+ },
+ "15291": {
+  "id": 15291,
+  "name": {
+   "en": "Harpy Needler of the Bandit",
+   "fr": "Arc foudroyant de brigandage"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "RANGED",
+  "itemClass": 2,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Bow",
+   "fr": "Arc"
+  },
+  "stats": {
+   "AGILITY": 2,
+   "STAMINA": 5,
+   "ATTACK_POWER": 6
+  },
+  "requiredLevel": 46,
+  "weapon": {
+   "min": 44,
+   "max": 84,
+   "speed": 2.7,
+   "dps": 23.7
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg"
  },
  "15411": {
   "id": 15411,
@@ -6944,6 +7020,30 @@
   "armor": 55,
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
+ },
+ "18696": {
+  "id": 18696,
+  "name": {
+   "en": "Intricately Runed Shield",
+   "fr": "Bouclier aux runes complexes"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_POWER": 6,
+   "BLOCK_VALUE": 23
+  },
+  "requiredLevel": 57,
+  "armor": 2121,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "18716": {
   "id": 18716,
@@ -13897,6 +13997,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133382.jpg"
  },
+ "260308": {
+  "id": 260308,
+  "name": {
+   "en": "Hyjal Postal Clasp",
+   "fr": "Fermoir de la poste d’Hyjal"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "FROST_RESISTANCE": 10,
+   "NATURE_RESISTANCE": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/959837.jpg",
+  "spells": [
+   {
+    "en": "Equip: Increases running and swimming speed by 5%.",
+    "fr": "Equipé : Augmente les vitesses de course et de nage de 5 %."
+   }
+  ]
+ },
  "263411": {
   "id": 263411,
   "name": {
@@ -13950,28 +14076,6 @@
     }
    }
   ]
- },
- "270099": {
-  "id": 270099,
-  "name": {
-   "en": "Magister Cowl",
-   "fr": "Capuche de magistère"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "MANA_REGENERATION": 8,
-   "SPELL_POWER": 18
-  },
-  "armor": 57,
-  "itemLevel": 49,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg"
  },
  "270112": {
   "id": 270112,
@@ -15721,33 +15825,6 @@
   "armor": 52,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg"
  },
- "274604": {
-  "id": 274604,
-  "name": {
-   "en": "Frosty Blunderbuss",
-   "fr": "Tromblon glacial"
-  },
-  "quality": "RARE",
-  "inventoryType": "RANGEDRIGHT",
-  "itemClass": 2,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Gun",
-   "fr": "Arme à feu"
-  },
-  "stats": {
-   "STAMINA": 4,
-   "ATTACK_POWER": 10
-  },
-  "requiredLevel": 35,
-  "weapon": {
-   "min": 41,
-   "max": 78,
-   "speed": 2.8,
-   "dps": 21.2
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135612.jpg"
- },
  "274605": {
   "id": 274605,
   "name": {
@@ -15772,6 +15849,40 @@
   "armor": 33,
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg"
+ },
+ "274647": {
+  "id": 274647,
+  "name": {
+   "en": "Farraki Kris",
+   "fr": "Kriss farraki"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dague"
+  },
+  "stats": {
+   "SPELL_PENETRATION": 2
+  },
+  "requiredLevel": 42,
+  "weapon": {
+   "min": 23,
+   "max": 44,
+   "speed": 1.6,
+   "dps": 20.9
+  },
+  "itemLevel": 47,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg",
+  "spellPowerUnknown": true,
+  "spells": [
+   {
+    "en": "Equip: Chance on harmful spell cast to afflict the target with a draining ritual, leeching 20 health every 2 sec for 6 sec.",
+    "fr": "Equipé : Un sort néfaste lancé confère une chance d’infliger un rituel de drain à la cible, ponctionnant 20 points de vie toutes les 2 s pendant 6 sec."
+   }
+  ]
  },
  "275630": {
   "id": 275630,
@@ -26515,29 +26626,6 @@
    }
   ]
  },
- "279831": {
-  "id": 279831,
-  "name": {
-   "en": "Fatebound Buckler",
-   "fr": "Targe de prédestination"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "AGILITY": 5,
-   "STRENGTH": 8,
-   "STAMINA": 9,
-   "BLOCK_VALUE": 12
-  },
-  "armor": 1898,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
- },
  "279833": {
   "id": 279833,
   "name": {
@@ -27077,6 +27165,40 @@
    {
     "type": "dungeon",
     "note": "Blackmaw Hold"
+   }
+  ]
+ },
+ "280068": {
+  "id": 280068,
+  "name": {
+   "en": "Bloody Claws of Attack",
+   "fr": "Griffes d’attaque ensanglantées"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 13,
+  "subclassName": {
+   "en": "Fist Weapon",
+   "fr": "Arme de pugilat"
+  },
+  "stats": {
+   "CRIT_RATING": 7,
+   "ATTACK_POWER": 8
+  },
+  "requiredLevel": 56,
+  "weapon": {
+   "min": 73,
+   "max": 136,
+   "speed": 2.6,
+   "dps": 40.2
+  },
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
+  "spells": [
+   {
+    "en": "Equip: Increased Fist Weapons +1.",
+    "fr": "Equipé : Armes de pugilat augmentées +1."
    }
   ]
  },
