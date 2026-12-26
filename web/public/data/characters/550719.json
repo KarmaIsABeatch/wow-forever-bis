@@ -114,7 +114,7 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 17774
+   "itemId": 11122
   },
   {
    "slot": "trinket_2",
@@ -241,7 +241,7 @@
    "curated": true
   }
  ],
- "ilvl": 61.9,
+ "ilvl": 62.1,
  "wishlist": [
   {
    "itemId": 280939,
@@ -293,7 +293,7 @@
    "slot": "trinket",
    "gain": 3.2,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": true
   },
@@ -644,7 +644,7 @@
    "slot": "trinket",
    "gain": 1.9,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": false
   },
@@ -662,7 +662,7 @@
    "slot": "trinket",
    "gain": 1.9,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": false
   },
@@ -887,7 +887,7 @@
    "slot": "trinket",
    "gain": 1.2,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": false
   },
@@ -905,7 +905,7 @@
    "slot": "trinket",
    "gain": 1.1,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": false
   },
@@ -923,7 +923,7 @@
    "slot": "trinket",
    "gain": 1,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": false
   },
@@ -932,7 +932,7 @@
    "slot": "trinket",
    "gain": 1,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": false
   },
@@ -968,7 +968,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": false
   },
@@ -977,7 +977,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    17774
+    11122
    ],
    "isBis": false
   },
@@ -1108,6 +1108,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T21:50:02.100Z",
+ "updatedAt": "2026-12-26T01:19:37.948Z",
  "stale": false
 }

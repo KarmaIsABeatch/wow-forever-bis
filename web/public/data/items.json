@@ -5347,31 +5347,6 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg"
  },
- "17774": {
-  "id": 17774,
-  "name": {
-   "en": "Mark of the Chosen",
-   "fr": "Marque de l'Elu"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
-  "itemLevel": 48,
-  "spells": [
-   {
-    "en": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
-    "fr": "Equipé : Confère 2 % de chances lorsque vous vous faites toucher en combat d’augmenter le score de toutes vos caractéristiques de 21 pendant 1 min."
-   }
-  ]
- },
  "17904": {
   "id": 17904,
   "name": {
@@ -15512,6 +15487,31 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135612.jpg"
  },
+ "274648": {
+  "id": 274648,
+  "name": {
+   "en": "The Desert Rose",
+   "fr": "La rose des sables"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "requiredLevel": 42,
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134128.jpg",
+  "spells": [
+   {
+    "en": "Equip: Increases mount speed by 7% in Desert areas.",
+    "fr": "Equipé : Augmente la vitesse de la monture de 7 % dans les zones de désert."
+   }
+  ]
+ },
  "274998": {
   "id": 274998,
   "name": {
@@ -15566,29 +15566,6 @@
     "fr": "Equipé : Un sort néfaste lancé confère une chance de réduire la puissance d’attaque de la cible de 60 pendant 30 sec.\r\n"
    }
   ]
- },
- "275685": {
-  "id": 275685,
-  "name": {
-   "en": "Stormwind Intelligence Seal",
-   "fr": "Sceau du Service de Renseignement de Hurlevent"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "INTELLECT": 8,
-   "AGILITY": 9,
-   "SPELL_DAMAGE_DONE": 4,
-   "SPELL_HEALING_DONE": 11
-  },
-  "itemLevel": 59,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133368.jpg"
  },
  "275711": {
   "id": 275711,
@@ -15703,54 +15680,6 @@
   },
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg"
- },
- "275831": {
-  "id": 275831,
-  "name": {
-   "en": "Highfeather Bangle",
-   "fr": "Bracelet hauteplume"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "INTELLECT": 5,
-   "AGILITY": 12
-  },
-  "itemLevel": 58,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133365.jpg"
- },
- "275837": {
-  "id": 275837,
-  "name": {
-   "en": "Felflick's Fire Flicker",
-   "fr": "Allumette de Gangrechique"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "RANGEDRIGHT",
-  "itemClass": 2,
-  "itemSubclass": 19,
-  "subclassName": {
-   "en": "Wand",
-   "fr": "Baguette"
-  },
-  "itemLevel": 58,
-  "stats": {
-   "SPELL_POWER": 8,
-   "SPELL_PENETRATION": 1
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135473.jpg",
-  "weapon": {
-   "min": 86,
-   "max": 160,
-   "speed": 2.4,
-   "dps": 51.2
-  }
  },
  "275970": {
   "id": 275970,
@@ -23913,7 +23842,7 @@
   "id": 278930,
   "name": {
    "en": "Stillwater Striders",
-   "fr": "Stillwater Striders"
+   "fr": "Cuissardes d’eau-plate"
   },
   "quality": "EPIC",
   "inventoryType": "FEET",
@@ -23921,17 +23850,28 @@
   "itemSubclass": 2,
   "subclassName": {
    "en": "Leather",
-   "fr": "Leather"
+   "fr": "Cuir"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "AGILITY": 26,
+   "STAMINA": 16,
+   "CRIT_RATING": 10
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132569.jpg",
   "itemLevel": 68,
+  "requiredLevel": 60,
+  "armor": 141,
   "sources": [
    {
     "type": "raid",
     "raid": "barrow-deeps",
     "boss": "well-of-sorrow"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled while in or on Water.",
+    "fr": "Equipé : Augmente vos chances de coup critique de 1,0 %. Cet effet est doublé dans l’eau ou sur l’eau."
    }
   ]
  },
@@ -26468,6 +26408,30 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg"
+ },
+ "280011": {
+  "id": 280011,
+  "name": {
+   "en": "Deeproar Cord",
+   "fr": "Corde cri-puissant"
+  },
+  "quality": "RARE",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "CRIT_RATING": 14,
+   "SPIRIT": 14
+  },
+  "requiredLevel": 58,
+  "armor": 50,
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
  },
  "280012": {
   "id": 280012,

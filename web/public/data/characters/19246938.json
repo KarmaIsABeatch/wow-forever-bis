@@ -105,7 +105,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 13209
+   "itemId": 260205
   },
   {
    "slot": "back",
@@ -113,19 +113,11 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278555,
-   "enchant": {
-    "en": "Instant Poison VI (237 |4Charge:Charges;)",
-    "fr": "Poison instantané VI (237 |4charge:charges;)"
-   }
+   "itemId": 278555
   },
   {
    "slot": "off_hand",
-   "itemId": 280012,
-   "enchant": {
-    "en": "Deadly Poison IV (234 |4Charge:Charges;)",
-    "fr": "Poison mortel IV (234 |4charge:charges;)"
-   }
+   "itemId": 280012
   },
   {
    "slot": "ranged",
@@ -236,7 +228,7 @@
    "curated": true
   }
  ],
- "ilvl": 62.2,
+ "ilvl": 61.8,
  "wishlist": [
   {
    "itemId": 18202,
@@ -671,6 +663,15 @@
    "isBis": false
   },
   {
+   "itemId": 278930,
+   "slot": "feet",
+   "gain": 1.4,
+   "replaces": [
+    16711
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278311,
    "slot": "finger",
    "gain": 1.3,
@@ -941,6 +942,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T21:50:02.100Z",
+ "updatedAt": "2026-12-26T01:19:37.948Z",
  "stale": false
 }

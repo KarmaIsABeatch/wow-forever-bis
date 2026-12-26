@@ -49,9 +49,9 @@
   },
   {
    "group": "DEFENSE",
-   "value": 367,
+   "value": 364,
    "cap": 440,
-   "gear": 67,
+   "gear": 64,
    "talent": 0
   }
  ],
@@ -96,10 +96,10 @@
   },
   {
    "slot": "feet",
-   "itemId": 226803,
+   "itemId": 278930,
    "enchant": {
-    "en": "Enchanted: Minor Speed Increase",
-    "fr": "Enchanté : Augmentation mineure de vitesse"
+    "en": "Enchanted: Speed Increase",
+    "fr": "Enchanté : Vitesse augmentée"
    }
   },
   {
@@ -253,12 +253,12 @@
    "curated": true
   }
  ],
- "ilvl": 62.6,
+ "ilvl": 63.1,
  "wishlist": [
   {
    "itemId": 278228,
    "slot": "weapons",
-   "gain": 8.1,
+   "gain": 8,
    "replaces": [
     278991
    ],
@@ -297,15 +297,6 @@
    "gain": 0.9,
    "replaces": [
     226802
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 280990,
-   "slot": "feet",
-   "gain": 0.8,
-   "replaces": [
-    226803
    ],
    "isBis": true
   },
@@ -391,9 +382,18 @@
    "isBis": true
   },
   {
+   "itemId": 280990,
+   "slot": "feet",
+   "gain": -0.1,
+   "replaces": [
+    278930
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278614,
    "slot": "weapons",
-   "gain": 7.7,
+   "gain": 7.6,
    "replaces": [
     278991
    ],
@@ -402,7 +402,7 @@
   {
    "itemId": 278477,
    "slot": "weapons",
-   "gain": 7.5,
+   "gain": 7.4,
    "replaces": [
     278991
    ],
@@ -589,15 +589,6 @@
    "isBis": false
   },
   {
-   "itemId": 278480,
-   "slot": "feet",
-   "gain": 1.2,
-   "replaces": [
-    226803
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278550,
    "slot": "back",
    "gain": 1.2,
@@ -661,20 +652,20 @@
    "isBis": false
   },
   {
-   "itemId": 272408,
-   "slot": "finger",
-   "gain": 1.1,
-   "replaces": [
-    13373
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278933,
    "slot": "neck",
    "gain": 1,
    "replaces": [
     13177
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272408,
+   "slot": "finger",
+   "gain": 1,
+   "replaces": [
+    13373
    ],
    "isBis": false
   },
@@ -859,6 +850,15 @@
    "isBis": false
   },
   {
+   "itemId": 278480,
+   "slot": "feet",
+   "gain": 0.3,
+   "replaces": [
+    278930
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278248,
    "slot": "legs",
    "gain": 0.3,
@@ -922,15 +922,6 @@
    "isBis": false
   },
   {
-   "itemId": 280996,
-   "slot": "feet",
-   "gain": 0.1,
-   "replaces": [
-    226803
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 272414,
    "slot": "back",
    "gain": 0.1,
@@ -958,6 +949,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T21:50:02.100Z",
+ "updatedAt": "2026-12-26T01:19:37.948Z",
  "stale": false
 }

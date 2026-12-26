@@ -503,6 +503,15 @@
    "isBis": false
   },
   {
+   "itemId": 278930,
+   "slot": "feet",
+   "gain": 0.9,
+   "replaces": [
+    226831
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278480,
    "slot": "feet",
    "gain": 0.8,
@@ -719,6 +728,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-25T21:50:02.100Z",
+ "updatedAt": "2026-12-26T01:19:37.948Z",
  "stale": false
 }
