@@ -94,39 +94,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
- "1168": {
-  "id": 1168,
-  "name": {
-   "en": "Skullflame Shield",
-   "fr": "Bouclier flamboyant"
-  },
-  "quality": "EPIC",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "FIRE_RESISTANCE": 10,
-   "SHADOW_RESISTANCE": 10
-  },
-  "requiredLevel": 54,
-  "armor": 2256,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134947.jpg",
-  "itemLevel": 59,
-  "spells": [
-   {
-    "en": "Equip: When struck in melee combat, has a 3% chance of stealing 270 life from target enemy.",
-    "fr": "Equipé : Lorsqu’un coup vous touche en combat en mêlée, vous avez 3 % de chances de voler 270 points de vie à la cible adverse."
-   },
-   {
-    "en": "Equip: When struck in combat has a 2% chance of dealing 90 to 140 Fire damage to all targets around you.",
-    "fr": "Equipé : Lorsqu’un coup vous touche en combat, vous avez 2 % de chances d’infliger 90 à 140 points de dégâts de feu à toutes les cibles qui vous entourent."
-   }
-  ]
- },
  "1443": {
   "id": 1443,
   "name": {
@@ -1413,28 +1380,6 @@
   "requiredLevel": 49,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
  },
- "12082": {
-  "id": 12082,
-  "name": {
-   "en": "Wyrmhide Spaulders",
-   "fr": "Spallières en peau de wyrm"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "HIT_RATING": 15,
-   "ATTACK_POWER": 12,
-   "BONUS_STAT_ATTACK_POWER_VS_DRAGONKIN": 18
-  },
-  "armor": 113,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135047.jpg"
- },
  "12103": {
   "id": 12103,
   "name": {
@@ -2126,32 +2071,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
  },
- "12960": {
-  "id": 12960,
-  "name": {
-   "en": "Tribal War Feathers of Fire Resistance",
-   "fr": "Coiffure de plumes tribale de résistance au feu"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "INTELLECT": 15,
-   "STAMINA": 12,
-   "SPELL_DAMAGE_DONE": 11,
-   "SPELL_HEALING_DONE": 33,
-   "FIRE_RESISTANCE": 15
-  },
-  "requiredLevel": 55,
-  "armor": 137,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
-  "itemLevel": 60
- },
  "12965": {
   "id": 12965,
   "name": {
@@ -2716,33 +2635,6 @@
    {
     "en": "Use: Remove 1 Disarm effect from target ally. (8 Min Cooldown)",
     "fr": "Utiliser : Dissipe 1 effet de désarmement de la cible alliée. (8 min de recharge.)"
-   }
-  ]
- },
- "13243": {
-  "id": 13243,
-  "name": {
-   "en": "Argent Defender",
-   "fr": "Défenseur de l'Aube d'argent"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 11
-  },
-  "armor": 2121,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134951.jpg",
-  "itemLevel": 62,
-  "spells": [
-   {
-    "en": "Equip: Has a chance when struck in combat to increase your chance to block by 18% for 10 sec. Undead that strike you are 2 times as likely to activate this effect.",
-    "fr": "Equipé : Un coup qui vous touche en combat a des chances d’augmenter vos chances de bloquer de 18 % pendant 10 sec. Cet effet a 2 fois plus de chances de s’activer lorsqu’un personnage mort-vivant vous touche."
    }
   ]
  },
@@ -6141,6 +6033,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132489.jpg",
   "itemLevel": 61,
+  "spells": [
+   {
+    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
+    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -6148,12 +6046,6 @@
      "en": "Dire Maul West, Magister Kalendris",
      "fr": "Hache-tripes ouest, Magistère Kalendris"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
-    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
    }
   ]
  },
@@ -7098,30 +6990,6 @@
   "armor": 55,
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
- },
- "18696": {
-  "id": 18696,
-  "name": {
-   "en": "Intricately Runed Shield",
-   "fr": "Bouclier aux runes complexes"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 8,
-   "SPELL_POWER": 6,
-   "BLOCK_VALUE": 23
-  },
-  "requiredLevel": 57,
-  "armor": 2121,
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "18716": {
   "id": 18716,
@@ -9119,30 +8987,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
- "22336": {
-  "id": 22336,
-  "name": {
-   "en": "Draconian Aegis of the Legion",
-   "fr": "Egide draconien de la légion"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "itemLevel": 63,
-  "stats": {
-   "STAMINA": 7,
-   "SPELL_POWER": 18,
-   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
-  "requiredLevel": 58,
-  "armor": 2153
- },
  "22339": {
   "id": 22339,
   "name": {
@@ -9443,6 +9287,32 @@
    "dps": 63.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
+  "itemLevel": 63
+ },
+ "22409": {
+  "id": 22409,
+  "name": {
+   "en": "Tunic of the Crescent Moon",
+   "fr": "Tunique du croissant de lune"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "STAMINA": 14,
+   "CRIT_RATING": 14,
+   "SPELL_POWER": 15,
+   "SPIRIT": 11
+  },
+  "requiredLevel": 58,
+  "armor": 176,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
   "itemLevel": 63
  },
  "22411": {
@@ -13961,30 +13831,6 @@
   "itemLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
  },
- "254121": {
-  "id": 254121,
-  "name": {
-   "en": "Earthenweave Vest",
-   "fr": "Gilet en tisse-terrestre"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "SPELL_DAMAGE_DONE": 14,
-   "SPELL_HEALING_DONE": 40,
-   "SPIRIT": 17
-  },
-  "requiredLevel": 54,
-  "armor": 76,
-  "itemLevel": 59,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132661.jpg"
- },
  "254123": {
   "id": 254123,
   "name": {
@@ -14863,16 +14709,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/463485.jpg",
-  "spells": [
-   {
-    "en": "Equip: Increases the duration of your Insect Swarm ability by 2 sec.",
-    "fr": "Equipé : Augmente la durée de votre technique Essaim d’insectes de 2 s."
-   }
-  ],
   "sources": [
    {
     "type": "vendor",
     "note": "Pix Xizzix, 125 Tarnished Undermine Real"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: Increases the duration of your Insect Swarm ability by 2 sec.",
+    "fr": "Equipé : Augmente la durée de votre technique Essaim d’insectes de 2 s."
    }
   ]
  },
@@ -31093,28 +30939,6 @@
     "boss": "ravus-and-darlissa"
    }
   ]
- },
- "281637": {
-  "id": 281637,
-  "name": {
-   "en": "Antique Bulwark",
-   "fr": "Rempart antique"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 13,
-   "DEFENSE_SKILL_RATING": 8
-  },
-  "armor": 1994,
-  "itemLevel": 58,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "284715": {
   "id": 284715,

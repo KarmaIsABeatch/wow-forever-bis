@@ -113,11 +113,19 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278555
+   "itemId": 278555,
+   "enchant": {
+    "en": "Instant Poison VI (250 |4Charge:Charges;)",
+    "fr": "Poison instantané VI (250 |4charge:charges;)"
+   }
   },
   {
    "slot": "off_hand",
-   "itemId": 280012
+   "itemId": 280012,
+   "enchant": {
+    "en": "Deadly Poison IV (191 |4Charge:Charges;)",
+    "fr": "Poison mortel IV (191 |4charge:charges;)"
+   }
   },
   {
    "slot": "ranged",
@@ -951,6 +959,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-26T21:47:58.071Z",
+ "updatedAt": "2026-12-27T01:18:59.627Z",
  "stale": false
 }
