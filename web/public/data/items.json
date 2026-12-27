@@ -363,28 +363,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133489.jpg"
  },
- "9470": {
-  "id": 9470,
-  "name": {
-   "en": "Bad Mojo Mask",
-   "fr": "Masque du grand mojo"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 21,
-   "SPELL_DAMAGE_SHADOW": 20
-  },
-  "requiredLevel": 44,
-  "armor": 57,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132482.jpg"
- },
  "9533": {
   "id": 9533,
   "name": {
@@ -472,6 +450,28 @@
   "requiredLevel": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
   "itemLevel": 50
+ },
+ "10065": {
+  "id": 10065,
+  "name": {
+   "en": "Duskwoven Robe of Healing",
+   "fr": "Robe tissée de crépuscule de guérison"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "ROBE",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "SPELL_DAMAGE_DONE": 18,
+   "SPELL_HEALING_DONE": 53
+  },
+  "requiredLevel": 50,
+  "armor": 71,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132687.jpg"
  },
  "10136": {
   "id": 10136,
@@ -591,28 +591,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
- },
- "10249": {
-  "id": 10249,
-  "name": {
-   "en": "Master's Cloak of Arcane Wrath",
-   "fr": "Cape de maître de colère des arcanes"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "SPELL_DAMAGE_ARCANE": 21
-  },
-  "requiredLevel": 56,
-  "armor": 39,
-  "itemLevel": 61,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
  },
  "10256": {
   "id": 10256,
@@ -1323,30 +1301,6 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
   "itemLevel": 60
- },
- "11929": {
-  "id": 11929,
-  "name": {
-   "en": "Haunting Specter Leggings",
-   "fr": "Jambières du spectre frappeur"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "SPIRIT": 26,
-   "SPELL_DAMAGE_SHADOW": 11
-  },
-  "requiredLevel": 52,
-  "armor": 71,
-  "itemLevel": 57,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
  },
  "11991": {
   "id": 11991,
@@ -3626,29 +3580,6 @@
   "armor": 79,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132650.jpg"
- },
- "14107": {
-  "id": 14107,
-  "name": {
-   "en": "Felcloth Pants",
-   "fr": "Pantalon en gangrétoffe"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "SPELL_DAMAGE_SHADOW": 26
-  },
-  "requiredLevel": 50,
-  "armor": 62,
-  "itemLevel": 55,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
  },
  "14111": {
   "id": 14111,
@@ -5933,40 +5864,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133290.jpg"
  },
- "18321": {
-  "id": 18321,
-  "name": {
-   "en": "Energetic Rod",
-   "fr": "Bâtonnet énergétique"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "stats": {
-   "INTELLECT": 5
-  },
-  "requiredLevel": 54,
-  "weapon": {
-   "min": 41,
-   "max": 78,
-   "speed": 2.3,
-   "dps": 25.9
-  },
-  "itemLevel": 59,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
-  "spellPowerUnknown": true,
-  "spells": [
-   {
-    "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
-    "fr": "Equipé : Un sort de dégâts réussi confère une chance de récupérer 48 points de mana."
-   }
-  ]
- },
  "18323": {
   "id": 18323,
   "name": {
@@ -7449,20 +7346,25 @@
   "id": 19049,
   "name": {
    "en": "Timbermaw Brawlers",
-   "fr": "Timbermaw Brawlers"
+   "fr": "Batailleurs grumegueules"
   },
   "quality": "RARE",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg"
+  "stats": {
+   "AGILITY": 14,
+   "STRENGTH": 21,
+   "STAMINA": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
+  "requiredLevel": 56,
+  "armor": 107
  },
  "19050": {
   "id": 19050,
@@ -8131,6 +8033,29 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133159.jpg"
+ },
+ "20219": {
+  "id": 20219,
+  "name": {
+   "en": "Tattered Hakkari Cape",
+   "fr": "Cape hakkari rapiécée"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STRENGTH": 11,
+   "STAMINA": 10,
+   "HEALTH_REGEN": 12
+  },
+  "armor": 42,
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133766.jpg"
  },
  "20369": {
   "id": 20369,
@@ -13917,6 +13842,30 @@
   "itemLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
  },
+ "254121": {
+  "id": 254121,
+  "name": {
+   "en": "Earthenweave Vest",
+   "fr": "Gilet en tisse-terrestre"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "SPELL_DAMAGE_DONE": 14,
+   "SPELL_HEALING_DONE": 40,
+   "SPIRIT": 17
+  },
+  "requiredLevel": 54,
+  "armor": 76,
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132661.jpg"
+ },
  "254123": {
   "id": 254123,
   "name": {
@@ -14027,32 +13976,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133382.jpg"
  },
- "260308": {
-  "id": 260308,
-  "name": {
-   "en": "Hyjal Postal Clasp",
-   "fr": "Fermoir de la poste d’Hyjal"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "FROST_RESISTANCE": 10,
-   "NATURE_RESISTANCE": 10
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/959837.jpg",
-  "spells": [
-   {
-    "en": "Equip: Increases running and swimming speed by 5%.",
-    "fr": "Equipé : Augmente les vitesses de course et de nage de 5 %."
-   }
-  ]
- },
  "263411": {
   "id": 263411,
   "name": {
@@ -14106,6 +14029,28 @@
     }
    }
   ]
+ },
+ "270099": {
+  "id": 270099,
+  "name": {
+   "en": "Magister Cowl",
+   "fr": "Capuche de magistère"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "MANA_REGENERATION": 8,
+   "SPELL_POWER": 18
+  },
+  "armor": 57,
+  "itemLevel": 49,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg"
  },
  "270112": {
   "id": 270112,
@@ -15880,40 +15825,6 @@
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg"
  },
- "274647": {
-  "id": 274647,
-  "name": {
-   "en": "Farraki Kris",
-   "fr": "Kriss farraki"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "stats": {
-   "SPELL_PENETRATION": 2
-  },
-  "requiredLevel": 42,
-  "weapon": {
-   "min": 23,
-   "max": 44,
-   "speed": 1.6,
-   "dps": 20.9
-  },
-  "itemLevel": 47,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg",
-  "spellPowerUnknown": true,
-  "spells": [
-   {
-    "en": "Equip: Chance on harmful spell cast to afflict the target with a draining ritual, leeching 20 health every 2 sec for 6 sec.",
-    "fr": "Equipé : Un sort néfaste lancé confère une chance d’infliger un rituel de drain à la cible, ponctionnant 20 points de vie toutes les 2 s pendant 6 sec."
-   }
-  ]
- },
  "275630": {
   "id": 275630,
   "name": {
@@ -16682,28 +16593,6 @@
   },
   "itemLevel": 38,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
- },
- "276901": {
-  "id": 276901,
-  "name": {
-   "en": "Uncle's Heroism",
-   "fr": "Héroïsme avunculaire"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STRENGTH": 10,
-   "SPIRIT": 6
-  },
-  "armor": 35,
-  "itemLevel": 54,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
  },
  "277254": {
   "id": 277254,

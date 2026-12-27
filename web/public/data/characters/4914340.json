@@ -134,7 +134,11 @@
   },
   {
    "slot": "back",
-   "itemId": 280045
+   "itemId": 280045,
+   "enchant": {
+    "en": "Enchanted: Agility +3",
+    "fr": "Enchanté : Agilité +3"
+   }
   },
   {
    "slot": "main_hand",
@@ -709,6 +713,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T13:06:12.932Z",
+ "updatedAt": "2026-12-27T15:47:58.067Z",
  "stale": false
 }
