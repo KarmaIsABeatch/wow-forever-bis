@@ -1076,6 +1076,15 @@
    "isBis": false
   },
   {
+   "itemId": 226863,
+   "slot": "wrist",
+   "gain": 0.1,
+   "replaces": [
+    272790
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278208,
    "slot": "trinket",
    "gain": 0.1,
@@ -1103,6 +1112,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T07:15:03.248Z",
+ "updatedAt": "2026-12-27T09:53:56.374Z",
  "stale": false
 }

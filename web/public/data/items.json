@@ -94,6 +94,39 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
+ "1168": {
+  "id": 1168,
+  "name": {
+   "en": "Skullflame Shield",
+   "fr": "Bouclier flamboyant"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "FIRE_RESISTANCE": 10,
+   "SHADOW_RESISTANCE": 10
+  },
+  "requiredLevel": 54,
+  "armor": 2256,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134947.jpg",
+  "itemLevel": 59,
+  "spells": [
+   {
+    "en": "Equip: When struck in melee combat, has a 3% chance of stealing 270 life from target enemy.",
+    "fr": "Equipé : Lorsqu’un coup vous touche en combat en mêlée, vous avez 3 % de chances de voler 270 points de vie à la cible adverse."
+   },
+   {
+    "en": "Equip: When struck in combat has a 2% chance of dealing 90 to 140 Fire damage to all targets around you.",
+    "fr": "Equipé : Lorsqu’un coup vous touche en combat, vous avez 2 % de chances d’infliger 90 à 140 points de dégâts de feu à toutes les cibles qui vous entourent."
+   }
+  ]
+ },
  "1443": {
   "id": 1443,
   "name": {
@@ -2485,6 +2518,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133771.jpg",
   "itemLevel": 60
  },
+ "13205": {
+  "id": 13205,
+  "name": {
+   "en": "Rhombeard Protector",
+   "fr": "Protecteur de Rhombeard"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "INTELLECT": 14,
+   "SPELL_POWER": 12,
+   "SPIRIT": 7
+  },
+  "requiredLevel": 56,
+  "armor": 2089,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg",
+  "itemLevel": 61
+ },
  "13206": {
   "id": 13206,
   "name": {
@@ -2635,6 +2692,33 @@
    {
     "en": "Use: Remove 1 Disarm effect from target ally. (8 Min Cooldown)",
     "fr": "Utiliser : Dissipe 1 effet de désarmement de la cible alliée. (8 min de recharge.)"
+   }
+  ]
+ },
+ "13243": {
+  "id": 13243,
+  "name": {
+   "en": "Argent Defender",
+   "fr": "Défenseur de l'Aube d'argent"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 11
+  },
+  "armor": 2121,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134951.jpg",
+  "itemLevel": 62,
+  "spells": [
+   {
+    "en": "Equip: Has a chance when struck in combat to increase your chance to block by 18% for 10 sec. Undead that strike you are 2 times as likely to activate this effect.",
+    "fr": "Equipé : Un coup qui vous touche en combat a des chances d’augmenter vos chances de bloquer de 18 % pendant 10 sec. Cet effet a 2 fois plus de chances de s’activer lorsqu’un personnage mort-vivant vous touche."
    }
   ]
  },
@@ -5178,32 +5262,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
   "itemLevel": 59
  },
- "16735": {
-  "id": 16735,
-  "name": {
-   "en": "Bracers of Valor",
-   "fr": "Brassards de vaillance"
-  },
-  "quality": "RARE",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "AGILITY": 3,
-   "STRENGTH": 7,
-   "STAMINA": 14,
-   "DEFENSE_SKILL_RATING": 2,
-   "SPIRIT": 2
-  },
-  "requiredLevel": 52,
-  "armor": 261,
-  "itemLevel": 57,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
- },
  "16737": {
   "id": 16737,
   "name": {
@@ -6182,37 +6240,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg"
  },
- "18396": {
-  "id": 18396,
-  "name": {
-   "en": "Mind Carver",
-   "fr": "Découpe-esprit"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 7,
-  "subclassName": {
-   "en": "Sword",
-   "fr": "Epée"
-  },
-  "stats": {},
-  "requiredLevel": 57,
-  "weapon": {
-   "min": 38,
-   "max": 71,
-   "speed": 2,
-   "dps": 27.3
-  },
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135658.jpg",
-  "spells": [
-   {
-    "en": "Equip: Chance on landing a damaging spell to assault the target's mind, increasing the casting time of all spells by 10% for 30 sec. Stacks up to 5 times.",
-    "fr": "Equipé : Un sort de dégâts réussi confère une chance d’agresser l’esprit de la cible, ce qui augmente le temps d’incantation de tous les sorts de 10 % pendant 30 sec. Cumulable jusqu’à 5 fois."
-   }
-  ]
- },
  "18404": {
   "id": 18404,
   "name": {
@@ -6990,6 +7017,30 @@
   "armor": 55,
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
+ },
+ "18696": {
+  "id": 18696,
+  "name": {
+   "en": "Intricately Runed Shield",
+   "fr": "Bouclier aux runes complexes"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_POWER": 6,
+   "BLOCK_VALUE": 23
+  },
+  "requiredLevel": 57,
+  "armor": 2121,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "18716": {
   "id": 18716,
@@ -8987,6 +9038,30 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
+ "22336": {
+  "id": 22336,
+  "name": {
+   "en": "Draconian Aegis of the Legion",
+   "fr": "Egide draconien de la légion"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "itemLevel": 63,
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_POWER": 18,
+   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+  "requiredLevel": 58,
+  "armor": 2153
+ },
  "22339": {
   "id": 22339,
   "name": {
@@ -10820,6 +10895,33 @@
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
   "itemLevel": 60
+ },
+ "226863": {
+  "id": 226863,
+  "name": {
+   "en": "Bracers of Heroism",
+   "fr": "Brassards d’héroïsme"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "itemLevel": 65,
+  "stats": {
+   "AGILITY": 5,
+   "STRENGTH": 11,
+   "STAMINA": 14,
+   "HEALTH_REGEN": 6
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
+  "armor": 296,
+  "classes": [
+   1
+  ]
  },
  "226865": {
   "id": 226865,
@@ -16426,30 +16528,6 @@
     "fr": "Chances quand vous touchez : Châtie une cible et lui inflige 105 points de dégâts du sacré. Inflige 2 fois plus de dégâts aux cibles mortes-vivantes."
    }
   ]
- },
- "276456": {
-  "id": 276456,
-  "name": {
-   "en": "Plague Defiled Buckler",
-   "fr": "Targe profanée de peste"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 8,
-   "SPELL_POWER": 13,
-   "NATURE_RESISTANCE": 10
-  },
-  "requiredLevel": 55,
-  "armor": 2057,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134955.jpg"
  },
  "276632": {
   "id": 276632,
@@ -30997,6 +31075,28 @@
     "boss": "ravus-and-darlissa"
    }
   ]
+ },
+ "281637": {
+  "id": 281637,
+  "name": {
+   "en": "Antique Bulwark",
+   "fr": "Rempart antique"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 13,
+   "DEFENSE_SKILL_RATING": 8
+  },
+  "armor": 1994,
+  "itemLevel": 58,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "286428": {
   "id": 286428,
