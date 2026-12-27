@@ -94,39 +94,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
- "1168": {
-  "id": 1168,
-  "name": {
-   "en": "Skullflame Shield",
-   "fr": "Bouclier flamboyant"
-  },
-  "quality": "EPIC",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "FIRE_RESISTANCE": 10,
-   "SHADOW_RESISTANCE": 10
-  },
-  "requiredLevel": 54,
-  "armor": 2256,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134947.jpg",
-  "itemLevel": 59,
-  "spells": [
-   {
-    "en": "Equip: When struck in melee combat, has a 3% chance of stealing 270 life from target enemy.",
-    "fr": "Equipé : Lorsqu’un coup vous touche en combat en mêlée, vous avez 3 % de chances de voler 270 points de vie à la cible adverse."
-   },
-   {
-    "en": "Equip: When struck in combat has a 2% chance of dealing 90 to 140 Fire damage to all targets around you.",
-    "fr": "Equipé : Lorsqu’un coup vous touche en combat, vous avez 2 % de chances d’infliger 90 à 140 points de dégâts de feu à toutes les cibles qui vous entourent."
-   }
-  ]
- },
  "1443": {
   "id": 1443,
   "name": {
@@ -302,6 +269,29 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133146.jpg"
+ },
+ "4239": {
+  "id": 4239,
+  "name": {
+   "en": "Embossed Leather Gloves",
+   "fr": "Gants en cuir estampé"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 1,
+   "STAMINA": 1
+  },
+  "requiredLevel": 8,
+  "armor": 41,
+  "itemLevel": 13,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
  },
  "6256": {
   "id": 6256,
@@ -1838,20 +1828,30 @@
   "id": 12709,
   "name": {
    "en": "Pip's Skinner",
-   "fr": "Pip's Skinner"
+   "fr": "Dépeceuse de Pépin"
   },
   "quality": "RARE",
-  "inventoryType": "WEAPON",
+  "inventoryType": "WEAPONMAINHAND",
   "itemClass": 2,
-  "itemSubclass": 0,
+  "itemSubclass": 15,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Dagger",
+   "fr": "Dague"
   },
   "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg"
+  "stats": {
+   "ATTACK_POWER": 20,
+   "BONUS_STAT_SKINNING_SKILL": 10,
+   "BONUS_STAT_ATTACK_POWER_VS_BEAST": 30
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
+  "requiredLevel": 58,
+  "weapon": {
+   "min": 37,
+   "max": 70,
+   "speed": 1.3,
+   "dps": 41.2
+  }
  },
  "12846": {
   "id": 12846,
@@ -6409,6 +6409,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
   "itemLevel": 62,
+  "spells": [
+   {
+    "en": "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons.",
+    "fr": "Equipé : Augmente les soins et dégâts des sorts de 18 au maximum. Inflige 18 points de dégâts supplémentaires aux démons."
+   }
+  ],
   "sources": [
    {
     "type": "quest",
@@ -6416,12 +6422,6 @@
      "en": "Dire Maul, class book",
      "fr": "Hache-tripes, livre de classe"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons.",
-    "fr": "Equipé : Augmente les soins et dégâts des sorts de 18 au maximum. Inflige 18 points de dégâts supplémentaires aux démons."
    }
   ]
  },
@@ -17281,8 +17281,8 @@
   "itemLevel": 70,
   "spells": [
    {
-    "en": "Chance on hit: Strike your ranged target with a Storm Shot for 90 to 134 Nature damage.",
-    "fr": "Chances quand vous touchez : Frappe votre cible à distance avec un tir tempétueux infligeant 90 à 134 points de dégâts de nature."
+    "en": "Chance on hit: Strike your ranged target with a Storm Shot for 103 to 155 Nature damage.",
+    "fr": "Chances quand vous touchez : Frappe votre cible à distance avec un tir tempétueux infligeant 103 à 155 points de dégâts de nature."
    }
   ]
  },
@@ -22989,23 +22989,23 @@
   "id": 278553,
   "name": {
    "en": "Prestor's Stride",
-   "fr": "Prestor's Stride"
+   "fr": "Foulé de Prestor"
   },
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
   "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mailles"
   },
   "stats": {
-   "FIRE_RESISTANCE": 10,
+   "INTELLECT": 15,
    "AGILITY": 26,
-   "HIT_RATING": 10,
    "STAMINA": 20,
-   "ATTACK_POWER_VS_HUMANOID": 30,
-   "INTELLECT": 15
+   "HIT_RATING": 10,
+   "FIRE_RESISTANCE": 10,
+   "BONUS_STAT_ATTACK_POWER_VS_HUMANOID": 30
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672673.jpg",
   "sources": [

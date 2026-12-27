@@ -133,7 +133,11 @@
   },
   {
    "slot": "off_hand",
-   "itemId": 22322
+   "itemId": 22322,
+   "enchant": {
+    "en": "Weighted +8",
+    "fr": "Arme équilibrée +8"
+   }
   },
   {
    "slot": "ranged",
@@ -931,6 +935,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T18:57:58.522Z",
+ "updatedAt": "2026-12-27T21:47:41.679Z",
  "stale": false
 }

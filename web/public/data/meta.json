@@ -5,21 +5,20 @@
   "memberCount": 176
  },
  "region": "eu",
- "generatedAt": "2026-12-27T18:57:58.522Z",
- "lastSuccessAt": "2026-12-27T18:57:58.522Z",
+ "generatedAt": "2026-12-27T21:47:41.679Z",
+ "lastSuccessAt": "2026-12-27T21:47:41.679Z",
  "raiderCount": 55,
  "staleCount": 0,
  "errors": [
   "1 raider could not be read and has no earlier data (HTTP 404)"
  ],
- "catalogSize": 1290,
+ "catalogSize": 1291,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
   "ATTACK_POWER_VS_DEMON",
   "ATTACK_POWER_VS_DRAGONKIN",
   "ATTACK_POWER_VS_ELEMENTAL",
-  "ATTACK_POWER_VS_HUMANOID",
   "ATTACK_POWER_VS_UNDEAD",
   "BONUS_STAT_ATTACK_POWER_VS_BEAST",
   "BONUS_STAT_ATTACK_POWER_VS_DEMON",
@@ -29,6 +28,7 @@
   "BONUS_STAT_ATTACK_POWER_VS_HUMANOID",
   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD",
   "BONUS_STAT_PHYSICAL_DAMAGE_DONE",
+  "BONUS_STAT_SKINNING_SKILL",
   "BONUS_STAT_SPELL_DAMAGE_VS_BEAST",
   "BONUS_STAT_SPELL_DAMAGE_VS_DEMON",
   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN",
@@ -55,8 +55,8 @@
  },
  "topGear": {
   "specs": 28,
-  "refreshed": 28,
-  "queries": 56,
+  "refreshed": 0,
+  "queries": 0,
   "pointsLeft": 999
  }
 }
