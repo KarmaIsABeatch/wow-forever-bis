@@ -2813,36 +2813,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135581.jpg"
  },
- "13286": {
-  "id": 13286,
-  "name": {
-   "en": "Rivenspike",
-   "fr": "Transperçante"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Axe",
-   "fr": "Hache"
-  },
-  "stats": {},
-  "requiredLevel": 53,
-  "weapon": {
-   "min": 77,
-   "max": 144,
-   "speed": 2.9,
-   "dps": 38.1
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134710.jpg",
-  "spells": [
-   {
-    "en": "Chance on hit: Punctures target's armor lowering it by 100. Can be applied up to 3 times.",
-    "fr": "Chances quand vous touchez : Perce l’armure de la cible et la réduit de 100. S’applique jusqu’à 3 fois."
-   }
-  ]
- },
  "13314": {
   "id": 13314,
   "name": {
@@ -6206,20 +6176,26 @@
   "id": 18391,
   "name": {
    "en": "Eyestalk Cord",
-   "fr": "Eyestalk Cord"
+   "fr": "Corde de pédoncule"
   },
   "quality": "RARE",
   "inventoryType": "WAIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "itemLevel": 62,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132515.jpg"
+  "stats": {
+   "INTELLECT": 18,
+   "STAMINA": 9,
+   "SPELL_DAMAGE_DONE": 10,
+   "SPELL_HEALING_DONE": 31
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132515.jpg",
+  "requiredLevel": 57,
+  "armor": 98
  },
  "18392": {
   "id": 18392,
@@ -10560,20 +10536,28 @@
   "id": 226825,
   "name": {
    "en": "Darkmantle Tunic",
-   "fr": "Darkmantle Tunic"
+   "fr": "Tunique Sombremante"
   },
   "quality": "EPIC",
   "inventoryType": "CHEST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg"
+  "stats": {
+   "AGILITY": 31,
+   "STAMINA": 15,
+   "HIT_RATING": 15,
+   "SPIRIT": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
+  "armor": 185,
+  "classes": [
+   4
+  ]
  },
  "226826": {
   "id": 226826,

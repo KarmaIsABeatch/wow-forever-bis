@@ -732,6 +732,15 @@
    "isBis": false
   },
   {
+   "itemId": 226825,
+   "slot": "chest",
+   "gain": 1,
+   "replaces": [
+    16721
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278666,
    "slot": "ranged",
    "gain": 0.9,
@@ -966,6 +975,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T09:53:56.374Z",
+ "updatedAt": "2026-12-27T13:06:12.932Z",
  "stale": false
 }
