@@ -796,6 +796,15 @@
    "isBis": false
   },
   {
+   "itemId": 280045,
+   "slot": "back",
+   "gain": 0.5,
+   "replaces": [
+    13376
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 226954,
    "slot": "waist",
    "gain": 0.4,
@@ -850,6 +859,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T01:18:59.627Z",
+ "updatedAt": "2026-12-27T04:03:30.901Z",
  "stale": false
 }

@@ -792,6 +792,15 @@
    "isBis": false
   },
   {
+   "itemId": 280045,
+   "slot": "back",
+   "gain": 6.5,
+   "replaces": [
+    10249
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 276073,
    "slot": "finger",
    "gain": 6.5,
@@ -1188,6 +1197,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T01:18:59.627Z",
+ "updatedAt": "2026-12-27T04:03:30.901Z",
  "stale": false
 }

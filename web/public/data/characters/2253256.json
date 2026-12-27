@@ -14,31 +14,23 @@
     "en": "Elemental Combat",
     "fr": "Combat élémentaire"
    },
-   "points": 32
+   "points": 33
   },
   {
    "name": {
     "en": "Enhancement",
     "fr": "Amélioration"
    },
-   "points": 11
-  },
-  {
-   "name": {
-    "en": "Restoration",
-    "fr": "Restauration"
-   },
-   "points": 8
+   "points": 18
   }
  ],
  "caps": [
   {
    "group": "HIT",
-   "value": 10.8,
+   "value": 5.8,
    "cap": 17,
    "gear": 5.8,
-   "talent": 5,
-   "talentSource": "talents"
+   "talent": 0
   }
  ],
  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/200/2253256-avatar.jpg",
@@ -569,6 +561,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T01:18:59.627Z",
+ "updatedAt": "2026-12-27T04:03:30.901Z",
  "stale": false
 }

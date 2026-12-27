@@ -27049,6 +27049,30 @@
    }
   ]
  },
+ "280045": {
+  "id": 280045,
+  "name": {
+   "en": "Regal Direhorn Drape",
+   "fr": "Drapé navrecorne régalien"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "itemLevel": 63,
+  "stats": {
+   "STAMINA": 11,
+   "ATTACK_POWER": 18,
+   "SPELL_POWER": 12
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
+  "requiredLevel": 58,
+  "armor": 45
+ },
  "280057": {
   "id": 280057,
   "name": {
@@ -27132,6 +27156,40 @@
    {
     "type": "dungeon",
     "note": "Blackmaw Hold"
+   }
+  ]
+ },
+ "280068": {
+  "id": 280068,
+  "name": {
+   "en": "Bloody Claws of Attack",
+   "fr": "Griffes d’attaque ensanglantées"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 13,
+  "subclassName": {
+   "en": "Fist Weapon",
+   "fr": "Arme de pugilat"
+  },
+  "stats": {
+   "CRIT_RATING": 7,
+   "ATTACK_POWER": 8
+  },
+  "requiredLevel": 56,
+  "weapon": {
+   "min": 73,
+   "max": 136,
+   "speed": 2.6,
+   "dps": 40.2
+  },
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
+  "spells": [
+   {
+    "en": "Equip: Increased Fist Weapons +1.",
+    "fr": "Equipé : Armes de pugilat augmentées +1."
    }
   ]
  },
@@ -30939,28 +30997,6 @@
     "boss": "ravus-and-darlissa"
    }
   ]
- },
- "284715": {
-  "id": 284715,
-  "name": {
-   "en": "First Mate Band",
-   "fr": "Bague de second"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STRENGTH": 4,
-   "STAMINA": 5
-  },
-  "requiredLevel": 17,
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
  },
  "286428": {
   "id": 286428,
