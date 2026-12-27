@@ -303,6 +303,30 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133146.jpg"
  },
+ "6256": {
+  "id": 6256,
+  "name": {
+   "en": "Fishing Pole",
+   "fr": "Canne à pêche"
+  },
+  "quality": "COMMON",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 20,
+  "subclassName": {
+   "en": "Fishing Pole",
+   "fr": "Canne à pêche"
+  },
+  "stats": {},
+  "weapon": {
+   "min": 2,
+   "max": 4,
+   "speed": 3,
+   "dps": 1
+  },
+  "itemLevel": 1,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg"
+ },
  "6622": {
   "id": 6622,
   "name": {
@@ -592,11 +616,11 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
  },
- "10256": {
-  "id": 10256,
+ "10248": {
+  "id": 10248,
   "name": {
-   "en": "Adventurer's Bracers",
-   "fr": "Adventurer's Bracers"
+   "en": "Master's Bracers",
+   "fr": "Master's Bracers"
   },
   "quality": "UNCOMMON",
   "inventoryType": "WRIST",
@@ -606,10 +630,10 @@
    "en": "",
    "fr": ""
   },
-  "itemLevel": 61,
+  "itemLevel": 62,
   "stats": {},
   "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
  },
  "10281": {
   "id": 10281,
@@ -2649,33 +2673,6 @@
    }
   ]
  },
- "13243": {
-  "id": 13243,
-  "name": {
-   "en": "Argent Defender",
-   "fr": "Défenseur de l'Aube d'argent"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 11
-  },
-  "armor": 2121,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134951.jpg",
-  "itemLevel": 62,
-  "spells": [
-   {
-    "en": "Equip: Has a chance when struck in combat to increase your chance to block by 18% for 10 sec. Undead that strike you are 2 times as likely to activate this effect.",
-    "fr": "Equipé : Un coup qui vous touche en combat a des chances d’augmenter vos chances de bloquer de 18 % pendant 10 sec. Cet effet a 2 fois plus de chances de s’activer lorsqu’un personnage mort-vivant vous touche."
-   }
-  ]
- },
  "13252": {
   "id": 13252,
   "name": {
@@ -3342,6 +3339,25 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132603.jpg",
   "armor": 37
  },
+ "13959": {
+  "id": 13959,
+  "name": {
+   "en": "Omokk's Girth Restrainer",
+   "fr": "Omokk's Girth Restrainer"
+  },
+  "quality": "RARE",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132502.jpg"
+ },
  "13960": {
   "id": 13960,
   "name": {
@@ -3557,6 +3573,36 @@
   "armor": 157,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg",
   "itemLevel": 61
+ },
+ "13983": {
+  "id": 13983,
+  "name": {
+   "en": "Gravestone War Axe",
+   "fr": "Hache de guerre de la pierre tombale"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Axe",
+   "fr": "Hache"
+  },
+  "stats": {},
+  "requiredLevel": 57,
+  "weapon": {
+   "min": 144,
+   "max": 217,
+   "speed": 3.4,
+   "dps": 53.1
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135579.jpg",
+  "spells": [
+   {
+    "en": "Chance on hit: Diseases target enemy for 42 Nature damage every 3 sec for 12 sec.",
+    "fr": "Chances quand vous touchez : Rend malade la cible ennemie et lui inflige 42 points de dégâts de Nature toutes les 3 sec. pendant 12 sec."
+   }
+  ]
  },
  "14106": {
   "id": 14106,
@@ -4282,6 +4328,25 @@
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg"
  },
+ "15066": {
+  "id": 15066,
+  "name": {
+   "en": "Ironfeather Breastplate",
+   "fr": "Ironfeather Breastplate"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 58,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132721.jpg"
+ },
  "15067": {
   "id": 15067,
   "name": {
@@ -4764,32 +4829,6 @@
   "armor": 35,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132520.jpg",
   "itemLevel": 57
- },
- "16702": {
-  "id": 16702,
-  "name": {
-   "en": "Dreadmist Belt",
-   "fr": "Ceinture de Brume-funeste"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "itemLevel": 58,
-  "stats": {
-   "INTELLECT": 14,
-   "STAMINA": 10,
-   "SPELL_POWER": 9,
-   "SPELL_PENETRATION": 1,
-   "SPIRIT": 9
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
-  "requiredLevel": 53,
-  "armor": 46
  },
  "16703": {
   "id": 16703,
@@ -5529,6 +5568,34 @@
    }
   ]
  },
+ "18048": {
+  "id": 18048,
+  "name": {
+   "en": "Mastersmith's Hammer",
+   "fr": "Marteau du maître-forgeron"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "itemLevel": 60,
+  "stats": {
+   "STAMINA": 10,
+   "HIT_RATING": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
+  "requiredLevel": 55,
+  "weapon": {
+   "min": 44,
+   "max": 82,
+   "speed": 2.4,
+   "dps": 26.2
+  }
+ },
  "18083": {
   "id": 18083,
   "name": {
@@ -6112,6 +6179,25 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg"
+ },
+ "18393": {
+  "id": 18393,
+  "name": {
+   "en": "Warpwood Binding",
+   "fr": "Warpwood Binding"
+  },
+  "quality": "RARE",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 61,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132523.jpg"
  },
  "18404": {
   "id": 18404,
@@ -6891,30 +6977,6 @@
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
  },
- "18696": {
-  "id": 18696,
-  "name": {
-   "en": "Intricately Runed Shield",
-   "fr": "Bouclier aux runes complexes"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 8,
-   "SPELL_POWER": 6,
-   "BLOCK_VALUE": 23
-  },
-  "requiredLevel": 57,
-  "armor": 2121,
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
- },
  "18716": {
   "id": 18716,
   "name": {
@@ -7188,35 +7250,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134592.jpg"
- },
- "18737": {
-  "id": 18737,
-  "name": {
-   "en": "Bone Slicing Hatchet",
-   "fr": "Hachette tranche-os"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Axe",
-   "fr": "Hache"
-  },
-  "stats": {
-   "AGILITY": 13,
-   "STAMINA": 5,
-   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 9
-  },
-  "requiredLevel": 57,
-  "weapon": {
-   "min": 48,
-   "max": 90,
-   "speed": 1.7,
-   "dps": 40.6
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132402.jpg",
-  "itemLevel": 62
  },
  "18738": {
   "id": 18738,
@@ -7989,6 +8022,7 @@
   ],
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132788.jpg",
+  "itemLevel": 52,
   "spells": [
    {
     "en": "Use: Restores 1,120 Health over 5 sec. This healing is strongest at first. If finished, gain 20 Strength for 1 min. (6 Min Cooldown)",
@@ -8333,39 +8367,6 @@
   "armor": 47,
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
- },
- "21563": {
-  "id": 21563,
-  "name": {
-   "en": "Don Rodrigo's Band",
-   "fr": "Anneau de Don Rodrigue"
-  },
-  "quality": "EPIC",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STAMINA": 6,
-   "CRIT_RATING": 14,
-   "SPELL_PENETRATION": 5
-  },
-  "itemLevel": 60,
-  "requiredLevel": 60,
-  "limitCategory": "Unique-Equipped: Band of Don (1)",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133376.jpg",
-  "sources": [
-   {
-    "type": "reputation",
-    "note": {
-     "en": "Alterac Valley",
-     "fr": "Vallée d'Alterac"
-    }
-   }
-  ]
  },
  "22149": {
   "id": 22149,
@@ -8938,30 +8939,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
- },
- "22336": {
-  "id": 22336,
-  "name": {
-   "en": "Draconian Aegis of the Legion",
-   "fr": "Egide draconien de la légion"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "itemLevel": 63,
-  "stats": {
-   "STAMINA": 7,
-   "SPELL_POWER": 18,
-   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
-  "requiredLevel": 58,
-  "armor": 2153
  },
  "22339": {
   "id": 22339,
@@ -10720,25 +10697,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135061.jpg"
- },
- "226859": {
-  "id": 226859,
-  "name": {
-   "en": "Legplates of Heroism",
-   "fr": "Legplates of Heroism"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 66,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
  },
  "226860": {
   "id": 226860,
@@ -15198,6 +15156,25 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg"
  },
+ "272678": {
+  "id": 272678,
+  "name": {
+   "en": "Premier Mooncloth Mantle",
+   "fr": "Premier Mooncloth Mantle"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg"
+ },
  "272713": {
   "id": 272713,
   "name": {
@@ -15404,6 +15381,34 @@
   "itemLevel": 60,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg"
  },
+ "272771": {
+  "id": 272771,
+  "name": {
+   "en": "Premier Knight-Champion's Chainmail Boots",
+   "fr": "Bottes de qualité de chevalier-champion en mailles"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "INTELLECT": 7,
+   "AGILITY": 14,
+   "STAMINA": 27,
+   "ATTACK_POWER": 19
+  },
+  "requiredLevel": 60,
+  "armor": 298,
+  "classes": [
+   3
+  ],
+  "itemLevel": 68,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132588.jpg"
+ },
  "272772": {
   "id": 272772,
   "name": {
@@ -15437,6 +15442,61 @@
     "fr": "Equipé : Augmente les points de dégâts infligés par votre sort Flèches multiples de 4%."
    }
   ]
+ },
+ "272776": {
+  "id": 272776,
+  "name": {
+   "en": "Premier Marshal's Chainmail Legguards",
+   "fr": "Garde-jambes de qualité de maréchal en mailles"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "INTELLECT": 13,
+   "AGILITY": 18,
+   "STAMINA": 35,
+   "DODGE_RATING": 13
+  },
+  "requiredLevel": 60,
+  "armor": 390,
+  "classes": [
+   3
+  ],
+  "itemLevel": 70,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134669.jpg"
+ },
+ "272777": {
+  "id": 272777,
+  "name": {
+   "en": "Premier Marshal's Chainmail Spaulders",
+   "fr": "Spallières de qualité de maréchal en mailles"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "AGILITY": 17,
+   "STAMINA": 27,
+   "ATTACK_POWER": 19
+  },
+  "requiredLevel": 60,
+  "armor": 326,
+  "classes": [
+   3
+  ],
+  "itemLevel": 68,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135041.jpg"
  },
  "272790": {
   "id": 272790,
@@ -15632,6 +15692,25 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg"
  },
+ "273443": {
+  "id": 273443,
+  "name": {
+   "en": "Premier Mooncloth Boots",
+   "fr": "Premier Mooncloth Boots"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg"
+ },
  "273800": {
   "id": 273800,
   "name": {
@@ -15709,6 +15788,25 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135035.jpg"
+ },
+ "274247": {
+  "id": 274247,
+  "name": {
+   "en": "Premier Lamellar Shoulders",
+   "fr": "Premier Lamellar Shoulders"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135059.jpg"
  },
  "274256": {
   "id": 274256,
@@ -16208,7 +16306,8 @@
   },
   "requiredLevel": 54,
   "armor": 501,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
+  "itemLevel": 59
  },
  "276072": {
   "id": 276072,
@@ -16334,35 +16433,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 59
- },
- "276403": {
-  "id": 276403,
-  "name": {
-   "en": "Scarlet Bonebreaker",
-   "fr": "Brise-os écarlate"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 5,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "stats": {
-   "STAMINA": 23,
-   "ATTACK_POWER": 22,
-   "SPIRIT": 15,
-   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 21
-  },
-  "requiredLevel": 55,
-  "weapon": {
-   "min": 148,
-   "max": 222,
-   "speed": 3.6,
-   "dps": 51.4
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg"
  },
  "276404": {
   "id": 276404,
@@ -23987,6 +24057,7 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
+  "itemLevel": 72,
   "sources": [
    {
     "type": "raid",
@@ -25094,6 +25165,25 @@
    }
   ]
  },
+ "278978": {
+  "id": 278978,
+  "name": {
+   "en": "Bracers of Unending Watch",
+   "fr": "Bracers of Unending Watch"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 72,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg"
+ },
  "278981": {
   "id": 278981,
   "name": {
@@ -25891,6 +25981,25 @@
     }
    }
   ]
+ },
+ "279251": {
+  "id": 279251,
+  "name": {
+   "en": "Idol of the Ursine Twins",
+   "fr": "Idol of the Ursine Twins"
+  },
+  "quality": "EPIC",
+  "inventoryType": "RANGED",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 65,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134233.jpg"
  },
  "279262": {
   "id": 279262,
@@ -26877,25 +26986,6 @@
    "dps": 41.5
   }
  },
- "280023": {
-  "id": 280023,
-  "name": {
-   "en": "Nanaya's Control Spire",
-   "fr": "Nanaya's Control Spire"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133450.jpg"
- },
  "280024": {
   "id": 280024,
   "name": {
@@ -27048,44 +27138,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg",
   "itemLevel": 59
  },
- "280059": {
-  "id": 280059,
-  "name": {
-   "en": "Tuskblade Halberd",
-   "fr": "Tuskblade Halberd"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135131.jpg"
- },
- "280061": {
-  "id": 280061,
-  "name": {
-   "en": "Spike Crested Bracers",
-   "fr": "Spike Crested Bracers"
-  },
-  "quality": "RARE",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132607.jpg"
- },
  "280065": {
   "id": 280065,
   "name": {
@@ -27107,40 +27159,6 @@
    {
     "type": "dungeon",
     "note": "Blackmaw Hold"
-   }
-  ]
- },
- "280068": {
-  "id": 280068,
-  "name": {
-   "en": "Bloody Claws of Attack",
-   "fr": "Griffes d’attaque ensanglantées"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 13,
-  "subclassName": {
-   "en": "Fist Weapon",
-   "fr": "Arme de pugilat"
-  },
-  "stats": {
-   "CRIT_RATING": 7,
-   "ATTACK_POWER": 8
-  },
-  "requiredLevel": 56,
-  "weapon": {
-   "min": 73,
-   "max": 136,
-   "speed": 2.6,
-   "dps": 40.2
-  },
-  "itemLevel": 61,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
-  "spells": [
-   {
-    "en": "Equip: Increased Fist Weapons +1.",
-    "fr": "Equipé : Armes de pugilat augmentées +1."
    }
   ]
  },
@@ -29721,6 +29739,32 @@
    }
   ]
  },
+ "280947": {
+  "id": 280947,
+  "name": {
+   "en": "Spiritcaller Pants",
+   "fr": "Spiritcaller Pants"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 72,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672673.jpg",
+  "sources": [
+   {
+    "type": "raid",
+    "raid": "barrow-deeps",
+    "boss": "sonya-darkhallow"
+   }
+  ]
+ },
  "280949": {
   "id": 280949,
   "name": {
@@ -30948,28 +30992,6 @@
     "boss": "ravus-and-darlissa"
    }
   ]
- },
- "281637": {
-  "id": 281637,
-  "name": {
-   "en": "Antique Bulwark",
-   "fr": "Rempart antique"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 13,
-   "DEFENSE_SKILL_RATING": 8
-  },
-  "armor": 1994,
-  "itemLevel": 58,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "286428": {
   "id": 286428,

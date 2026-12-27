@@ -475,15 +475,6 @@
    "isBis": false
   },
   {
-   "itemId": 252484,
-   "slot": "chest",
-   "gain": 1.8,
-   "replaces": [
-    227024
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 272437,
    "slot": "trinket",
    "gain": 1.5,
@@ -790,6 +781,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T15:47:58.067Z",
+ "updatedAt": "2026-12-27T18:57:58.522Z",
  "stale": false
 }
