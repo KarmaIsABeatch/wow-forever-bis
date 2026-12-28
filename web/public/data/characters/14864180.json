@@ -958,20 +958,20 @@
    "isBis": false
   },
   {
+   "itemId": 17728,
+   "slot": "feet",
+   "gain": 0.8,
+   "replaces": [
+    252531
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278271,
    "slot": "neck",
    "gain": 0.7,
    "replaces": [
     15411
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 13210,
-   "slot": "feet",
-   "gain": 0.7,
-   "replaces": [
-    252531
    ],
    "isBis": false
   },
@@ -1057,6 +1057,15 @@
    "isBis": false
   },
   {
+   "itemId": 274643,
+   "slot": "ranged",
+   "gain": 0.3,
+   "replaces": [
+    17687
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 277254,
    "slot": "ranged",
    "gain": 0.3,
@@ -1102,15 +1111,6 @@
    "isBis": false
   },
   {
-   "itemId": 13380,
-   "slot": "ranged",
-   "gain": 0.2,
-   "replaces": [
-    17687
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 13252,
    "slot": "waist",
    "gain": 0.2,
@@ -1147,6 +1147,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T04:15:17.886Z",
+ "updatedAt": "2026-12-28T07:45:08.276Z",
  "stale": false
 }

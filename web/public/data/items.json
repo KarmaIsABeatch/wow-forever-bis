@@ -251,6 +251,36 @@
    }
   ]
  },
+ "2164": {
+  "id": 2164,
+  "name": {
+   "en": "Gut Ripper",
+   "fr": "Déchiqueteuse"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dague"
+  },
+  "stats": {},
+  "requiredLevel": 40,
+  "weapon": {
+   "min": 42,
+   "max": 80,
+   "speed": 1.8,
+   "dps": 33.9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
+  "spells": [
+   {
+    "en": "Chance on hit: Delivers a fatal wound for 92 to 118 Physical damage. Deals 100% increased damage to targets below 25% health",
+    "fr": "Chances quand vous touchez : Assène une blessure fatale qui inflige 92 à 118 points de dégâts physiques. Inflige 100 % de dégâts supplémentaires aux cibles ayant moins de 25 % de leurs points de vie."
+   }
+  ]
+ },
  "3075": {
   "id": 3075,
   "name": {
@@ -333,6 +363,36 @@
   },
   "itemLevel": 46,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg"
+ },
+ "8348": {
+  "id": 8348,
+  "name": {
+   "en": "Helm of Fire",
+   "fr": "Casque de feu"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 17,
+   "STAMINA": 10,
+   "FIRE_RESISTANCE": 5
+  },
+  "requiredLevel": 45,
+  "armor": 118,
+  "itemLevel": 50,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
+  "spells": [
+   {
+    "en": "Use: Hurls a fiery ball that causes 286 to 376 Fire damage and an additional 132 damage over 8 sec. (5 Min Cooldown)",
+    "fr": "Utiliser : Projette une boule ardente qui inflige 286 à 376 points de dégâts de Feu et 132 points de dégâts supplémentaires en 8 sec. (5 min de recharge.)"
+   }
+  ]
  },
  "9449": {
   "id": 9449,
@@ -1357,6 +1417,49 @@
   "requiredLevel": 49,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
  },
+ "12043": {
+  "id": 12043,
+  "name": {
+   "en": "Desert Choker of the Monkey",
+   "fr": "Collier du désert du singe"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "AGILITY": 7,
+   "STAMINA": 7
+  },
+  "requiredLevel": 42,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133295.jpg"
+ },
+ "12082": {
+  "id": 12082,
+  "name": {
+   "en": "Wyrmhide Spaulders",
+   "fr": "Spallières en peau de wyrm"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "HIT_RATING": 15,
+   "ATTACK_POWER": 12,
+   "BONUS_STAT_ATTACK_POWER_VS_DRAGONKIN": 18
+  },
+  "armor": 113,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135047.jpg"
+ },
  "12103": {
   "id": 12103,
   "name": {
@@ -2220,6 +2323,29 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
   "itemLevel": 57
  },
+ "13122": {
+  "id": 13122,
+  "name": {
+   "en": "Dark Phantom Cape",
+   "fr": "Cape du fantôme noir"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "AGILITY": 15,
+   "SPIRIT": 6
+  },
+  "requiredLevel": 50,
+  "armor": 39,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133773.jpg"
+ },
  "13141": {
   "id": 13141,
   "name": {
@@ -2548,29 +2674,6 @@
     "fr": "Equipé : +78 à la puissance d’attaque contre les morts-vivants. Permet l’acquisition de pierres du Fléau pour l’Aube d’argent."
    }
   ]
- },
- "13210": {
-  "id": 13210,
-  "name": {
-   "en": "Pads of the Dread Wolf",
-   "fr": "Bottes du loup terrifiant"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "STAMINA": 14,
-   "ATTACK_POWER": 40
-  },
-  "requiredLevel": 55,
-  "armor": 116,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132592.jpg"
  },
  "13211": {
   "id": 13211,
@@ -4105,20 +4208,24 @@
   "id": 15057,
   "name": {
    "en": "Stormshroud Pants",
-   "fr": "Stormshroud Pants"
+   "fr": "Pantalon tempétueux"
   },
   "quality": "RARE",
   "inventoryType": "LEGS",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "itemLevel": 55,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg"
+  "stats": {
+   "DODGE_RATING": 12,
+   "CRIT_RATING": 28
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg",
+  "requiredLevel": 50,
+  "armor": 138
  },
  "15058": {
   "id": 15058,
@@ -5435,6 +5542,54 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
   "itemLevel": 54
+ },
+ "17728": {
+  "id": 17728,
+  "name": {
+   "en": "Albino Crocscale Boots",
+   "fr": "Bottes en écailles de crocilisque albinos"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 20,
+   "STAMINA": 5,
+   "NATURE_RESISTANCE": 6
+  },
+  "requiredLevel": 48,
+  "armor": 105,
+  "itemLevel": 53,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+ },
+ "17749": {
+  "id": 17749,
+  "name": {
+   "en": "Phytoskin Spaulders",
+   "fr": "Spallières de peau végétale"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 15,
+   "STAMINA": 9,
+   "NATURE_RESISTANCE": 10
+  },
+  "requiredLevel": 46,
+  "armor": 111,
+  "itemLevel": 51,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg"
  },
  "17774": {
   "id": 17774,
@@ -13939,6 +14094,34 @@
    }
   ]
  },
+ "269741": {
+  "id": 269741,
+  "name": {
+   "en": "Scented Runewood Brooch",
+   "fr": "Broche en runebois parfumé"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "itemLevel": 58,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/463480.jpg",
+  "spells": [
+   {
+    "en": "Equip: Harmful spell casts and attacks against Furbolg have a chance to deal 84 to 126 Nature damage.",
+    "fr": "Equipé : Les attaques et les sorts néfastes lancés contre les Furbolgs ont une chance d’infliger 84 à 126 points de dégâts de nature."
+   },
+   {
+    "en": "Use: Charm target Furbolg for 20 sec. Only works on targets not in combat. (5 Min Cooldown)",
+    "fr": "Utiliser : Charme une cible furbolg pendant 20 sec. Fonctionne uniquement sur les cibles hors combat. (5 min de recharge.)"
+   }
+  ]
+ },
  "270099": {
   "id": 270099,
   "name": {
@@ -15874,6 +16057,34 @@
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg"
  },
+ "274643": {
+  "id": 274643,
+  "name": {
+   "en": "Gutcutter Hatchet",
+   "fr": "Hachette taille-boyaux"
+  },
+  "quality": "RARE",
+  "inventoryType": "THROWN",
+  "itemClass": 2,
+  "itemSubclass": 16,
+  "subclassName": {
+   "en": "Thrown",
+   "fr": "Armes de jet"
+  },
+  "stats": {
+   "STAMINA": 6,
+   "ATTACK_POWER": 12
+  },
+  "requiredLevel": 43,
+  "weapon": {
+   "min": 40,
+   "max": 76,
+   "speed": 2,
+   "dps": 29
+  },
+  "itemLevel": 48,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg"
+ },
  "275630": {
   "id": 275630,
   "name": {
@@ -15899,6 +16110,29 @@
     "fr": "Equipé : Un sort néfaste lancé confère une chance de réduire la puissance d’attaque de la cible de 60 pendant 30 sec.\r\n"
    }
   ]
+ },
+ "275708": {
+  "id": 275708,
+  "name": {
+   "en": "Ghansurok Hide Tunic",
+   "fr": "Tunique en peau de Ghansurok"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 26,
+   "STAMINA": 11,
+   "NATURE_RESISTANCE": 15
+  },
+  "armor": 172,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132725.jpg"
  },
  "275711": {
   "id": 275711,
