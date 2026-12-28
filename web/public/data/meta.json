@@ -5,14 +5,15 @@
   "memberCount": 176
  },
  "region": "eu",
- "generatedAt": "2026-12-28T16:00:50.032Z",
- "lastSuccessAt": "2026-12-28T16:00:50.032Z",
+ "generatedAt": "2026-12-28T19:07:52.157Z",
+ "lastSuccessAt": "2026-12-28T19:07:52.157Z",
  "raiderCount": 56,
  "staleCount": 0,
  "errors": [
-  "1 raider could not be read and has no earlier data (HTTP 404)"
+  "1 raider could not be read and has no earlier data (HTTP 404)",
+  "Warcraft Logs druid-restoration on Hyjal Summit: The Wild King: no database points remaining"
  ],
- "catalogSize": 1307,
+ "catalogSize": 1313,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -54,8 +55,8 @@
  },
  "topGear": {
   "specs": 28,
-  "refreshed": 0,
-  "queries": 0,
+  "refreshed": 27,
+  "queries": 55,
   "pointsLeft": 999
  }
 }
