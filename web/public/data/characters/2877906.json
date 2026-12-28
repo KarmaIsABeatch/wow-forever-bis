@@ -118,7 +118,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 11122
+   "itemId": 22321
   },
   {
    "slot": "back",
@@ -233,7 +233,7 @@
   {
    "slot": "trinket_2",
    "itemId": 22321,
-   "worn": false,
+   "worn": true,
    "curated": true
   },
   {
@@ -243,7 +243,7 @@
    "curated": true
   }
  ],
- "ilvl": 63.6,
+ "ilvl": 64.3,
  "wishlist": [
   {
    "itemId": 280894,
@@ -327,29 +327,11 @@
    "isBis": true
   },
   {
-   "itemId": 22321,
-   "slot": "trinket",
-   "gain": 0,
-   "replaces": [
-    11122
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278410,
    "slot": "shoulder",
    "gain": 2,
    "replaces": [
     18686
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278939,
-   "slot": "trinket",
-   "gain": 2,
-   "replaces": [
-    11122
    ],
    "isBis": false
   },
@@ -363,15 +345,6 @@
    "isBis": false
   },
   {
-   "itemId": 270275,
-   "slot": "trinket",
-   "gain": 1.9,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278266,
    "slot": "feet",
    "gain": 1.8,
@@ -381,38 +354,11 @@
    "isBis": false
   },
   {
-   "itemId": 278304,
-   "slot": "trinket",
-   "gain": 1.8,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 18204,
    "slot": "back",
    "gain": 1.6,
    "replaces": [
     13340
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 13213,
-   "slot": "trinket",
-   "gain": 1.5,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 13968,
-   "slot": "trinket",
-   "gain": 1.4,
-   "replaces": [
-    11122
    ],
    "isBis": false
   },
@@ -440,24 +386,6 @@
    "gain": 1.1,
    "replaces": [
     13340
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 18473,
-   "slot": "trinket",
-   "gain": 1.1,
-   "replaces": [
-    11122
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 276337,
-   "slot": "trinket",
-   "gain": 1.1,
-   "replaces": [
-    11122
    ],
    "isBis": false
   },
@@ -494,15 +422,6 @@
    "gain": 0.8,
    "replaces": [
     16675
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 19992,
-   "slot": "trinket",
-   "gain": 0.8,
-   "replaces": [
-    11122
    ],
    "isBis": false
   },
@@ -570,6 +489,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T10:16:43.571Z",
+ "updatedAt": "2026-12-28T13:23:40.541Z",
  "stale": false
 }

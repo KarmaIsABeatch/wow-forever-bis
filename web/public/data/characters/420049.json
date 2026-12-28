@@ -30,7 +30,7 @@
  "gear": [
   {
    "slot": "head",
-   "itemId": 278247
+   "itemId": 280977
   },
   {
    "slot": "neck",
@@ -109,7 +109,7 @@
   {
    "slot": "head",
    "itemId": 280977,
-   "worn": false,
+   "worn": true,
    "curated": true
   },
   {
@@ -203,7 +203,7 @@
    "curated": true
   }
  ],
- "ilvl": 64.2,
+ "ilvl": 64.5,
  "wishlist": [
   {
    "itemId": 278272,
@@ -315,15 +315,6 @@
    "isBis": true
   },
   {
-   "itemId": 280977,
-   "slot": "head",
-   "gain": -0.4,
-   "replaces": [
-    278247
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 19288,
    "slot": "trinket",
    "gain": -3.7,
@@ -331,15 +322,6 @@
     18470
    ],
    "isBis": true
-  },
-  {
-   "itemId": 252561,
-   "slot": "head",
-   "gain": 5,
-   "replaces": [
-    278247
-   ],
-   "isBis": false
   },
   {
    "itemId": 18510,
@@ -362,7 +344,7 @@
   {
    "itemId": 278947,
    "slot": "hands",
-   "gain": 4.2,
+   "gain": 4.3,
    "replaces": [
     278430
    ],
@@ -371,7 +353,7 @@
   {
    "itemId": 14553,
    "slot": "waist",
-   "gain": 3.7,
+   "gain": 3.8,
    "replaces": [
     226780
    ],
@@ -398,7 +380,7 @@
   {
    "itemId": 272413,
    "slot": "back",
-   "gain": 1.8,
+   "gain": 1.9,
    "replaces": [
     275711
    ],
@@ -531,6 +513,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T10:16:43.571Z",
+ "updatedAt": "2026-12-28T13:23:40.541Z",
  "stale": false
 }

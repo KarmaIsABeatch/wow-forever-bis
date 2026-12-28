@@ -252,6 +252,15 @@
    "isBis": true
   },
   {
+   "itemId": 278506,
+   "slot": "finger",
+   "gain": 2.6,
+   "replaces": [
+    11991
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278300,
    "slot": "wrist",
    "gain": 2.5,
@@ -302,15 +311,6 @@
    "gain": null,
    "replaces": [
     13118
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278506,
-   "slot": "finger",
-   "gain": null,
-   "replaces": [
-    11991
    ],
    "isBis": true
   },
@@ -1215,6 +1215,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T10:16:43.571Z",
+ "updatedAt": "2026-12-28T13:23:40.541Z",
  "stale": false
 }

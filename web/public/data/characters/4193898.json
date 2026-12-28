@@ -3,7 +3,7 @@
  "slug": "black-dakou",
  "name": "Black",
  "surname": "Dakou",
- "level": 59,
+ "level": 60,
  "rank": 8,
  "classId": 4,
  "specKey": "rogue-assassination",
@@ -28,7 +28,7 @@
     "en": "Subtlety",
     "fr": "Finesse"
    },
-   "points": 3
+   "points": 4
   }
  ],
  "otherSpec": "rogue-subtlety",
@@ -112,16 +112,16 @@
    "slot": "main_hand",
    "itemId": 2163,
    "enchant": {
-    "en": "Instant Poison V (100 |4Charge:Charges;)",
-    "fr": "Poison instantané V (100 |4charge:charges;)"
+    "en": "Instant Poison V (123 |4Charge:Charges;)",
+    "fr": "Poison instantané V (123 |4charge:charges;)"
    }
   },
   {
    "slot": "off_hand",
    "itemId": 2164,
    "enchant": {
-    "en": "Deadly Poison IV (187 |4Charge:Charges;)",
-    "fr": "Poison mortel IV (187 |4charge:charges;)"
+    "en": "Deadly Poison IV (217 |4Charge:Charges;)",
+    "fr": "Poison mortel IV (217 |4charge:charges;)"
    }
   },
   {
@@ -1172,7 +1172,7 @@
    "isBis": false
   },
   {
-   "itemId": 278921,
+   "itemId": 278506,
    "slot": "finger",
    "gain": 0.7,
    "replaces": [
@@ -1271,6 +1271,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T10:16:43.571Z",
+ "updatedAt": "2026-12-28T13:23:40.541Z",
  "stale": false
 }

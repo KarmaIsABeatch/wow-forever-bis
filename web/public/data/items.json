@@ -94,6 +94,39 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
+ "1168": {
+  "id": 1168,
+  "name": {
+   "en": "Skullflame Shield",
+   "fr": "Bouclier flamboyant"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "FIRE_RESISTANCE": 10,
+   "SHADOW_RESISTANCE": 10
+  },
+  "requiredLevel": 54,
+  "armor": 2256,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134947.jpg",
+  "itemLevel": 59,
+  "spells": [
+   {
+    "en": "Equip: When struck in melee combat, has a 3% chance of stealing 270 life from target enemy.",
+    "fr": "Equipé : Lorsqu’un coup vous touche en combat en mêlée, vous avez 3 % de chances de voler 270 points de vie à la cible adverse."
+   },
+   {
+    "en": "Equip: When struck in combat has a 2% chance of dealing 90 to 140 Fire damage to all targets around you.",
+    "fr": "Equipé : Lorsqu’un coup vous touche en combat, vous avez 2 % de chances d’infliger 90 à 140 points de dégâts de feu à toutes les cibles qui vous entourent."
+   }
+  ]
+ },
  "1443": {
   "id": 1443,
   "name": {
@@ -1128,34 +1161,6 @@
   "armor": 531,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
   "itemLevel": 58
- },
- "11810": {
-  "id": 11810,
-  "name": {
-   "en": "Force of Will",
-   "fr": "Force de volonté"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "DEFENSE_SKILL_RATING": 4
-  },
-  "requiredLevel": 55,
-  "uniqueEquipped": true,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133276.jpg",
-  "spells": [
-   {
-    "en": "Equip: When struck in combat has a chance to reduce all damage taken by 51 for 10 sec.",
-    "fr": "Equipé : Lorsque vous êtes touchée en combat, vous avez une chance de réduire les dégâts subis de 51 pendant 10 sec."
-   }
-  ]
  },
  "11815": {
   "id": 11815,
@@ -6077,6 +6082,40 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133290.jpg"
  },
+ "18321": {
+  "id": 18321,
+  "name": {
+   "en": "Energetic Rod",
+   "fr": "Bâtonnet énergétique"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "INTELLECT": 5
+  },
+  "requiredLevel": 54,
+  "weapon": {
+   "min": 41,
+   "max": 78,
+   "speed": 2.3,
+   "dps": 25.9
+  },
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
+  "spellPowerUnknown": true,
+  "spells": [
+   {
+    "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
+    "fr": "Equipé : Un sort de dégâts réussi confère une chance de récupérer 48 points de mana."
+   }
+  ]
+ },
  "18323": {
   "id": 18323,
   "name": {
@@ -6750,36 +6789,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
   "itemLevel": 62
  },
- "18491": {
-  "id": 18491,
-  "name": {
-   "en": "Lorespinner",
-   "fr": "Tisse-savoir"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "stats": {
-   "INTELLECT": 6,
-   "STAMINA": 5,
-   "MANA_REGENERATION": 3,
-   "SPIRIT": 5
-  },
-  "weapon": {
-   "min": 26,
-   "max": 49,
-   "speed": 1.5,
-   "dps": 25
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135657.jpg",
-  "itemLevel": 57,
-  "spellPowerUnknown": true
- },
  "18495": {
   "id": 18495,
   "name": {
@@ -7148,6 +7157,30 @@
   "armor": 55,
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
+ },
+ "18696": {
+  "id": 18696,
+  "name": {
+   "en": "Intricately Runed Shield",
+   "fr": "Bouclier aux runes complexes"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_POWER": 6,
+   "BLOCK_VALUE": 23
+  },
+  "requiredLevel": 57,
+  "armor": 2121,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "18716": {
   "id": 18716,
@@ -8565,6 +8598,39 @@
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
  },
+ "21563": {
+  "id": 21563,
+  "name": {
+   "en": "Don Rodrigo's Band",
+   "fr": "Anneau de Don Rodrigue"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 6,
+   "CRIT_RATING": 14,
+   "SPELL_PENETRATION": 5
+  },
+  "itemLevel": 60,
+  "requiredLevel": 60,
+  "limitCategory": "Unique-Equipped: Band of Don (1)",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133376.jpg",
+  "sources": [
+   {
+    "type": "reputation",
+    "note": {
+     "en": "Alterac Valley",
+     "fr": "Vallée d'Alterac"
+    }
+   }
+  ]
+ },
  "22149": {
   "id": 22149,
   "name": {
@@ -9136,6 +9202,30 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
+ },
+ "22336": {
+  "id": 22336,
+  "name": {
+   "en": "Draconian Aegis of the Legion",
+   "fr": "Egide draconien de la légion"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "itemLevel": 63,
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_POWER": 18,
+   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+  "requiredLevel": 58,
+  "armor": 2153
  },
  "22339": {
   "id": 22339,
@@ -15130,8 +15220,8 @@
   ],
   "spells": [
    {
-    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
-    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 99 to 121 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
+    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 99 à 121 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
    }
   ]
  },
@@ -16826,6 +16916,30 @@
     "fr": "Chances quand vous touchez : Châtie une cible et lui inflige 105 points de dégâts du sacré. Inflige 2 fois plus de dégâts aux cibles mortes-vivantes."
    }
   ]
+ },
+ "276456": {
+  "id": 276456,
+  "name": {
+   "en": "Plague Defiled Buckler",
+   "fr": "Targe profanée de peste"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_POWER": 13,
+   "NATURE_RESISTANCE": 10
+  },
+  "requiredLevel": 55,
+  "armor": 2057,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134955.jpg"
  },
  "276632": {
   "id": 276632,
@@ -22503,25 +22617,37 @@
   "id": 278506,
   "name": {
    "en": "Ring of Root and Star",
-   "fr": "Ring of Root and Star"
+   "fr": "Anneau de la racine et l’étoile"
   },
   "quality": "EPIC",
   "inventoryType": "FINGER",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "STRENGTH": 7,
+   "STAMINA": 15,
+   "DEFENSE_SKILL_RATING": 4,
+   "EXPERTISE_RATING": 11
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134413.jpg",
   "itemLevel": 75,
+  "requiredLevel": 60,
+  "uniqueEquipped": true,
   "sources": [
    {
     "type": "raid",
     "raid": "hyjal-summit",
     "boss": "council-of-thorns"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: When struck in combat you inflict 3 Nature and 3 Arcane damage to the attacker.",
+    "fr": "Equipé : Un coup qui vous touche en combat inflige 3 points de dégâts de nature et 3 points de dégâts des arcanes au personnage assaillant."
    }
   ]
  },
@@ -22906,7 +23032,7 @@
   "id": 278537,
   "name": {
    "en": "Great-Horn Gauntlets",
-   "fr": "Great-Horn Gauntlets"
+   "fr": "Gantelets à grande corne"
   },
   "quality": "EPIC",
   "inventoryType": "HAND",
@@ -22914,12 +23040,19 @@
   "itemSubclass": 4,
   "subclassName": {
    "en": "Plate",
-   "fr": "Plate"
+   "fr": "Plaques"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "STRENGTH": 22,
+   "STAMINA": 15,
+   "HIT_RATING": 11,
+   "CRIT_RATING": 14,
+   "BONUS_STAT_ATTACK_POWER_VS_BEAST": 27
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132965.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "armor": 495,
   "sources": [
    {
     "type": "raid",
@@ -30053,22 +30186,22 @@
   "id": 280942,
   "name": {
    "en": "Justice Pauldrons",
-   "fr": "Justice Pauldrons"
+   "fr": "Espauliers de la justice"
   },
   "quality": "EPIC",
   "inventoryType": "SHOULDER",
   "itemClass": 4,
   "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "stats": {
    "INTELLECT": 15,
-   "DEFENSE_SKILL_RATING": 6,
    "STAMINA": 22,
-   "BLOCK_VALUE": 12,
+   "DEFENSE_SKILL_RATING": 6,
    "SPELL_POWER": 12,
+   "BLOCK_VALUE": 12,
    "NATURE_RESISTANCE": 8
   },
   "itemLevel": 70,
@@ -30825,24 +30958,24 @@
   "id": 280977,
   "name": {
    "en": "Grovekeeper Cover",
-   "fr": "Grovekeeper Cover"
+   "fr": "Couvre-chef de gardien du bosquet"
   },
   "quality": "EPIC",
   "inventoryType": "HEAD",
   "itemClass": 4,
   "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "stats": {
    "INTELLECT": 18,
-   "SPELL_DAMAGE_DONE": 11,
-   "MANA_REGENERATION": 5,
-   "SPELL_HEALING_DONE": 34,
    "STAMINA": 21,
-   "SPIRIT": 17,
-   "NATURE_RESISTANCE": 10
+   "SPELL_DAMAGE_DONE": 11,
+   "SPELL_HEALING_DONE": 34,
+   "MANA_REGENERATION": 5,
+   "NATURE_RESISTANCE": 10,
+   "SPIRIT": 17
   },
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -31413,6 +31546,28 @@
     "boss": "ravus-and-darlissa"
    }
   ]
+ },
+ "281637": {
+  "id": 281637,
+  "name": {
+   "en": "Antique Bulwark",
+   "fr": "Rempart antique"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 13,
+   "DEFENSE_SKILL_RATING": 8
+  },
+  "armor": 1994,
+  "itemLevel": 58,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "286428": {
   "id": 286428,

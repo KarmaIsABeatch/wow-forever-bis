@@ -437,6 +437,15 @@
    "isBis": false
   },
   {
+   "itemId": 278537,
+   "slot": "hands",
+   "gain": 5.5,
+   "replaces": [
+    272717
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278661,
    "slot": "weapons",
    "gain": 5.5,
@@ -1121,6 +1130,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T10:16:43.571Z",
+ "updatedAt": "2026-12-28T13:23:40.541Z",
  "stale": false
 }
