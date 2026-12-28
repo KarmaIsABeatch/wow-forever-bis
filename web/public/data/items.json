@@ -731,6 +731,26 @@
   "itemLevel": 41,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134335.jpg"
  },
+ "10780": {
+  "id": 10780,
+  "name": {
+   "en": "Mark of Hakkar",
+   "fr": "Marque d'Hakkar"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STRENGTH": 6,
+   "STAMINA": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg"
+ },
  "10829": {
   "id": 10829,
   "name": {
@@ -803,6 +823,30 @@
   "armor": 39,
   "itemLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
+ },
+ "10846": {
+  "id": 10846,
+  "name": {
+   "en": "Bloodshot Greaves",
+   "fr": "Bottes de sanguin"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "INTELLECT": 13,
+   "AGILITY": 6,
+   "STRENGTH": 5,
+   "STAMINA": 14
+  },
+  "requiredLevel": 49,
+  "armor": 221,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
  },
  "11122": {
   "id": 11122,
@@ -2776,6 +2820,30 @@
   "armor": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg",
   "itemLevel": 60
+ },
+ "13257": {
+  "id": 13257,
+  "name": {
+   "en": "Demonic Runed Spaulders",
+   "fr": "Spallières de runes démoniaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 14,
+   "STRENGTH": 12,
+   "STAMINA": 12
+  },
+  "requiredLevel": 54,
+  "armor": 126,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
+  "itemLevel": 59
  },
  "13259": {
   "id": 13259,
@@ -6138,6 +6206,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
  },
+ "18378": {
+  "id": 18378,
+  "name": {
+   "en": "Silvermoon Leggings",
+   "fr": "Jambières de Lune-d'argent"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "INTELLECT": 16,
+   "AGILITY": 6,
+   "STAMINA": 16,
+   "SPELL_POWER": 18,
+   "SPELL_PENETRATION": 2,
+   "SPIRIT": 10
+  },
+  "requiredLevel": 57,
+  "armor": 320,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
+ },
  "18385": {
   "id": 18385,
   "name": {
@@ -7285,6 +7379,31 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
   "itemLevel": 60
+ },
+ "18734": {
+  "id": 18734,
+  "name": {
+   "en": "Pale Moon Cloak",
+   "fr": "Cape de la lune blafarde"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STRENGTH": 9,
+   "STAMINA": 12,
+   "HIT_RATING": 3,
+   "SHADOW_RESISTANCE": 10
+  },
+  "requiredLevel": 57,
+  "armor": 44,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
+  "itemLevel": 62
  },
  "18735": {
   "id": 18735,
@@ -16619,6 +16738,35 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 59
  },
+ "276403": {
+  "id": 276403,
+  "name": {
+   "en": "Scarlet Bonebreaker",
+   "fr": "Brise-os écarlate"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 5,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "STAMINA": 23,
+   "ATTACK_POWER": 22,
+   "SPIRIT": 15,
+   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 21
+  },
+  "requiredLevel": 55,
+  "weapon": {
+   "min": 148,
+   "max": 222,
+   "speed": 3.6,
+   "dps": 51.4
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg"
+ },
  "276404": {
   "id": 276404,
   "name": {
@@ -16716,6 +16864,30 @@
     "fr": "Equipé : Les attaques en mêlée ont 15 % de chances de conférer un état d’Idées claires, réduisant le coût en mana de votre prochain sort de dégâts de 100 %."
    }
   ]
+ },
+ "276739": {
+  "id": 276739,
+  "name": {
+   "en": "Cutthroat Chestguard",
+   "fr": "Corselet de coupe-gorge"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "STAMINA": 20,
+   "HIT_RATING": 10,
+   "ATTACK_POWER": 32
+  },
+  "requiredLevel": 49,
+  "armor": 322,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
+  "itemLevel": 54
  },
  "276743": {
   "id": 276743,
