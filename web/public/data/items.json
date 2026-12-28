@@ -94,39 +94,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
- "1168": {
-  "id": 1168,
-  "name": {
-   "en": "Skullflame Shield",
-   "fr": "Bouclier flamboyant"
-  },
-  "quality": "EPIC",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "FIRE_RESISTANCE": 10,
-   "SHADOW_RESISTANCE": 10
-  },
-  "requiredLevel": 54,
-  "armor": 2256,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134947.jpg",
-  "itemLevel": 59,
-  "spells": [
-   {
-    "en": "Equip: When struck in melee combat, has a 3% chance of stealing 270 life from target enemy.",
-    "fr": "Equipé : Lorsqu’un coup vous touche en combat en mêlée, vous avez 3 % de chances de voler 270 points de vie à la cible adverse."
-   },
-   {
-    "en": "Equip: When struck in combat has a 2% chance of dealing 90 to 140 Fire damage to all targets around you.",
-    "fr": "Equipé : Lorsqu’un coup vous touche en combat, vous avez 2 % de chances d’infliger 90 à 140 points de dégâts de feu à toutes les cibles qui vous entourent."
-   }
-  ]
- },
  "1443": {
   "id": 1443,
   "name": {
@@ -1909,35 +1876,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg"
- },
- "12709": {
-  "id": 12709,
-  "name": {
-   "en": "Pip's Skinner",
-   "fr": "Dépeceuse de Pépin"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "itemLevel": 63,
-  "stats": {
-   "ATTACK_POWER": 20,
-   "BONUS_STAT_SKINNING_SKILL": 10,
-   "BONUS_STAT_ATTACK_POWER_VS_BEAST": 30
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
-  "requiredLevel": 58,
-  "weapon": {
-   "min": 37,
-   "max": 70,
-   "speed": 1.3,
-   "dps": 41.2
-  }
  },
  "12846": {
   "id": 12846,
@@ -6043,40 +5981,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133290.jpg"
  },
- "18321": {
-  "id": 18321,
-  "name": {
-   "en": "Energetic Rod",
-   "fr": "Bâtonnet énergétique"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "stats": {
-   "INTELLECT": 5
-  },
-  "requiredLevel": 54,
-  "weapon": {
-   "min": 41,
-   "max": 78,
-   "speed": 2.3,
-   "dps": 25.9
-  },
-  "itemLevel": 59,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
-  "spellPowerUnknown": true,
-  "spells": [
-   {
-    "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
-    "fr": "Equipé : Un sort de dégâts réussi confère une chance de récupérer 48 points de mana."
-   }
-  ]
- },
  "18323": {
   "id": 18323,
   "name": {
@@ -6757,6 +6661,36 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
   "itemLevel": 62
  },
+ "18491": {
+  "id": 18491,
+  "name": {
+   "en": "Lorespinner",
+   "fr": "Tisse-savoir"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dague"
+  },
+  "stats": {
+   "INTELLECT": 6,
+   "STAMINA": 5,
+   "MANA_REGENERATION": 3,
+   "SPIRIT": 5
+  },
+  "weapon": {
+   "min": 26,
+   "max": 49,
+   "speed": 1.5,
+   "dps": 25
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135657.jpg",
+  "itemLevel": 57,
+  "spellPowerUnknown": true
+ },
  "18495": {
   "id": 18495,
   "name": {
@@ -7106,30 +7040,6 @@
   "armor": 55,
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
- },
- "18696": {
-  "id": 18696,
-  "name": {
-   "en": "Intricately Runed Shield",
-   "fr": "Bouclier aux runes complexes"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 8,
-   "SPELL_POWER": 6,
-   "BLOCK_VALUE": 23
-  },
-  "requiredLevel": 57,
-  "armor": 2121,
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "18716": {
   "id": 18716,
@@ -8544,39 +8454,6 @@
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
  },
- "21563": {
-  "id": 21563,
-  "name": {
-   "en": "Don Rodrigo's Band",
-   "fr": "Anneau de Don Rodrigue"
-  },
-  "quality": "EPIC",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STAMINA": 6,
-   "CRIT_RATING": 14,
-   "SPELL_PENETRATION": 5
-  },
-  "itemLevel": 60,
-  "requiredLevel": 60,
-  "limitCategory": "Unique-Equipped: Band of Don (1)",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133376.jpg",
-  "sources": [
-   {
-    "type": "reputation",
-    "note": {
-     "en": "Alterac Valley",
-     "fr": "Vallée d'Alterac"
-    }
-   }
-  ]
- },
  "22149": {
   "id": 22149,
   "name": {
@@ -9173,30 +9050,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
- },
- "22336": {
-  "id": 22336,
-  "name": {
-   "en": "Draconian Aegis of the Legion",
-   "fr": "Egide draconien de la légion"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "itemLevel": 63,
-  "stats": {
-   "STAMINA": 7,
-   "SPELL_POWER": 18,
-   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
-  "requiredLevel": 58,
-  "armor": 2153
  },
  "22339": {
   "id": 22339,
@@ -14211,6 +14064,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133382.jpg"
  },
+ "260820": {
+  "id": 260820,
+  "name": {
+   "en": "SAF-T Emergency Ripper: Everlook",
+   "fr": "Déchiqueteur d’urgence SUR-T – Long-Guet"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "requiredLevel": 55,
+  "uniqueEquipped": true,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133859.jpg",
+  "spells": [
+   {
+    "en": "Use: Rips the dimensional walls asunder and transports you to Everlook in Winterspring.   There are technical problems that sometimes occur, but that's what Goblin Engineering is all about! (4 Hr Cooldown)",
+    "fr": "Utiliser : Brise les murs dimensionnels et vous transporte à Long-guet, dans le Berceau-de-l'Hiver. Il survient parfois de petits problèmes techniques, mais c'est de l'ingénierie gobeline, n'est-ce pas… (4 h de recharge.)"
+   }
+  ]
+ },
  "263411": {
   "id": 263411,
   "name": {
@@ -16897,30 +16776,6 @@
     "fr": "Chances quand vous touchez : Châtie une cible et lui inflige 105 points de dégâts du sacré. Inflige 2 fois plus de dégâts aux cibles mortes-vivantes."
    }
   ]
- },
- "276456": {
-  "id": 276456,
-  "name": {
-   "en": "Plague Defiled Buckler",
-   "fr": "Targe profanée de peste"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 8,
-   "SPELL_POWER": 13,
-   "NATURE_RESISTANCE": 10
-  },
-  "requiredLevel": 55,
-  "armor": 2057,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134955.jpg"
  },
  "276632": {
   "id": 276632,
@@ -22233,20 +22088,24 @@
   "id": 278487,
   "name": {
    "en": "Wild God's Favor",
-   "fr": "Wild God's Favor"
+   "fr": "Faveur du dieu sauvage"
   },
   "quality": "EPIC",
   "inventoryType": "TRINKET",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "NATURE_RESISTANCE": 20,
+   "BONUS_STAT_ATTACK_POWER_VS_BEAST": 90
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/1045105.jpg",
   "itemLevel": 72,
+  "requiredLevel": 60,
+  "limitCategory": "Unique-Equipped: Gift of the Wild Gods (1)",
   "sources": [
    {
     "type": "raid",
@@ -22618,17 +22477,17 @@
   "itemLevel": 75,
   "requiredLevel": 60,
   "uniqueEquipped": true,
+  "spells": [
+   {
+    "en": "Equip: When struck in combat you inflict 3 Nature and 3 Arcane damage to the attacker.",
+    "fr": "Equipé : Un coup qui vous touche en combat inflige 3 points de dégâts de nature et 3 points de dégâts des arcanes au personnage assaillant."
+   }
+  ],
   "sources": [
    {
     "type": "raid",
     "raid": "hyjal-summit",
     "boss": "council-of-thorns"
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: When struck in combat you inflict 3 Nature and 3 Arcane damage to the attacker.",
-    "fr": "Equipé : Un coup qui vous touche en combat inflige 3 points de dégâts de nature et 3 points de dégâts des arcanes au personnage assaillant."
    }
   ]
  },
@@ -31616,28 +31475,6 @@
     "boss": "ravus-and-darlissa"
    }
   ]
- },
- "281637": {
-  "id": 281637,
-  "name": {
-   "en": "Antique Bulwark",
-   "fr": "Rempart antique"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 13,
-   "DEFENSE_SKILL_RATING": 8
-  },
-  "armor": 1994,
-  "itemLevel": 58,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "286428": {
   "id": 286428,
