@@ -1112,32 +1112,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg"
  },
- "11783": {
-  "id": 11783,
-  "name": {
-   "en": "Chillsteel Girdle",
-   "fr": "Ceinturon d'acier glacé"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Mail",
-   "fr": "Mailles"
-  },
-  "stats": {
-   "INTELLECT": 16,
-   "SPELL_DAMAGE_DONE": 6,
-   "SPELL_HEALING_DONE": 18,
-   "FROST_RESISTANCE": 10,
-   "SPIRIT": 7
-  },
-  "requiredLevel": 52,
-  "armor": 190,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
-  "itemLevel": 57
- },
  "11802": {
   "id": 11802,
   "name": {
@@ -1421,29 +1395,6 @@
   },
   "requiredLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
- },
- "12021": {
-  "id": 12021,
-  "name": {
-   "en": "Shieldplate Sabatons",
-   "fr": "Bottillons renforcés"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 12,
-   "STAMINA": 15,
-   "SPIRIT": 9
-  },
-  "armor": 390,
-  "itemLevel": 54,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg"
  },
  "12025": {
   "id": 12025,
@@ -3416,35 +3367,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "itemLevel": 62
  },
- "13955": {
-  "id": 13955,
-  "name": {
-   "en": "Stoneform Shoulders",
-   "fr": "Epaulières de forme-pierre"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "DEFENSE_SKILL_RATING": 7,
-   "EXTRA_ARMOR": 180
-  },
-  "requiredLevel": 56,
-  "armor": 478,
-  "itemLevel": 61,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
-  "spells": [
-   {
-    "en": "Equip: After entering combat, reduce the next instance of Physical damage taken within 20 sec by 60.",
-    "fr": "Equipé : Après l’entrée en combat, réduit les prochains dégâts physiques subis dans les 20 sec de 60."
-   }
-  ]
- },
  "13958": {
   "id": 13958,
   "name": {
@@ -5308,6 +5230,32 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
   "itemLevel": 59
  },
+ "16735": {
+  "id": 16735,
+  "name": {
+   "en": "Bracers of Valor",
+   "fr": "Brassards de vaillance"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "AGILITY": 3,
+   "STRENGTH": 7,
+   "STAMINA": 14,
+   "DEFENSE_SKILL_RATING": 2,
+   "SPIRIT": 2
+  },
+  "requiredLevel": 52,
+  "armor": 261,
+  "itemLevel": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
+ },
  "16737": {
   "id": 16737,
   "name": {
@@ -5663,31 +5611,6 @@
   "armor": 111,
   "itemLevel": 51,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg"
- },
- "17774": {
-  "id": 17774,
-  "name": {
-   "en": "Mark of the Chosen",
-   "fr": "Marque de l'Elu"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
-  "itemLevel": 48,
-  "spells": [
-   {
-    "en": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
-    "fr": "Equipé : Confère 2 % de chances lorsque vous vous faites toucher en combat d’augmenter le score de toutes vos caractéristiques de 21 pendant 1 min."
-   }
-  ]
  },
  "17903": {
   "id": 17903,
@@ -7281,6 +7204,35 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132507.jpg"
  },
+ "18722": {
+  "id": 18722,
+  "name": {
+   "en": "Death Grips",
+   "fr": "Poignes de mort"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 22,
+   "HIT_RATING": 5
+  },
+  "requiredLevel": 57,
+  "armor": 404,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
+  "spells": [
+   {
+    "en": "Equip: Immune to Disarm.",
+    "fr": "Equipé : Immunisé au désarmement."
+   }
+  ]
+ },
  "18723": {
   "id": 18723,
   "name": {
@@ -8232,34 +8184,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135471.jpg",
   "itemLevel": 52
  },
- "20130": {
-  "id": 20130,
-  "name": {
-   "en": "Diamond Flask",
-   "fr": "Flacon de diamant"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "classes": [
-   1
-  ],
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132788.jpg",
-  "itemLevel": 52,
-  "spells": [
-   {
-    "en": "Use: Restores 1,120 Health over 5 sec. This healing is strongest at first. If finished, gain 20 Strength for 1 min. (6 Min Cooldown)",
-    "fr": "Utiliser : Rend 1120 points de vie en 5 sec. Cet effet de soins est plus efficace au début. Une fois l’effet terminé, votre Force est augmentée de 20 pendant 1 min. (6 min de recharge.)"
-   }
-  ]
- },
  "20133": {
   "id": 20133,
   "name": {
@@ -8297,29 +8221,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133159.jpg"
- },
- "20219": {
-  "id": 20219,
-  "name": {
-   "en": "Tattered Hakkari Cape",
-   "fr": "Cape hakkari rapiécée"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STRENGTH": 11,
-   "STAMINA": 10,
-   "HEALTH_REGEN": 12
-  },
-  "armor": 42,
-  "itemLevel": 59,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133766.jpg"
  },
  "20369": {
   "id": 20369,
@@ -15220,8 +15121,8 @@
   ],
   "spells": [
    {
-    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 99 to 121 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
-    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 99 à 121 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
+    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
    }
   ]
  },
@@ -29017,7 +28918,7 @@
   "id": 280905,
   "name": {
    "en": "Handguards of Glory",
-   "fr": "Handguards of Glory"
+   "fr": "Garde-mains de gloire"
   },
   "quality": "EPIC",
   "inventoryType": "HAND",
@@ -29025,12 +28926,22 @@
   "itemSubclass": 4,
   "subclassName": {
    "en": "Plate",
-   "fr": "Plate"
+   "fr": "Plaques"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "AGILITY": 7,
+   "STRENGTH": 16,
+   "STAMINA": 23,
+   "DEFENSE_SKILL_RATING": 10,
+   "NATURE_RESISTANCE": 8
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699249.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "armor": 495,
+  "classes": [
+   1
+  ],
   "sources": [
    {
     "type": "raid",

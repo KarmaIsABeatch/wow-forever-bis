@@ -52,7 +52,7 @@
   },
   {
    "slot": "waist",
-   "itemId": 11783
+   "itemId": 226978
   },
   {
    "slot": "legs",
@@ -68,7 +68,7 @@
   },
   {
    "slot": "hands",
-   "itemId": 18527
+   "itemId": 226982
   },
   {
    "slot": "finger_1",
@@ -226,7 +226,7 @@
   {
    "itemId": 278263,
    "slot": "shoulder",
-   "gain": 7.4,
+   "gain": 7.5,
    "replaces": [
     16689
    ],
@@ -300,7 +300,7 @@
    "slot": "hands",
    "gain": null,
    "replaces": [
-    18527
+    226982
    ],
    "isBis": true
   },
@@ -309,7 +309,7 @@
    "slot": "waist",
    "gain": null,
    "replaces": [
-    11783
+    226978
    ],
    "isBis": true
   },
@@ -377,7 +377,7 @@
   {
    "itemId": 280935,
    "slot": "shoulder",
-   "gain": 5.5,
+   "gain": 5.6,
    "replaces": [
     16689
    ],
@@ -386,7 +386,7 @@
   {
    "itemId": 226981,
    "slot": "head",
-   "gain": 5.5,
+   "gain": 5.6,
    "replaces": [
     10833
    ],
@@ -420,15 +420,6 @@
    "isBis": false
   },
   {
-   "itemId": 278268,
-   "slot": "waist",
-   "gain": 4.9,
-   "replaces": [
-    11783
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 275983,
    "slot": "finger",
    "gain": 4.7,
@@ -452,6 +443,15 @@
    "gain": 4.5,
    "replaces": [
     11122
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278268,
+   "slot": "waist",
+   "gain": 3.9,
+   "replaces": [
+    226978
    ],
    "isBis": false
   },
@@ -546,6 +546,15 @@
    "isBis": false
   },
   {
+   "itemId": 278310,
+   "slot": "hands",
+   "gain": 2.2,
+   "replaces": [
+    226982
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 276744,
    "slot": "trinket",
    "gain": 2.2,
@@ -636,11 +645,11 @@
    "isBis": false
   },
   {
-   "itemId": 226978,
-   "slot": "waist",
+   "itemId": 278938,
+   "slot": "hands",
    "gain": 1.1,
    "replaces": [
-    11783
+    226982
    ],
    "isBis": false
   },
@@ -668,15 +677,6 @@
    "gain": 1,
    "replaces": [
     11122
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278310,
-   "slot": "hands",
-   "gain": 1,
-   "replaces": [
-    18527
    ],
    "isBis": false
   },
@@ -780,6 +780,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T13:23:40.541Z",
+ "updatedAt": "2026-12-28T16:00:50.032Z",
  "stale": false
 }
