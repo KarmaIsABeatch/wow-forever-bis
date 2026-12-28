@@ -293,30 +293,6 @@
   "itemLevel": 13,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
  },
- "6256": {
-  "id": 6256,
-  "name": {
-   "en": "Fishing Pole",
-   "fr": "Canne à pêche"
-  },
-  "quality": "COMMON",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 20,
-  "subclassName": {
-   "en": "Fishing Pole",
-   "fr": "Canne à pêche"
-  },
-  "stats": {},
-  "weapon": {
-   "min": 2,
-   "max": 4,
-   "speed": 3,
-   "dps": 1
-  },
-  "itemLevel": 1,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg"
- },
  "6622": {
   "id": 6622,
   "name": {
@@ -2426,29 +2402,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134593.jpg",
   "itemLevel": 60
  },
- "13177": {
-  "id": 13177,
-  "name": {
-   "en": "Talisman of Evasion",
-   "fr": "Talisman d'évasion"
-  },
-  "quality": "RARE",
-  "inventoryType": "NECK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "AGILITY": 8,
-   "DEFENSE_SKILL_RATING": 6,
-   "DODGE_RATING": 12
-  },
-  "requiredLevel": 55,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg",
-  "itemLevel": 60
- },
  "13178": {
   "id": 13178,
   "name": {
@@ -3467,33 +3420,6 @@
    {
     "en": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)",
     "fr": "Utiliser : Vous marquez votre cible, ce qui augmente vos chances de coup critique contre elle de 5 % pendant 20 sec. Cet effet est doublé contre les Orcs et les Ogres. (5 min de recharge.)"
-   }
-  ]
- },
- "13966": {
-  "id": 13966,
-  "name": {
-   "en": "Mark of Tyranny",
-   "fr": "Marque de tyrannie"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "DODGE_RATING": 12
-  },
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg",
-  "itemLevel": 63,
-  "spells": [
-   {
-    "en": "Use: Increases maximum health by 620 for 15 sec. This effect is doubled in Strongholds and Cities. (5 Min Cooldown)",
-    "fr": "Utiliser : Augmente le maximum de points de vie de 620 pendant 15 sec. Cet effet est doublé dans les bastions et les villes. (5 min de recharge.)"
    }
   ]
  },
@@ -5510,6 +5436,31 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
   "itemLevel": 54
  },
+ "17774": {
+  "id": 17774,
+  "name": {
+   "en": "Mark of the Chosen",
+   "fr": "Marque de l'Elu"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+  "itemLevel": 48,
+  "spells": [
+   {
+    "en": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
+    "fr": "Equipé : Confère 2 % de chances lorsque vous vous faites toucher en combat d’augmenter le score de toutes vos caractéristiques de 21 pendant 1 min."
+   }
+  ]
+ },
  "17903": {
   "id": 17903,
   "name": {
@@ -5567,34 +5518,6 @@
     "fr": "Utiliser : Vous renvoie au sanctuaire de Dun Baldar. (1 s de recharge.)"
    }
   ]
- },
- "18048": {
-  "id": 18048,
-  "name": {
-   "en": "Mastersmith's Hammer",
-   "fr": "Marteau du maître-forgeron"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "itemLevel": 60,
-  "stats": {
-   "STAMINA": 10,
-   "HIT_RATING": 10
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
-  "requiredLevel": 55,
-  "weapon": {
-   "min": 44,
-   "max": 82,
-   "speed": 2.4,
-   "dps": 26.2
-  }
  },
  "18083": {
   "id": 18083,
@@ -10097,6 +10020,34 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
   "armor": 136,
+  "classes": [
+   11
+  ]
+ },
+ "226791": {
+  "id": 226791,
+  "name": {
+   "en": "Feralheart Trousers",
+   "fr": "Chausses Cœur-Farouche"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "itemLevel": 66,
+  "stats": {
+   "INTELLECT": 12,
+   "AGILITY": 10,
+   "STRENGTH": 16,
+   "STAMINA": 17,
+   "SPIRIT": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+  "armor": 160,
   "classes": [
    11
   ]
@@ -16992,15 +16943,15 @@
   "id": 278211,
   "name": {
    "en": "Grovewalker Treads",
-   "fr": "Grovewalker Treads"
+   "fr": "Bottines de marcheur du bosquet"
   },
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
   "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "stats": {
    "AGILITY": 20,
@@ -17017,7 +16968,13 @@
   ],
   "itemLevel": 65,
   "requiredLevel": 60,
-  "armor": 136
+  "armor": 136,
+  "spells": [
+   {
+    "en": "Equip: Movement speed increased by 5% in Forest and Grassland areas.",
+    "fr": "Equipé : La vitesse de déplacement est augmentée de 5 % dans les forêts et les prairies."
+   }
+  ]
  },
  "278212": {
   "id": 278212,
@@ -17281,8 +17238,8 @@
   "itemLevel": 70,
   "spells": [
    {
-    "en": "Chance on hit: Strike your ranged target with a Storm Shot for 103 to 155 Nature damage.",
-    "fr": "Chances quand vous touchez : Frappe votre cible à distance avec un tir tempétueux infligeant 103 à 155 points de dégâts de nature."
+    "en": "Chance on hit: Strike your ranged target with a Storm Shot for 90 to 134 Nature damage.",
+    "fr": "Chances quand vous touchez : Frappe votre cible à distance avec un tir tempétueux infligeant 90 à 134 points de dégâts de nature."
    }
   ]
  },
@@ -18169,20 +18126,20 @@
   "id": 278263,
   "name": {
    "en": "Spritewing Mantle",
-   "fr": "Spritewing Mantle"
+   "fr": "Mantelet aile-faë"
   },
   "quality": "EPIC",
   "inventoryType": "SHOULDER",
   "itemClass": 4,
   "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "stats": {
    "INTELLECT": 26,
-   "CRIT_RATING": 14,
    "STAMINA": 11,
+   "CRIT_RATING": 14,
    "SPELL_DAMAGE_DONE": 10,
    "SPELL_HEALING_DONE": 31
   },
@@ -19755,21 +19712,21 @@
   "id": 278395,
   "name": {
    "en": "Band of the Bound Wyrm",
-   "fr": "Band of the Bound Wyrm"
+   "fr": "Bague du wyrm lié"
   },
   "quality": "EPIC",
   "inventoryType": "FINGER",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
   "stats": {
-   "SPELL_DAMAGE_VS_DEMON": 28,
-   "SPELL_POWER": 15,
+   "STAMINA": 8,
    "HIT_RATING": 13,
-   "STAMINA": 8
+   "SPELL_POWER": 15,
+   "BONUS_STAT_SPELL_DAMAGE_VS_DEMON": 28
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133383.jpg",
   "sources": [
@@ -21532,21 +21489,21 @@
   "id": 278474,
   "name": {
    "en": "Legplates of Mourning",
-   "fr": "Legplates of Mourning"
+   "fr": "Cuissards du deuil"
   },
   "quality": "EPIC",
   "inventoryType": "LEGS",
   "itemClass": 4,
   "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "stats": {
    "INTELLECT": 26,
-   "SPELL_HEALING_DONE": 40,
    "STAMINA": 15,
    "SPELL_DAMAGE_DONE": 13,
+   "SPELL_HEALING_DONE": 40,
    "MANA_REGENERATION": 8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134679.jpg",
@@ -21623,21 +21580,21 @@
   "id": 278477,
   "name": {
    "en": "Sorlandris, Branch of a Thousand Shapes",
-   "fr": "Sorlandris, Branch of a Thousand Shapes"
+   "fr": "Sorlandris, branche aux mille formes"
   },
   "quality": "EPIC",
   "inventoryType": "TWOHWEAPON",
   "itemClass": 2,
   "itemSubclass": 10,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Staff",
+   "fr": "Bâton"
   },
   "stats": {
    "INTELLECT": 16,
+   "AGILITY": 25,
    "STRENGTH": 17,
-   "STAMINA": 19,
-   "AGILITY": 25
+   "STAMINA": 19
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957678.jpg",
   "sources": [
@@ -21650,15 +21607,15 @@
   "itemLevel": 70,
   "requiredLevel": 60,
   "weapon": {
-   "min": 0,
-   "max": 0,
+   "min": 145,
+   "max": 218,
    "speed": 2.7,
    "dps": 67.2
   },
   "spells": [
    {
     "en": "Equip: Increased Feral Combat +1.",
-    "fr": "Equip: Increased Feral Combat +1."
+    "fr": "Equipé : Combat farouche augmenté de +1."
    }
   ]
  },
@@ -22225,22 +22182,22 @@
   "id": 278509,
   "name": {
    "en": "Vest of the Lightless Sky",
-   "fr": "Vest of the Lightless Sky"
+   "fr": "Gilet du ciel enténébré"
   },
   "quality": "EPIC",
   "inventoryType": "CHEST",
   "itemClass": 4,
   "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "stats": {
-   "STRENGTH": 23,
-   "CRIT_RATING": 21,
-   "STAMINA": 15,
    "AGILITY": 18,
-   "HIT_RATING": 10
+   "STRENGTH": 23,
+   "STAMINA": 15,
+   "HIT_RATING": 10,
+   "CRIT_RATING": 21
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132717.jpg",
   "sources": [
@@ -22510,22 +22467,22 @@
   "id": 278526,
   "name": {
    "en": "Pauldrons of Zin-Azshari",
-   "fr": "Pauldrons of Zin-Azshari"
+   "fr": "Espauliers de Zin-Azshari"
   },
   "quality": "EPIC",
   "inventoryType": "SHOULDER",
   "itemClass": 4,
   "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "stats": {
    "INTELLECT": 13,
    "STRENGTH": 17,
    "STAMINA": 13,
-   "SPELL_POWER": 18,
-   "EXPERTISE_RATING": 10
+   "EXPERTISE_RATING": 10,
+   "SPELL_POWER": 18
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135052.jpg",
   "sources": [
@@ -22925,21 +22882,21 @@
   "id": 278551,
   "name": {
    "en": "Matron's Call",
-   "fr": "Matron's Call"
+   "fr": "Appel de la matrone"
   },
   "quality": "EPIC",
   "inventoryType": "WEAPONMAINHAND",
   "itemClass": 2,
   "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mace",
+   "fr": "Masse"
   },
   "stats": {
    "INTELLECT": 5,
-   "SPELL_HEALING_DONE": 184,
-   "SPIRIT": 11,
    "STAMINA": 9,
+   "SPIRIT": 11,
+   "SPELL_HEALING_DONE": 184,
    "SPELL_DAMAGE_DONE": 61
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133483.jpg",
@@ -22953,11 +22910,17 @@
   "itemLevel": 70,
   "requiredLevel": 60,
   "weapon": {
-   "min": 0,
-   "max": 0,
+   "min": 55,
+   "max": 103,
    "speed": 2.3,
    "dps": 34.3
-  }
+  },
+  "spells": [
+   {
+    "en": "Equip: Healing spells have a chance to call forth an Onyxia Whelpling to protect you in battle for 15 sec.",
+    "fr": "Equipé : Vos sorts de soins ont une chance d’invoquer un jeune dragonnet onyxien qui vous protège pendant 15 sec."
+   }
+  ]
  },
  "278552": {
   "id": 278552,
@@ -26187,7 +26150,7 @@
   "id": 279488,
   "name": {
    "en": "Nightsaber Leggings",
-   "fr": "Nightsaber Leggings"
+   "fr": "Jambières sabre-de-nuit"
   },
   "quality": "EPIC",
   "inventoryType": "LEGS",
@@ -26195,17 +26158,28 @@
   "itemSubclass": 2,
   "subclassName": {
    "en": "Leather",
-   "fr": "Leather"
+   "fr": "Cuir"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "AGILITY": 28,
+   "STAMINA": 29,
+   "HIT_RATING": 10
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134602.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "armor": 184,
   "sources": [
    {
     "type": "raid",
     "raid": "hyjal-summit",
     "boss": "council-of-thorns"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: Increases your effective stealth level by 1. This effect is doubled at Night.",
+    "fr": "Equipé : Augmente votre niveau de camouflage effectif de 1. Cet effet est doublé la nuit."
    }
   ]
  },
@@ -26608,6 +26582,32 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133366.jpg",
   "itemLevel": 65
+ },
+ "279514": {
+  "id": 279514,
+  "name": {
+   "en": "Springtide Sash",
+   "fr": "Écharpe de marée vernale"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 24,
+   "STAMINA": 16,
+   "SPELL_DAMAGE_DONE": 8,
+   "SPELL_HEALING_DONE": 24,
+   "MANA_REGENERATION": 4
+  },
+  "requiredLevel": 60,
+  "armor": 111,
+  "itemLevel": 65,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132510.jpg"
  },
  "279517": {
   "id": 279517,
@@ -27288,7 +27288,7 @@
   "id": 280207,
   "name": {
    "en": "Amalgamation Splitter",
-   "fr": "Amalgamation Splitter"
+   "fr": "Hansart d’amalgame"
   },
   "quality": "EPIC",
   "inventoryType": "WEAPON",
@@ -27296,17 +27296,32 @@
   "itemSubclass": 0,
   "subclassName": {
    "en": "Axe",
-   "fr": "Axe"
+   "fr": "Hache"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "AGILITY": 14,
+   "STAMINA": 9
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135792.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "weapon": {
+   "min": 72,
+   "max": 134,
+   "speed": 2,
+   "dps": 51.5
+  },
   "sources": [
    {
     "type": "raid",
     "raid": "hyjal-summit",
     "boss": "the-wild-king"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Chance on hit: Split the target in two, inflicting 70 Shadow damage over 5 sec. Deals 3 times as much damage if applied while in front of the target.",
+    "fr": "Chances quand vous touchez : Fend la cible en deux, ce qui lui inflige 70 points de dégâts d’ombre en 5 sec. Inflige 3 fois plus de dégâts si l’effet est appliqué de face."
    }
   ]
  },

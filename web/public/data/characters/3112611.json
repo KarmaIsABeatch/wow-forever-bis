@@ -657,6 +657,15 @@
    "isBis": false
   },
   {
+   "itemId": 279488,
+   "slot": "legs",
+   "gain": 1,
+   "replaces": [
+    226799
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 18404,
    "slot": "neck",
    "gain": 1,
@@ -846,6 +855,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T21:47:41.679Z",
+ "updatedAt": "2026-12-28T01:28:41.161Z",
  "stale": false
 }

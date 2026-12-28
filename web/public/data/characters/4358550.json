@@ -4,7 +4,7 @@
  "name": "Fungal",
  "surname": "Swarm",
  "level": 60,
- "rank": 6,
+ "rank": 8,
  "classId": 11,
  "specKey": "druid-restoration",
  "specSource": "talents",
@@ -496,6 +496,15 @@
    "isBis": false
   },
   {
+   "itemId": 279514,
+   "slot": "waist",
+   "gain": 1.2,
+   "replaces": [
+    272398
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 13960,
    "slot": "neck",
    "gain": 1.2,
@@ -732,6 +741,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T21:47:41.679Z",
+ "updatedAt": "2026-12-28T01:28:41.161Z",
  "stale": false
 }

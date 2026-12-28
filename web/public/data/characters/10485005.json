@@ -412,6 +412,15 @@
    "isBis": false
   },
   {
+   "itemId": 280207,
+   "slot": "weapons",
+   "gain": 8.8,
+   "replaces": [
+    12709
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278224,
    "slot": "weapons",
    "gain": 8.5,
@@ -433,15 +442,6 @@
    "itemId": 278461,
    "slot": "weapons",
    "gain": 7.5,
-   "replaces": [
-    12709
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 18203,
-   "slot": "weapons",
-   "gain": 7.1,
    "replaces": [
     12709
    ],
@@ -772,6 +772,15 @@
    "isBis": false
   },
   {
+   "itemId": 279488,
+   "slot": "legs",
+   "gain": 0.6,
+   "replaces": [
+    226827
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278921,
    "slot": "finger",
    "gain": 0.6,
@@ -880,6 +889,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T21:47:41.679Z",
+ "updatedAt": "2026-12-28T01:28:41.161Z",
  "stale": false
 }

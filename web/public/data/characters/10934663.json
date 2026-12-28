@@ -35,9 +35,9 @@
  "caps": [
   {
    "group": "HIT",
-   "value": 13,
+   "value": 14.3,
    "cap": 17,
-   "gear": 7,
+   "gear": 8.3,
    "talent": 6,
    "talentSource": "talents"
   }
@@ -115,7 +115,7 @@
   },
   {
    "slot": "finger_2",
-   "itemId": 12543
+   "itemId": 278395
   },
   {
    "slot": "trinket_1",
@@ -226,7 +226,7 @@
   {
    "slot": "finger_2",
    "itemId": 278395,
-   "worn": false,
+   "worn": true,
    "curated": true
   },
   {
@@ -248,12 +248,12 @@
    "curated": true
   }
  ],
- "ilvl": 63.8,
+ "ilvl": 64.5,
  "wishlist": [
   {
    "itemId": 280450,
    "slot": "chest",
-   "gain": 5.5,
+   "gain": 5.4,
    "replaces": [
     226932
    ],
@@ -262,7 +262,7 @@
   {
    "itemId": 18405,
    "slot": "waist",
-   "gain": 4.1,
+   "gain": 4,
    "replaces": [
     226934
    ],
@@ -271,7 +271,7 @@
   {
    "itemId": 272438,
    "slot": "trinket",
-   "gain": 3.8,
+   "gain": 3.7,
    "replaces": [
     22268
    ],
@@ -280,18 +280,9 @@
   {
    "itemId": 278304,
    "slot": "trinket",
-   "gain": 3.8,
+   "gain": 3.7,
    "replaces": [
     22268
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278395,
-   "slot": "finger",
-   "gain": 2.7,
-   "replaces": [
-    12543
    ],
    "isBis": true
   },
@@ -345,7 +336,7 @@
    "slot": "finger",
    "gain": null,
    "replaces": [
-    12543
+    272406
    ],
    "isBis": true
   },
@@ -380,7 +371,7 @@
   {
    "itemId": 278236,
    "slot": "chest",
-   "gain": 6.6,
+   "gain": 6.5,
    "replaces": [
     226932
    ],
@@ -389,7 +380,7 @@
   {
    "itemId": 14152,
    "slot": "chest",
-   "gain": 4.7,
+   "gain": 4.6,
    "replaces": [
     226932
    ],
@@ -398,7 +389,7 @@
   {
    "itemId": 278210,
    "slot": "wrist",
-   "gain": 4.2,
+   "gain": 4.1,
    "replaces": [
     226929
    ],
@@ -416,7 +407,7 @@
   {
    "itemId": 278659,
    "slot": "waist",
-   "gain": 3.4,
+   "gain": 3.3,
    "replaces": [
     226934
    ],
@@ -425,7 +416,7 @@
   {
    "itemId": 278934,
    "slot": "legs",
-   "gain": 3.4,
+   "gain": 3.3,
    "replaces": [
     226933
    ],
@@ -434,7 +425,7 @@
   {
    "itemId": 13213,
    "slot": "trinket",
-   "gain": 3.2,
+   "gain": 3.1,
    "replaces": [
     22268
    ],
@@ -443,7 +434,7 @@
   {
    "itemId": 280057,
    "slot": "chest",
-   "gain": 3,
+   "gain": 2.9,
    "replaces": [
     226932
    ],
@@ -452,7 +443,7 @@
   {
    "itemId": 270276,
    "slot": "trinket",
-   "gain": 3,
+   "gain": 2.9,
    "replaces": [
     22268
    ],
@@ -461,7 +452,7 @@
   {
    "itemId": 19595,
    "slot": "wrist",
-   "gain": 2.9,
+   "gain": 2.8,
    "replaces": [
     226929
    ],
@@ -470,7 +461,7 @@
   {
    "itemId": 278971,
    "slot": "hands",
-   "gain": 2.8,
+   "gain": 2.7,
    "replaces": [
     226930
    ],
@@ -479,7 +470,7 @@
   {
    "itemId": 276744,
    "slot": "trinket",
-   "gain": 2.4,
+   "gain": 2.3,
    "replaces": [
     22268
    ],
@@ -488,7 +479,7 @@
   {
    "itemId": 272393,
    "slot": "waist",
-   "gain": 2.2,
+   "gain": 2.1,
    "replaces": [
     226934
    ],
@@ -497,18 +488,9 @@
   {
    "itemId": 278541,
    "slot": "chest",
-   "gain": 2.1,
+   "gain": 2,
    "replaces": [
     226932
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 275982,
-   "slot": "finger",
-   "gain": 1.9,
-   "replaces": [
-    12543
    ],
    "isBis": false
   },
@@ -522,18 +504,9 @@
    "isBis": false
   },
   {
-   "itemId": 22339,
-   "slot": "finger",
-   "gain": 1.3,
-   "replaces": [
-    12543
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278428,
    "slot": "waist",
-   "gain": 1.2,
+   "gain": 1.1,
    "replaces": [
     226934
    ],
@@ -551,7 +524,7 @@
   {
    "itemId": 1713,
    "slot": "trinket",
-   "gain": 0.8,
+   "gain": 0.7,
    "replaces": [
     22268
    ],
@@ -603,20 +576,11 @@
    "isBis": false
   },
   {
-   "itemId": 22433,
-   "slot": "finger",
-   "gain": 0.3,
-   "replaces": [
-    12543
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278921,
+   "itemId": 275982,
    "slot": "finger",
    "gain": 0.2,
    "replaces": [
-    12543
+    272406
    ],
    "isBis": false
   },
@@ -648,6 +612,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T21:47:41.679Z",
+ "updatedAt": "2026-12-28T01:28:41.161Z",
  "stale": false
 }

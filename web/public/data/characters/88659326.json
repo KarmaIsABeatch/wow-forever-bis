@@ -82,11 +82,19 @@
   },
   {
    "slot": "wrist",
-   "itemId": 226788
+   "itemId": 226788,
+   "enchant": {
+    "en": "Enchanted: Strength +7",
+    "fr": "Enchanté : Force +7"
+   }
   },
   {
    "slot": "hands",
-   "itemId": 19049
+   "itemId": 16712,
+   "enchant": {
+    "en": "Enchanted: Lotus Claw",
+    "fr": "Enchanté : Griffe du lotus"
+   }
   },
   {
    "slot": "finger_1",
@@ -219,12 +227,12 @@
    "curated": true
   }
  ],
- "ilvl": 61.3,
+ "ilvl": 61.1,
  "wishlist": [
   {
    "itemId": 278477,
    "slot": "weapons",
-   "gain": 9.2,
+   "gain": 9.3,
    "replaces": [
     19323
    ],
@@ -242,7 +250,7 @@
   {
    "itemId": 278930,
    "slot": "feet",
-   "gain": 1.1,
+   "gain": 1.2,
    "replaces": [
     226794
    ],
@@ -280,7 +288,7 @@
    "slot": "hands",
    "gain": null,
    "replaces": [
-    19049
+    16712
    ],
    "isBis": true
   },
@@ -359,7 +367,7 @@
   {
    "itemId": 278614,
    "slot": "weapons",
-   "gain": 8.5,
+   "gain": 8.6,
    "replaces": [
     19323
    ],
@@ -368,7 +376,7 @@
   {
    "itemId": 280206,
    "slot": "weapons",
-   "gain": 7.4,
+   "gain": 7.5,
    "replaces": [
     19323
    ],
@@ -377,7 +385,7 @@
   {
    "itemId": 278228,
    "slot": "weapons",
-   "gain": 7.2,
+   "gain": 7.3,
    "replaces": [
     19323
    ],
@@ -386,7 +394,7 @@
   {
    "itemId": 278202,
    "slot": "weapons",
-   "gain": 6.8,
+   "gain": 6.9,
    "replaces": [
     19323
    ],
@@ -402,11 +410,29 @@
    "isBis": false
   },
   {
+   "itemId": 278390,
+   "slot": "hands",
+   "gain": 1.7,
+   "replaces": [
+    16712
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278660,
    "slot": "shoulder",
    "gain": 1.6,
    "replaces": [
     12927
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 19049,
+   "slot": "hands",
+   "gain": 1.4,
+   "replaces": [
+    16712
    ],
    "isBis": false
   },
@@ -494,7 +520,7 @@
   {
    "itemId": 278435,
    "slot": "wrist",
-   "gain": 0.7,
+   "gain": 0.8,
    "replaces": [
     226788
    ],
@@ -546,11 +572,11 @@
    "isBis": false
   },
   {
-   "itemId": 278390,
+   "itemId": 278264,
    "slot": "hands",
-   "gain": 0.3,
+   "gain": 0.4,
    "replaces": [
-    19049
+    16712
    ],
    "isBis": false
   },
@@ -578,6 +604,33 @@
    "gain": 0.3,
    "replaces": [
     12927
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 15063,
+   "slot": "hands",
+   "gain": 0.3,
+   "replaces": [
+    16712
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278464,
+   "slot": "hands",
+   "gain": 0.2,
+   "replaces": [
+    16712
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 280991,
+   "slot": "hands",
+   "gain": 0.2,
+   "replaces": [
+    16712
    ],
    "isBis": false
   },
@@ -627,6 +680,15 @@
    "isBis": false
   },
   {
+   "itemId": 226793,
+   "slot": "hands",
+   "gain": 0.2,
+   "replaces": [
+    16712
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278304,
    "slot": "trinket",
    "gain": 0.1,
@@ -654,6 +716,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-27T21:47:41.679Z",
+ "updatedAt": "2026-12-28T01:28:41.161Z",
  "stale": false
 }

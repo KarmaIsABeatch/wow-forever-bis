@@ -5,14 +5,14 @@
   "memberCount": 176
  },
  "region": "eu",
- "generatedAt": "2026-12-27T21:47:41.679Z",
- "lastSuccessAt": "2026-12-27T21:47:41.679Z",
+ "generatedAt": "2026-12-28T01:28:41.161Z",
+ "lastSuccessAt": "2026-12-28T01:28:41.161Z",
  "raiderCount": 55,
  "staleCount": 0,
  "errors": [
   "1 raider could not be read and has no earlier data (HTTP 404)"
  ],
- "catalogSize": 1291,
+ "catalogSize": 1294,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -41,7 +41,6 @@
   "FROST_RESISTANCE",
   "NATURE_RESISTANCE",
   "SHADOW_RESISTANCE",
-  "SPELL_DAMAGE_VS_DEMON",
   "SPELL_DAMAGE_VS_DRAGONKIN",
   "SPELL_DAMAGE_VS_ELEMENTAL",
   "SPELL_DAMAGE_VS_HUMANOID",
