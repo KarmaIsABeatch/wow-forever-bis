@@ -165,7 +165,7 @@
   },
   {
    "slot": "chest",
-   "itemId": 278236,
+   "itemId": 278307,
    "worn": false,
    "curated": true
   },
@@ -177,7 +177,7 @@
   },
   {
    "slot": "hands",
-   "itemId": 278552,
+   "itemId": 278988,
    "worn": false,
    "curated": true
   },
@@ -213,7 +213,7 @@
   },
   {
    "slot": "finger_2",
-   "itemId": 275982,
+   "itemId": 278981,
    "worn": false,
    "curated": true
   },
@@ -245,9 +245,9 @@
  "ilvl": 60.4,
  "wishlist": [
   {
-   "itemId": 278236,
+   "itemId": 278307,
    "slot": "chest",
-   "gain": 9.1,
+   "gain": 7,
    "replaces": [
     227004
    ],
@@ -275,15 +275,6 @@
    "itemId": 278395,
    "slot": "finger",
    "gain": 5.2,
-   "replaces": [
-    13345
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 275982,
-   "slot": "finger",
-   "gain": 4.2,
    "replaces": [
     13345
    ],
@@ -335,6 +326,24 @@
    "isBis": true
   },
   {
+   "itemId": 278981,
+   "slot": "finger",
+   "gain": null,
+   "replaces": [
+    13345
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278988,
+   "slot": "hands",
+   "gain": null,
+   "replaces": [
+    227006
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278209,
    "slot": "weapons",
    "gain": null,
@@ -357,15 +366,6 @@
    "slot": "weapons",
    "gain": null,
    "replaces": [],
-   "isBis": true
-  },
-  {
-   "itemId": 278552,
-   "slot": "hands",
-   "gain": null,
-   "replaces": [
-    227006
-   ],
    "isBis": true
   },
   {
@@ -419,6 +419,15 @@
    "gain": 4.9,
    "replaces": [
     227004
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 275982,
+   "slot": "finger",
+   "gain": 4.2,
+   "replaces": [
+    13345
    ],
    "isBis": false
   },
@@ -666,15 +675,6 @@
    "isBis": false
   },
   {
-   "itemId": 280015,
-   "slot": "finger",
-   "gain": 0.9,
-   "replaces": [
-    13345
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 280963,
    "slot": "head",
    "gain": 0.7,
@@ -765,6 +765,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T02:04:05.968Z",
+ "updatedAt": "2026-12-29T04:03:15.011Z",
  "stale": false
 }

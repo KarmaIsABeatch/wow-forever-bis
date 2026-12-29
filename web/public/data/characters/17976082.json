@@ -846,6 +846,15 @@
    "isBis": false
   },
   {
+   "itemId": 11735,
+   "slot": "head",
+   "gain": 1.5,
+   "replaces": [
+    270117
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 270275,
    "slot": "trinket",
    "gain": 1.5,
@@ -860,15 +869,6 @@
    "gain": 1.4,
    "replaces": [
     275736
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 280992,
-   "slot": "head",
-   "gain": 1.4,
-   "replaces": [
-    270117
    ],
    "isBis": false
   },
@@ -972,6 +972,15 @@
    "isBis": false
   },
   {
+   "itemId": 19106,
+   "slot": "weapons",
+   "gain": 0.8,
+   "replaces": [
+    279910
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278538,
    "slot": "neck",
    "gain": 0.6,
@@ -1044,6 +1053,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T02:04:05.968Z",
+ "updatedAt": "2026-12-29T04:03:15.011Z",
  "stale": false
 }

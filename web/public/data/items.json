@@ -1022,35 +1022,29 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132518.jpg"
  },
- "11669": {
-  "id": 11669,
+ "11735": {
+  "id": 11735,
   "name": {
-   "en": "Naglering",
-   "fr": "Anneau des grandes arcanes"
+   "en": "Ragefury Eyepatch",
+   "fr": "Couvre-oeil du Forcené"
   },
   "quality": "RARE",
-  "inventoryType": "FINGER",
+  "inventoryType": "HEAD",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 2,
   "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "stats": {
+   "STRENGTH": 6,
    "STAMINA": 10,
-   "DEFENSE_SKILL_RATING": 5,
-   "EXTRA_ARMOR": 60
+   "CRIT_RATING": 28
   },
-  "requiredLevel": 54,
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
-  "itemLevel": 59,
-  "spells": [
-   {
-    "en": "Equip: When struck in combat inflicts 3 Arcane damage to the attacker.",
-    "fr": "Equipé : Lorsque vous êtes touchée en combat, vous infligez 3 points de dégâts des Arcanes à l'adversaire."
-   }
-  ]
+  "requiredLevel": 52,
+  "armor": 132,
+  "itemLevel": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133148.jpg"
  },
  "11782": {
   "id": 11782,
@@ -1742,31 +1736,6 @@
   "requiredLevel": 56,
   "armor": 172,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132741.jpg"
- },
- "12608": {
-  "id": 12608,
-  "name": {
-   "en": "Butcher's Apron",
-   "fr": "Tablier de boucher"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STAMINA": 7,
-   "SPELL_DAMAGE_DONE": 3,
-   "SPELL_HEALING_DONE": 9,
-   "SPIRIT": 15
-  },
-  "requiredLevel": 53,
-  "armor": 41,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
-  "itemLevel": 58
  },
  "12626": {
   "id": 12626,
@@ -3603,6 +3572,29 @@
   "armor": 79,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132650.jpg"
+ },
+ "14107": {
+  "id": 14107,
+  "name": {
+   "en": "Felcloth Pants",
+   "fr": "Pantalon en gangrétoffe"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "SPELL_DAMAGE_SHADOW": 26
+  },
+  "requiredLevel": 50,
+  "armor": 62,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
  },
  "14111": {
   "id": 14111,
@@ -7572,6 +7564,34 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135050.jpg"
  },
+ "19106": {
+  "id": 19106,
+  "name": {
+   "en": "Ice Barbed Spear",
+   "fr": "Lance de glace barbelée"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Polearm",
+   "fr": "Arme d'hast"
+  },
+  "stats": {
+   "AGILITY": 21,
+   "STRENGTH": 13,
+   "STAMINA": 20
+  },
+  "weapon": {
+   "min": 155,
+   "max": 233,
+   "speed": 3.6,
+   "dps": 53.9
+  },
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135127.jpg"
+ },
  "19107": {
   "id": 19107,
   "name": {
@@ -10311,6 +10331,34 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
   "armor": 136,
+  "classes": [
+   11
+  ]
+ },
+ "226791": {
+  "id": 226791,
+  "name": {
+   "en": "Feralheart Trousers",
+   "fr": "Chausses Cœur-Farouche"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "itemLevel": 66,
+  "stats": {
+   "INTELLECT": 12,
+   "AGILITY": 10,
+   "STRENGTH": 16,
+   "STAMINA": 17,
+   "SPIRIT": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+  "armor": 160,
   "classes": [
    11
   ]
@@ -13984,6 +14032,29 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
  },
+ "254073": {
+  "id": 254073,
+  "name": {
+   "en": "Ghostweave Cord",
+   "fr": "Corde en tisse-fantôme"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "SPELL_POWER": 14,
+   "SPIRIT": 11
+  },
+  "requiredLevel": 47,
+  "armor": 38,
+  "itemLevel": 52,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
+ },
  "254107": {
   "id": 254107,
   "name": {
@@ -16949,6 +17020,30 @@
     "fr": "Equipé : Les attaques en mêlée ont 15 % de chances de conférer un état d’Idées claires, réduisant le coût en mana de votre prochain sort de dégâts de 100 %."
    }
   ]
+ },
+ "276734": {
+  "id": 276734,
+  "name": {
+   "en": "Wrex's Pinky Ring",
+   "fr": "Anneau d’auriculaire de Wrex"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "AGILITY": 11,
+   "STAMINA": 9,
+   "HEALTH_REGEN": 9
+  },
+  "requiredLevel": 47,
+  "uniqueEquipped": true,
+  "itemLevel": 52,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133406.jpg"
  },
  "276743": {
   "id": 276743,
@@ -24770,20 +24865,20 @@
   "id": 278935,
   "name": {
    "en": "Scarletfang Vest",
-   "fr": "Scarletfang Vest"
+   "fr": "Gilet des chélicères écarlates"
   },
   "quality": "EPIC",
   "inventoryType": "CHEST",
   "itemClass": 4,
   "itemSubclass": 2,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Leather",
+   "fr": "Cuir"
   },
   "stats": {
    "AGILITY": 38,
-   "EXPERTISE_RATING": 11,
-   "HIT_RATING": 20
+   "HIT_RATING": 20,
+   "EXPERTISE_RATING": 11
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132715.jpg",
   "sources": [

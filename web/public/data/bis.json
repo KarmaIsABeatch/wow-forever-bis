@@ -1658,7 +1658,7 @@
    "name": "Icy Veins",
    "list": "Full Raid Best in Slot",
    "url": "https://www.icy-veins.com/wow-forever/elemental-shaman-ranged-dps-pve-gear-best-in-slot",
-   "updated": "2026-12-17"
+   "updated": "2026-12-28"
   },
   "lists": [
    {
@@ -1685,7 +1685,7 @@
      },
      {
       "slot": "chest",
-      "itemId": 278236
+      "itemId": 278307
      },
      {
       "slot": "wrist",
@@ -1693,7 +1693,7 @@
      },
      {
       "slot": "hands",
-      "itemId": 278552
+      "itemId": 278988
      },
      {
       "slot": "waist",
@@ -1713,7 +1713,7 @@
      },
      {
       "slot": "finger_2",
-      "itemId": 275982
+      "itemId": 278981
      },
      {
       "slot": "trinket_1",
@@ -1838,7 +1838,7 @@
    "name": "Icy Veins",
    "list": "Full Raid Best in Slot",
    "url": "https://www.icy-veins.com/wow-forever/restoration-shaman-healer-pve-gear-best-in-slot",
-   "updated": "2026-12-17"
+   "updated": "2026-12-28"
   },
   "lists": [
    {
