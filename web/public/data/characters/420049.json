@@ -378,6 +378,15 @@
    "isBis": false
   },
   {
+   "itemId": 13386,
+   "slot": "back",
+   "gain": 2.1,
+   "replaces": [
+    275711
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 272413,
    "slot": "back",
    "gain": 1.9,
@@ -513,6 +522,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T21:53:26.249Z",
+ "updatedAt": "2026-12-29T02:04:05.968Z",
  "stale": false
 }

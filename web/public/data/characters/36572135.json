@@ -730,8 +730,17 @@
     272408
    ],
    "isBis": false
+  },
+  {
+   "itemId": 12653,
+   "slot": "ranged",
+   "gain": 0.1,
+   "replaces": [
+    280020
+   ],
+   "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T21:53:26.249Z",
+ "updatedAt": "2026-12-29T02:04:05.968Z",
  "stale": false
 }

@@ -5,14 +5,14 @@
   "memberCount": 177
  },
  "region": "eu",
- "generatedAt": "2026-12-28T21:53:26.249Z",
- "lastSuccessAt": "2026-12-28T21:53:26.249Z",
- "raiderCount": 56,
+ "generatedAt": "2026-12-29T02:04:05.968Z",
+ "lastSuccessAt": "2026-12-29T02:04:05.968Z",
+ "raiderCount": 57,
  "staleCount": 0,
  "errors": [
   "1 raider could not be read and has no earlier data (HTTP 404)"
  ],
- "catalogSize": 1314,
+ "catalogSize": 1324,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -54,8 +54,8 @@
  },
  "topGear": {
   "specs": 28,
-  "refreshed": 1,
-  "queries": 2,
+  "refreshed": 0,
+  "queries": 0,
   "pointsLeft": 999
  }
 }

@@ -628,6 +628,15 @@
    "isBis": false
   },
   {
+   "itemId": 13386,
+   "slot": "back",
+   "gain": 0.2,
+   "replaces": [
+    272413
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 18316,
    "slot": "weapons",
    "gain": 0.2,
@@ -637,6 +646,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-28T21:53:26.249Z",
+ "updatedAt": "2026-12-29T02:04:05.968Z",
  "stale": false
 }
