@@ -537,6 +537,28 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
   "itemLevel": 37
  },
+ "9641": {
+  "id": 9641,
+  "name": {
+   "en": "Lifeblood Amulet",
+   "fr": "Amulette vampire"
+  },
+  "quality": "RARE",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 14,
+   "HEALTH_REGEN": 8
+  },
+  "requiredLevel": 45,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
+  "itemLevel": 50
+ },
  "10021": {
   "id": 10021,
   "name": {
@@ -1046,6 +1068,29 @@
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133148.jpg"
  },
+ "11746": {
+  "id": 11746,
+  "name": {
+   "en": "Golem Skull Helm",
+   "fr": "Heaume du crâne de golem"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 18,
+   "STAMINA": 18,
+   "DEFENSE_SKILL_RATING": 8
+  },
+  "requiredLevel": 51,
+  "armor": 477,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg"
+ },
  "11782": {
   "id": 11782,
   "name": {
@@ -1381,27 +1426,6 @@
   },
   "requiredLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
- },
- "12025": {
-  "id": 12025,
-  "name": {
-   "en": "Selenium Chain of the Wolf",
-   "fr": "Collier de sélénium du loup"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "NECK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "AGILITY": 9,
-   "SPIRIT": 9
-  },
-  "requiredLevel": 49,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg"
  },
  "12043": {
   "id": 12043,
@@ -1946,6 +1970,31 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133292.jpg",
   "itemLevel": 61
  },
+ "12935": {
+  "id": 12935,
+  "name": {
+   "en": "Warmaster Legguards",
+   "fr": "Jambières du Chef de guerre"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 13,
+   "STAMINA": 16,
+   "DODGE_RATING": 24,
+   "PARRY_RATING": 6
+  },
+  "requiredLevel": 58,
+  "armor": 575,
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
+ },
  "12936": {
   "id": 12936,
   "name": {
@@ -2314,37 +2363,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
   "itemLevel": 61
  },
- "13163": {
-  "id": 13163,
-  "name": {
-   "en": "Relentless Scythe",
-   "fr": "Grande fossoyeuse"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 8,
-  "subclassName": {
-   "en": "Sword",
-   "fr": "Epée"
-  },
-  "stats": {
-   "AGILITY": 9,
-   "STRENGTH": 20,
-   "STAMINA": 11,
-   "PARRY_RATING": 15,
-   "EXPERTISE_RATING": 10
-  },
-  "requiredLevel": 57,
-  "weapon": {
-   "min": 140,
-   "max": 210,
-   "speed": 3.3,
-   "dps": 53
-  },
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135316.jpg"
- },
  "13166": {
   "id": 13166,
   "name": {
@@ -2391,29 +2409,6 @@
   "requiredLevel": 55,
   "armor": 75,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134593.jpg",
-  "itemLevel": 60
- },
- "13177": {
-  "id": 13177,
-  "name": {
-   "en": "Talisman of Evasion",
-   "fr": "Talisman d'évasion"
-  },
-  "quality": "RARE",
-  "inventoryType": "NECK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "AGILITY": 8,
-   "DEFENSE_SKILL_RATING": 6,
-   "DODGE_RATING": 12
-  },
-  "requiredLevel": 55,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg",
   "itemLevel": 60
  },
  "13178": {
@@ -3443,6 +3438,33 @@
    }
   ]
  },
+ "13966": {
+  "id": 13966,
+  "name": {
+   "en": "Mark of Tyranny",
+   "fr": "Marque de tyrannie"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "DODGE_RATING": 12
+  },
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg",
+  "itemLevel": 63,
+  "spells": [
+   {
+    "en": "Use: Increases maximum health by 620 for 15 sec. This effect is doubled in Strongholds and Cities. (5 Min Cooldown)",
+    "fr": "Utiliser : Augmente le maximum de points de vie de 620 pendant 15 sec. Cet effet est doublé dans les bastions et les villes. (5 min de recharge.)"
+   }
+  ]
+ },
  "13967": {
   "id": 13967,
   "name": {
@@ -4357,6 +4379,34 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg"
+ },
+ "15291": {
+  "id": 15291,
+  "name": {
+   "en": "Harpy Needler of the Bandit",
+   "fr": "Arc foudroyant de brigandage"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "RANGED",
+  "itemClass": 2,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Bow",
+   "fr": "Arc"
+  },
+  "stats": {
+   "AGILITY": 2,
+   "STAMINA": 5,
+   "ATTACK_POWER": 6
+  },
+  "requiredLevel": 46,
+  "weapon": {
+   "min": 44,
+   "max": 84,
+   "speed": 2.7,
+   "dps": 23.7
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg"
  },
  "15411": {
   "id": 15411,
@@ -7075,6 +7125,30 @@
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
  },
+ "18696": {
+  "id": 18696,
+  "name": {
+   "en": "Intricately Runed Shield",
+   "fr": "Bouclier aux runes complexes"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_POWER": 6,
+   "BLOCK_VALUE": 23
+  },
+  "requiredLevel": 57,
+  "armor": 2121,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
+ },
  "18716": {
   "id": 18716,
   "name": {
@@ -9611,6 +9685,12 @@
   "requiredLevel": 60,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134912.jpg",
   "itemLevel": 65,
+  "spells": [
+   {
+    "en": "Equip: Reduces the Rage cost of Maul and Swipe by 2.",
+    "fr": "Equipé : Réduit de 2 le coût en rage des techniques Mutiler et Balayage."
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -9618,12 +9698,6 @@
      "en": "Stratholme, Magistrate Barthilas",
      "fr": "Stratholme, Magistrat Barthilas"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Reduces the Rage cost of Maul and Swipe by 2.",
-    "fr": "Equipé : Réduit de 2 le coût en rage des techniques Mutiler et Balayage."
    }
   ]
  },
@@ -11075,20 +11149,28 @@
   "id": 226865,
   "name": {
    "en": "Wristguards of Heroism",
-   "fr": "Wristguards of Heroism"
+   "fr": "Garde-poignets d’héroïsme"
   },
   "quality": "RARE",
   "inventoryType": "WRIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "itemLevel": 65,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
+  "stats": {
+   "AGILITY": 3,
+   "STRENGTH": 8,
+   "STAMINA": 16,
+   "DEFENSE_SKILL_RATING": 3
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
+  "armor": 296,
+  "classes": [
+   1
+  ]
  },
  "226866": {
   "id": 226866,
@@ -15256,8 +15338,8 @@
   ],
   "spells": [
    {
-    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
-    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 99 to 121 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
+    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 99 à 121 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
    }
   ]
  },
@@ -24718,17 +24800,17 @@
   "itemLevel": 68,
   "requiredLevel": 60,
   "armor": 141,
-  "spells": [
-   {
-    "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled while in or on Water.",
-    "fr": "Equipé : Augmente vos chances de coup critique de 1,0 %. Cet effet est doublé dans l’eau ou sur l’eau."
-   }
-  ],
   "sources": [
    {
     "type": "raid",
     "raid": "barrow-deeps",
     "boss": "well-of-sorrow"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled while in or on Water.",
+    "fr": "Equipé : Augmente vos chances de coup critique de 1,0 %. Cet effet est doublé dans l’eau ou sur l’eau."
    }
   ]
  },
