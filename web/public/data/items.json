@@ -6526,6 +6526,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
   "itemLevel": 62,
+  "spells": [
+   {
+    "en": "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons.",
+    "fr": "Equipé : Augmente les soins et dégâts des sorts de 18 au maximum. Inflige 18 points de dégâts supplémentaires aux démons."
+   }
+  ],
   "sources": [
    {
     "type": "quest",
@@ -6533,12 +6539,6 @@
      "en": "Dire Maul, class book",
      "fr": "Hache-tripes, livre de classe"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons.",
-    "fr": "Equipé : Augmente les soins et dégâts des sorts de 18 au maximum. Inflige 18 points de dégâts supplémentaires aux démons."
    }
   ]
  },
