@@ -110,11 +110,19 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 2163
+   "itemId": 2163,
+   "enchant": {
+    "en": "Instant Poison VI (208 |4Charge:Charges;)",
+    "fr": "Poison instantané VI (208 |4charge:charges;)"
+   }
   },
   {
    "slot": "off_hand",
-   "itemId": 2164
+   "itemId": 2164,
+   "enchant": {
+    "en": "Deadly Poison IV (201 |4Charge:Charges;)",
+    "fr": "Poison mortel IV (201 |4charge:charges;)"
+   }
   },
   {
    "slot": "ranged",
@@ -1047,6 +1055,15 @@
    "isBis": false
   },
   {
+   "itemId": 18500,
+   "slot": "finger",
+   "gain": 1.5,
+   "replaces": [
+    9533
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 12651,
    "slot": "ranged",
    "gain": 1.5,
@@ -1173,15 +1190,6 @@
    "isBis": false
   },
   {
-   "itemId": 278506,
-   "slot": "finger",
-   "gain": 0.7,
-   "replaces": [
-    9533
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 12603,
    "slot": "chest",
    "gain": 0.7,
@@ -1272,6 +1280,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T19:11:33.712Z",
+ "updatedAt": "2026-12-29T21:54:27.469Z",
  "stale": false
 }

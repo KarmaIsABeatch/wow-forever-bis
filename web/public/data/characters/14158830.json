@@ -103,11 +103,7 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 13349,
-   "enchant": {
-    "en": "Wizard Oil",
-    "fr": "Huile de sorcier"
-   }
+   "itemId": 13349
   },
   {
    "slot": "off_hand",
@@ -913,6 +909,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T19:11:33.712Z",
+ "updatedAt": "2026-12-29T21:54:27.469Z",
  "stale": false
 }

@@ -883,6 +883,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
  },
+ "10846": {
+  "id": 10846,
+  "name": {
+   "en": "Bloodshot Greaves",
+   "fr": "Bottes de sanguin"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "INTELLECT": 13,
+   "AGILITY": 6,
+   "STRENGTH": 5,
+   "STAMINA": 14
+  },
+  "requiredLevel": 49,
+  "armor": 221,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
+ },
  "11122": {
   "id": 11122,
   "name": {
@@ -1256,6 +1280,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133439.jpg",
   "itemLevel": 59,
+  "spells": [
+   {
+    "en": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)",
+    "fr": "Utiliser : Rend 63 points de mana toutes les 1 s pendant 10 sec. Cet effet est doublé dans les zones montagneuses. (15 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -1263,12 +1293,6 @@
      "en": "Blackrock Depths, Golem Lord Argelmach",
      "fr": "Profondeurs de Rochenoire, Seigneur golem Argelmach"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)",
-    "fr": "Utiliser : Rend 63 points de mana toutes les 1 s pendant 10 sec. Cet effet est doublé dans les zones montagneuses. (15 min de recharge.)"
    }
   ]
  },
@@ -2700,6 +2724,30 @@
   "armor": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg",
   "itemLevel": 60
+ },
+ "13257": {
+  "id": 13257,
+  "name": {
+   "en": "Demonic Runed Spaulders",
+   "fr": "Spallières de runes démoniaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 14,
+   "STRENGTH": 12,
+   "STAMINA": 12
+  },
+  "requiredLevel": 54,
+  "armor": 126,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
+  "itemLevel": 59
  },
  "13259": {
   "id": 13259,
@@ -4374,34 +4422,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg"
- },
- "15291": {
-  "id": 15291,
-  "name": {
-   "en": "Harpy Needler of the Bandit",
-   "fr": "Arc foudroyant de brigandage"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "RANGED",
-  "itemClass": 2,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Bow",
-   "fr": "Arc"
-  },
-  "stats": {
-   "AGILITY": 2,
-   "STAMINA": 5,
-   "ATTACK_POWER": 6
-  },
-  "requiredLevel": 46,
-  "weapon": {
-   "min": 44,
-   "max": 84,
-   "speed": 2.7,
-   "dps": 23.7
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg"
  },
  "15411": {
   "id": 15411,
@@ -6210,6 +6230,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
  },
+ "18378": {
+  "id": 18378,
+  "name": {
+   "en": "Silvermoon Leggings",
+   "fr": "Jambières de Lune-d'argent"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "INTELLECT": 16,
+   "AGILITY": 6,
+   "STAMINA": 16,
+   "SPELL_POWER": 18,
+   "SPELL_PENETRATION": 2,
+   "SPIRIT": 10
+  },
+  "requiredLevel": 57,
+  "armor": 320,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
+ },
  "18385": {
   "id": 18385,
   "name": {
@@ -6806,20 +6852,25 @@
   "id": 18500,
   "name": {
    "en": "Tarnished Elven Ring",
-   "fr": "Tarnished Elven Ring"
+   "fr": "Anneau elfique terni"
   },
   "quality": "RARE",
   "inventoryType": "FINGER",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
   "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg"
+  "stats": {
+   "AGILITY": 10,
+   "HIT_RATING": 10,
+   "ARCANE_RESISTANCE": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg",
+  "requiredLevel": 56,
+  "uniqueEquipped": true
  },
  "18503": {
   "id": 18503,
@@ -6922,6 +6973,32 @@
   "armor": 231,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132944.jpg",
   "itemLevel": 63
+ },
+ "18530": {
+  "id": 18530,
+  "name": {
+   "en": "Ogre Forged Hauberk",
+   "fr": "Haubert ogre"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {
+   "INTELLECT": 8,
+   "AGILITY": 20,
+   "STRENGTH": 8,
+   "STAMINA": 13,
+   "CRIT_RATING": 14
+  },
+  "requiredLevel": 57,
+  "armor": 365,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132634.jpg"
  },
  "18531": {
   "id": 18531,
@@ -7391,6 +7468,31 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
   "itemLevel": 60
+ },
+ "18734": {
+  "id": 18734,
+  "name": {
+   "en": "Pale Moon Cloak",
+   "fr": "Cape de la lune blafarde"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STRENGTH": 9,
+   "STAMINA": 12,
+   "HIT_RATING": 3,
+   "SHADOW_RESISTANCE": 10
+  },
+  "requiredLevel": 57,
+  "armor": 44,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
+  "itemLevel": 62
  },
  "18735": {
   "id": 18735,
@@ -16949,6 +17051,35 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 59
+ },
+ "276403": {
+  "id": 276403,
+  "name": {
+   "en": "Scarlet Bonebreaker",
+   "fr": "Brise-os écarlate"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 5,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "STAMINA": 23,
+   "ATTACK_POWER": 22,
+   "SPIRIT": 15,
+   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 21
+  },
+  "requiredLevel": 55,
+  "weapon": {
+   "min": 148,
+   "max": 222,
+   "speed": 3.6,
+   "dps": 51.4
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg"
  },
  "276404": {
   "id": 276404,
