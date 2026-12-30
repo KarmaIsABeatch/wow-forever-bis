@@ -178,6 +178,7 @@
    "STAMINA": 9
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133438.jpg",
+  "itemLevel": 50,
   "spells": [
    {
     "en": "Use: Reduces the range enemies detect you by 10 yds for 15 sec. (15 Min Cooldown)",
@@ -1193,34 +1194,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
   "itemLevel": 58
  },
- "11810": {
-  "id": 11810,
-  "name": {
-   "en": "Force of Will",
-   "fr": "Force de volonté"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "DEFENSE_SKILL_RATING": 4
-  },
-  "requiredLevel": 55,
-  "uniqueEquipped": true,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133276.jpg",
-  "spells": [
-   {
-    "en": "Equip: When struck in combat has a chance to reduce all damage taken by 51 for 10 sec.",
-    "fr": "Equipé : Lorsque vous êtes touchée en combat, vous avez une chance de réduire les dégâts subis de 51 pendant 10 sec."
-   }
-  ]
- },
  "11815": {
   "id": 11815,
   "name": {
@@ -2150,6 +2123,32 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135353.jpg",
   "itemLevel": 63
  },
+ "12960": {
+  "id": 12960,
+  "name": {
+   "en": "Tribal War Feathers of Fire Resistance",
+   "fr": "Coiffure de plumes tribale de résistance au feu"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "INTELLECT": 15,
+   "STAMINA": 12,
+   "SPELL_DAMAGE_DONE": 11,
+   "SPELL_HEALING_DONE": 33,
+   "FIRE_RESISTANCE": 15
+  },
+  "requiredLevel": 55,
+  "armor": 137,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
+  "itemLevel": 60
+ },
  "12965": {
   "id": 12965,
   "name": {
@@ -2514,29 +2513,6 @@
     "fr": "Utiliser : Vous allumez le briquet, ce qui inflige 210 points de dégâts de feu aux adversaires dans un cône devant vous. Inflige 2 fois plus de dégâts aux plantes. (1 min 30 s de recharge.)"
    }
   ]
- },
- "13177": {
-  "id": 13177,
-  "name": {
-   "en": "Talisman of Evasion",
-   "fr": "Talisman d'évasion"
-  },
-  "quality": "RARE",
-  "inventoryType": "NECK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "AGILITY": 8,
-   "DEFENSE_SKILL_RATING": 6,
-   "DODGE_RATING": 12
-  },
-  "requiredLevel": 55,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg",
-  "itemLevel": 60
  },
  "13178": {
   "id": 13178,
@@ -6295,12 +6271,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132489.jpg",
   "itemLevel": 61,
-  "spells": [
-   {
-    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
-    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
-   }
-  ],
   "sources": [
    {
     "type": "dungeon",
@@ -6308,6 +6278,12 @@
      "en": "Dire Maul West, Magister Kalendris",
      "fr": "Hache-tripes ouest, Magistère Kalendris"
     }
+   }
+  ],
+  "spells": [
+   {
+    "en": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)",
+    "fr": "Utiliser : Sape votre esprit, ce qui rend 1250 points de mana en 10 sec, mais réduit l’Intelligence de 60 pendant 2 min. (7 min de recharge.)"
    }
   ]
  },
@@ -10284,33 +10260,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
   "itemLevel": 65
  },
- "226779": {
-  "id": 226779,
-  "name": {
-   "en": "Feralheart Kilt",
-   "fr": "Kilt Cœur-Farouche"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "INTELLECT": 16,
-   "STAMINA": 13,
-   "SPELL_POWER": 25,
-   "SPIRIT": 11
-  },
-  "armor": 160,
-  "classes": [
-   11
-  ],
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
-  "itemLevel": 66
- },
  "226780": {
   "id": 226780,
   "name": {
@@ -10627,6 +10576,34 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
   "armor": 136,
+  "classes": [
+   11
+  ]
+ },
+ "226791": {
+  "id": 226791,
+  "name": {
+   "en": "Feralheart Trousers",
+   "fr": "Chausses Cœur-Farouche"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "itemLevel": 66,
+  "stats": {
+   "INTELLECT": 12,
+   "AGILITY": 10,
+   "STRENGTH": 16,
+   "STAMINA": 17,
+   "SPIRIT": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+  "armor": 160,
   "classes": [
    11
   ]
@@ -14516,6 +14493,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133382.jpg"
  },
+ "260820": {
+  "id": 260820,
+  "name": {
+   "en": "SAF-T Emergency Ripper: Everlook",
+   "fr": "Déchiqueteur d’urgence SUR-T – Long-Guet"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "requiredLevel": 55,
+  "uniqueEquipped": true,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133859.jpg",
+  "spells": [
+   {
+    "en": "Use: Rips the dimensional walls asunder and transports you to Everlook in Winterspring.   There are technical problems that sometimes occur, but that's what Goblin Engineering is all about! (4 Hr Cooldown)",
+    "fr": "Utiliser : Brise les murs dimensionnels et vous transporte à Long-guet, dans le Berceau-de-l'Hiver. Il survient parfois de petits problèmes techniques, mais c'est de l'ingénierie gobeline, n'est-ce pas… (4 h de recharge.)"
+   }
+  ]
+ },
  "263411": {
   "id": 263411,
   "name": {
@@ -15282,16 +15285,16 @@
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/463485.jpg",
-  "sources": [
-   {
-    "type": "vendor",
-    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
-   }
-  ],
   "spells": [
    {
     "en": "Equip: Increases the duration of your Insect Swarm ability by 2 sec.",
     "fr": "Equipé : Augmente la durée de votre technique Essaim d’insectes de 2 s."
+   }
+  ],
+  "sources": [
+   {
+    "type": "vendor",
+    "note": "Pix Xizzix, 125 Tarnished Undermine Real"
    }
   ]
  },
@@ -22290,25 +22293,35 @@
   "id": 278476,
   "name": {
    "en": "Bark of the Scale",
-   "fr": "Bark of the Scale"
+   "fr": "Écorce de l’écaille"
   },
   "quality": "EPIC",
   "inventoryType": "TRINKET",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "NATURE_RESISTANCE": 15,
+   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 33
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134217.jpg",
   "itemLevel": 65,
+  "requiredLevel": 60,
+  "uniqueEquipped": true,
   "sources": [
    {
     "type": "raid",
     "raid": "hyjal-summit",
     "boss": "nythus-the-dreambound"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: Restores 235 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec.",
+    "fr": "Equipé : Rend 235 points de vie lorsque vous tuez une cible draconienne qui rapporte de l’expérience. Cet effet ne peut pas se produire plus d’une fois toutes les 10 s."
    }
   ]
  },
@@ -24920,17 +24933,17 @@
   "itemLevel": 68,
   "requiredLevel": 60,
   "armor": 141,
-  "spells": [
-   {
-    "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled while in or on Water.",
-    "fr": "Equipé : Augmente vos chances de coup critique de 1,0 %. Cet effet est doublé dans l’eau ou sur l’eau."
-   }
-  ],
   "sources": [
    {
     "type": "raid",
     "raid": "barrow-deeps",
     "boss": "well-of-sorrow"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled while in or on Water.",
+    "fr": "Equipé : Augmente vos chances de coup critique de 1,0 %. Cet effet est doublé dans l’eau ou sur l’eau."
    }
   ]
  },
