@@ -1196,30 +1196,6 @@
   "requiredLevel": 52,
   "armor": 61
  },
- "11802": {
-  "id": 11802,
-  "name": {
-   "en": "Lavacrest Leggings",
-   "fr": "Jambières de force volcanique"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 27,
-   "STAMINA": 12,
-   "SPIRIT": 5
-  },
-  "requiredLevel": 53,
-  "armor": 531,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
-  "itemLevel": 58
- },
  "11810": {
   "id": 11810,
   "name": {
@@ -1307,6 +1283,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133439.jpg",
   "itemLevel": 59,
+  "spells": [
+   {
+    "en": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)",
+    "fr": "Utiliser : Rend 63 points de mana toutes les 1 s pendant 10 sec. Cet effet est doublé dans les zones montagneuses. (15 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -1314,12 +1296,6 @@
      "en": "Blackrock Depths, Golem Lord Argelmach",
      "fr": "Profondeurs de Rochenoire, Seigneur golem Argelmach"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)",
-    "fr": "Utiliser : Rend 63 points de mana toutes les 1 s pendant 10 sec. Cet effet est doublé dans les zones montagneuses. (15 min de recharge.)"
    }
   ]
  },
@@ -1394,6 +1370,12 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133282.jpg",
   "itemLevel": 58,
+  "spells": [
+   {
+    "en": "Use: Reduces the Mana cost of all spells by 150 for 10 sec. (6 Min Cooldown)",
+    "fr": "Utiliser : Réduit de 150 le coût en mana de tous vos sorts pendant 10 sec. (6 min de recharge.)"
+   }
+  ],
   "sources": [
    {
     "type": "dungeon",
@@ -1401,12 +1383,6 @@
      "en": "Blackrock Depths, Ambassador Flamelash",
      "fr": "Profondeurs de Rochenoire, Ambassadeur Cinglefouet"
     }
-   }
-  ],
-  "spells": [
-   {
-    "en": "Use: Reduces the Mana cost of all spells by 150 for 10 sec. (6 Min Cooldown)",
-    "fr": "Utiliser : Réduit de 150 le coût en mana de tous vos sorts pendant 10 sec. (6 min de recharge.)"
    }
   ]
  },
@@ -2527,6 +2503,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134593.jpg",
   "itemLevel": 60
  },
+ "13171": {
+  "id": 13171,
+  "name": {
+   "en": "Smokey's Lighter",
+   "fr": "Briquet de Smokey"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135825.jpg",
+  "itemLevel": 61,
+  "spells": [
+   {
+    "en": "Use: Flick the lighter, dealing 210 Fire damage to all enemies in a cone in front of you. Deals 2 times as much damage to Plants. (1 Min 30 Sec Cooldown)",
+    "fr": "Utiliser : Vous allumez le briquet, ce qui inflige 210 points de dégâts de feu aux adversaires dans un cône devant vous. Inflige 2 fois plus de dégâts aux plantes. (1 min 30 s de recharge.)"
+   }
+  ]
+ },
  "13177": {
   "id": 13177,
   "name": {
@@ -2572,29 +2572,6 @@
   "requiredLevel": 55,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg",
-  "itemLevel": 60
- },
- "13203": {
-  "id": 13203,
-  "name": {
-   "en": "Armswake Cloak",
-   "fr": "Cape d'éveil aux armes"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STAMINA": 15,
-   "ATTACK_POWER": 16
-  },
-  "requiredLevel": 55,
-  "armor": 43,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133771.jpg",
   "itemLevel": 60
  },
  "13205": {
@@ -5244,6 +5221,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
   "itemLevel": 60
  },
+ "16709": {
+  "id": 16709,
+  "name": {
+   "en": "Shadowcraft Pants",
+   "fr": "Pantalon Sombreruse"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 25,
+   "STAMINA": 14,
+   "SPIRIT": 14
+  },
+  "requiredLevel": 56,
+  "armor": 150,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134582.jpg"
+ },
  "16710": {
   "id": 16710,
   "name": {
@@ -7085,6 +7086,29 @@
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133753.jpg"
  },
+ "18522": {
+  "id": 18522,
+  "name": {
+   "en": "Band of the Ogre King",
+   "fr": "Anneau du roi ogre"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STRENGTH": 14,
+   "STAMINA": 13
+  },
+  "requiredLevel": 58,
+  "uniqueEquipped": true,
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133374.jpg"
+ },
  "18527": {
   "id": 18527,
   "name": {
@@ -7605,6 +7629,31 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
   "itemLevel": 60
+ },
+ "18734": {
+  "id": 18734,
+  "name": {
+   "en": "Pale Moon Cloak",
+   "fr": "Cape de la lune blafarde"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STRENGTH": 9,
+   "STAMINA": 12,
+   "HIT_RATING": 3,
+   "SHADOW_RESISTANCE": 10
+  },
+  "requiredLevel": 57,
+  "armor": 44,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
+  "itemLevel": 62
  },
  "18735": {
   "id": 18735,
@@ -9305,8 +9354,8 @@
   ],
   "spells": [
    {
-    "en": "Equip: Melee and Ranged attacks have a chance to deal 128 to 194 Fire damage. Deals 3 times as much damage to Orcs.",
-    "fr": "Equipé : Les attaques en mêlée et à distance ont une chance d’infliger 128 à 194 points de dégâts de feu. Inflige 3 fois plus de dégâts aux cibles orques."
+    "en": "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs.",
+    "fr": "Equipé : Les attaques en mêlée et à distance ont une chance d’infliger 112 à 168 points de dégâts de feu. Inflige 3 fois plus de dégâts aux cibles orques."
    }
   ]
  },
@@ -11327,33 +11376,6 @@
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
   "itemLevel": 60
- },
- "226863": {
-  "id": 226863,
-  "name": {
-   "en": "Bracers of Heroism",
-   "fr": "Brassards d’héroïsme"
-  },
-  "quality": "RARE",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "itemLevel": 65,
-  "stats": {
-   "AGILITY": 5,
-   "STRENGTH": 11,
-   "STAMINA": 14,
-   "HEALTH_REGEN": 6
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
-  "armor": 296,
-  "classes": [
-   1
-  ]
  },
  "226865": {
   "id": 226865,
@@ -13699,6 +13721,33 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg",
   "itemLevel": 65
  },
+ "227020": {
+  "id": 227020,
+  "name": {
+   "en": "Legplates of The Five Thunders",
+   "fr": "Cuissards des Cinq tonnerres"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "itemLevel": 66,
+  "stats": {
+   "INTELLECT": 19,
+   "STRENGTH": 17,
+   "STAMINA": 17,
+   "SPELL_POWER": 11
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
+  "armor": 339,
+  "classes": [
+   7
+  ]
+ },
  "227021": {
   "id": 227021,
   "name": {
@@ -13760,20 +13809,29 @@
   "id": 227023,
   "name": {
    "en": "Treads of The Five Thunders",
-   "fr": "Treads of The Five Thunders"
+   "fr": "Bottines des Cinq tonnerres"
   },
   "quality": "EPIC",
   "inventoryType": "FEET",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 3,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Mail",
+   "fr": "Mailles"
   },
   "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132592.jpg"
+  "stats": {
+   "INTELLECT": 12,
+   "STRENGTH": 12,
+   "STAMINA": 13,
+   "MANA_REGENERATION": 4,
+   "SPELL_POWER": 13
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132592.jpg",
+  "armor": 266,
+  "classes": [
+   7
+  ]
  },
  "227024": {
   "id": 227024,
@@ -14553,32 +14611,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133382.jpg"
  },
- "260820": {
-  "id": 260820,
-  "name": {
-   "en": "SAF-T Emergency Ripper: Everlook",
-   "fr": "Déchiqueteur d’urgence SUR-T – Long-Guet"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "requiredLevel": 55,
-  "uniqueEquipped": true,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133859.jpg",
-  "spells": [
-   {
-    "en": "Use: Rips the dimensional walls asunder and transports you to Everlook in Winterspring.   There are technical problems that sometimes occur, but that's what Goblin Engineering is all about! (4 Hr Cooldown)",
-    "fr": "Utiliser : Brise les murs dimensionnels et vous transporte à Long-guet, dans le Berceau-de-l'Hiver. Il survient parfois de petits problèmes techniques, mais c'est de l'ingénierie gobeline, n'est-ce pas… (4 h de recharge.)"
-   }
-  ]
- },
  "263411": {
   "id": 263411,
   "name": {
@@ -14630,34 +14662,6 @@
      "en": "Legendary questline",
      "fr": "Suite de quêtes légendaire"
     }
-   }
-  ]
- },
- "269741": {
-  "id": 269741,
-  "name": {
-   "en": "Scented Runewood Brooch",
-   "fr": "Broche en runebois parfumé"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "itemLevel": 58,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/463480.jpg",
-  "spells": [
-   {
-    "en": "Equip: Harmful spell casts and attacks against Furbolg have a chance to deal 84 to 126 Nature damage.",
-    "fr": "Equipé : Les attaques et les sorts néfastes lancés contre les Furbolgs ont une chance d’infliger 84 à 126 points de dégâts de nature."
-   },
-   {
-    "en": "Use: Charm target Furbolg for 20 sec. Only works on targets not in combat. (5 Min Cooldown)",
-    "fr": "Utiliser : Charme une cible furbolg pendant 20 sec. Fonctionne uniquement sur les cibles hors combat. (5 min de recharge.)"
    }
   ]
  },
@@ -15925,33 +15929,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
- "272738": {
-  "id": 272738,
-  "name": {
-   "en": "Premier Plate Helm",
-   "fr": "Heaume de qualité en plaques"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 16,
-   "STAMINA": 25,
-   "CRIT_RATING": 7
-  },
-  "requiredLevel": 55,
-  "armor": 509,
-  "classes": [
-   1
-  ],
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
- },
  "272739": {
   "id": 272739,
   "name": {
@@ -16516,31 +16493,6 @@
   "uniqueEquipped": true,
   "itemLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
- },
- "274445": {
-  "id": 274445,
-  "name": {
-   "en": "Greater Insignia of the Alliance",
-   "fr": "Insigne supérieur de l’Alliance"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "uniqueEquipped": true,
-  "itemLevel": 1,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
-  "spells": [
-   {
-    "en": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
-    "fr": "Utiliser : Dissipe tous les effets affectant le déplacement et ceux provoquant une perte du contrôle du personnage. (5 min de recharge.)"
-   }
-  ]
  },
  "274599": {
   "id": 274599,
@@ -17182,6 +17134,35 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 59
  },
+ "276403": {
+  "id": 276403,
+  "name": {
+   "en": "Scarlet Bonebreaker",
+   "fr": "Brise-os écarlate"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 5,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "STAMINA": 23,
+   "ATTACK_POWER": 22,
+   "SPIRIT": 15,
+   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 21
+  },
+  "requiredLevel": 55,
+  "weapon": {
+   "min": 148,
+   "max": 222,
+   "speed": 3.6,
+   "dps": 51.4
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg"
+ },
  "276404": {
   "id": 276404,
   "name": {
@@ -17279,6 +17260,29 @@
     "fr": "Equipé : Les attaques en mêlée ont 15 % de chances de conférer un état d’Idées claires, réduisant le coût en mana de votre prochain sort de dégâts de 100 %."
    }
   ]
+ },
+ "276741": {
+  "id": 276741,
+  "name": {
+   "en": "Defias Enforcer's Shoulderpads",
+   "fr": "Protège-épaules de massacreur défias"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "STAMINA": 13,
+   "CRIT_RATING": 7,
+   "ATTACK_POWER": 28
+  },
+  "requiredLevel": 48,
+  "armor": 115,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg"
  },
  "276742": {
   "id": 276742,

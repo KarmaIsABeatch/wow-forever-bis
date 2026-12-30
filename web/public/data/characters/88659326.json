@@ -57,7 +57,11 @@
   },
   {
    "slot": "neck",
-   "itemId": 19491
+   "itemId": 19491,
+   "enchant": {
+    "en": "Enchanted: Agility +5",
+    "fr": "Enchanté : Agilité +5"
+   }
   },
   {
    "slot": "shoulder",
@@ -83,13 +87,17 @@
    "slot": "wrist",
    "itemId": 226788,
    "enchant": {
-    "en": "Enchanted: Strength +7",
-    "fr": "Enchanté : Force +7"
+    "en": "Enchanted: +9 Agility",
+    "fr": "Enchanté : +9 à l’Agilité"
    }
   },
   {
    "slot": "hands",
-   "itemId": 19049
+   "itemId": 19049,
+   "enchant": {
+    "en": "Enchanted: Agility +10",
+    "fr": "Enchanté : Agilité +10"
+   }
   },
   {
    "slot": "finger_1",
@@ -603,6 +611,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-30T10:00:13.044Z",
+ "updatedAt": "2026-12-30T13:14:04.846Z",
  "stale": false
 }
