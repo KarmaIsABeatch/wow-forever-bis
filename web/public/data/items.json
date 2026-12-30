@@ -180,27 +180,6 @@
    }
   ]
  },
- "2043": {
-  "id": 2043,
-  "name": {
-   "en": "Ring of Forlorn Spirits",
-   "fr": "Anneau des Esprits glacés"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STAMINA": 2,
-   "SPELL_POWER": 8
-  },
-  "itemLevel": 35,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
- },
  "2099": {
   "id": 2099,
   "name": {
@@ -357,29 +336,6 @@
   "armor": 41,
   "itemLevel": 13,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
- },
- "4326": {
-  "id": 4326,
-  "name": {
-   "en": "Long Silken Cloak",
-   "fr": "Longue cape en soie"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 5,
-   "SPELL_POWER": 6
-  },
-  "requiredLevel": 32,
-  "armor": 24,
-  "itemLevel": 37,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg"
  },
  "6622": {
   "id": 6622,
@@ -563,28 +519,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
   "itemLevel": 37
  },
- "9641": {
-  "id": 9641,
-  "name": {
-   "en": "Lifeblood Amulet",
-   "fr": "Amulette vampire"
-  },
-  "quality": "RARE",
-  "inventoryType": "NECK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STAMINA": 14,
-   "HEALTH_REGEN": 8
-  },
-  "requiredLevel": 45,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
-  "itemLevel": 50
- },
  "10021": {
   "id": 10021,
   "name": {
@@ -653,21 +587,26 @@
  "10137": {
   "id": 10137,
   "name": {
-   "en": "High Councillor's Boots",
-   "fr": "High Councillor's Boots"
+   "en": "High Councillor's Boots of the Elder",
+   "fr": "Bottes de grand conseiller d’ancienneté"
   },
   "quality": "UNCOMMON",
   "inventoryType": "FEET",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
+  "stats": {
+   "INTELLECT": 15,
+   "SPELL_POWER": 7,
+   "SPIRIT": 8
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
+  "requiredLevel": 56,
+  "armor": 54
  },
  "10144": {
   "id": 10144,
@@ -772,6 +711,30 @@
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
  },
+ "10252": {
+  "id": 10252,
+  "name": {
+   "en": "Master's Leggings of the Sorcerer",
+   "fr": "Jambières de maître de sorcellerie"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 20,
+   "STAMINA": 11,
+   "SPELL_POWER": 10
+  },
+  "requiredLevel": 59,
+  "armor": 72,
+  "itemLevel": 64,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg"
+ },
  "10256": {
   "id": 10256,
   "name": {
@@ -790,6 +753,30 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
+ },
+ "10267": {
+  "id": 10267,
+  "name": {
+   "en": "Masterwork Cape of the Elder",
+   "fr": "Cape ouvragée d’ancienneté"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 11,
+   "SPELL_POWER": 6,
+   "SPIRIT": 6
+  },
+  "requiredLevel": 56,
+  "armor": 39,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133766.jpg"
  },
  "10281": {
   "id": 10281,
@@ -959,30 +946,6 @@
    }
   ]
  },
- "11123": {
-  "id": 11123,
-  "name": {
-   "en": "Rainstrider Leggings",
-   "fr": "Jambières de cavalier de la pluie"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STAMINA": 7,
-   "SPELL_DAMAGE_DONE": 6,
-   "SPELL_HEALING_DONE": 18,
-   "SPIRIT": 26
-  },
-  "armor": 69,
-  "itemLevel": 55,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg"
- },
  "11623": {
   "id": 11623,
   "name": {
@@ -1149,29 +1112,6 @@
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133148.jpg"
  },
- "11746": {
-  "id": 11746,
-  "name": {
-   "en": "Golem Skull Helm",
-   "fr": "Heaume du crâne de golem"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 18,
-   "STAMINA": 18,
-   "DEFENSE_SKILL_RATING": 8
-  },
-  "requiredLevel": 51,
-  "armor": 477,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg"
- },
  "11782": {
   "id": 11782,
   "name": {
@@ -1195,6 +1135,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
   "requiredLevel": 52,
   "armor": 61
+ },
+ "11802": {
+  "id": 11802,
+  "name": {
+   "en": "Lavacrest Leggings",
+   "fr": "Jambières de force volcanique"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 27,
+   "STAMINA": 12,
+   "SPIRIT": 5
+  },
+  "requiredLevel": 53,
+  "armor": 531,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
+  "itemLevel": 58
  },
  "11810": {
   "id": 11810,
@@ -1507,6 +1471,29 @@
   "requiredLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
  },
+ "12016": {
+  "id": 12016,
+  "name": {
+   "en": "Jungle Ring of the Elder",
+   "fr": "Anneau de la jungle d’ancienneté"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 11,
+   "SPELL_POWER": 6,
+   "SPIRIT": 6
+  },
+  "requiredLevel": 56,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg"
+ },
  "12043": {
   "id": 12043,
   "name": {
@@ -1684,6 +1671,37 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132966.jpg"
+ },
+ "12583": {
+  "id": 12583,
+  "name": {
+   "en": "Blackhand Doomsaw",
+   "fr": "Massacreuse Blackhand"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Polearm",
+   "fr": "Arme d'hast"
+  },
+  "stats": {},
+  "requiredLevel": 58,
+  "weapon": {
+   "min": 151,
+   "max": 227,
+   "speed": 3.5,
+   "dps": 54
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135574.jpg",
+  "itemLevel": 63,
+  "spells": [
+   {
+    "en": "Chance on hit: Delivers a fatal wound for 395 to 555 Physical damage. Deals 50% increased damage to targets below 25% health.",
+    "fr": "Chances quand vous touchez : Assène une blessure fatale qui inflige 395 à 555 points de dégâts physiques. Inflige 50 % de dégâts supplémentaires aux cibles ayant moins de 25 % de leurs points de vie."
+   }
+  ]
  },
  "12587": {
   "id": 12587,
@@ -2037,31 +2055,6 @@
   "requiredLevel": 56,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133292.jpg",
   "itemLevel": 61
- },
- "12935": {
-  "id": 12935,
-  "name": {
-   "en": "Warmaster Legguards",
-   "fr": "Jambières du Chef de guerre"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 13,
-   "STAMINA": 16,
-   "DODGE_RATING": 24,
-   "PARRY_RATING": 6
-  },
-  "requiredLevel": 58,
-  "armor": 575,
-  "itemLevel": 63,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
  },
  "12936": {
   "id": 12936,
@@ -3346,6 +3339,52 @@
   "armor": 34,
   "itemLevel": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg"
+ },
+ "13866": {
+  "id": 13866,
+  "name": {
+   "en": "Runecloth Headband",
+   "fr": "Bandeau en étoffe runique"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 20,
+   "SPELL_POWER": 15
+  },
+  "requiredLevel": 54,
+  "armor": 62,
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg"
+ },
+ "13867": {
+  "id": 13867,
+  "name": {
+   "en": "Runecloth Shoulders",
+   "fr": "Epaulières en étoffe runique"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 15,
+   "SPELL_POWER": 12
+  },
+  "requiredLevel": 56,
+  "armor": 59,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135052.jpg"
  },
  "13937": {
   "id": 13937,
@@ -5751,33 +5790,6 @@
    }
   ]
  },
- "17687": {
-  "id": 17687,
-  "name": {
-   "en": "Master Hunter's Rifle",
-   "fr": "Carabine de maître-chasseur"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "RANGEDRIGHT",
-  "itemClass": 2,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Gun",
-   "fr": "Arme à feu"
-  },
-  "stats": {
-   "AGILITY": 4,
-   "STRENGTH": 4
-  },
-  "weapon": {
-   "min": 35,
-   "max": 66,
-   "speed": 2.6,
-   "dps": 19.4
-  },
-  "itemLevel": 43,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135614.jpg"
- },
  "17707": {
   "id": 17707,
   "name": {
@@ -7346,30 +7358,6 @@
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
  },
- "18696": {
-  "id": 18696,
-  "name": {
-   "en": "Intricately Runed Shield",
-   "fr": "Bouclier aux runes complexes"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STAMINA": 8,
-   "SPELL_POWER": 6,
-   "BLOCK_VALUE": 23
-  },
-  "requiredLevel": 57,
-  "armor": 2121,
-  "itemLevel": 62,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
- },
  "18716": {
   "id": 18716,
   "name": {
@@ -8815,28 +8803,6 @@
    }
   ]
  },
- "20641": {
-  "id": 20641,
-  "name": {
-   "en": "Southsea Mojo Boots",
-   "fr": "Bottes mojo des Mers du sud"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 11,
-   "SPELL_POWER": 8
-  },
-  "armor": 41,
-  "itemLevel": 45,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
- },
  "20717": {
   "id": 20717,
   "name": {
@@ -9126,6 +9092,30 @@
    "speed": 1.5,
    "dps": 55.7
   }
+ },
+ "22255": {
+  "id": 22255,
+  "name": {
+   "en": "Magma Forged Band",
+   "fr": "Anneau forgé dans le magma"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "AGILITY": 12,
+   "STRENGTH": 7,
+   "STAMINA": 7
+  },
+  "requiredLevel": 52,
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
+  "itemLevel": 57
  },
  "22256": {
   "id": 22256,
@@ -9873,32 +9863,6 @@
    "dps": 63.8
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
-  "itemLevel": 63
- },
- "22409": {
-  "id": 22409,
-  "name": {
-   "en": "Tunic of the Crescent Moon",
-   "fr": "Tunique du croissant de lune"
-  },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "STAMINA": 14,
-   "CRIT_RATING": 14,
-   "SPELL_POWER": 15,
-   "SPIRIT": 11
-  },
-  "requiredLevel": 58,
-  "armor": 176,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
   "itemLevel": 63
  },
  "22411": {
@@ -11376,6 +11340,33 @@
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
   "itemLevel": 60
+ },
+ "226863": {
+  "id": 226863,
+  "name": {
+   "en": "Bracers of Heroism",
+   "fr": "Brassards d’héroïsme"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "itemLevel": 65,
+  "stats": {
+   "AGILITY": 5,
+   "STRENGTH": 11,
+   "STAMINA": 14,
+   "HEALTH_REGEN": 6
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
+  "armor": 296,
+  "classes": [
+   1
+  ]
  },
  "226865": {
   "id": 226865,
@@ -15929,6 +15920,33 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
+ "272738": {
+  "id": 272738,
+  "name": {
+   "en": "Premier Plate Helm",
+   "fr": "Heaume de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 16,
+   "STAMINA": 25,
+   "CRIT_RATING": 7
+  },
+  "requiredLevel": 55,
+  "armor": 509,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
+ },
  "272739": {
   "id": 272739,
   "name": {
@@ -16493,6 +16511,31 @@
   "uniqueEquipped": true,
   "itemLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+ },
+ "274445": {
+  "id": 274445,
+  "name": {
+   "en": "Greater Insignia of the Alliance",
+   "fr": "Insigne supérieur de l’Alliance"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "uniqueEquipped": true,
+  "itemLevel": 1,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+  "spells": [
+   {
+    "en": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
+    "fr": "Utiliser : Dissipe tous les effets affectant le déplacement et ceux provoquant une perte du contrôle du personnage. (5 min de recharge.)"
+   }
+  ]
  },
  "274599": {
   "id": 274599,

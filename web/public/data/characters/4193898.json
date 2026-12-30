@@ -81,7 +81,7 @@
   },
   {
    "slot": "wrist",
-   "itemId": 16710
+   "itemId": 226830
   },
   {
    "slot": "hands",
@@ -111,16 +111,16 @@
    "slot": "main_hand",
    "itemId": 2163,
    "enchant": {
-    "en": "Instant Poison VI (90 |4Charge:Charges;)",
-    "fr": "Poison instantané VI (90 |4charge:charges;)"
+    "en": "Instant Poison VI (244 |4Charge:Charges;)",
+    "fr": "Poison instantané VI (244 |4charge:charges;)"
    }
   },
   {
    "slot": "off_hand",
    "itemId": 2164,
    "enchant": {
-    "en": "Deadly Poison IV (84 |4Charge:Charges;)",
-    "fr": "Poison mortel IV (84 |4charge:charges;)"
+    "en": "Deadly Poison IV (238 |4Charge:Charges;)",
+    "fr": "Poison mortel IV (238 |4charge:charges;)"
    }
   },
   {
@@ -232,7 +232,7 @@
    "curated": true
   }
  ],
- "ilvl": 56.3,
+ "ilvl": 56.8,
  "wishlist": [
   {
    "itemId": 18202,
@@ -338,7 +338,7 @@
    "slot": "wrist",
    "gain": null,
    "replaces": [
-    16710
+    226830
    ],
    "isBis": true
   },
@@ -471,7 +471,7 @@
   {
    "itemId": 278237,
    "slot": "head",
-   "gain": 6.2,
+   "gain": 6.1,
    "replaces": [
     8348
    ],
@@ -923,7 +923,7 @@
    "slot": "wrist",
    "gain": 1.6,
    "replaces": [
-    16710
+    226830
    ],
    "isBis": false
   },
@@ -1193,7 +1193,7 @@
    "slot": "wrist",
    "gain": 0.4,
    "replaces": [
-    16710
+    226830
    ],
    "isBis": false
   },
@@ -1202,7 +1202,7 @@
    "slot": "wrist",
    "gain": 0.3,
    "replaces": [
-    16710
+    226830
    ],
    "isBis": false
   },
@@ -1229,11 +1229,11 @@
    "slot": "wrist",
    "gain": 0.1,
    "replaces": [
-    16710
+    226830
    ],
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-30T13:14:04.846Z",
+ "updatedAt": "2026-12-30T16:00:30.873Z",
  "stale": false
 }
