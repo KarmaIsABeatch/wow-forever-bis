@@ -154,8 +154,8 @@
    "slot": "off_hand",
    "itemId": 278992,
    "enchant": {
-    "en": "Enchanted: Stamina +9",
-    "fr": "Enchanté : Endurance +9"
+    "en": "Enchanted: Thorium Spike (20-30)",
+    "fr": "Enchanté : Pointe en thorium (20-30)"
    }
   },
   {
@@ -756,6 +756,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-30T16:00:30.873Z",
+ "updatedAt": "2026-12-30T19:08:06.146Z",
  "stale": false
 }
