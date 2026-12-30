@@ -563,6 +563,15 @@
    "isBis": false
   },
   {
+   "itemId": 250563,
+   "slot": "feet",
+   "gain": 1.8,
+   "replaces": [
+    14549
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278475,
    "slot": "neck",
    "gain": 1.7,
@@ -681,15 +690,6 @@
   },
   {
    "itemId": 14621,
-   "slot": "feet",
-   "gain": 1.5,
-   "replaces": [
-    14549
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 16734,
    "slot": "feet",
    "gain": 1.5,
    "replaces": [
@@ -887,6 +887,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T21:54:27.469Z",
+ "updatedAt": "2026-12-30T01:20:20.342Z",
  "stale": false
 }

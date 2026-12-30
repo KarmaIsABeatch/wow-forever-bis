@@ -552,6 +552,15 @@
    "isBis": false
   },
   {
+   "itemId": 13382,
+   "slot": "trinket",
+   "gain": 1.4,
+   "replaces": [
+    19812
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278546,
    "slot": "neck",
    "gain": 1,
@@ -588,15 +597,6 @@
    "isBis": false
   },
   {
-   "itemId": 18371,
-   "slot": "trinket",
-   "gain": 0.4,
-   "replaces": [
-    19812
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 270112,
    "slot": "weapons",
    "gain": 0.3,
@@ -615,6 +615,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T21:54:27.469Z",
+ "updatedAt": "2026-12-30T01:20:20.342Z",
  "stale": false
 }

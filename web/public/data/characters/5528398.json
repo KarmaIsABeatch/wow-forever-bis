@@ -574,6 +574,15 @@
    "isBis": false
   },
   {
+   "itemId": 13382,
+   "slot": "trinket",
+   "gain": 0.9,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278205,
    "slot": "hands",
    "gain": 0.8,
@@ -629,15 +638,6 @@
   },
   {
    "itemId": 13968,
-   "slot": "trinket",
-   "gain": 0.7,
-   "replaces": [
-    13209
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 270276,
    "slot": "trinket",
    "gain": 0.7,
    "replaces": [
@@ -781,6 +781,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T21:54:27.469Z",
+ "updatedAt": "2026-12-30T01:20:20.342Z",
  "stale": false
 }

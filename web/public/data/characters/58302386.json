@@ -676,6 +676,15 @@
    "isBis": false
   },
   {
+   "itemId": 13382,
+   "slot": "trinket",
+   "gain": 0.9,
+   "replaces": [
+    19289
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 20517,
    "slot": "shoulder",
    "gain": 0.9,
@@ -784,15 +793,6 @@
    "isBis": false
   },
   {
-   "itemId": 278208,
-   "slot": "trinket",
-   "gain": 0.1,
-   "replaces": [
-    19289
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 13098,
    "slot": "finger",
    "gain": 0.1,
@@ -802,6 +802,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T21:54:27.469Z",
+ "updatedAt": "2026-12-30T01:20:20.342Z",
  "stale": false
 }

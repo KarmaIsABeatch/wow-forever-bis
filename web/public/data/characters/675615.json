@@ -945,6 +945,15 @@
    "isBis": false
   },
   {
+   "itemId": 250563,
+   "slot": "feet",
+   "gain": 0.4,
+   "replaces": [
+    14621
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 226969,
    "slot": "shoulder",
    "gain": 0.3,
@@ -1017,6 +1026,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T21:54:27.469Z",
+ "updatedAt": "2026-12-30T01:20:20.342Z",
  "stale": false
 }

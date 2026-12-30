@@ -11,26 +11,34 @@
  "talentPoints": [
   {
    "name": {
+    "en": "Balance",
+    "fr": "Equilibre"
+   },
+   "points": 9
+  },
+  {
+   "name": {
     "en": "Feral Combat",
     "fr": "Combat farouche"
    },
-   "points": 35
+   "points": 32
   },
   {
    "name": {
     "en": "Restoration",
     "fr": "Restauration"
    },
-   "points": 16
+   "points": 10
   }
  ],
  "caps": [
   {
    "group": "HIT",
-   "value": 2,
+   "value": 6,
    "cap": 8,
    "gear": 2,
-   "talent": 0
+   "talent": 4,
+   "talentSource": "talents"
   },
   {
    "group": "EXPERTISE",
@@ -595,6 +603,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T21:54:27.469Z",
+ "updatedAt": "2026-12-30T01:20:20.342Z",
  "stale": false
 }

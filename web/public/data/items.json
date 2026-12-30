@@ -452,6 +452,32 @@
    }
   ]
  },
+ "9415": {
+  "id": 9415,
+  "name": {
+   "en": "Grimlok's Tribal Vestments",
+   "fr": "Habit tribal de Grimlok"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 5,
+   "STAMINA": 10,
+   "SPELL_DAMAGE_DONE": 10,
+   "SPELL_HEALING_DONE": 29,
+   "SPIRIT": 14
+  },
+  "requiredLevel": 42,
+  "armor": 68,
+  "itemLevel": 47,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135009.jpg"
+ },
  "9449": {
   "id": 9449,
   "name": {
@@ -812,6 +838,31 @@
    }
   ]
  },
+ "10751": {
+  "id": 10751,
+  "name": {
+   "en": "Gemburst Circlet",
+   "fr": "Diadème suprême"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 17,
+   "STAMINA": 9,
+   "SPELL_DAMAGE_DONE": 4,
+   "SPELL_HEALING_DONE": 13,
+   "SPIRIT": 18
+  },
+  "armor": 63,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg"
+ },
  "10769": {
   "id": 10769,
   "name": {
@@ -882,30 +933,6 @@
   "armor": 271,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
- },
- "10846": {
-  "id": 10846,
-  "name": {
-   "en": "Bloodshot Greaves",
-   "fr": "Bottes de sanguin"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Mail",
-   "fr": "Mailles"
-  },
-  "stats": {
-   "INTELLECT": 13,
-   "AGILITY": 6,
-   "STRENGTH": 5,
-   "STAMINA": 14
-  },
-  "requiredLevel": 49,
-  "armor": 221,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
  },
  "11122": {
   "id": 11122,
@@ -1280,12 +1307,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133439.jpg",
   "itemLevel": 59,
-  "spells": [
-   {
-    "en": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)",
-    "fr": "Utiliser : Rend 63 points de mana toutes les 1 s pendant 10 sec. Cet effet est doublé dans les zones montagneuses. (15 min de recharge.)"
-   }
-  ],
   "sources": [
    {
     "type": "dungeon",
@@ -1293,6 +1314,12 @@
      "en": "Blackrock Depths, Golem Lord Argelmach",
      "fr": "Profondeurs de Rochenoire, Seigneur golem Argelmach"
     }
+   }
+  ],
+  "spells": [
+   {
+    "en": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)",
+    "fr": "Utiliser : Rend 63 points de mana toutes les 1 s pendant 10 sec. Cet effet est doublé dans les zones montagneuses. (15 min de recharge.)"
    }
   ]
  },
@@ -1459,6 +1486,29 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
   "itemLevel": 60
+ },
+ "11979": {
+  "id": 11979,
+  "name": {
+   "en": "Peridot Circle of the Defender",
+   "fr": "Cercle de péridot de défense"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 11,
+   "DEFENSE_SKILL_RATING": 4,
+   "SPELL_POWER": 6
+  },
+  "requiredLevel": 56,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133356.jpg"
  },
  "11991": {
   "id": 11991,
@@ -2233,6 +2283,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
   "itemLevel": 63
  },
+ "13072": {
+  "id": 13072,
+  "name": {
+   "en": "Stonegrip Gauntlets",
+   "fr": "Gantelets poigne-de-pierre"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 9,
+   "STAMINA": 14,
+   "DEFENSE_SKILL_RATING": 10
+  },
+  "requiredLevel": 55,
+  "armor": 392,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132937.jpg"
+ },
  "13091": {
   "id": 13091,
   "name": {
@@ -2474,6 +2548,29 @@
   "requiredLevel": 55,
   "armor": 75,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134593.jpg",
+  "itemLevel": 60
+ },
+ "13177": {
+  "id": 13177,
+  "name": {
+   "en": "Talisman of Evasion",
+   "fr": "Talisman d'évasion"
+  },
+  "quality": "RARE",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "AGILITY": 8,
+   "DEFENSE_SKILL_RATING": 6,
+   "DODGE_RATING": 12
+  },
+  "requiredLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg",
   "itemLevel": 60
  },
  "13178": {
@@ -2725,30 +2822,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg",
   "itemLevel": 60
  },
- "13257": {
-  "id": 13257,
-  "name": {
-   "en": "Demonic Runed Spaulders",
-   "fr": "Spallières de runes démoniaques"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "INTELLECT": 14,
-   "STRENGTH": 12,
-   "STAMINA": 12
-  },
-  "requiredLevel": 54,
-  "armor": 126,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
-  "itemLevel": 59
- },
  "13259": {
   "id": 13259,
   "name": {
@@ -2947,6 +3020,37 @@
   "itemLevel": 63,
   "spellPowerUnknown": true
  },
+ "13361": {
+  "id": 13361,
+  "name": {
+   "en": "Skullforge Reaver",
+   "fr": "Déchireuse de Stratholme"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 7,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Epée"
+  },
+  "stats": {},
+  "requiredLevel": 58,
+  "weapon": {
+   "min": 72,
+   "max": 135,
+   "speed": 2.5,
+   "dps": 41.4
+  },
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135302.jpg",
+  "spells": [
+   {
+    "en": "Chance on hit: Drains target for 21 Shadow damage every 1 sec and transfers it to the caster. Lasts for 10 sec.",
+    "fr": "Chances quand vous touchez : Draine 21 points de vie sous la forme de dégâts d'Ombre toutes 1 sec. à la cible et les transfère au lanceur de sorts. Dure 10 sec."
+   }
+  ]
+ },
  "13369": {
   "id": 13369,
   "name": {
@@ -2990,6 +3094,35 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133721.jpg",
   "itemLevel": 60
+ },
+ "13375": {
+  "id": 13375,
+  "name": {
+   "en": "Crest of Retribution",
+   "fr": "Ecu de vindicte"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STRENGTH": 14,
+   "BLOCK_RATING": 6
+  },
+  "requiredLevel": 55,
+  "armor": 2057,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
+  "spells": [
+   {
+    "en": "Equip: Deals 6 to 39 Physical damage every time you block.",
+    "fr": "Equipé : Inflige 6 à 39 points de dégâts physiques chaque fois que vous bloquez."
+   }
+  ]
  },
  "13376": {
   "id": 13376,
@@ -3067,6 +3200,34 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg",
   "itemLevel": 61
+ },
+ "13382": {
+  "id": 13382,
+  "name": {
+   "en": "Cannonball Runner",
+   "fr": "Messager du boulet de canon"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "HIT_RATING": 5
+  },
+  "requiredLevel": 56,
+  "uniqueEquipped": true,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133712.jpg",
+  "spells": [
+   {
+    "en": "Use: Summons a Scarlet Cannon that fires at targets, dealing 85 to 139 Holy damage. This effect deals 2 times as much damage to Undead enemies. (5 Min Cooldown)",
+    "fr": "Utiliser : Invoque un canon écarlate qui tire sur les cibles et leur inflige 85 à 139 points de dégâts du sacré. Cet effet inflige 2 fois plus de dégâts aux cibles mortes-vivantes. (5 min de recharge.)"
+   }
+  ]
  },
  "13386": {
   "id": 13386,
@@ -3159,32 +3320,6 @@
   "armor": 274,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
   "itemLevel": 60
- },
- "13403": {
-  "id": 13403,
-  "name": {
-   "en": "Grimgore Noose",
-   "fr": "Collet de Noirsang"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 18,
-   "STAMINA": 9,
-   "SPELL_DAMAGE_DONE": 4,
-   "SPELL_HEALING_DONE": 11,
-   "SPIRIT": 10
-  },
-  "requiredLevel": 55,
-  "armor": 48,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132491.jpg"
  },
  "13404": {
   "id": 13404,
@@ -3364,6 +3499,30 @@
   "armor": 120,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "itemLevel": 62
+ },
+ "13956": {
+  "id": 13956,
+  "name": {
+   "en": "Clutch of Andros",
+   "fr": "Etreinte d'Andros"
+  },
+  "quality": "RARE",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 19,
+   "STAMINA": 10,
+   "HIT_RATING": 10
+  },
+  "requiredLevel": 56,
+  "armor": 49,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
  },
  "13958": {
   "id": 13958,
@@ -3652,6 +3811,30 @@
     "fr": "Chances quand vous touchez : Rend malade la cible ennemie et lui inflige 42 points de dégâts de Nature toutes les 3 sec. pendant 12 sec."
    }
   ]
+ },
+ "14002": {
+  "id": 14002,
+  "name": {
+   "en": "Darrowshire Strongguard",
+   "fr": "Protecteur du Darrowshire"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "DEFENSE_SKILL_RATING": 5,
+   "FROST_RESISTANCE": 10,
+   "NATURE_RESISTANCE": 10
+  },
+  "armor": 2153,
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134951.jpg"
  },
  "14106": {
   "id": 14106,
@@ -4202,6 +4385,31 @@
   "armor": 637,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132637.jpg",
   "itemLevel": 61
+ },
+ "14629": {
+  "id": 14629,
+  "name": {
+   "en": "Necropile Cuffs",
+   "fr": "Crispins nécropile"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "itemLevel": 61,
+  "stats": {
+   "INTELLECT": 11,
+   "STAMINA": 12,
+   "SPELL_POWER": 6,
+   "SPIRIT": 4
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
+  "requiredLevel": 56,
+  "armor": 38
  },
  "14631": {
   "id": 14631,
@@ -4882,32 +5090,6 @@
   "armor": 64,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
   "itemLevel": 60
- },
- "16696": {
-  "id": 16696,
-  "name": {
-   "en": "Devout Belt",
-   "fr": "Ceinture de dévot"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 20,
-   "STAMINA": 4,
-   "SPELL_DAMAGE_DONE": 4,
-   "SPELL_HEALING_DONE": 11,
-   "SPIRIT": 9
-  },
-  "requiredLevel": 53,
-  "armor": 46,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
-  "itemLevel": 58
  },
  "16697": {
   "id": 16697,
@@ -5797,6 +5979,34 @@
    }
   ]
  },
+ "18048": {
+  "id": 18048,
+  "name": {
+   "en": "Mastersmith's Hammer",
+   "fr": "Marteau du maître-forgeron"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "itemLevel": 60,
+  "stats": {
+   "STAMINA": 10,
+   "HIT_RATING": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
+  "requiredLevel": 55,
+  "weapon": {
+   "min": 44,
+   "max": 82,
+   "speed": 2.4,
+   "dps": 26.2
+  }
+ },
  "18083": {
   "id": 18083,
   "name": {
@@ -6229,32 +6439,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
- },
- "18378": {
-  "id": 18378,
-  "name": {
-   "en": "Silvermoon Leggings",
-   "fr": "Jambières de Lune-d'argent"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Mail",
-   "fr": "Mailles"
-  },
-  "stats": {
-   "INTELLECT": 16,
-   "AGILITY": 6,
-   "STAMINA": 16,
-   "SPELL_POWER": 18,
-   "SPELL_PENETRATION": 2,
-   "SPIRIT": 10
-  },
-  "requiredLevel": 57,
-  "armor": 320,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
  },
  "18385": {
   "id": 18385,
@@ -7468,31 +7652,6 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
   "itemLevel": 60
- },
- "18734": {
-  "id": 18734,
-  "name": {
-   "en": "Pale Moon Cloak",
-   "fr": "Cape de la lune blafarde"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STRENGTH": 9,
-   "STAMINA": 12,
-   "HIT_RATING": 3,
-   "SHADOW_RESISTANCE": 10
-  },
-  "requiredLevel": 57,
-  "armor": 44,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
-  "itemLevel": 62
  },
  "18735": {
   "id": 18735,
@@ -8783,20 +8942,26 @@
   "id": 22231,
   "name": {
    "en": "Kayser's Boots of Precision",
-   "fr": "Kayser's Boots of Precision"
+   "fr": "Bottes de précision de Kayser"
   },
   "quality": "RARE",
   "inventoryType": "FEET",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 61,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132559.jpg"
+  "stats": {
+   "INTELLECT": 18,
+   "STAMINA": 11,
+   "HIT_RATING": 10,
+   "SPELL_POWER": 4
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132559.jpg",
+  "requiredLevel": 56,
+  "armor": 60
  },
  "22232": {
   "id": 22232,
@@ -8960,29 +9125,30 @@
    "dps": 55.7
   }
  },
- "22255": {
-  "id": 22255,
+ "22256": {
+  "id": 22256,
   "name": {
-   "en": "Magma Forged Band",
-   "fr": "Anneau forgé dans le magma"
+   "en": "Mana Shaping Handwraps",
+   "fr": "Protège-mains sculpte-mana"
   },
   "quality": "RARE",
-  "inventoryType": "FINGER",
+  "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "stats": {
-   "AGILITY": 12,
-   "STRENGTH": 7,
-   "STAMINA": 7
+   "INTELLECT": 11,
+   "STAMINA": 9,
+   "SPELL_POWER": 16,
+   "SPIRIT": 7
   },
   "requiredLevel": 52,
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
-  "itemLevel": 57
+  "armor": 51,
+  "itemLevel": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132951.jpg"
  },
  "22267": {
   "id": 22267,
@@ -10566,34 +10732,6 @@
    11
   ]
  },
- "226791": {
-  "id": 226791,
-  "name": {
-   "en": "Feralheart Trousers",
-   "fr": "Chausses Cœur-Farouche"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "itemLevel": 66,
-  "stats": {
-   "INTELLECT": 12,
-   "AGILITY": 10,
-   "STRENGTH": 16,
-   "STAMINA": 17,
-   "SPIRIT": 9
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
-  "armor": 160,
-  "classes": [
-   11
-  ]
- },
  "226792": {
   "id": 226792,
   "name": {
@@ -12138,39 +12276,57 @@
   "id": 226949,
   "name": {
    "en": "Virtuous Bracers",
-   "fr": "Virtuous Bracers"
+   "fr": "Brassards vertueux"
   },
   "quality": "RARE",
   "inventoryType": "WRIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 65,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132520.jpg"
+  "stats": {
+   "INTELLECT": 9,
+   "STAMINA": 8,
+   "SPELL_DAMAGE_DONE": 6,
+   "SPELL_HEALING_DONE": 18,
+   "SPIRIT": 11
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132520.jpg",
+  "armor": 40,
+  "classes": [
+   5
+  ]
  },
  "226950": {
   "id": 226950,
   "name": {
    "en": "Virtuous Mitts",
-   "fr": "Virtuous Mitts"
+   "fr": "Mitaines vertueuses"
   },
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 55,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg"
+  "stats": {
+   "INTELLECT": 11,
+   "STAMINA": 10,
+   "SPELL_DAMAGE_DONE": 8,
+   "SPELL_HEALING_DONE": 24,
+   "SPIRIT": 18
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg",
+  "armor": 54,
+  "classes": [
+   5
+  ]
  },
  "226951": {
   "id": 226951,
@@ -13836,6 +13992,30 @@
     }
    }
   ]
+ },
+ "250563": {
+  "id": 250563,
+  "name": {
+   "en": "Warder's Sabatons",
+   "fr": "Solerets de grand gardien"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STAMINA": 13,
+   "DEFENSE_SKILL_RATING": 9,
+   "SPELL_POWER": 14
+  },
+  "requiredLevel": 47,
+  "armor": 376,
+  "itemLevel": 52,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/457760.jpg"
  },
  "250573": {
   "id": 250573,
@@ -15773,39 +15953,6 @@
    1
   ]
  },
- "272717": {
-  "id": 272717,
-  "name": {
-   "en": "Premier Plate Gauntlets",
-   "fr": "Gantelets de qualité en plaques"
-  },
-  "quality": "RARE",
-  "inventoryType": "HAND",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "AGILITY": 10,
-   "STRENGTH": 10,
-   "STAMINA": 19
-  },
-  "requiredLevel": 55,
-  "armor": 392,
-  "classes": [
-   1
-  ],
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132957.jpg",
-  "spells": [
-   {
-    "en": "Equip: Hamstring Rage cost reduced by 3.",
-    "fr": "Equipé : Le coût en rage de Brise-genou est réduit de 3."
-   }
-  ]
- },
  "272736": {
   "id": 272736,
   "name": {
@@ -16130,6 +16277,39 @@
   "itemLevel": 68,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132590.jpg"
  },
+ "272793": {
+  "id": 272793,
+  "name": {
+   "en": "Premier Lieutenant Commander's Plate Gauntlets",
+   "fr": "Gantelets de qualité de lieutenant-commandant en plaques"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "AGILITY": 14,
+   "STRENGTH": 14,
+   "STAMINA": 27
+  },
+  "requiredLevel": 60,
+  "armor": 482,
+  "classes": [
+   1
+  ],
+  "itemLevel": 68,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
+  "spells": [
+   {
+    "en": "Equip: Hamstring Rage cost reduced by 3.",
+    "fr": "Equipé : Le coût en rage de Brise-genou est réduit de 3."
+   }
+  ]
+ },
  "272855": {
   "id": 272855,
   "name": {
@@ -16205,34 +16385,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
- },
- "273447": {
-  "id": 273447,
-  "name": {
-   "en": "Premier Mooncloth Leggings",
-   "fr": "Jambières de qualité en étoffe lunaire"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 14,
-   "STAMINA": 25,
-   "SPELL_DAMAGE_DONE": 8,
-   "SPELL_HEALING_DONE": 24
-  },
-  "requiredLevel": 55,
-  "armor": 75,
-  "classes": [
-   5
-  ],
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
  },
  "273800": {
   "id": 273800,
@@ -16486,6 +16638,31 @@
   },
   "itemLevel": 48,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg"
+ },
+ "274648": {
+  "id": 274648,
+  "name": {
+   "en": "The Desert Rose",
+   "fr": "La rose des sables"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "requiredLevel": 42,
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134128.jpg",
+  "spells": [
+   {
+    "en": "Equip: Increases mount speed by 7% in Desert areas.",
+    "fr": "Equipé : Augmente la vitesse de la monture de 7 % dans les zones de désert."
+   }
+  ]
  },
  "274761": {
   "id": 274761,
@@ -17051,35 +17228,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 59
- },
- "276403": {
-  "id": 276403,
-  "name": {
-   "en": "Scarlet Bonebreaker",
-   "fr": "Brise-os écarlate"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 5,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "stats": {
-   "STAMINA": 23,
-   "ATTACK_POWER": 22,
-   "SPIRIT": 15,
-   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 21
-  },
-  "requiredLevel": 55,
-  "weapon": {
-   "min": 148,
-   "max": 222,
-   "speed": 3.6,
-   "dps": 51.4
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg"
  },
  "276404": {
   "id": 276404,
@@ -24871,17 +25019,17 @@
   "itemLevel": 68,
   "requiredLevel": 60,
   "armor": 141,
+  "spells": [
+   {
+    "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled while in or on Water.",
+    "fr": "Equipé : Augmente vos chances de coup critique de 1,0 %. Cet effet est doublé dans l’eau ou sur l’eau."
+   }
+  ],
   "sources": [
    {
     "type": "raid",
     "raid": "barrow-deeps",
     "boss": "well-of-sorrow"
-   }
-  ],
-  "spells": [
-   {
-    "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled while in or on Water.",
-    "fr": "Equipé : Augmente vos chances de coup critique de 1,0 %. Cet effet est doublé dans l’eau ou sur l’eau."
    }
   ]
  },
@@ -31823,31 +31971,6 @@
    }
   ]
  },
- "286428": {
-  "id": 286428,
-  "name": {
-   "en": "Band of Bossman",
-   "fr": "Bague du boss"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STAMINA": 6,
-   "SPELL_DAMAGE_DONE": 7,
-   "SPELL_HEALING_DONE": 22,
-   "SPIRIT": 5
-  },
-  "requiredLevel": 40,
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133375.jpg",
-  "itemLevel": 45
- },
  "286429": {
   "id": 286429,
   "name": {
@@ -31872,6 +31995,74 @@
   "armor": 37,
   "itemLevel": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132494.jpg"
+ },
+ "287012": {
+  "id": 287012,
+  "name": {
+   "en": "Krol'dok Warplate Gauntlets",
+   "fr": "Gantelets de harnois de guerre krol’dok"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STAMINA": 9,
+   "PARRY_RATING": 15
+  },
+  "requiredLevel": 40,
+  "armor": 300,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132956.jpg"
+ },
+ "287013": {
+  "id": 287013,
+  "name": {
+   "en": "Krol'dok Warplate Legplates",
+   "fr": "Cuissards de harnois de guerre krol’dok"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 8,
+   "STAMINA": 19,
+   "DEFENSE_SKILL_RATING": 8
+  },
+  "requiredLevel": 41,
+  "armor": 429,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
+ },
+ "287014": {
+  "id": 287014,
+  "name": {
+   "en": "Krol'dok Warplate Pauldrons",
+   "fr": "Espauliers de harnois de guerre krol’dok"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STAMINA": 14,
+   "HIT_RATING": 10,
+   "EXTRA_ARMOR": 50
+  },
+  "requiredLevel": 41,
+  "armor": 368,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135053.jpg"
  },
  "287019": {
   "id": 287019,

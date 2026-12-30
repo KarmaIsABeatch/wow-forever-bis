@@ -792,6 +792,15 @@
    "isBis": false
   },
   {
+   "itemId": 13956,
+   "slot": "waist",
+   "gain": 0.7,
+   "replaces": [
+    226954
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 14106,
    "slot": "chest",
    "gain": 0.7,
@@ -833,6 +842,15 @@
    "gain": 0.6,
    "replaces": [
     226953
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 22231,
+   "slot": "feet",
+   "gain": 0.5,
+   "replaces": [
+    18102
    ],
    "isBis": false
   },
@@ -909,6 +927,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-29T21:54:27.469Z",
+ "updatedAt": "2026-12-30T01:20:20.342Z",
  "stale": false
 }
