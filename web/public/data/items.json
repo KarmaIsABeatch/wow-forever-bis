@@ -1552,29 +1552,6 @@
   "requiredLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133295.jpg"
  },
- "12082": {
-  "id": 12082,
-  "name": {
-   "en": "Wyrmhide Spaulders",
-   "fr": "Spallières en peau de wyrm"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "HIT_RATING": 15,
-   "ATTACK_POWER": 12,
-   "BONUS_STAT_ATTACK_POWER_VS_DRAGONKIN": 18
-  },
-  "armor": 113,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135047.jpg",
-  "itemLevel": 58
- },
  "12103": {
   "id": 12103,
   "name": {
@@ -5871,30 +5848,6 @@
   "armor": 105,
   "itemLevel": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
- },
- "17749": {
-  "id": 17749,
-  "name": {
-   "en": "Phytoskin Spaulders",
-   "fr": "Spallières de peau végétale"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "AGILITY": 15,
-   "STAMINA": 9,
-   "NATURE_RESISTANCE": 10
-  },
-  "requiredLevel": 46,
-  "armor": 111,
-  "itemLevel": 51,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg"
  },
  "17774": {
   "id": 17774,
