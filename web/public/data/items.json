@@ -2443,30 +2443,6 @@
   "itemLevel": 61,
   "spellPowerUnknown": true
  },
- "13162": {
-  "id": 13162,
-  "name": {
-   "en": "Reiver Claws",
-   "fr": "Griffes de rapineur"
-  },
-  "quality": "RARE",
-  "inventoryType": "HAND",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 11,
-   "STAMINA": 15,
-   "CRIT_RATING": 14
-  },
-  "requiredLevel": 56,
-  "armor": 398,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
-  "itemLevel": 61
- },
  "13166": {
   "id": 13166,
   "name": {
@@ -2610,30 +2586,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg",
   "itemLevel": 60
- },
- "13205": {
-  "id": 13205,
-  "name": {
-   "en": "Rhombeard Protector",
-   "fr": "Protecteur de Rhombeard"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "INTELLECT": 14,
-   "SPELL_POWER": 12,
-   "SPIRIT": 7
-  },
-  "requiredLevel": 56,
-  "armor": 2089,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg",
-  "itemLevel": 61
  },
  "13206": {
   "id": 13206,
@@ -3131,6 +3083,34 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132679.jpg",
   "itemLevel": 58
  },
+ "13380": {
+  "id": 13380,
+  "name": {
+   "en": "Willey's Portable Howitzer",
+   "fr": "Obusier portatif de Willey"
+  },
+  "quality": "RARE",
+  "inventoryType": "RANGEDRIGHT",
+  "itemClass": 2,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Gun",
+   "fr": "Arme à feu"
+  },
+  "stats": {
+   "STAMINA": 9,
+   "ATTACK_POWER": 10
+  },
+  "requiredLevel": 56,
+  "weapon": {
+   "min": 63,
+   "max": 118,
+   "speed": 2.9,
+   "dps": 31.2
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg",
+  "itemLevel": 61
+ },
  "13382": {
   "id": 13382,
   "name": {
@@ -3299,6 +3279,29 @@
   "armor": 548,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
   "itemLevel": 60
+ },
+ "13860": {
+  "id": 13860,
+  "name": {
+   "en": "Runecloth Cloak",
+   "fr": "Cape en étoffe runique"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 8,
+   "SPELL_POWER": 9
+  },
+  "requiredLevel": 48,
+  "armor": 34,
+  "itemLevel": 53,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg"
  },
  "13866": {
   "id": 13866,
@@ -3766,6 +3769,30 @@
    }
   ]
  },
+ "14002": {
+  "id": 14002,
+  "name": {
+   "en": "Darrowshire Strongguard",
+   "fr": "Protecteur du Darrowshire"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "DEFENSE_SKILL_RATING": 5,
+   "FROST_RESISTANCE": 10,
+   "NATURE_RESISTANCE": 10
+  },
+  "armor": 2153,
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134951.jpg"
+ },
  "14106": {
   "id": 14106,
   "name": {
@@ -3788,6 +3815,29 @@
   "armor": 79,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132650.jpg"
+ },
+ "14107": {
+  "id": 14107,
+  "name": {
+   "en": "Felcloth Pants",
+   "fr": "Pantalon en gangrétoffe"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "SPELL_DAMAGE_SHADOW": 26
+  },
+  "requiredLevel": 50,
+  "armor": 62,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
  },
  "14111": {
   "id": 14111,
@@ -5746,6 +5796,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
   "itemLevel": 54
  },
+ "17715": {
+  "id": 17715,
+  "name": {
+   "en": "Eye of Theradras",
+   "fr": "Oeil de Theradras"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 19,
+   "STAMINA": 10,
+   "CRIT_RATING": 14,
+   "SPIRIT": 10
+  },
+  "requiredLevel": 49,
+  "armor": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg"
+ },
  "17728": {
   "id": 17728,
   "name": {
@@ -5769,6 +5843,29 @@
   "armor": 105,
   "itemLevel": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+ },
+ "17732": {
+  "id": 17732,
+  "name": {
+   "en": "Rotgrip Mantle",
+   "fr": "Mantelet de Grippe-charogne"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 18,
+   "SPELL_POWER": 13
+  },
+  "requiredLevel": 48,
+  "armor": 57,
+  "itemLevel": 53,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg"
  },
  "17774": {
   "id": 17774,
@@ -7210,6 +7307,30 @@
   "armor": 55,
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132950.jpg"
+ },
+ "18696": {
+  "id": 18696,
+  "name": {
+   "en": "Intricately Runed Shield",
+   "fr": "Bouclier aux runes complexes"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_POWER": 6,
+   "BLOCK_VALUE": 23
+  },
+  "requiredLevel": 57,
+  "armor": 2121,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
  },
  "18716": {
   "id": 18716,
@@ -9377,6 +9498,30 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
+ "22336": {
+  "id": 22336,
+  "name": {
+   "en": "Draconian Aegis of the Legion",
+   "fr": "Egide draconien de la légion"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "itemLevel": 63,
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_POWER": 18,
+   "BONUS_STAT_SPELL_DAMAGE_VS_DRAGONKIN": 9
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+  "requiredLevel": 58,
+  "armor": 2153
+ },
  "22339": {
   "id": 22339,
   "name": {
@@ -11127,33 +11272,6 @@
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
   "itemLevel": 60
- },
- "226863": {
-  "id": 226863,
-  "name": {
-   "en": "Bracers of Heroism",
-   "fr": "Brassards d’héroïsme"
-  },
-  "quality": "RARE",
-  "inventoryType": "WRIST",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "itemLevel": 65,
-  "stats": {
-   "AGILITY": 5,
-   "STRENGTH": 11,
-   "STAMINA": 14,
-   "HEALTH_REGEN": 6
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
-  "armor": 296,
-  "classes": [
-   1
-  ]
  },
  "226865": {
   "id": 226865,
@@ -14482,6 +14600,27 @@
   "itemLevel": 35,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg"
  },
+ "270081": {
+  "id": 270081,
+  "name": {
+   "en": "Purified Ring",
+   "fr": "Anneau purifié"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "SPELL_POWER": 5
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+  "itemLevel": 44
+ },
  "270099": {
   "id": 270099,
   "name": {
@@ -15725,33 +15864,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
- "272738": {
-  "id": 272738,
-  "name": {
-   "en": "Premier Plate Helm",
-   "fr": "Heaume de qualité en plaques"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 16,
-   "STAMINA": 25,
-   "CRIT_RATING": 7
-  },
-  "requiredLevel": 55,
-  "armor": 509,
-  "classes": [
-   1
-  ],
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
- },
  "272739": {
   "id": 272739,
   "name": {
@@ -16101,6 +16213,29 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135059.jpg"
  },
+ "273024": {
+  "id": 273024,
+  "name": {
+   "en": "Glinteye Slippers",
+   "fr": "Mules d’œiluisant"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 9,
+   "SPELL_POWER": 7,
+   "SPIRIT": 6
+  },
+  "requiredLevel": 26,
+  "armor": 33,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+ },
  "273355": {
   "id": 273355,
   "name": {
@@ -16420,6 +16555,60 @@
   "requiredLevel": 34,
   "armor": 52,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg"
+ },
+ "274606": {
+  "id": 274606,
+  "name": {
+   "en": "Bloodspine Staff",
+   "fr": "Bâton ensanglantéchine"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 10,
+  "subclassName": {
+   "en": "Staff",
+   "fr": "Bâton"
+  },
+  "stats": {
+   "INTELLECT": 11,
+   "STAMINA": 12,
+   "SPIRIT": 12
+  },
+  "requiredLevel": 36,
+  "weapon": {
+   "min": 71,
+   "max": 108,
+   "speed": 3.3,
+   "dps": 27.1
+  },
+  "spellPowerUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135468.jpg"
+ },
+ "274613": {
+  "id": 274613,
+  "name": {
+   "en": "Priestess Cloak",
+   "fr": "Cape de prêtresse"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 9,
+   "SPELL_DAMAGE_DONE": 4,
+   "SPELL_HEALING_DONE": 11,
+   "MANA_REGENERATION": 4
+  },
+  "requiredLevel": 35,
+  "armor": 29,
+  "itemLevel": 40,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg"
  },
  "274643": {
   "id": 274643,
@@ -17098,6 +17287,30 @@
     "fr": "Chances quand vous touchez : Châtie une cible et lui inflige 105 points de dégâts du sacré. Inflige 2 fois plus de dégâts aux cibles mortes-vivantes."
    }
   ]
+ },
+ "276456": {
+  "id": 276456,
+  "name": {
+   "en": "Plague Defiled Buckler",
+   "fr": "Targe profanée de peste"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "SPELL_POWER": 13,
+   "NATURE_RESISTANCE": 10
+  },
+  "requiredLevel": 55,
+  "armor": 2057,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134955.jpg"
  },
  "276632": {
   "id": 276632,
@@ -27439,6 +27652,28 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133302.jpg",
   "itemLevel": 55
  },
+ "279878": {
+  "id": 279878,
+  "name": {
+   "en": "Apprentice Sorcerer's Slacks",
+   "fr": "Sarouel d’apprenti sorcier"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 9,
+   "SPELL_DAMAGE_DONE": 8,
+   "SPIRIT": 17
+  },
+  "armor": 52,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134590.jpg"
+ },
  "279879": {
   "id": 279879,
   "name": {
@@ -27826,32 +28061,6 @@
   },
   "itemLevel": 63,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg"
- },
- "280032": {
-  "id": 280032,
-  "name": {
-   "en": "Bolt's Charged Eyeball",
-   "fr": "Globe oculaire chargé de Fulguro"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "requiredLevel": 58,
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg",
-  "itemLevel": 63,
-  "spells": [
-   {
-    "en": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs.",
-    "fr": "Equipé : Infliger des dégâts a une chance d’infliger 60 points de dégâts de nature à vous-même ou à votre cible actuelle. Inflige 3 fois plus de dégâts aux dinosaures."
-   }
-  ]
  },
  "280045": {
   "id": 280045,
