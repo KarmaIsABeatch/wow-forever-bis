@@ -338,6 +338,28 @@
   "itemLevel": 13,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
  },
+ "4744": {
+  "id": 4744,
+  "name": {
+   "en": "Arcane Runed Bracers",
+   "fr": "Brassards runiques des arcanes"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 1,
+   "SPELL_POWER": 9
+  },
+  "armor": 23,
+  "itemLevel": 39,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
+ },
  "6622": {
   "id": 6622,
   "name": {
@@ -689,28 +711,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
- },
- "10249": {
-  "id": 10249,
-  "name": {
-   "en": "Master's Cloak of Arcane Wrath",
-   "fr": "Cape de maître de colère des arcanes"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "SPELL_DAMAGE_ARCANE": 21
-  },
-  "requiredLevel": 56,
-  "armor": 39,
-  "itemLevel": 61,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
  },
  "10252": {
   "id": 10252,
@@ -2443,6 +2443,30 @@
   "itemLevel": 61,
   "spellPowerUnknown": true
  },
+ "13162": {
+  "id": 13162,
+  "name": {
+   "en": "Reiver Claws",
+   "fr": "Griffes de rapineur"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 11,
+   "STAMINA": 15,
+   "CRIT_RATING": 14
+  },
+  "requiredLevel": 56,
+  "armor": 398,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
+  "itemLevel": 61
+ },
  "13166": {
   "id": 13166,
   "name": {
@@ -3107,34 +3131,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132679.jpg",
   "itemLevel": 58
  },
- "13380": {
-  "id": 13380,
-  "name": {
-   "en": "Willey's Portable Howitzer",
-   "fr": "Obusier portatif de Willey"
-  },
-  "quality": "RARE",
-  "inventoryType": "RANGEDRIGHT",
-  "itemClass": 2,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Gun",
-   "fr": "Arme à feu"
-  },
-  "stats": {
-   "STAMINA": 9,
-   "ATTACK_POWER": 10
-  },
-  "requiredLevel": 56,
-  "weapon": {
-   "min": 63,
-   "max": 118,
-   "speed": 2.9,
-   "dps": 31.2
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg",
-  "itemLevel": 61
- },
  "13382": {
   "id": 13382,
   "name": {
@@ -3304,29 +3300,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
   "itemLevel": 60
  },
- "13860": {
-  "id": 13860,
-  "name": {
-   "en": "Runecloth Cloak",
-   "fr": "Cape en étoffe runique"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 8,
-   "SPELL_POWER": 9
-  },
-  "requiredLevel": 48,
-  "armor": 34,
-  "itemLevel": 53,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg"
- },
  "13866": {
   "id": 13866,
   "name": {
@@ -3349,29 +3322,6 @@
   "armor": 62,
   "itemLevel": 59,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg"
- },
- "13867": {
-  "id": 13867,
-  "name": {
-   "en": "Runecloth Shoulders",
-   "fr": "Epaulières en étoffe runique"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 15,
-   "SPELL_POWER": 12
-  },
-  "requiredLevel": 56,
-  "armor": 59,
-  "itemLevel": 61,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135052.jpg"
  },
  "13937": {
   "id": 13937,
@@ -3838,29 +3788,6 @@
   "armor": 79,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132650.jpg"
- },
- "14107": {
-  "id": 14107,
-  "name": {
-   "en": "Felcloth Pants",
-   "fr": "Pantalon en gangrétoffe"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 12,
-   "SPELL_DAMAGE_SHADOW": 26
-  },
-  "requiredLevel": 50,
-  "armor": 62,
-  "itemLevel": 55,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
  },
  "14111": {
   "id": 14111,
@@ -5033,6 +4960,32 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
   "itemLevel": 60
  },
+ "16696": {
+  "id": 16696,
+  "name": {
+   "en": "Devout Belt",
+   "fr": "Ceinture de dévot"
+  },
+  "quality": "RARE",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 20,
+   "STAMINA": 4,
+   "SPELL_DAMAGE_DONE": 4,
+   "SPELL_HEALING_DONE": 11,
+   "SPIRIT": 9
+  },
+  "requiredLevel": 53,
+  "armor": 46,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
+  "itemLevel": 58
+ },
  "16697": {
   "id": 16697,
   "name": {
@@ -5899,34 +5852,6 @@
     "fr": "Utiliser : Vous renvoie au sanctuaire de Dun Baldar. (1 s de recharge.)"
    }
   ]
- },
- "18048": {
-  "id": 18048,
-  "name": {
-   "en": "Mastersmith's Hammer",
-   "fr": "Marteau du maître-forgeron"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "itemLevel": 60,
-  "stats": {
-   "STAMINA": 10,
-   "HIT_RATING": 10
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
-  "requiredLevel": 55,
-  "weapon": {
-   "min": 44,
-   "max": 82,
-   "speed": 2.4,
-   "dps": 26.2
-  }
  },
  "18083": {
   "id": 18083,
@@ -11203,6 +11128,33 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
   "itemLevel": 60
  },
+ "226863": {
+  "id": 226863,
+  "name": {
+   "en": "Bracers of Heroism",
+   "fr": "Brassards d’héroïsme"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "itemLevel": 65,
+  "stats": {
+   "AGILITY": 5,
+   "STRENGTH": 11,
+   "STAMINA": 14,
+   "HEALTH_REGEN": 6
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
+  "armor": 296,
+  "classes": [
+   1
+  ]
+ },
  "226865": {
   "id": 226865,
   "name": {
@@ -15746,6 +15698,33 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
+ "272738": {
+  "id": 272738,
+  "name": {
+   "en": "Premier Plate Helm",
+   "fr": "Heaume de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 16,
+   "STAMINA": 25,
+   "CRIT_RATING": 7
+  },
+  "requiredLevel": 55,
+  "armor": 509,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
+ },
  "272739": {
   "id": 272739,
   "name": {
@@ -16442,31 +16421,6 @@
   },
   "itemLevel": 48,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg"
- },
- "274648": {
-  "id": 274648,
-  "name": {
-   "en": "The Desert Rose",
-   "fr": "La rose des sables"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {},
-  "requiredLevel": 42,
-  "uniqueEquipped": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134128.jpg",
-  "spells": [
-   {
-    "en": "Equip: Increases mount speed by 7% in Desert areas.",
-    "fr": "Equipé : Augmente la vitesse de la monture de 7 % dans les zones de désert."
-   }
-  ]
  },
  "275630": {
   "id": 275630,
@@ -31800,6 +31754,31 @@
     "boss": "ravus-and-darlissa"
    }
   ]
+ },
+ "286428": {
+  "id": 286428,
+  "name": {
+   "en": "Band of Bossman",
+   "fr": "Bague du boss"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 6,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 22,
+   "SPIRIT": 5
+  },
+  "requiredLevel": 40,
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133375.jpg",
+  "itemLevel": 45
  },
  "286429": {
   "id": 286429,
