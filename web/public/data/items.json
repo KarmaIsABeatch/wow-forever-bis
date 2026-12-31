@@ -922,6 +922,30 @@
    }
   ]
  },
+ "11123": {
+  "id": 11123,
+  "name": {
+   "en": "Rainstrider Leggings",
+   "fr": "Jambières de cavalier de la pluie"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_DAMAGE_DONE": 6,
+   "SPELL_HEALING_DONE": 18,
+   "SPIRIT": 26
+  },
+  "armor": 69,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg"
+ },
  "11623": {
   "id": 11623,
   "name": {
@@ -1823,6 +1847,31 @@
   "requiredLevel": 56,
   "armor": 172,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132741.jpg"
+ },
+ "12608": {
+  "id": 12608,
+  "name": {
+   "en": "Butcher's Apron",
+   "fr": "Tablier de boucher"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 7,
+   "SPELL_DAMAGE_DONE": 3,
+   "SPELL_HEALING_DONE": 9,
+   "SPIRIT": 15
+  },
+  "requiredLevel": 53,
+  "armor": 41,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
+  "itemLevel": 58
  },
  "12626": {
   "id": 12626,
@@ -11990,20 +12039,30 @@
   "id": 226948,
   "name": {
    "en": "Virtuous Belt",
-   "fr": "Virtuous Belt"
+   "fr": "Ceinture vertueuse"
   },
   "quality": "RARE",
   "inventoryType": "WAIST",
   "itemClass": 4,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Cloth",
+   "fr": "Tissu"
   },
   "itemLevel": 65,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg"
+  "stats": {
+   "INTELLECT": 13,
+   "STAMINA": 12,
+   "SPELL_DAMAGE_DONE": 7,
+   "SPELL_HEALING_DONE": 20,
+   "MANA_REGENERATION": 2,
+   "SPIRIT": 12
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132499.jpg",
+  "armor": 52,
+  "classes": [
+   5
+  ]
  },
  "226949": {
   "id": 226949,
@@ -14186,29 +14245,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg"
  },
- "254073": {
-  "id": 254073,
-  "name": {
-   "en": "Ghostweave Cord",
-   "fr": "Corde en tisse-fantôme"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "SPELL_POWER": 14,
-   "SPIRIT": 11
-  },
-  "requiredLevel": 47,
-  "armor": 38,
-  "itemLevel": 52,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
- },
  "254107": {
   "id": 254107,
   "name": {
@@ -15596,6 +15632,35 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg"
+ },
+ "272678": {
+  "id": 272678,
+  "name": {
+   "en": "Premier Mooncloth Mantle",
+   "fr": "Mantelet de qualité en étoffe lunaire"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "itemLevel": 60,
+  "stats": {
+   "INTELLECT": 8,
+   "STAMINA": 19,
+   "SPELL_DAMAGE_DONE": 5,
+   "SPELL_HEALING_DONE": 15,
+   "SPIRIT": 8
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
+  "requiredLevel": 55,
+  "armor": 64,
+  "classes": [
+   5
+  ]
  },
  "272713": {
   "id": 272713,
