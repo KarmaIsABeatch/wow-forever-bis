@@ -120,11 +120,7 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278614,
-   "enchant": {
-    "en": "Lesser Mana Oil",
-    "fr": "Huile de mana inférieure"
-   }
+   "itemId": 278614
   },
   {
    "slot": "ranged",
@@ -641,6 +637,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T10:00:33.939Z",
+ "updatedAt": "2026-12-31T13:12:49.093Z",
  "stale": false
 }

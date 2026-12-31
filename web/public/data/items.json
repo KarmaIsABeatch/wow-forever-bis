@@ -14380,6 +14380,33 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133382.jpg"
  },
+ "260308": {
+  "id": 260308,
+  "name": {
+   "en": "Hyjal Postal Clasp",
+   "fr": "Fermoir de la poste d’Hyjal"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "FROST_RESISTANCE": 10,
+   "NATURE_RESISTANCE": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/959837.jpg",
+  "itemLevel": 58,
+  "spells": [
+   {
+    "en": "Equip: Increases running and swimming speed by 5%.",
+    "fr": "Equipé : Augmente les vitesses de course et de nage de 5 %."
+   }
+  ]
+ },
  "263411": {
   "id": 263411,
   "name": {
@@ -15325,8 +15352,8 @@
   ],
   "spells": [
    {
-    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 99 to 121 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
-    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 99 à 121 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
+    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
    }
   ]
  },
@@ -17132,6 +17159,29 @@
   "requiredLevel": 49,
   "itemLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133300.jpg"
+ },
+ "276741": {
+  "id": 276741,
+  "name": {
+   "en": "Defias Enforcer's Shoulderpads",
+   "fr": "Protège-épaules de massacreur défias"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "STAMINA": 13,
+   "CRIT_RATING": 7,
+   "ATTACK_POWER": 28
+  },
+  "requiredLevel": 48,
+  "armor": 115,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg"
  },
  "276743": {
   "id": 276743,
@@ -22753,17 +22803,17 @@
   "itemLevel": 75,
   "requiredLevel": 60,
   "uniqueEquipped": true,
-  "spells": [
-   {
-    "en": "Equip: When struck in combat you inflict 3 Nature and 3 Arcane damage to the attacker.",
-    "fr": "Equipé : Un coup qui vous touche en combat inflige 3 points de dégâts de nature et 3 points de dégâts des arcanes au personnage assaillant."
-   }
-  ],
   "sources": [
    {
     "type": "raid",
     "raid": "hyjal-summit",
     "boss": "council-of-thorns"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Equip: When struck in combat you inflict 3 Nature and 3 Arcane damage to the attacker.",
+    "fr": "Equipé : Un coup qui vous touche en combat inflige 3 points de dégâts de nature et 3 points de dégâts des arcanes au personnage assaillant."
    }
   ]
  },

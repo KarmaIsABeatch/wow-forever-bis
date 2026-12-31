@@ -14,22 +14,22 @@
     "en": "Protection",
     "fr": "Protection"
    },
-   "points": 35
+   "points": 32
   },
   {
    "name": {
     "en": "Retribution",
     "fr": "Vindicte"
    },
-   "points": 16
+   "points": 19
   }
  ],
  "caps": [
   {
    "group": "DEFENSE",
-   "value": 380,
+   "value": 376,
    "cap": 440,
-   "gear": 80,
+   "gear": 76,
    "talent": 0
   },
   {
@@ -42,9 +42,9 @@
   },
   {
    "group": "EXPERTISE",
-   "value": 3,
+   "value": 3.1,
    "cap": 6.5,
-   "gear": 3,
+   "gear": 3.1,
    "talent": 0
   }
  ],
@@ -117,7 +117,7 @@
   },
   {
    "slot": "finger_1",
-   "itemId": 275980
+   "itemId": 278506
   },
   {
    "slot": "finger_2",
@@ -129,7 +129,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 22321
+   "itemId": 291869
   },
   {
    "slot": "back",
@@ -264,14 +264,14 @@
    "curated": true
   }
  ],
- "ilvl": 64.8,
+ "ilvl": 66.3,
  "wishlist": [
   {
    "itemId": 278208,
    "slot": "trinket",
    "gain": 2.5,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": true
   },
@@ -285,20 +285,20 @@
    "isBis": true
   },
   {
+   "itemId": 275984,
+   "slot": "finger",
+   "gain": 0.7,
+   "replaces": [
+    278506
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278216,
    "slot": "weapons",
    "gain": 0.7,
    "replaces": [
     278992
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 275984,
-   "slot": "finger",
-   "gain": 0.3,
-   "replaces": [
-    275980
    ],
    "isBis": true
   },
@@ -361,7 +361,7 @@
    "slot": "trinket",
    "gain": 1.5,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": false
   },
@@ -370,7 +370,7 @@
    "slot": "trinket",
    "gain": 1.5,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": false
   },
@@ -433,7 +433,7 @@
    "slot": "trinket",
    "gain": 1,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": false
   },
@@ -442,7 +442,7 @@
    "slot": "trinket",
    "gain": 1,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": false
   },
@@ -460,7 +460,7 @@
    "slot": "trinket",
    "gain": 0.9,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": false
   },
@@ -487,7 +487,7 @@
    "slot": "trinket",
    "gain": 0.8,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": false
   },
@@ -496,7 +496,7 @@
    "slot": "trinket",
    "gain": 0.7,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": false
   },
@@ -505,7 +505,7 @@
    "slot": "trinket",
    "gain": 0.6,
    "replaces": [
-    22321
+    291869
    ],
    "isBis": false
   },
@@ -537,6 +537,15 @@
    "isBis": false
   },
   {
+   "itemId": 275980,
+   "slot": "finger",
+   "gain": 0.4,
+   "replaces": [
+    278506
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278424,
    "slot": "waist",
    "gain": 0.2,
@@ -555,6 +564,15 @@
    "isBis": false
   },
   {
+   "itemId": 278269,
+   "slot": "finger",
+   "gain": 0.1,
+   "replaces": [
+    278506
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 250573,
    "slot": "waist",
    "gain": 0.1,
@@ -564,6 +582,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T10:00:33.939Z",
+ "updatedAt": "2026-12-31T13:12:49.093Z",
  "stale": false
 }

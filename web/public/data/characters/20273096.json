@@ -118,11 +118,7 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 13964,
-   "enchant": {
-    "en": "Spellstone 3",
-    "fr": "Pierre de sort 3"
-   }
+   "itemId": 13964
   },
   {
    "slot": "off_hand",
@@ -811,6 +807,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T10:00:33.939Z",
+ "updatedAt": "2026-12-31T13:12:49.093Z",
  "stale": false
 }

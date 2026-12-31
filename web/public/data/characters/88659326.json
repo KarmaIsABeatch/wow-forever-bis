@@ -34,17 +34,17 @@
  "caps": [
   {
    "group": "HIT",
-   "value": 6,
+   "value": 6.7,
    "cap": 8,
-   "gear": 2,
+   "gear": 2.7,
    "talent": 4,
    "talentSource": "talents"
   },
   {
    "group": "EXPERTISE",
-   "value": 1.1,
+   "value": 0,
    "cap": 6.5,
-   "gear": 1.1,
+   "gear": 0,
    "talent": 0
   }
  ],
@@ -109,11 +109,11 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 272437
+   "itemId": 13965
   },
   {
    "slot": "trinket_2",
-   "itemId": 13965
+   "itemId": 270275
   },
   {
    "slot": "back",
@@ -234,7 +234,7 @@
    "curated": true
   }
  ],
- "ilvl": 62.3,
+ "ilvl": 61.4,
  "wishlist": [
   {
    "itemId": 272105,
@@ -358,7 +358,7 @@
    "slot": "trinket",
    "gain": null,
    "replaces": [
-    272437
+    270275
    ],
    "isBis": true
   },
@@ -417,15 +417,6 @@
    "isBis": false
   },
   {
-   "itemId": 278939,
-   "slot": "trinket",
-   "gain": 0.9,
-   "replaces": [
-    272437
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278311,
    "slot": "finger",
    "gain": 0.9,
@@ -462,20 +453,20 @@
    "isBis": false
   },
   {
-   "itemId": 270275,
-   "slot": "trinket",
-   "gain": 0.6,
-   "replaces": [
-    272437
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278259,
    "slot": "back",
    "gain": 0.3,
    "replaces": [
     13340
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278939,
+   "slot": "trinket",
+   "gain": 0.3,
+   "replaces": [
+    270275
    ],
    "isBis": false
   },
@@ -525,29 +516,11 @@
    "isBis": false
   },
   {
-   "itemId": 278304,
-   "slot": "trinket",
-   "gain": 0.2,
-   "replaces": [
-    272437
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 12553,
    "slot": "feet",
    "gain": 0.2,
    "replaces": [
     226794
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 276337,
-   "slot": "trinket",
-   "gain": 0.2,
-   "replaces": [
-    272437
    ],
    "isBis": false
   },
@@ -568,17 +541,8 @@
     19491
    ],
    "isBis": false
-  },
-  {
-   "itemId": 13968,
-   "slot": "trinket",
-   "gain": 0.1,
-   "replaces": [
-    272437
-   ],
-   "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T10:00:33.939Z",
+ "updatedAt": "2026-12-31T13:12:49.093Z",
  "stale": false
 }
