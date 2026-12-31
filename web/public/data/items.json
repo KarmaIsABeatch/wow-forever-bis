@@ -296,29 +296,6 @@
    }
   ]
  },
- "4239": {
-  "id": 4239,
-  "name": {
-   "en": "Embossed Leather Gloves",
-   "fr": "Gants en cuir estampé"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "HAND",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "AGILITY": 1,
-   "STAMINA": 1
-  },
-  "requiredLevel": 8,
-  "armor": 41,
-  "itemLevel": 13,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg"
- },
  "4744": {
   "id": 4744,
   "name": {
@@ -9592,25 +9569,6 @@
     "fr": "Equipé : Réduit de 2 le coût en énergie des techniques Griffe et Griffure."
    }
   ]
- },
- "22398": {
-  "id": 22398,
-  "name": {
-   "en": "Idol of Rejuvenation",
-   "fr": "Idol of Rejuvenation"
-  },
-  "quality": "RARE",
-  "inventoryType": "RANGED",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 62,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg"
  },
  "22400": {
   "id": 22400,
@@ -27964,6 +27922,32 @@
   },
   "itemLevel": 63,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg"
+ },
+ "280032": {
+  "id": 280032,
+  "name": {
+   "en": "Bolt's Charged Eyeball",
+   "fr": "Globe oculaire chargé de Fulguro"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {},
+  "requiredLevel": 58,
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg",
+  "itemLevel": 63,
+  "spells": [
+   {
+    "en": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs.",
+    "fr": "Equipé : Infliger des dégâts a une chance d’infliger 60 points de dégâts de nature à vous-même ou à votre cible actuelle. Inflige 3 fois plus de dégâts aux dinosaures."
+   }
+  ]
  },
  "280045": {
   "id": 280045,
