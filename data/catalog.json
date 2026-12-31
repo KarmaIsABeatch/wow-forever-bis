@@ -15,7 +15,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg"
  },
@@ -35,7 +35,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135009.jpg"
  },
@@ -55,7 +55,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg"
  },
@@ -75,7 +75,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg"
  },
@@ -95,7 +95,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133766.jpg"
  },
@@ -118,7 +118,7 @@
    "STRENGTH": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
   "requiredLevel": 52,
   "weapon": {
@@ -453,7 +453,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 48,
   "weapon": {
    "min": 49,
@@ -487,7 +487,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 40,
   "weapon": {
    "min": 42,
@@ -519,7 +519,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "weapon": {
    "min": 1,
    "max": 2,
@@ -545,7 +545,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 10,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg"
  },
@@ -565,7 +565,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "itemLevel": 20,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135025.jpg"
  },
@@ -585,7 +585,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 25,
   "weapon": {
    "min": 7,
@@ -633,7 +633,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 15,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135018.jpg"
  },
@@ -653,7 +653,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg"
  },
@@ -673,7 +673,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "itemLevel": 20,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135025.jpg"
  },
@@ -696,7 +696,7 @@
    "STAMINA": 1
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 8,
   "armor": 41,
   "itemLevel": 13,
@@ -743,7 +743,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "itemLevel": 22,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg"
  },
@@ -763,7 +763,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 34,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135012.jpg"
  },
@@ -783,7 +783,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 37,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135020.jpg"
  },
@@ -803,7 +803,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg"
  },
@@ -847,7 +847,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 13,
   "weapon": {
    "min": 4,
@@ -874,7 +874,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.903Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135026.jpg"
  },
@@ -894,7 +894,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg"
  },
@@ -914,7 +914,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg"
  },
@@ -934,7 +934,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg"
  },
@@ -980,7 +980,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "itemLevel": 25,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135024.jpg"
  },
@@ -1021,7 +1021,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "itemLevel": 32,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135030.jpg"
  },
@@ -1117,7 +1117,7 @@
    "FIRE_RESISTANCE": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 45,
   "armor": 118,
   "spells": [
@@ -1221,7 +1221,7 @@
    "STAMINA": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
   "itemLevel": 49
  },
@@ -1244,7 +1244,7 @@
    "DEFENSE_SKILL_RATING": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
  },
@@ -1269,7 +1269,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "armor": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132659.jpg",
   "itemLevel": 37
@@ -1318,7 +1318,7 @@
    "SPIRIT": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 40,
   "armor": 65,
   "itemLevel": 45,
@@ -1340,7 +1340,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135012.jpg"
  },
@@ -1360,7 +1360,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "itemLevel": 43,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135027.jpg"
  },
@@ -1430,7 +1430,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "requiredLevel": 56,
   "armor": 54
@@ -1476,7 +1476,7 @@
    "STAMINA": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 56,
   "armor": 107,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
@@ -1613,7 +1613,7 @@
    "SPELL_POWER": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 59,
   "armor": 72,
   "itemLevel": 64,
@@ -1660,7 +1660,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 56,
   "armor": 39,
   "itemLevel": 61,
@@ -1685,7 +1685,7 @@
    "STRENGTH": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 53,
   "armor": 414,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg"
@@ -1706,7 +1706,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.913Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "spells": [
    {
     "en": "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 154 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)",
@@ -1811,7 +1811,7 @@
    "SPIRIT": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 51,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg",
   "itemLevel": 56
@@ -1837,7 +1837,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 51,
   "armor": 271,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
@@ -1947,7 +1947,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "spells": [
    {
     "en": "Equip: Increases mount speed by 3%.",
@@ -2023,7 +2023,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 40,
   "weapon": {
    "min": 13,
@@ -2050,7 +2050,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 40,
   "weapon": {
    "min": 13,
@@ -2109,7 +2109,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 47,
   "armor": 56,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
@@ -2208,7 +2208,7 @@
    "EXTRA_ARMOR": 60
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 54,
   "spells": [
    {
@@ -2452,7 +2452,7 @@
    "DEFENSE_SKILL_RATING": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T19:08:22.782Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 55,
   "spells": [
    {
@@ -2482,7 +2482,7 @@
    "ATTACK_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 53,
   "spells": [
    {
@@ -2513,7 +2513,7 @@
    "SPELL_HEALING_DONE": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T10:00:28.747Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 54,
   "spells": [
    {
@@ -2573,7 +2573,7 @@
    "SPELL_POWER": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 54,
   "armor": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
@@ -2597,7 +2597,7 @@
    "MANA_REGENERATION": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 53,
   "spells": [
    {
@@ -2625,7 +2625,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg"
  },
@@ -2680,7 +2680,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132657.jpg",
   "requiredLevel": 55,
   "armor": 85
@@ -2707,7 +2707,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
   "itemLevel": 60
@@ -2737,6 +2737,38 @@
   "armor": 71,
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
+ },
+ {
+  "id": 11931,
+  "name": {
+   "en": "Dreadforge Retaliator",
+   "fr": "Vengeresse d'effroi"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Axe",
+   "fr": "Hache"
+  },
+  "stats": {
+   "STAMINA": 8,
+   "PARRY_RATING": 15,
+   "CRIT_RATING": 14,
+   "ATTACK_POWER": 42
+  },
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
+  "requiredLevel": 54,
+  "weapon": {
+   "min": 149,
+   "max": 225,
+   "speed": 3.7,
+   "dps": 50.5
+  },
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132416.jpg"
  },
  {
   "id": 11979,
@@ -2782,7 +2814,7 @@
    "STAMINA": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.913Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
  },
@@ -2806,7 +2838,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 56,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg"
@@ -2878,7 +2910,7 @@
    "STAMINA": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133295.jpg"
  },
@@ -2953,7 +2985,7 @@
    "SPELL_PENETRATION": 2
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
   "itemLevel": 60
  },
@@ -3019,7 +3051,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
   "itemLevel": 60
  },
@@ -3040,7 +3072,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133773.jpg"
  },
  {
@@ -3106,7 +3138,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "weapon": {
    "min": 151,
@@ -3116,8 +3148,8 @@
   },
   "spells": [
    {
-    "en": "Chance on hit: Delivers a fatal wound for 395 to 555 Physical damage. Deals 50% increased damage to targets below 25% health.",
-    "fr": "Chances quand vous touchez : Assène une blessure fatale qui inflige 395 à 555 points de dégâts physiques. Inflige 50 % de dégâts supplémentaires aux cibles ayant moins de 25 % de leurs points de vie."
+    "en": "Chance on hit: Delivers a fatal wound for 98 to 139 Physical damage. Deals 50% increased damage to targets below 25% health.",
+    "fr": "Chances quand vous touchez : Assène une blessure fatale qui inflige 98 à 139 points de dégâts physiques. Inflige 50 % de dégâts supplémentaires aux cibles ayant moins de 25 % de leurs points de vie."
    }
   ],
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135574.jpg",
@@ -3144,7 +3176,7 @@
    "CRIT_RATING": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 58,
   "armor": 143,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133148.jpg",
@@ -3333,7 +3365,7 @@
    "CRIT_RATING": 28
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T13:14:18.168Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
   "requiredLevel": 56,
   "armor": 565
@@ -3357,7 +3389,7 @@
    "HIT_RATING": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 54,
   "weapon": {
    "min": 77,
@@ -3387,7 +3419,7 @@
    "ATTACK_POWER": 22
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg",
   "requiredLevel": 54,
   "weapon": {
@@ -3413,7 +3445,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 54,
   "weapon": {
    "min": 20,
@@ -3470,7 +3502,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.913Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "uniqueEquipped": true,
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
@@ -3537,7 +3569,7 @@
    "ATTACK_POWER": 24
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "armor": 129,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135041.jpg",
@@ -3637,7 +3669,7 @@
    "SPIRIT": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "armor": 287,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
@@ -3662,7 +3694,7 @@
    "EXTRA_ARMOR": 100
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "weapon": {
    "min": 52,
@@ -3692,7 +3724,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "weapon": {
    "min": 81,
@@ -3746,7 +3778,7 @@
    "FIRE_RESISTANCE": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 55,
   "armor": 137,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
@@ -3773,7 +3805,7 @@
    "SPIRIT": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "armor": 78,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
@@ -3800,7 +3832,7 @@
    "SHADOW_RESISTANCE": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 58,
   "armor": 77,
   "itemLevel": 63,
@@ -3931,7 +3963,7 @@
    "DEFENSE_SKILL_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 52,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
   "itemLevel": 57
@@ -3956,7 +3988,7 @@
    "ATTACK_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg",
   "itemLevel": 63
@@ -3981,7 +4013,7 @@
    "STAMINA": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 52,
   "armor": 92,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
@@ -4006,7 +4038,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 50,
   "armor": 39,
   "itemLevel": 55,
@@ -4034,7 +4066,7 @@
    "MANA_REGENERATION": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
   "itemLevel": 63
@@ -4059,7 +4091,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "armor": 369,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
@@ -4085,7 +4117,7 @@
    "MANA_REGENERATION": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 56,
   "weapon": {
    "min": 65,
@@ -4176,7 +4208,7 @@
    "ATTACK_POWER": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 55,
   "armor": 470,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
@@ -4229,7 +4261,7 @@
    "SPELL_POWER": 30
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 55,
   "armor": 75,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134593.jpg",
@@ -4251,7 +4283,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "spells": [
    {
     "en": "Use: Flick the lighter, dealing 210 Fire damage to all enemies in a cone in front of you. Deals 2 times as much damage to Plants. (1 Min 30 Sec Cooldown)",
@@ -4281,7 +4313,7 @@
    "DODGE_RATING": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T19:08:22.782Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg",
   "itemLevel": 60
@@ -4357,7 +4389,7 @@
    "SPIRIT": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 56,
   "armor": 2089,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg",
@@ -4385,7 +4417,7 @@
    "SPIRIT": 25
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 56,
   "armor": 76,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
@@ -4412,7 +4444,7 @@
    "SPIRIT": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 56,
   "armor": 75,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
@@ -4434,7 +4466,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "parsedStats": [
    "ATTACK_POWER"
   ],
@@ -4494,7 +4526,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 55,
   "armor": 155,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
@@ -4519,7 +4551,7 @@
    "NATURE_RESISTANCE": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 55,
   "spells": [
    {
@@ -4666,7 +4698,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 55,
   "armor": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg",
@@ -4841,7 +4873,7 @@
    "SPELL_PENETRATION": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132653.jpg",
   "requiredLevel": 57,
   "armor": 96
@@ -4865,7 +4897,7 @@
    "ATTACK_POWER": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "armor": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
@@ -4890,7 +4922,7 @@
    "SPELL_POWER": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 58,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
@@ -4917,7 +4949,7 @@
    "SPIRIT": 25
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "armor": 89,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132649.jpg",
@@ -4944,7 +4976,7 @@
    "SPELL_DAMAGE_SHADOW": 88
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133482.jpg",
   "requiredLevel": 58,
   "weapon": {
@@ -4974,7 +5006,7 @@
    "SPIRIT": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "weapon": {
    "min": 29,
@@ -5037,7 +5069,7 @@
    "ATTACK_POWER": 30
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 57,
   "weapon": {
    "min": 40,
@@ -5090,7 +5122,7 @@
    "EXTRA_ARMOR": 40
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.903Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 55,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133721.jpg",
@@ -5168,7 +5200,7 @@
    "SPELL_POWER": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 54,
   "armor": 42,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133766.jpg",
@@ -5190,7 +5222,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 56,
   "weapon": {
    "min": 20,
@@ -5221,7 +5253,7 @@
    "DEFENSE_SKILL_RATING": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 53,
   "armor": 165,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132679.jpg",
@@ -5307,7 +5339,7 @@
    "MANA_REGENERATION": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 56,
   "armor": 43,
   "itemLevel": 61,
@@ -5381,7 +5413,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 55,
   "armor": 274,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
@@ -5436,7 +5468,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 52,
   "armor": 132,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
@@ -5490,7 +5522,7 @@
    "EXPERTISE_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 55,
   "armor": 548,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
@@ -5567,7 +5599,7 @@
    "SPELL_POWER": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 48,
   "armor": 34,
   "itemLevel": 53,
@@ -5592,7 +5624,7 @@
    "SPELL_POWER": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 54,
   "armor": 62,
   "itemLevel": 59,
@@ -5617,7 +5649,7 @@
    "SPELL_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 56,
   "armor": 59,
   "itemLevel": 61,
@@ -5642,7 +5674,7 @@
    "SPIRIT": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 57,
   "weapon": {
    "min": 100,
@@ -5679,7 +5711,7 @@
    "SPELL_POWER": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 57,
   "weapon": {
    "min": 83,
@@ -5689,6 +5721,32 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133732.jpg",
   "itemLevel": 62
+ },
+ {
+  "id": 13944,
+  "name": {
+   "en": "Tombstone Breastplate",
+   "fr": "Cuirasse de la pierre tombale"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "STRENGTH": 12,
+   "STAMINA": 12,
+   "CRIT_RATING": 28
+  },
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
+  "requiredLevel": 57,
+  "armor": 174,
+  "itemLevel": 62,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132639.jpg"
  },
  {
   "id": 13952,
@@ -5732,7 +5790,7 @@
    "BONUS_STAT_SPELL_DAMAGE_VS_UNDEAD": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 57,
   "armor": 120,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
@@ -5789,7 +5847,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 56,
   "armor": 49,
   "itemLevel": 61,
@@ -5862,7 +5920,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 56,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134335.jpg",
   "itemLevel": 61
@@ -5887,7 +5945,7 @@
    "HIT_RATING": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "armor": 221,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132949.jpg",
   "itemLevel": 60
@@ -5911,7 +5969,7 @@
    "SPELL_PENETRATION": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 57,
   "weapon": {
    "min": 30,
@@ -5941,7 +5999,7 @@
    "CRIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "spells": [
    {
     "en": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
@@ -5977,7 +6035,7 @@
    "DODGE_RATING": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "spells": [
    {
     "en": "Use: Increases maximum health by 620 for 15 sec. This effect is doubled in Strongholds and Cities. (5 Min Cooldown)",
@@ -6009,7 +6067,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132585.jpg",
   "requiredLevel": 56,
   "armor": 247
@@ -6032,7 +6090,7 @@
    "CRIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "spells": [
    {
     "en": "Equip: Improves your chance to get a Critical Strike with Spells by 1.0%.",
@@ -6072,7 +6130,7 @@
    "MANA_REGENERATION": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 56,
   "armor": 157,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg",
@@ -6094,7 +6152,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 57,
   "weapon": {
    "min": 144,
@@ -6155,7 +6213,7 @@
    "SPELL_DAMAGE_SHADOW": 36
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "armor": 79,
   "itemLevel": 61,
@@ -6180,7 +6238,7 @@
    "SPELL_DAMAGE_SHADOW": 26
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 50,
   "armor": 62,
   "itemLevel": 55,
@@ -6230,7 +6288,7 @@
    "SPELL_DAMAGE_SHADOW": 26
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 57,
   "armor": 60,
   "itemLevel": 62,
@@ -6256,7 +6314,7 @@
    "SPELL_DAMAGE_SHADOW": 40
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 52,
   "armor": 81,
   "itemLevel": 57,
@@ -6303,7 +6361,7 @@
    "SPELL_POWER": 40
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 57,
   "armor": 96,
   "spells": [
@@ -6338,7 +6396,7 @@
    "SPELL_POWER": 46
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 57,
   "armor": 96,
   "spells": [
@@ -6428,7 +6486,7 @@
    "HIT_RATING": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 57,
   "armor": 131,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
@@ -6456,7 +6514,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 57,
   "armor": 320,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
@@ -6482,7 +6540,7 @@
    "SPELL_DAMAGE_SHADOW": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 57,
   "armor": 66,
   "itemLevel": 62,
@@ -6582,7 +6640,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 56,
   "armor": 105,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg",
@@ -6626,7 +6684,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg"
  },
  {
@@ -6651,7 +6709,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "armor": 247,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
@@ -6673,7 +6731,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg"
  },
@@ -6723,7 +6781,7 @@
    "DEFENSE_SKILL_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 56,
   "armor": 438,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
@@ -6749,7 +6807,7 @@
    "DEFENSE_SKILL_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 56,
   "armor": 398,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132962.jpg",
@@ -6775,7 +6833,7 @@
    "DEFENSE_SKILL_RATING": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 56,
   "armor": 557,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
@@ -6801,7 +6859,7 @@
    "DEFENSE_SKILL_RATING": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 56,
   "armor": 637,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132637.jpg",
@@ -6829,7 +6887,7 @@
    "SPIRIT": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
   "requiredLevel": 56,
   "armor": 38
@@ -6855,7 +6913,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 56,
   "armor": 60,
   "itemLevel": 61,
@@ -6995,7 +7053,7 @@
    "ATTACK_POWER": 46
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 55,
   "armor": 148,
   "itemLevel": 60,
@@ -7021,7 +7079,7 @@
    "ATTACK_POWER": 28
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 53,
   "armor": 103,
   "itemLevel": 58,
@@ -7047,7 +7105,7 @@
    "STAMINA": 27
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 50,
   "armor": 158,
   "itemLevel": 55,
@@ -7073,7 +7131,7 @@
    "STAMINA": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 52,
   "armor": 142,
   "itemLevel": 57,
@@ -7220,7 +7278,7 @@
    "ATTACK_POWER": 26
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
   "itemLevel": 63
  },
@@ -7269,7 +7327,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133941.jpg",
   "itemLevel": 61
  },
@@ -7294,7 +7352,7 @@
    "SPELL_HEALING_DONE": 37
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133361.jpg",
   "itemLevel": 63
  },
@@ -7314,7 +7372,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "itemLevel": 20,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135030.jpg"
  },
@@ -7477,7 +7535,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "armor": 370,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132625.jpg",
@@ -7503,7 +7561,7 @@
    "STAMINA": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 54,
   "armor": 240,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132588.jpg",
@@ -7530,7 +7588,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 57,
   "armor": 297,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
@@ -7558,7 +7616,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "armor": 315,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
@@ -7607,7 +7665,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133365.jpg",
   "requiredLevel": 52,
   "armor": 35
@@ -7634,7 +7692,7 @@
    "SPIRIT": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132951.jpg",
   "requiredLevel": 54,
   "armor": 52
@@ -7661,7 +7719,7 @@
    "SPELL_PENETRATION": 1
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132497.jpg",
   "requiredLevel": 53,
   "armor": 46
@@ -7707,7 +7765,7 @@
    "SPELL_POWER": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 55,
   "armor": 64,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
@@ -7756,7 +7814,7 @@
    "SPIRIT": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 54,
   "armor": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
@@ -7784,7 +7842,7 @@
    "SPIRIT": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 54,
   "armor": 52,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg",
@@ -7813,7 +7871,7 @@
    "SPIRIT": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg",
   "requiredLevel": 57,
   "armor": 71
@@ -7840,7 +7898,7 @@
    "SPIRIT": 23
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 56,
   "armor": 76,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
@@ -7868,7 +7926,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 55,
   "armor": 64,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
@@ -7924,7 +7982,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 52,
   "armor": 35,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132520.jpg",
@@ -8006,7 +8064,7 @@
    "SPIRIT": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 52,
   "armor": 35,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
@@ -8060,7 +8118,7 @@
    "SPIRIT": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 57,
   "armor": 141,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133143.jpg",
@@ -8086,7 +8144,7 @@
    "HIT_RATING": 2
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 55,
   "armor": 127,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
@@ -8112,7 +8170,7 @@
    "SPIRIT": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "armor": 150,
   "itemLevel": 61,
@@ -8137,7 +8195,7 @@
    "STAMINA": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 52,
   "armor": 71,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
@@ -8163,7 +8221,7 @@
    "HIT_RATING": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 54,
   "armor": 115,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
@@ -8190,7 +8248,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 54,
   "armor": 105,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
@@ -8217,7 +8275,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 53,
   "armor": 93,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
@@ -8245,7 +8303,7 @@
    "SPIRIT": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 54,
   "armor": 115,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
@@ -8272,7 +8330,7 @@
    "SPIRIT": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 54,
   "armor": 105,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132951.jpg",
@@ -8300,7 +8358,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 55,
   "armor": 127,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
@@ -8327,7 +8385,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 58,
   "armor": 176,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
@@ -8353,7 +8411,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 54,
   "armor": 424,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
@@ -8381,7 +8439,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
   "requiredLevel": 58,
   "armor": 657
@@ -8463,7 +8521,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 54,
   "armor": 386,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
@@ -8488,7 +8546,7 @@
    "ATTACK_POWER": 30
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
   "itemLevel": 61
  },
@@ -8512,7 +8570,7 @@
    "SPELL_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
  },
@@ -8579,7 +8637,7 @@
    "SPIRIT": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133739.jpg",
   "sources": [
    {
@@ -8601,19 +8659,19 @@
   "id": 17068,
   "name": {
    "en": "Deathbringer",
-   "fr": "Deathbringer"
+   "fr": "Porte-mort"
   },
   "quality": "EPIC",
   "inventoryType": "WEAPON",
   "itemClass": 2,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Axe",
+   "fr": "Hache"
   },
   "stats": {},
-  "origin": "addon",
-  "updatedAt": "2026-12-18T16:19:30.000Z",
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg",
   "sources": [
    {
@@ -8625,11 +8683,17 @@
   "itemLevel": 70,
   "requiredLevel": 60,
   "weapon": {
-   "min": 0,
-   "max": 0,
+   "min": 104,
+   "max": 195,
    "speed": 2.9,
    "dps": 51.6
-  }
+  },
+  "spells": [
+   {
+    "en": "Chance on hit: Sends a shadowy bolt at the enemy, causing 105 to 175 Shadow damage.",
+    "fr": "Chances quand vous touchez : Lance un éclair de l’ombre sur l’adversaire et lui inflige 105 à 175 points de dégâts d’ombre."
+   }
+  ]
  },
  {
   "id": 17075,
@@ -8647,7 +8711,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "weapon": {
    "min": 93,
@@ -8689,7 +8753,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg",
   "itemLevel": 68
  },
@@ -8832,7 +8896,7 @@
    "ATTACK_POWER": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 49,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
@@ -8928,7 +8992,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "spells": [
    {
     "en": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
@@ -8990,7 +9054,7 @@
    "FROST_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "spells": [
    {
     "en": "Use: Returns you to the sanctuary of Dun Baldar. (1 Sec Cooldown)",
@@ -9017,7 +9081,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 52,
   "weapon": {
    "min": 17,
@@ -9048,7 +9112,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
   "requiredLevel": 55,
   "weapon": {
@@ -9080,7 +9144,7 @@
    "MANA_REGENERATION": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 43,
   "armor": 43,
   "itemLevel": 48,
@@ -9107,7 +9171,7 @@
    "FIRE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 58,
   "armor": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
@@ -9230,7 +9294,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_HUMANOID": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "armor": 50,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133759.jpg",
@@ -9260,7 +9324,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
   "itemLevel": 68
  },
@@ -9284,7 +9348,7 @@
    "SPELL_DAMAGE_NATURE": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 51,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
   "itemLevel": 56
@@ -9331,7 +9395,7 @@
    "HEALTH_REGEN": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 51,
   "armor": 140,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
@@ -9355,7 +9419,7 @@
    "ARCANE_RESISTANCE": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 53,
   "weapon": {
    "min": 67,
@@ -9386,7 +9450,7 @@
    "SPELL_POWER": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134336.jpg",
   "itemLevel": 58
@@ -9587,7 +9651,7 @@
    "MANA_REGENERATION": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 56,
   "spells": [
    {
@@ -9649,6 +9713,33 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
  },
  {
+  "id": 18380,
+  "name": {
+   "en": "Eldritch Reinforced Legplates",
+   "fr": "Jambières indicibles"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "INTELLECT": 9,
+   "STRENGTH": 15,
+   "STAMINA": 20,
+   "CRIT_RATING": 14,
+   "ARCANE_RESISTANCE": 8
+  },
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
+  "requiredLevel": 57,
+  "armor": 566,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
+ },
+ {
   "id": 18385,
   "name": {
    "en": "Robe of Everlasting Night",
@@ -9697,7 +9788,7 @@
    "MANA_REGENERATION": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 56,
   "armor": 76,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
@@ -9724,7 +9815,7 @@
    "SPELL_HEALING_DONE": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 57,
   "armor": 44,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133753.jpg",
@@ -9896,7 +9987,7 @@
    "FIRE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg"
  },
@@ -9946,7 +10037,7 @@
    "SPELL_DAMAGE_SHADOW": 33
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 57,
   "armor": 55,
   "itemLevel": 62,
@@ -9995,7 +10086,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "armor": 301,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133121.jpg",
   "itemLevel": 63
@@ -10020,7 +10111,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_HUMANOID": 45
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "classes": [
    4
   ],
@@ -10140,7 +10231,7 @@
    "NATURE_RESISTANCE": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.903Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
   "spells": [
    {
@@ -10172,7 +10263,7 @@
    "SPELL_POWER": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "spells": [
    {
     "en": "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons.",
@@ -10210,7 +10301,7 @@
    "NATURE_RESISTANCE": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
   "parsedStats": [
    "MANA_REGENERATION"
@@ -10349,7 +10440,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 55,
   "armor": 37,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
@@ -10376,7 +10467,7 @@
    "ARCANE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg",
   "requiredLevel": 56,
   "uniqueEquipped": true
@@ -10402,7 +10493,7 @@
    "EXTRA_ARMOR": 130
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 57,
   "armor": 647,
   "itemLevel": 62,
@@ -10430,7 +10521,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 57,
   "armor": 60,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
@@ -10457,7 +10548,7 @@
    "SPELL_HEALING_DONE": 42
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 57,
   "armor": 48,
   "itemLevel": 62,
@@ -10482,7 +10573,7 @@
    "STAMINA": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 58,
   "uniqueEquipped": true,
   "itemLevel": 63,
@@ -10510,7 +10601,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 58,
   "armor": 231,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132944.jpg",
@@ -10538,7 +10629,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 57,
   "armor": 365,
   "itemLevel": 62,
@@ -10604,7 +10695,7 @@
    "AGILITY": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 56,
   "weapon": {
    "min": 61,
@@ -10635,7 +10726,7 @@
    "SPELL_POWER": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 56,
   "armor": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
@@ -10682,7 +10773,7 @@
    "STAMINA": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 57,
   "armor": 274,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg",
@@ -10708,7 +10799,7 @@
    "EXTRA_ARMOR": 70
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.913Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 57,
   "armor": 44,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
@@ -10734,7 +10825,7 @@
    "SPELL_DAMAGE_SHADOW": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 56,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133293.jpg",
   "itemLevel": 61
@@ -10760,7 +10851,7 @@
    "SPELL_DAMAGE_FROST": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 57,
   "armor": 55,
   "itemLevel": 62,
@@ -10813,7 +10904,7 @@
    "DODGE_RATING": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "armor": 118,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
@@ -10839,7 +10930,7 @@
    "SPIRIT": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 58,
   "weapon": {
    "min": 86,
@@ -10872,7 +10963,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "armor": 67,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
@@ -10951,7 +11042,7 @@
    "SPIRIT": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133288.jpg",
   "itemLevel": 62
@@ -10975,7 +11066,7 @@
    "ATTACK_POWER": 56
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 54,
   "weapon": {
    "min": 137,
@@ -11005,7 +11096,7 @@
    "DEFENSE_SKILL_RATING": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 54,
   "armor": 73,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
@@ -11032,7 +11123,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 54,
   "armor": 68,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133153.jpg",
@@ -11058,7 +11149,7 @@
    "SPELL_DAMAGE_SHADOW": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
   "itemLevel": 60
@@ -11084,7 +11175,7 @@
    "SHADOW_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 57,
   "armor": 44,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
@@ -11110,7 +11201,7 @@
    "SPELL_DAMAGE_SHADOW": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 57,
   "armor": 60,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
@@ -11187,7 +11278,7 @@
    "STAMINA": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 56,
   "weapon": {
    "min": 82,
@@ -11240,7 +11331,7 @@
    "SHADOW_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 53,
   "armor": 103,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132952.jpg"
@@ -11264,7 +11355,7 @@
    "SPELL_DAMAGE_FIRE": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "itemLevel": 54,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134430.jpg"
  },
@@ -11289,7 +11380,7 @@
    "BONUS_STAT_SPELL_RESISTANCE_ALL_SCHOOLS": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "itemLevel": 68,
   "requiredLevel": 60,
   "uniqueEquipped": true,
@@ -11311,7 +11402,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "uniqueEquipped": true,
   "itemLevel": 20,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135026.jpg"
@@ -11358,7 +11449,7 @@
    "STAMINA": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
   "requiredLevel": 56,
   "armor": 107
@@ -11433,7 +11524,7 @@
    "STRENGTH": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "weapon": {
    "min": 85,
    "max": 128,
@@ -11522,7 +11613,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -11550,12 +11641,12 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "spells": [
    {
-    "en": "Equip: Chance to strike your melee target with lightning for 200 to 300 Nature damage. Deals 2 times as much damage to Aquatic enemies.",
-    "fr": "Equipé : Vous avez une chance de frapper votre cible en mêlée avec la foudre, ce qui lui inflige 200 à 300 points de dégâts de nature. Inflige 2 fois plus de dégâts aux adversaires aquatiques."
+    "en": "Equip: Chance to strike your melee target with lightning for 50 to 75 Nature damage. Deals 2 times as much damage to Aquatic enemies.",
+    "fr": "Equipé : Vous avez une chance de frapper votre cible en mêlée avec la foudre, ce qui lui inflige 50 à 75 points de dégâts de nature. Inflige 2 fois plus de dégâts aux adversaires aquatiques."
    }
   ],
   "uniqueEquipped": true,
@@ -11665,7 +11756,7 @@
    "SPELL_POWER": 29
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133749.jpg",
   "requiredLevel": 55,
   "uniqueEquipped": true
@@ -11716,7 +11807,7 @@
    "CRIT_RATING": 28
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 55,
   "weapon": {
    "min": 152,
@@ -11776,7 +11867,7 @@
    "ATTACK_POWER": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 55,
   "limitCategory": "Unique-Equipped: Band of Don (1)",
   "itemLevel": 60,
@@ -11823,7 +11914,7 @@
    "STAMINA": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "itemLevel": 65,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133301.jpg"
@@ -11896,7 +11987,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "spells": [
    {
     "en": "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn.",
@@ -11927,7 +12018,7 @@
    "ATTACK_POWER": 36
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 122,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg",
   "itemLevel": 52
@@ -11952,7 +12043,7 @@
    "SHADOW_RESISTANCE": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "spells": [
    {
     "en": "Use: Heal your target for 583 to 713. Usable while Silenced. (5 Min Cooldown)",
@@ -11984,7 +12075,7 @@
    "AGILITY": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "spells": [
    {
     "en": "Use: Reduces the Mana cost of your next Revive Pet cast within 30 sec by 100%. (10 Min Cooldown)",
@@ -12016,7 +12107,7 @@
    "INTELLECT": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "weapon": {
    "min": 21,
    "max": 39,
@@ -12051,7 +12142,7 @@
    "SPELL_DAMAGE_FIRE": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "spells": [
    {
     "en": "Use: Refreshes the cooldown of Fire Ward and causes Fire damage absorbed by it to increase the damage of your next Fire Blast cast within 1 min by 50% of the damage absorbed. (5 Min Cooldown)",
@@ -12084,7 +12175,7 @@
    "SPELL_POWER": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134135.jpg",
   "itemLevel": 52
  },
@@ -12259,7 +12350,7 @@
    "FROST_RESISTANCE": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "spells": [
    {
     "en": "Use: Summons a Mana Spring Totem for 24 sec, restoring 33 Mana every 2 sec to party members within 30 yards. (10 Min Cooldown)",
@@ -12295,7 +12386,7 @@
    "SPELL_HEALING_DONE": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133385.jpg",
   "itemLevel": 52
@@ -12318,7 +12409,7 @@
    "SPELL_POWER": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "spells": [
    {
     "en": "Use: Restores 319 to 361 Mana. This effect is doubled in Wasteland and Haunted areas. (5 Min Cooldown)",
@@ -12352,12 +12443,12 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 410,
   "spells": [
    {
-    "en": "Equip: When struck in combat, inflicts 3 Physical damage to the attacker.",
-    "fr": "Equipé : Un coup qui vous touche en combat inflige 3 points de dégâts physiques au personnage assaillant."
+    "en": "Equip: When struck in combat, inflicts 0 Physical damage to the attacker.",
+    "fr": "Equipé : Un coup qui vous touche en combat inflige 0 points de dégâts physiques au personnage assaillant."
    }
   ],
   "itemLevel": 52,
@@ -12384,7 +12475,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "armor": 445,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
   "itemLevel": 52
@@ -12434,7 +12525,7 @@
    "SHADOW_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "spells": [
    {
     "en": "Use: Casts your Summon Voidwalker spell with no mana or Soul Shard requirements. (15 Min Cooldown)",
@@ -12532,7 +12623,7 @@
    "SPELL_POWER": 22
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 47,
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg"
@@ -12607,7 +12698,7 @@
    "ATTACK_POWER": 24
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 63,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
  },
@@ -12633,7 +12724,7 @@
    "SPELL_POWER": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132559.jpg",
   "requiredLevel": 56,
   "armor": 60
@@ -12682,7 +12773,7 @@
    "MANA_REGENERATION": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135040.jpg",
   "requiredLevel": 48,
   "armor": 57
@@ -12777,7 +12868,7 @@
    "SPELL_POWER": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133738.jpg",
   "itemLevel": 63
@@ -12834,7 +12925,7 @@
    "STAMINA": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 52,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
@@ -12861,7 +12952,7 @@
    "SPIRIT": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 52,
   "armor": 51,
   "itemLevel": 57,
@@ -12887,7 +12978,7 @@
    "SPIRIT": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 60,
   "armor": 73,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133164.jpg",
@@ -12911,7 +13002,7 @@
    "FIRE_RESISTANCE": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 58,
   "spells": [
    {
@@ -13046,7 +13137,7 @@
    "MANA_REGENERATION": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133739.jpg"
@@ -13069,7 +13160,7 @@
    "FIRE_RESISTANCE": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 56,
   "spells": [
    {
@@ -13207,7 +13298,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
   "itemLevel": 63
@@ -13254,7 +13345,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 57,
   "weapon": {
    "min": 28,
@@ -13361,7 +13452,7 @@
    "ARCANE_RESISTANCE": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg",
   "requiredLevel": 58,
   "uniqueEquipped": true
@@ -13387,7 +13478,7 @@
    "FROST_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
   "requiredLevel": 58
  },
@@ -13412,7 +13503,7 @@
    "SPELL_DAMAGE_SHADOW": 34
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-29T21:54:39.730Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg",
   "requiredLevel": 58,
   "armor": 78
@@ -13437,7 +13528,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 59,
   "weapon": {
    "min": 39,
@@ -13486,7 +13577,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 52,
   "spells": [
    {
@@ -13513,7 +13604,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.913Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 52,
   "spells": [
    {
@@ -13561,7 +13652,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 52,
   "spells": [
    {
@@ -13593,7 +13684,7 @@
    "SPELL_POWER": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 56,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133297.jpg",
   "itemLevel": 61
@@ -13645,7 +13736,7 @@
    "SPELL_POWER": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "weapon": {
    "min": 58,
@@ -13704,7 +13795,7 @@
    "HIT_RATING": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 58,
   "armor": 534,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
@@ -13730,7 +13821,7 @@
    "SPELL_POWER": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 58,
   "armor": 67,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
@@ -13756,7 +13847,7 @@
    "SPELL_POWER": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
@@ -13778,7 +13869,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg"
  },
@@ -13819,7 +13910,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -13846,7 +13937,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -13874,7 +13965,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -13902,7 +13993,7 @@
   "itemLevel": 65,
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134916.jpg",
   "requiredLevel": 60,
   "spells": [
@@ -13929,7 +14020,7 @@
   "itemLevel": 65,
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134917.jpg",
   "requiredLevel": 60,
   "spells": [
@@ -13983,7 +14074,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "spells": [
    {
     "en": "Use: Focus.",
@@ -14013,7 +14104,7 @@
    "SPELL_POWER": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "classes": [
    8
   ],
@@ -14277,7 +14368,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 102,
   "classes": [
    11
@@ -14308,7 +14399,7 @@
    "SPIRIT": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 127,
   "classes": [
    11
@@ -14338,7 +14429,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 79,
   "classes": [
    11
@@ -14369,7 +14460,7 @@
    "SPIRIT": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 185,
   "classes": [
    11
@@ -14399,7 +14490,7 @@
    "SPIRIT": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 108,
   "classes": [
    11
@@ -14429,7 +14520,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 136,
   "classes": [
    11
@@ -14460,7 +14551,7 @@
    "SPIRIT": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 150,
   "classes": [
    11
@@ -14490,7 +14581,7 @@
    "SPIRIT": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 160,
   "classes": [
    11
@@ -14519,7 +14610,7 @@
    "STAMINA": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "armor": 79,
   "classes": [
    11
@@ -14580,7 +14671,7 @@
    "CRIT_RATING": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
   "armor": 136,
   "classes": [
@@ -14640,7 +14731,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133129.jpg",
   "armor": 150,
   "classes": [
@@ -14700,7 +14791,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "armor": 127,
   "classes": [
@@ -14759,7 +14850,7 @@
    "DEFENSE_SKILL_RATING": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 79,
   "classes": [
    11
@@ -14788,7 +14879,7 @@
    "DEFENSE_SKILL_RATING": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 102,
   "classes": [
    11
@@ -14818,7 +14909,7 @@
    "EXTRA_ARMOR": 50
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 136,
   "classes": [
    11
@@ -14847,7 +14938,7 @@
    "DEFENSE_SKILL_RATING": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 160,
   "classes": [
    11
@@ -14907,7 +14998,7 @@
    "DODGE_RATING": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 108,
   "classes": [
    11
@@ -14936,7 +15027,7 @@
    "DEFENSE_SKILL_RATING": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 127,
   "classes": [
    11
@@ -14967,7 +15058,7 @@
    "EXTRA_ARMOR": 120
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T19:08:22.782Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132741.jpg",
   "armor": 185,
   "classes": [
@@ -14996,7 +15087,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
   "armor": 185,
   "classes": [
@@ -15024,7 +15115,7 @@
    "HIT_RATING": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
   "armor": 136,
   "classes": [
@@ -15053,7 +15144,7 @@
    "SPIRIT": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134582.jpg",
   "armor": 160,
   "classes": [
@@ -15081,7 +15172,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "armor": 108,
   "classes": [
    4
@@ -15111,7 +15202,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133143.jpg",
   "armor": 150,
   "spells": [
@@ -15145,7 +15236,7 @@
    "BONUS_STAT_PHYSICAL_DAMAGE_DONE": 1
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "armor": 79,
   "classes": [
    4
@@ -15174,7 +15265,7 @@
    "HIT_RATING": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "armor": 127,
   "spells": [
@@ -15429,7 +15520,7 @@
    "DEFENSE_SKILL_RATING": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 380,
   "classes": [
    1
@@ -15458,7 +15549,7 @@
    "DEFENSE_SKILL_RATING": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 507,
   "classes": [
    1
@@ -15565,7 +15656,7 @@
    "HIT_RATING": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 470,
   "classes": [
    1
@@ -15614,7 +15705,7 @@
    "STAMINA": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 266,
   "spells": [
    {
@@ -15676,7 +15767,7 @@
    "STAMINA": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 223,
   "spells": [
    {
@@ -15710,7 +15801,7 @@
    "STAMINA": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 286,
   "classes": [
    3
@@ -15739,7 +15830,7 @@
    "SPIRIT": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 167,
   "classes": [
    3
@@ -15837,7 +15928,7 @@
    "STAMINA": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 214,
   "classes": [
    3
@@ -15887,7 +15978,7 @@
    "SPELL_PENETRATION": 1
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 40,
   "classes": [
    9
@@ -16029,7 +16120,7 @@
    "SPELL_PENETRATION": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 40,
   "classes": [
    8
@@ -16059,7 +16150,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 54,
   "classes": [
    8
@@ -16088,7 +16179,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 64,
   "classes": [
    8
@@ -16119,7 +16210,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg",
   "armor": 93,
   "classes": [
@@ -16148,7 +16239,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 81,
   "classes": [
    8
@@ -16177,7 +16268,7 @@
    "SPELL_PENETRATION": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 52,
   "classes": [
    8
@@ -16227,7 +16318,7 @@
    "SPELL_POWER": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 69,
   "classes": [
    8
@@ -16442,7 +16533,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 40,
   "classes": [
    5
@@ -16471,7 +16562,7 @@
    "SPIRIT": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 52,
   "classes": [
    5
@@ -16500,7 +16591,7 @@
    "SPELL_POWER": 19
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "armor": 69,
   "classes": [
    5
@@ -16529,7 +16620,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "armor": 81,
   "classes": [
    5
@@ -16588,7 +16679,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "armor": 54,
   "classes": [
    5
@@ -16617,7 +16708,7 @@
    "SPIRIT": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "armor": 64,
   "classes": [
    5
@@ -16705,7 +16796,7 @@
    "SPELL_POWER": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 296,
   "classes": [
    2
@@ -16735,7 +16826,7 @@
    "SPELL_POWER": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 380,
   "classes": [
    2
@@ -16764,7 +16855,7 @@
    "SPELL_POWER": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 601,
   "classes": [
    2
@@ -16815,7 +16906,7 @@
    "SPELL_POWER": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 470,
   "classes": [
    2
@@ -16845,7 +16936,7 @@
    "SPELL_POWER": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 393,
   "classes": [
    2
@@ -16877,7 +16968,7 @@
    "SPELL_POWER": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
   "armor": 556,
   "classes": [
@@ -16906,7 +16997,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 296,
   "classes": [
    2
@@ -16937,7 +17028,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 380,
   "classes": [
    2
@@ -17049,7 +17140,7 @@
    "SPIRIT": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 393,
   "classes": [
    2
@@ -17080,7 +17171,7 @@
    "SPIRIT": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "armor": 470,
   "classes": [
    2
@@ -17110,7 +17201,7 @@
    "SPIRIT": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "armor": 684,
   "classes": [
    2
@@ -17139,7 +17230,7 @@
    "SPELL_POWER": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "armor": 296,
   "classes": [
    2
@@ -17169,7 +17260,7 @@
    "SPELL_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg",
   "armor": 380,
   "classes": [
@@ -17228,7 +17319,7 @@
    "BLOCK_VALUE": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T19:08:22.786Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "armor": 601,
   "classes": [
    2
@@ -17258,7 +17349,7 @@
    "SPELL_POWER": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
   "armor": 556,
   "classes": [
@@ -17287,7 +17378,7 @@
    "SPELL_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "armor": 393,
   "classes": [
    2
@@ -17316,7 +17407,7 @@
    "SPELL_POWER": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T19:08:22.786Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "armor": 470,
   "classes": [
    2
@@ -17346,7 +17437,7 @@
    "SPELL_POWER": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "armor": 684,
   "classes": [
    2
@@ -17375,7 +17466,7 @@
    "SPELL_PENETRATION": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 167,
   "classes": [
    7
@@ -17405,7 +17496,7 @@
    "SPELL_PENETRATION": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 314,
   "classes": [
    7
@@ -17434,7 +17525,7 @@
    "SPELL_POWER": 19
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 286,
   "classes": [
    7
@@ -17465,7 +17556,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132633.jpg",
   "armor": 387,
   "classes": [
@@ -17494,7 +17585,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 339,
   "classes": [
    7
@@ -17524,7 +17615,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 223,
   "classes": [
    7
@@ -17553,7 +17644,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 266,
   "classes": [
    7
@@ -17582,7 +17673,7 @@
    "SPELL_POWER": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "armor": 214,
   "classes": [
    7
@@ -17835,7 +17926,7 @@
    "SPELL_POWER": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 167,
   "classes": [
    7
@@ -17865,7 +17956,7 @@
    "SPELL_POWER": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 214,
   "classes": [
    7
@@ -17895,7 +17986,7 @@
    "SPELL_POWER": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 286,
   "classes": [
    7
@@ -17925,7 +18016,7 @@
    "SPELL_POWER": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
   "armor": 339,
   "classes": [
@@ -17955,7 +18046,7 @@
    "SPELL_POWER": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 314,
   "classes": [
    7
@@ -17985,7 +18076,7 @@
    "SPELL_POWER": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 223,
   "classes": [
    7
@@ -18016,7 +18107,7 @@
    "SPELL_POWER": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132592.jpg",
   "armor": 266,
   "classes": [
@@ -18045,7 +18136,7 @@
    "SPELL_POWER": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "armor": 387,
   "classes": [
    7
@@ -18070,7 +18161,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
   "itemLevel": 70
  },
@@ -18091,7 +18182,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135130.jpg",
   "itemLevel": 70
  },
@@ -18112,7 +18203,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/237379.jpg",
   "itemLevel": 70
  },
@@ -18132,7 +18223,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 20,
   "spells": [
    {
@@ -18247,7 +18338,7 @@
    "SPELL_POWER": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 50,
   "armor": 324,
   "itemLevel": 55,
@@ -18273,7 +18364,7 @@
    "SPELL_POWER": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 42,
   "armor": 375,
   "itemLevel": 47,
@@ -18299,7 +18390,7 @@
    "SPELL_POWER": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 45,
   "armor": 231,
   "itemLevel": 50,
@@ -18325,7 +18416,7 @@
    "SPELL_POWER": 38
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 56,
   "armor": 565,
   "itemLevel": 61,
@@ -18372,7 +18463,7 @@
    "STAMINA": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.913Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 52,
   "weapon": {
    "min": 133,
@@ -18403,7 +18494,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "armor": 187,
   "itemLevel": 61,
@@ -18429,7 +18520,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 56,
   "armor": 187,
   "itemLevel": 61,
@@ -18476,7 +18567,7 @@
    "SPELL_POWER": 38
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 56,
   "armor": 164,
   "itemLevel": 61,
@@ -18503,7 +18594,7 @@
    "SPIRIT": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 40,
   "armor": 92,
   "itemLevel": 45,
@@ -18530,7 +18621,7 @@
    "SPIRIT": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 56,
   "armor": 152,
   "itemLevel": 61,
@@ -18577,7 +18668,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 56,
   "armor": 319,
   "itemLevel": 61,
@@ -18603,7 +18694,7 @@
    "SPELL_POWER": 38
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 56,
   "armor": 344,
   "itemLevel": 61,
@@ -18677,7 +18768,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 47,
   "armor": 38,
   "itemLevel": 52,
@@ -18751,7 +18842,7 @@
    "SPELL_DAMAGE_SHADOW": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 50,
   "armor": 54,
   "itemLevel": 55,
@@ -18802,7 +18893,7 @@
    "SPELL_POWER": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 52,
   "armor": 32,
   "itemLevel": 57,
@@ -18850,7 +18941,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "spells": [
    {
     "en": "Equip: Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs.",
@@ -19004,7 +19095,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "spells": [
    {
     "en": "Equip: Reduces the mana cost of shapeshifting spells by 40.",
@@ -19034,7 +19125,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.758Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957679.jpg"
  },
  {
@@ -19086,7 +19177,7 @@
    "SPELL_POWER": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "itemLevel": 35,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg"
  },
@@ -19160,7 +19251,7 @@
    "SPELL_POWER": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "armor": 57,
   "itemLevel": 49,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg"
@@ -19184,7 +19275,7 @@
    "SPELL_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135150.jpg"
  },
@@ -19208,7 +19299,7 @@
    "DEFENSE_SKILL_RATING": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 138,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg",
   "itemLevel": 55
@@ -19234,7 +19325,7 @@
    "DEFENSE_SKILL_RATING": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 126,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg",
   "itemLevel": 54
@@ -19300,7 +19391,7 @@
    "ATTACK_POWER": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "parsedStats": [
    "ATTACK_POWER"
   ],
@@ -19333,7 +19424,7 @@
    "SPELL_POWER": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "parsedStats": [
    "SPELL_POWER"
   ],
@@ -19363,7 +19454,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135009.jpg"
  },
@@ -19383,7 +19474,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813752.jpg"
  },
@@ -19403,7 +19494,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813752.jpg"
  },
@@ -19423,7 +19514,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "itemLevel": 1,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7751151.jpg"
  },
@@ -19473,7 +19564,7 @@
    "SPELL_POWER": 19
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "armor": 52,
   "classes": [
@@ -19506,7 +19597,7 @@
    "SPIRIT": 24
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/236896.jpg",
   "requiredLevel": 60,
   "armor": 52,
@@ -19534,7 +19625,7 @@
    "HIT_RATING": 20
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "armor": 104,
   "classes": [
@@ -19563,7 +19654,7 @@
    "STAMINA": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "armor": 104,
   "classes": [
@@ -19592,7 +19683,7 @@
    "STAMINA": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 60,
   "armor": 217,
   "classes": [
@@ -19622,7 +19713,7 @@
    "SPIRIT": 24
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 60,
   "armor": 104,
   "classes": [
@@ -19651,7 +19742,7 @@
    "STAMINA": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "itemLevel": 60,
   "requiredLevel": 60,
   "armor": 385,
@@ -19708,7 +19799,7 @@
    "SPELL_POWER": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 60,
   "uniqueEquipped": true,
   "itemLevel": 65,
@@ -19735,7 +19826,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "uniqueEquipped": true,
   "itemLevel": 65,
@@ -19761,7 +19852,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "uniqueEquipped": true,
   "itemLevel": 65,
@@ -19787,7 +19878,7 @@
    "DEFENSE_SKILL_RATING": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 60,
   "uniqueEquipped": true,
   "itemLevel": 65,
@@ -19813,7 +19904,7 @@
    "SPELL_POWER": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "armor": 46,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
@@ -19840,7 +19931,7 @@
    "MANA_REGENERATION": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 60,
   "armor": 46,
   "itemLevel": 65,
@@ -19866,7 +19957,7 @@
    "ATTACK_POWER": 28
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "armor": 46,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg",
@@ -19892,7 +19983,7 @@
    "EXTRA_ARMOR": 80
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 60,
   "armor": 46,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg",
@@ -19935,7 +20026,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20010,7 +20101,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20037,7 +20128,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20064,7 +20155,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20091,7 +20182,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20120,7 +20211,7 @@
    "EXPERTISE_RATING": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20150,7 +20241,7 @@
    "SPELL_POWER": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20181,7 +20272,7 @@
    "SPELL_HEALING_DONE": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20211,7 +20302,7 @@
    "DEFENSE_SKILL_RATING": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -20852,7 +20943,7 @@
    "ATTACK_POWER": 19
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 60,
   "armor": 271,
   "spells": [
@@ -20974,7 +21065,7 @@
    "STAMINA": 27
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 60,
   "armor": 433,
   "classes": [
@@ -21003,7 +21094,7 @@
    "STAMINA": 29
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 60,
   "armor": 530,
   "classes": [
@@ -21290,7 +21381,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "itemLevel": 58,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg"
  },
@@ -21578,7 +21669,7 @@
    "SPELL_PENETRATION": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 37,
   "uniqueEquipped": true,
   "itemLevel": 42,
@@ -21629,7 +21720,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "spells": [
    {
     "en": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
@@ -21766,7 +21857,7 @@
    "ATTACK_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 43,
   "weapon": {
    "min": 40,
@@ -21829,7 +21920,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 42,
   "spells": [
    {
@@ -21917,7 +22008,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "itemLevel": 20,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg"
  },
@@ -21939,7 +22030,7 @@
    "SPELL_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "spells": [
    {
     "en": "Equip: Chance on harmful spell cast to reduce target's attack power by 60 for 30 sec.\r\n",
@@ -21994,7 +22085,7 @@
    "NATURE_RESISTANCE": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "armor": 172,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132725.jpg"
@@ -22020,7 +22111,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.903Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "armor": 43,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg"
@@ -22045,7 +22136,7 @@
    "HIT_RATING": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg"
  },
@@ -22069,7 +22160,7 @@
    "SPIRIT": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 270,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg"
@@ -22094,7 +22185,7 @@
    "SPIRIT": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg"
  },
@@ -22119,7 +22210,7 @@
    "SPIRIT": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg"
  },
@@ -22166,7 +22257,7 @@
    "SPELL_PENETRATION": 1
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135473.jpg",
   "weapon": {
    "min": 86,
@@ -22249,7 +22340,7 @@
    "ATTACK_POWER": 24
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg",
   "requiredLevel": 60,
   "limitCategory": "Unique-Equipped: Watcher's Ring (1)"
@@ -22275,7 +22366,7 @@
    "SPIRIT": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 60,
   "limitCategory": "Unique-Equipped: Watcher's Ring (1)",
   "itemLevel": 68,
@@ -22302,10 +22393,36 @@
    "EXPERTISE_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg",
   "requiredLevel": 60,
   "limitCategory": "Unique-Equipped: Watcher's Ring (1)"
+ },
+ {
+  "id": 275980,
+  "name": {
+   "en": "Watcher's Signet of Vigilance",
+   "fr": "Chevalière de vigilance de veille"
+  },
+  "quality": "EPIC",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 16,
+   "DEFENSE_SKILL_RATING": 8,
+   "EXPERTISE_RATING": 10
+  },
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
+  "requiredLevel": 60,
+  "limitCategory": "Unique-Equipped: Watcher's Ring (1)",
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg"
  },
  {
   "id": 275982,
@@ -22433,7 +22550,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 56,
   "armor": 43,
   "itemLevel": 61,
@@ -22459,7 +22576,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 56,
   "uniqueEquipped": true,
   "itemLevel": 61,
@@ -22485,7 +22602,7 @@
    "SPIRIT": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "itemLevel": 60,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134337.jpg"
  },
@@ -22509,7 +22626,7 @@
    "SHADOW_RESISTANCE": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "spells": [
    {
     "en": "Use: Fear all Demons within 15 yds for 6 sec. (5 Min Cooldown)",
@@ -22567,7 +22684,7 @@
    "DODGE_RATING": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 54,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
@@ -22594,7 +22711,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 55,
   "weapon": {
    "min": 148,
@@ -22651,7 +22768,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 55,
   "weapon": {
    "min": 66,
@@ -22713,7 +22830,7 @@
    "SPELL_PENETRATION": 5
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 57,
   "weapon": {
    "min": 39,
@@ -22785,6 +22902,31 @@
   "armor": 322,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
   "itemLevel": 54
+ },
+ {
+  "id": 276740,
+  "name": {
+   "en": "Sentimental Locket",
+   "fr": "Médaillon sentimental"
+  },
+  "quality": "RARE",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STRENGTH": 7,
+   "HIT_RATING": 10,
+   "SHADOW_RESISTANCE": 9
+  },
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
+  "requiredLevel": 49,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133300.jpg"
  },
  {
   "id": 276741,
@@ -22913,7 +23055,7 @@
    "FIRE_RESISTANCE": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 50,
   "armor": 138,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
@@ -22970,7 +23112,7 @@
    "EXTRA_ARMOR": 50
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "itemLevel": 38,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
  },
@@ -23434,7 +23576,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
   "sources": [
    {
@@ -23900,7 +24042,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957558.jpg",
   "itemLevel": 70
  },
@@ -23923,7 +24065,7 @@
    "SPIRIT": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.903Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "weapon": {
@@ -24411,7 +24553,7 @@
    "SPIRIT": 16
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 60,
   "armor": 81,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133074.jpg",
@@ -24707,7 +24849,7 @@
    "SPIRIT": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 60,
   "armor": 244,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699432.jpg",
@@ -24859,7 +25001,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 60,
   "weapon": {
    "min": 58,
@@ -24899,7 +25041,7 @@
    "SPELL_HEALING_DONE": 31
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
   "sources": [
    {
@@ -25716,7 +25858,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133309.jpg",
   "itemLevel": 70
  },
@@ -25949,7 +26091,7 @@
    "HIT_RATING": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 60,
   "spells": [
    {
@@ -26671,7 +26813,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
   "itemLevel": 68
  },
@@ -26692,7 +26834,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699246.jpg",
   "itemLevel": 68
  },
@@ -26713,7 +26855,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
   "itemLevel": 68
  },
@@ -26739,7 +26881,7 @@
    "FIRE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 60,
   "armor": 94,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134587.jpg",
@@ -26814,7 +26956,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132512.jpg",
   "itemLevel": 70
  },
@@ -26835,7 +26977,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
   "itemLevel": 70
  },
@@ -26900,7 +27042,7 @@
    "BONUS_STAT_SPELL_DAMAGE_VS_DEMON": 28
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133383.jpg",
   "sources": [
    {
@@ -26948,7 +27090,7 @@
    "SPELL_HEALING_DONE": 33
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.903Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136017.jpg",
   "sources": [
    {
@@ -26983,7 +27125,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132940.jpg",
   "itemLevel": 70
  },
@@ -27004,7 +27146,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134600.jpg",
   "itemLevel": 72
  },
@@ -27025,7 +27167,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
   "itemLevel": 70
  },
@@ -27091,7 +27233,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134673.jpg",
   "itemLevel": 70
  },
@@ -27588,7 +27730,7 @@
    "SPELL_HEALING_DONE": 24
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 60,
   "armor": 553,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135053.jpg",
@@ -27657,7 +27799,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957559.jpg",
   "itemLevel": 70
  },
@@ -27767,7 +27909,7 @@
    "SHADOW_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.903Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "requiredLevel": 60,
   "armor": 128,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132949.jpg",
@@ -27961,7 +28103,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 39
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583588.jpg",
   "sources": [
    {
@@ -28298,7 +28440,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132546.jpg",
   "itemLevel": 72
  },
@@ -28323,7 +28465,7 @@
    "PARRY_RATING": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 60,
   "armor": 346,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132618.jpg",
@@ -28346,7 +28488,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133761.jpg",
   "itemLevel": 70
  },
@@ -28404,7 +28546,7 @@
    "SPIRIT": 19
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134596.jpg",
   "itemLevel": 72,
   "requiredLevel": 60,
@@ -28563,7 +28705,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
   "itemLevel": 72
  },
@@ -28631,7 +28773,7 @@
    "BONUS_STAT_SPELL_DAMAGE_VS_ELEMENTAL": 28
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "weapon": {
@@ -28746,7 +28888,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133157.jpg",
   "itemLevel": 70
  },
@@ -28767,7 +28909,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg",
   "itemLevel": 70
  },
@@ -28788,7 +28930,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.756Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132587.jpg",
   "itemLevel": 70
  },
@@ -28809,7 +28951,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg",
   "itemLevel": 70
  },
@@ -29010,7 +29152,7 @@
    "MANA_REGENERATION": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134679.jpg",
   "sources": [
    {
@@ -29170,7 +29312,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957677.jpg",
   "itemLevel": 70
  },
@@ -29230,7 +29372,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133827.jpg",
   "itemLevel": 72
  },
@@ -29251,7 +29393,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134681.jpg",
   "itemLevel": 72
  },
@@ -29297,7 +29439,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813852.jpg",
   "itemLevel": 75
  },
@@ -29318,7 +29460,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133277.jpg",
   "itemLevel": 72
  },
@@ -29384,7 +29526,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699527.jpg",
   "itemLevel": 75
  },
@@ -29405,7 +29547,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133373.jpg",
   "itemLevel": 75
  },
@@ -29426,7 +29568,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672668.jpg",
   "itemLevel": 75
  },
@@ -29492,7 +29634,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132568.jpg",
   "itemLevel": 75
  },
@@ -29513,7 +29655,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
   "itemLevel": 75
  },
@@ -29611,7 +29753,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
   "itemLevel": 75
  },
@@ -29665,7 +29807,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132614.jpg",
   "itemLevel": 75
  },
@@ -30020,7 +30162,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "itemLevel": 70
  },
@@ -30094,7 +30236,7 @@
    "SPELL_POWER": 18
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135052.jpg",
   "sources": [
    {
@@ -30139,7 +30281,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_BEAST": 27
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-28T13:23:55.917Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132965.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -30149,24 +30291,24 @@
   "id": 278538,
   "name": {
    "en": "Oath of Elune",
-   "fr": "Oath of Elune"
+   "fr": "Serment d’Élune"
   },
   "quality": "EPIC",
   "inventoryType": "NECK",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
   "stats": {
-   "DEFENSE_SKILL_RATING": 5,
    "STRENGTH": 8,
-   "DODGE_RATING": 12,
-   "STAMINA": 18
+   "STAMINA": 18,
+   "DEFENSE_SKILL_RATING": 5,
+   "DODGE_RATING": 12
   },
-  "origin": "addon",
-  "updatedAt": "2026-12-18T16:19:30.000Z",
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
   "sources": [
    {
@@ -30205,7 +30347,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672594.jpg",
   "itemLevel": 68
  },
@@ -30226,7 +30368,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135429.jpg",
   "itemLevel": 70
  },
@@ -30341,7 +30483,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132627.jpg",
   "itemLevel": 68
  },
@@ -30400,7 +30542,7 @@
    "SPELL_PENETRATION": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 60,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133303.jpg",
   "sources": [
@@ -30429,7 +30571,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133370.jpg",
   "itemLevel": 70
  },
@@ -30492,7 +30634,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg",
   "itemLevel": 68
  },
@@ -30562,7 +30704,7 @@
    "SPELL_DAMAGE_DONE": 61
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133483.jpg",
   "sources": [
    {
@@ -30603,7 +30745,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7734215.jpg",
   "itemLevel": 68
  },
@@ -30630,7 +30772,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_HUMANOID": 30
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672673.jpg",
   "sources": [
    {
@@ -30674,7 +30816,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_HUMANOID": 42
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/8095489.jpg",
   "sources": [
    {
@@ -30724,7 +30866,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132570.jpg",
   "itemLevel": 70
  },
@@ -30826,7 +30968,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_GIANT": 42
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "weapon": {
    "min": 193,
@@ -30866,7 +31008,7 @@
    "SPELL_PENETRATION": 3
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "armor": 81,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133129.jpg",
@@ -31029,7 +31171,7 @@
    "SPELL_POWER": 19
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7869438.jpg",
   "sources": [
    {
@@ -31074,7 +31216,7 @@
    "BONUS_STAT_SPELL_DAMAGE_VS_BEAST": 28
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 60,
   "armor": 59,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg",
@@ -31149,7 +31291,7 @@
    "SPELL_DAMAGE_HOLY": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "requiredLevel": 60,
   "weapon": {
    "min": 182,
@@ -31286,7 +31428,7 @@
    "SPELL_DAMAGE_DONE": 61
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816758.jpg",
   "sources": [
    {
@@ -31334,7 +31476,7 @@
    "ATTACK_POWER": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 60,
   "weapon": {
    "min": 76,
@@ -31373,7 +31515,7 @@
    "SPELL_HEALING_DONE": 24
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816757.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -31406,7 +31548,7 @@
    "SPELL_POWER": 98
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "requiredLevel": 60,
   "weapon": {
    "min": 57,
@@ -31489,7 +31631,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_DEMON": 33
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7869437.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -31517,7 +31659,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135141.jpg",
   "itemLevel": 70
  },
@@ -31538,7 +31680,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg"
  },
  {
@@ -31558,7 +31700,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134338.jpg",
   "itemLevel": 72
  },
@@ -31619,7 +31761,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132517.jpg",
   "itemLevel": 70
  },
@@ -31640,7 +31782,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699043.jpg",
   "itemLevel": 72
  },
@@ -31710,7 +31852,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_ELEMENTAL": 39
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 60,
   "armor": 286,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132548.jpg",
@@ -31829,7 +31971,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
   "itemLevel": 72
  },
@@ -31850,7 +31992,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132490.jpg"
  },
  {
@@ -31874,7 +32016,7 @@
    "SPELL_DAMAGE_HOLY": 23
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 60,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133371.jpg",
@@ -31904,7 +32046,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg",
   "itemLevel": 68
  },
@@ -31925,7 +32067,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7731376.jpg",
   "itemLevel": 68
  },
@@ -32056,24 +32198,24 @@
   "id": 278933,
   "name": {
    "en": "Riptide Pendant",
-   "fr": "Riptide Pendant"
+   "fr": "Pendentif du contre-courant"
   },
   "quality": "EPIC",
   "inventoryType": "NECK",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
   "stats": {
    "STRENGTH": 17,
-   "CRIT_RATING": 14,
    "STAMINA": 10,
+   "CRIT_RATING": 14,
    "FROST_RESISTANCE": 7
   },
-  "origin": "addon",
-  "updatedAt": "2026-12-18T16:19:30.000Z",
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133318.jpg",
   "sources": [
    {
@@ -32161,7 +32303,7 @@
    "EXPERTISE_RATING": 11
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-29T16:01:00.172Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132715.jpg",
   "sources": [
    {
@@ -32201,7 +32343,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg",
   "itemLevel": 68
  },
@@ -32309,7 +32451,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
   "itemLevel": 70
  },
@@ -32330,7 +32472,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132948.jpg",
   "itemLevel": 70
  },
@@ -32420,7 +32562,7 @@
    "EXPERTISE_RATING": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -32443,7 +32585,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg",
   "itemLevel": 72
  },
@@ -32504,7 +32646,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.758Z",
+  "updatedAt": "2026-12-31T01:17:22.758Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132600.jpg"
  },
  {
@@ -32524,7 +32666,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg",
   "itemLevel": 72
  },
@@ -32535,19 +32677,33 @@
    "fr": "Buriza-Do Kyanon"
   },
   "quality": "EPIC",
-  "inventoryType": "RANGED",
+  "inventoryType": "RANGEDRIGHT",
   "itemClass": 2,
-  "itemSubclass": 0,
+  "itemSubclass": 18,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Crossbow",
+   "fr": "Arbalète"
   },
   "itemLevel": 70,
-  "stats": {},
-  "origin": "logs",
-  "statsUnknown": true,
-  "updatedAt": "2026-12-23T19:09:43.868Z",
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7826351.jpg"
+  "stats": {
+   "AGILITY": 8
+  },
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7826351.jpg",
+  "requiredLevel": 60,
+  "weapon": {
+   "min": 99,
+   "max": 150,
+   "speed": 3.1,
+   "dps": 40.2
+  },
+  "spells": [
+   {
+    "en": "Chance on hit: Deal 55 to 69 Frost damage and slow movement speed by 40% for 5 sec. Strikes up to 2 additional nearby enemies, may strike the original target multiple times.",
+    "fr": "Chances quand vous touchez : Inflige 55 à 69 points de dégâts de givre et réduit la vitesse de déplacement de 40 % pendant 5 sec. Frappe jusqu’à 2 ennemis supplémentaires et peut toucher la cible originale plusieurs fois."
+   }
+  ]
  },
  {
   "id": 278958,
@@ -32611,7 +32767,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg",
   "itemLevel": 65
  },
@@ -32719,7 +32875,7 @@
    "HIT_RATING": 13
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 60,
   "armor": 50,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699435.jpg",
@@ -32778,7 +32934,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132658.jpg",
   "itemLevel": 70
  },
@@ -32799,7 +32955,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
   "itemLevel": 70
  },
@@ -32820,7 +32976,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
   "itemLevel": 70
  },
@@ -32841,7 +32997,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134660.jpg",
   "itemLevel": 70
  },
@@ -32862,7 +33018,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135062.jpg",
   "itemLevel": 70
  },
@@ -32883,7 +33039,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134912.jpg",
   "itemLevel": 70
  },
@@ -32904,7 +33060,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg",
   "itemLevel": 72
  },
@@ -32928,7 +33084,7 @@
    "SPELL_POWER": 25
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132954.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -32951,7 +33107,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132639.jpg"
  },
  {
@@ -32992,7 +33148,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699543.jpg",
   "itemLevel": 72
  },
@@ -33055,7 +33211,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
   "itemLevel": 72
  },
@@ -33076,7 +33232,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135341.jpg",
   "itemLevel": 70
  },
@@ -33097,7 +33253,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132518.jpg",
   "itemLevel": 72
  },
@@ -33118,7 +33274,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7731375.jpg",
   "itemLevel": 72
  },
@@ -33143,7 +33299,7 @@
    "NATURE_RESISTANCE": 15
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 60,
   "weapon": {
    "min": 159,
@@ -33176,7 +33332,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7869438.jpg",
   "requiredLevel": 60,
   "armor": 2468
@@ -33495,7 +33651,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg"
  },
  {
@@ -33515,7 +33671,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg"
  },
  {
@@ -33535,7 +33691,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg"
  },
  {
@@ -33555,7 +33711,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134693.jpg"
  },
  {
@@ -33575,7 +33731,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134693.jpg"
  },
  {
@@ -33595,7 +33751,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": false,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134693.jpg"
  },
  {
@@ -33714,7 +33870,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583597.jpg",
   "itemLevel": 75
  },
@@ -33873,7 +34029,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135035.jpg",
   "itemLevel": 72
  },
@@ -34026,7 +34182,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
   "itemLevel": 65
  },
@@ -34050,7 +34206,7 @@
    "HIT_RATING": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134602.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -34123,7 +34279,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133071.jpg",
   "itemLevel": 70
  },
@@ -34185,7 +34341,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
   "itemLevel": 68
  },
@@ -34193,23 +34349,23 @@
   "id": 279493,
   "name": {
    "en": "Chillhowl's Dominion",
-   "fr": "Chillhowl's Dominion"
+   "fr": "Domination de Froidhurle"
   },
   "quality": "EPIC",
   "inventoryType": "HAND",
   "itemClass": 4,
   "itemSubclass": 4,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Plate",
+   "fr": "Plaques"
   },
   "stats": {
-   "DEFENSE_SKILL_RATING": 6,
    "STRENGTH": 24,
-   "STAMINA": 12
+   "STAMINA": 12,
+   "DEFENSE_SKILL_RATING": 6
   },
-  "origin": "addon",
-  "updatedAt": "2026-12-18T16:19:30.000Z",
+  "origin": "equipment",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132966.jpg",
   "sources": [
    {
@@ -34223,8 +34379,8 @@
   "armor": 529,
   "spells": [
    {
-    "en": "Equip: Increased Defense +6.",
-    "fr": "Equip: Increased Defense +6."
+    "en": "Equip: Increases all threat generated by 2%.",
+    "fr": "Equipé : Augmente toute la menace générée de 2 %."
    }
   ]
  },
@@ -34289,7 +34445,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134612.jpg",
   "itemLevel": 75
  },
@@ -34395,7 +34551,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133292.jpg",
   "itemLevel": 75
  },
@@ -34416,7 +34572,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg",
   "itemLevel": 75
  },
@@ -34437,7 +34593,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
   "itemLevel": 75
  },
@@ -34583,7 +34739,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133406.jpg"
  },
  {
@@ -34632,7 +34788,7 @@
    "BONUS_STAT_SPELL_DAMAGE_VS_HUMANOID": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133302.jpg",
   "itemLevel": 55
  },
@@ -34656,7 +34812,7 @@
    "DEFENSE_SKILL_RATING": 4
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "armor": 93,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
   "itemLevel": 41
@@ -34681,7 +34837,7 @@
    "BONUS_STAT_ATTACK_POWER_VS_BEAST": 33
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "weapon": {
    "min": 140,
    "max": 210,
@@ -34756,7 +34912,7 @@
    "SPIRIT": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-29T21:54:39.730Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 58,
   "armor": 50,
   "itemLevel": 63,
@@ -34783,7 +34939,7 @@
    "BONUS_STAT_PHYSICAL_DAMAGE_DONE": 2
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
   "requiredLevel": 58,
   "weapon": {
@@ -34814,7 +34970,7 @@
    "MANA_REGENERATION": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "requiredLevel": 58,
   "armor": 370,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132629.jpg",
@@ -34840,7 +34996,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133383.jpg",
@@ -34865,7 +35021,7 @@
    "STAMINA": 24
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "armor": 176,
   "spells": [
@@ -34928,7 +35084,7 @@
    "ATTACK_POWER": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 58,
   "weapon": {
    "min": 70,
@@ -34960,7 +35116,7 @@
    "NATURE_RESISTANCE": 7
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136231.jpg",
   "requiredLevel": 58,
   "weapon": {
@@ -35011,7 +35167,7 @@
    "CRIT_RATING": 14
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T13:14:18.168Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "requiredLevel": 58,
   "armor": 575,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134677.jpg",
@@ -35038,7 +35194,7 @@
    "SPIRIT": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 58,
   "armor": 657,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132744.jpg",
@@ -35091,7 +35247,7 @@
   },
   "stats": {},
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.911Z",
+  "updatedAt": "2026-12-31T01:17:21.881Z",
   "requiredLevel": 58,
   "spells": [
    {
@@ -35124,7 +35280,7 @@
    "SPELL_POWER": 12
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
   "requiredLevel": 58,
   "armor": 45
@@ -35149,7 +35305,7 @@
    "SPELL_POWER": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 54,
   "armor": 84,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132666.jpg",
@@ -35214,7 +35370,7 @@
   "stats": {},
   "origin": "guide",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133718.jpg"
  },
  {
@@ -35303,7 +35459,7 @@
    "SPELL_DAMAGE_DONE": 21
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 56,
   "armor": 70,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133154.jpg",
@@ -35353,7 +35509,7 @@
    "SPIRIT": 6
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "itemLevel": 72,
   "requiredLevel": 60,
   "armor": 55,
@@ -35422,7 +35578,7 @@
    "STAMINA": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.909Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135792.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -35456,7 +35612,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672593.jpg",
   "itemLevel": 72
  },
@@ -35477,7 +35633,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132959.jpg",
   "itemLevel": 72
  },
@@ -35498,7 +35654,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
   "itemLevel": 72
  },
@@ -35519,7 +35675,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699052.jpg",
   "itemLevel": 72
  },
@@ -35540,7 +35696,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133427.jpg",
   "itemLevel": 72
  },
@@ -35565,7 +35721,7 @@
    "SPELL_HEALING_DONE": 40
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.904Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133387.jpg",
   "sources": [
    {
@@ -35654,7 +35810,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672596.jpg",
   "itemLevel": 70
  },
@@ -35679,7 +35835,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.905Z",
+  "updatedAt": "2026-12-31T01:17:21.875Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 74,
@@ -35718,7 +35874,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672598.jpg",
   "itemLevel": 72
  },
@@ -35745,7 +35901,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 60,
   "armor": 80,
   "classes": [
@@ -35783,7 +35939,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.910Z",
+  "updatedAt": "2026-12-31T01:17:21.880Z",
   "requiredLevel": 60,
   "armor": 87,
   "classes": [
@@ -35816,7 +35972,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583592.jpg",
   "itemLevel": 72
  },
@@ -35837,7 +35993,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583590.jpg",
   "itemLevel": 70
  },
@@ -36095,7 +36251,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "itemLevel": 72,
   "requiredLevel": 60,
   "armor": 110,
@@ -36138,7 +36294,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583602.jpg",
   "itemLevel": 72
  },
@@ -36212,7 +36368,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583600.jpg",
   "itemLevel": 70
  },
@@ -36499,7 +36655,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699249.jpg",
   "itemLevel": 70
  },
@@ -36563,7 +36719,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699251.jpg",
   "itemLevel": 72
  },
@@ -36637,7 +36793,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T13:14:18.168Z",
+  "updatedAt": "2026-12-31T01:17:21.879Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 594,
@@ -36729,7 +36885,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699249.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -36803,7 +36959,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699251.jpg",
   "itemLevel": 72
  },
@@ -36830,7 +36986,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 72,
   "requiredLevel": 60,
   "armor": 814,
@@ -36926,7 +37082,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 643,
@@ -37019,7 +37175,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699044.jpg",
   "itemLevel": 70
  },
@@ -37237,7 +37393,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699044.jpg",
   "itemLevel": 70
  },
@@ -37424,7 +37580,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699055.jpg",
   "itemLevel": 70
  },
@@ -37494,7 +37650,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699057.jpg",
   "itemLevel": 72
  },
@@ -37521,7 +37677,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.908Z",
+  "updatedAt": "2026-12-31T01:17:21.878Z",
   "itemLevel": 72,
   "requiredLevel": 60,
   "armor": 814,
@@ -37903,7 +38059,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 60,
   "armor": 643,
   "classes": [
@@ -37936,7 +38092,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699055.jpg",
   "itemLevel": 70
  },
@@ -37963,7 +38119,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 544,
@@ -38016,7 +38172,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699057.jpg",
   "itemLevel": 72,
   "requiredLevel": 60,
@@ -38101,7 +38257,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 594,
@@ -38375,7 +38531,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672671.jpg",
   "itemLevel": 70
  },
@@ -38402,7 +38558,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 307,
@@ -38445,7 +38601,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672673.jpg",
   "itemLevel": 72
  },
@@ -38848,7 +39004,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699545.jpg",
   "itemLevel": 70
  },
@@ -38913,7 +39069,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699562.jpg",
   "itemLevel": 72
  },
@@ -39036,7 +39192,7 @@
    "SPIRIT": 17
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.903Z",
+  "updatedAt": "2026-12-31T01:17:21.874Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 171,
@@ -39084,7 +39240,7 @@
    "NATURE_RESISTANCE": 10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 171,
@@ -39219,7 +39375,7 @@
   "stats": {},
   "origin": "atlasloot",
   "statsUnknown": true,
-  "updatedAt": "2026-12-30T21:55:08.757Z",
+  "updatedAt": "2026-12-31T01:17:22.757Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699562.jpg",
   "itemLevel": 72
  },
@@ -39245,7 +39401,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T19:08:22.782Z",
+  "updatedAt": "2026-12-31T01:17:21.873Z",
   "itemLevel": 70,
   "requiredLevel": 60,
   "armor": 144,
@@ -39293,7 +39449,7 @@
    "NATURE_RESISTANCE": 8
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699545.jpg",
   "itemLevel": 70,
   "requiredLevel": 60,
@@ -39808,7 +39964,7 @@
    "SPIRIT": 9
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.906Z",
+  "updatedAt": "2026-12-31T01:17:21.876Z",
   "requiredLevel": 40,
   "armor": 37,
   "itemLevel": 45,
@@ -39908,7 +40064,7 @@
    "ATTACK_POWER": 30
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.912Z",
+  "updatedAt": "2026-12-31T01:17:21.882Z",
   "requiredLevel": 48,
   "armor": 124,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg",
@@ -40026,7 +40182,7 @@
    "SPIRIT": -10
   },
   "origin": "equipment",
-  "updatedAt": "2026-12-30T21:55:05.907Z",
+  "updatedAt": "2026-12-31T01:17:21.877Z",
   "requiredLevel": 55,
   "weapon": {
    "min": 33,

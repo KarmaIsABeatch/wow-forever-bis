@@ -1127,6 +1127,15 @@
    "isBis": false
   },
   {
+   "itemId": 13944,
+   "slot": "chest",
+   "gain": 0.9,
+   "replaces": [
+    275708
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 18680,
    "slot": "ranged",
    "gain": 0.9,
@@ -1154,6 +1163,15 @@
    "isBis": false
   },
   {
+   "itemId": 278957,
+   "slot": "ranged",
+   "gain": 0.7,
+   "replaces": [
+    274643
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278264,
    "slot": "hands",
    "gain": 0.6,
@@ -1168,15 +1186,6 @@
    "gain": 0.6,
    "replaces": [
     16713
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 12603,
-   "slot": "chest",
-   "gain": 0.6,
-   "replaces": [
-    275708
    ],
    "isBis": false
   },
@@ -1235,6 +1244,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-30T21:54:50.184Z",
+ "updatedAt": "2026-12-31T01:17:06.027Z",
  "stale": false
 }

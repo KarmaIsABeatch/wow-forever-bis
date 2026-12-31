@@ -124,7 +124,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 22321
+   "itemId": 13209
   },
   {
    "slot": "back",
@@ -235,7 +235,7 @@
   {
    "slot": "trinket_2",
    "itemId": 22321,
-   "worn": true,
+   "worn": false,
    "curated": true
   },
   {
@@ -338,6 +338,15 @@
    "isBis": true
   },
   {
+   "itemId": 22321,
+   "slot": "trinket",
+   "gain": 0,
+   "replaces": [
+    13209
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278259,
    "slot": "back",
    "gain": -1,
@@ -350,6 +359,15 @@
    "itemId": 278666,
    "slot": "ranged",
    "gain": 10.3,
+   "replaces": [
+    18680
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278957,
+   "slot": "ranged",
+   "gain": 8.4,
    "replaces": [
     18680
    ],
@@ -374,6 +392,42 @@
    "isBis": false
   },
   {
+   "itemId": 278939,
+   "slot": "trinket",
+   "gain": 2.2,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 270275,
+   "slot": "trinket",
+   "gain": 2.1,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278304,
+   "slot": "trinket",
+   "gain": 1.9,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13213,
+   "slot": "trinket",
+   "gain": 1.7,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 280020,
    "slot": "ranged",
    "gain": 1.6,
@@ -392,11 +446,38 @@
    "isBis": false
   },
   {
+   "itemId": 13968,
+   "slot": "trinket",
+   "gain": 1.5,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278919,
    "slot": "feet",
    "gain": 1.3,
    "replaces": [
     226881
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18473,
+   "slot": "trinket",
+   "gain": 1.3,
+   "replaces": [
+    13209
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 276337,
+   "slot": "trinket",
+   "gain": 1.3,
+   "replaces": [
+    13209
    ],
    "isBis": false
   },
@@ -424,6 +505,15 @@
    "gain": 1,
    "replaces": [
     18680
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 19992,
+   "slot": "trinket",
+   "gain": 0.9,
+   "replaces": [
+    13209
    ],
    "isBis": false
   },
@@ -545,6 +635,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-30T21:54:50.184Z",
+ "updatedAt": "2026-12-31T01:17:06.027Z",
  "stale": false
 }

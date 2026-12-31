@@ -337,6 +337,15 @@
    "isBis": false
   },
   {
+   "itemId": 278957,
+   "slot": "ranged",
+   "gain": 7.3,
+   "replaces": [
+    19107
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278614,
    "slot": "weapons",
    "gain": 2.8,
@@ -499,6 +508,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-30T21:54:50.184Z",
+ "updatedAt": "2026-12-31T01:17:06.027Z",
  "stale": false
 }

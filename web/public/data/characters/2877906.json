@@ -6,25 +6,25 @@
  "level": 60,
  "rank": 3,
  "classId": 3,
- "specKey": "hunter-beast-mastery",
+ "specKey": "hunter-survival",
  "specSource": "talents",
  "talentPoints": [
-  {
-   "name": {
-    "en": "Beast Mastery",
-    "fr": "Maîtrise des bêtes"
-   },
-   "points": 31
-  },
   {
    "name": {
     "en": "Marksmanship",
     "fr": "Précision"
    },
    "points": 20
+  },
+  {
+   "name": {
+    "en": "Survival",
+    "fr": "Survie"
+   },
+   "points": 31
   }
  ],
- "otherSpec": "hunter-survival",
+ "otherSpec": "hunter-beast-mastery",
  "caps": [
   {
    "group": "HIT",
@@ -118,7 +118,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 13965
+   "itemId": 274445
   },
   {
    "slot": "back",
@@ -138,11 +138,7 @@
   },
   {
    "slot": "ranged",
-   "itemId": 278219,
-   "enchant": {
-    "en": "Enchanted: Scope (+7 Damage)",
-    "fr": "Enchanté : Lunette (+7 points de dégâts)"
-   }
+   "itemId": 278957
   }
  ],
  "bis": [
@@ -209,7 +205,7 @@
   {
    "slot": "ranged",
    "itemId": 278219,
-   "worn": true,
+   "worn": false,
    "curated": true
   },
   {
@@ -227,7 +223,7 @@
   {
    "slot": "trinket_1",
    "itemId": 13965,
-   "worn": true,
+   "worn": false,
    "curated": true
   },
   {
@@ -238,17 +234,17 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278669,
-   "worn": false,
+   "itemId": 278614,
+   "worn": true,
    "curated": true
   }
  ],
- "ilvl": 64.3,
+ "ilvl": 60.4,
  "wishlist": [
   {
    "itemId": 280894,
    "slot": "feet",
-   "gain": 4.2,
+   "gain": 4.1,
    "replaces": [
     16675
    ],
@@ -264,20 +260,20 @@
    "isBis": true
   },
   {
-   "itemId": 278308,
-   "slot": "waist",
-   "gain": 2.8,
-   "replaces": [
-    278256
-   ],
-   "isBis": true
-  },
-  {
    "itemId": 278205,
    "slot": "hands",
    "gain": 2.7,
    "replaces": [
     272772
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 278308,
+   "slot": "waist",
+   "gain": 2.7,
+   "replaces": [
+    278256
    ],
    "isBis": true
   },
@@ -293,9 +289,18 @@
   {
    "itemId": 278433,
    "slot": "finger",
-   "gain": 2.2,
+   "gain": 2.1,
    "replaces": [
     272408
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 13965,
+   "slot": "trinket",
+   "gain": 1.4,
+   "replaces": [
+    274445
    ],
    "isBis": true
   },
@@ -318,11 +323,11 @@
    "isBis": true
   },
   {
-   "itemId": 278669,
-   "slot": "weapons",
-   "gain": 0.2,
+   "itemId": 278219,
+   "slot": "ranged",
+   "gain": -0.9,
    "replaces": [
-    278614
+    278957
    ],
    "isBis": true
   },
@@ -336,11 +341,29 @@
    "isBis": false
   },
   {
+   "itemId": 278939,
+   "slot": "trinket",
+   "gain": 2,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278919,
    "slot": "feet",
    "gain": 1.9,
    "replaces": [
     16675
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 270275,
+   "slot": "trinket",
+   "gain": 1.9,
+   "replaces": [
+    274445
    ],
    "isBis": false
   },
@@ -354,11 +377,47 @@
    "isBis": false
   },
   {
+   "itemId": 278304,
+   "slot": "trinket",
+   "gain": 1.8,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278666,
+   "slot": "ranged",
+   "gain": 1.7,
+   "replaces": [
+    278957
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 18204,
    "slot": "back",
    "gain": 1.6,
    "replaces": [
     13340
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13213,
+   "slot": "trinket",
+   "gain": 1.5,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 13968,
+   "slot": "trinket",
+   "gain": 1.4,
+   "replaces": [
+    274445
    ],
    "isBis": false
   },
@@ -386,6 +445,24 @@
    "gain": 1.1,
    "replaces": [
     13340
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18473,
+   "slot": "trinket",
+   "gain": 1.1,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 276337,
+   "slot": "trinket",
+   "gain": 1.1,
+   "replaces": [
+    274445
    ],
    "isBis": false
   },
@@ -422,6 +499,15 @@
    "gain": 0.8,
    "replaces": [
     16675
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 19992,
+   "slot": "trinket",
+   "gain": 0.8,
+   "replaces": [
+    274445
    ],
    "isBis": false
   },
@@ -489,6 +575,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-30T21:54:50.184Z",
+ "updatedAt": "2026-12-31T01:17:06.027Z",
  "stale": false
 }
