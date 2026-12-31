@@ -465,15 +465,6 @@
    "isBis": false
   },
   {
-   "itemId": 18386,
-   "slot": "legs",
-   "gain": 2.8,
-   "replaces": [
-    14522
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 280932,
    "slot": "feet",
    "gain": 2.7,
@@ -726,6 +717,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T15:59:21.627Z",
+ "updatedAt": "2026-12-31T18:59:50.127Z",
  "stale": false
 }

@@ -296,25 +296,6 @@
    }
   ]
  },
- "3075": {
-  "id": 3075,
-  "name": {
-   "en": "Eye of Flame",
-   "fr": "Eye of Flame"
-  },
-  "quality": "EPIC",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 55,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133146.jpg"
- },
  "4239": {
   "id": 4239,
   "name": {
@@ -630,25 +611,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "requiredLevel": 56,
   "armor": 54
- },
- "10144": {
-  "id": 10144,
-  "name": {
-   "en": "High Councillor's Sash",
-   "fr": "High Councillor's Sash"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg"
  },
  "10146": {
   "id": 10146,
@@ -1068,25 +1030,6 @@
     "fr": "Equipé : Lorsque vous êtes touchée en combat, vous infligez 3 points de dégâts des Arcanes à l'adversaire."
    }
   ]
- },
- "11684": {
-  "id": 11684,
-  "name": {
-   "en": "Ironfoe",
-   "fr": "Ironfoe"
-  },
-  "quality": "EPIC",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135847.jpg"
  },
  "11735": {
   "id": 11735,
@@ -1977,35 +1920,6 @@
    "dps": 30.2
   }
  },
- "12709": {
-  "id": 12709,
-  "name": {
-   "en": "Pip's Skinner",
-   "fr": "Dépeceuse de Pépin"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPONMAINHAND",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "itemLevel": 63,
-  "stats": {
-   "ATTACK_POWER": 20,
-   "BONUS_STAT_SKINNING_SKILL": 10,
-   "BONUS_STAT_ATTACK_POWER_VS_BEAST": 30
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
-  "requiredLevel": 58,
-  "weapon": {
-   "min": 37,
-   "max": 70,
-   "speed": 1.3,
-   "dps": 41.2
-  }
- },
  "12846": {
   "id": 12846,
   "name": {
@@ -2171,6 +2085,25 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135353.jpg",
   "itemLevel": 63
+ },
+ "12945": {
+  "id": 12945,
+  "name": {
+   "en": "Legplates of the Chromatic Defier",
+   "fr": "Legplates of the Chromatic Defier"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 62,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
  },
  "12960": {
   "id": 12960,
@@ -2990,25 +2923,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
   "itemLevel": 62
  },
- "13369": {
-  "id": 13369,
-  "name": {
-   "en": "Fire Striders",
-   "fr": "Fire Striders"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
- },
  "13373": {
   "id": 13373,
   "name": {
@@ -3503,25 +3417,6 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132603.jpg",
   "armor": 37
- },
- "13959": {
-  "id": 13959,
-  "name": {
-   "en": "Omokk's Girth Restrainer",
-   "fr": "Omokk's Girth Restrainer"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132502.jpg"
  },
  "13960": {
   "id": 13960,
@@ -4223,30 +4118,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
   "itemLevel": 61
  },
- "14620": {
-  "id": 14620,
-  "name": {
-   "en": "Deathbone Girdle",
-   "fr": "Ceinturon des ossements"
-  },
-  "quality": "RARE",
-  "inventoryType": "WAIST",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "itemLevel": 61,
-  "stats": {
-   "INTELLECT": 11,
-   "STAMINA": 15,
-   "DEFENSE_SKILL_RATING": 9
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
-  "requiredLevel": 56,
-  "armor": 358
- },
  "14621": {
   "id": 14621,
   "name": {
@@ -4879,6 +4750,25 @@
   "armor": 64,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
   "itemLevel": 60
+ },
+ "16690": {
+  "id": 16690,
+  "name": {
+   "en": "Devout Robe",
+   "fr": "Devout Robe"
+  },
+  "quality": "RARE",
+  "inventoryType": "CHEST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 63,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132652.jpg"
  },
  "16691": {
   "id": 16691,
@@ -5818,7 +5708,8 @@
   },
   "requiredLevel": 49,
   "armor": 63,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg",
+  "itemLevel": 54
  },
  "17728": {
   "id": 17728,
@@ -7688,25 +7579,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135533.jpg",
   "itemLevel": 61
  },
- "18742": {
-  "id": 18742,
-  "name": {
-   "en": "Stratholme Militia Shoulderguard",
-   "fr": "Stratholme Militia Shoulderguard"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135045.jpg"
- },
  "18744": {
   "id": 18744,
   "name": {
@@ -8004,8 +7876,8 @@
   ],
   "spells": [
    {
-    "en": "Equip: Chance to strike your melee target with lightning for 50 to 75 Nature damage. Deals 2 times as much damage to Aquatic enemies.",
-    "fr": "Equipé : Vous avez une chance de frapper votre cible en mêlée avec la foudre, ce qui lui inflige 50 à 75 points de dégâts de nature. Inflige 2 fois plus de dégâts aux adversaires aquatiques."
+    "en": "Equip: Chance to strike your melee target with lightning for 200 to 300 Nature damage. Deals 2 times as much damage to Aquatic enemies.",
+    "fr": "Equipé : Vous avez une chance de frapper votre cible en mêlée avec la foudre, ce qui lui inflige 200 à 300 points de dégâts de nature. Inflige 2 fois plus de dégâts aux adversaires aquatiques."
    }
   ]
  },
@@ -9356,6 +9228,25 @@
    }
   ]
  },
+ "22326": {
+  "id": 22326,
+  "name": {
+   "en": "Amalgam's Band",
+   "fr": "Amalgam's Band"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 63,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133361.jpg"
+ },
  "22327": {
   "id": 22327,
   "name": {
@@ -9895,25 +9786,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
   "itemLevel": 63
- },
- "23197": {
-  "id": 23197,
-  "name": {
-   "en": "Idol of the Moon",
-   "fr": "Idol of the Moon"
-  },
-  "quality": "RARE",
-  "inventoryType": "RANGED",
-  "itemClass": 2,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 65,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg"
  },
  "23198": {
   "id": 23198,
@@ -14498,33 +14370,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133382.jpg"
  },
- "260308": {
-  "id": 260308,
-  "name": {
-   "en": "Hyjal Postal Clasp",
-   "fr": "Fermoir de la poste d’Hyjal"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "FROST_RESISTANCE": 10,
-   "NATURE_RESISTANCE": 10
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/959837.jpg",
-  "itemLevel": 58,
-  "spells": [
-   {
-    "en": "Equip: Increases running and swimming speed by 5%.",
-    "fr": "Equipé : Augmente les vitesses de course et de nage de 5 %."
-   }
-  ]
- },
  "263411": {
   "id": 263411,
   "name": {
@@ -15491,8 +15336,8 @@
   ],
   "spells": [
    {
-    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
-    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 99 to 121 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
+    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 99 à 121 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
    }
   ]
  },
@@ -16236,6 +16081,25 @@
   "armor": 33,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
  },
+ "273329": {
+  "id": 273329,
+  "name": {
+   "en": "Premier Lieutenant Commander's Luminous Gloves",
+   "fr": "Premier Lieutenant Commander's Luminous Gloves"
+  },
+  "quality": "EPIC",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 68,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
+ },
  "273355": {
   "id": 273355,
   "name": {
@@ -16333,14 +16197,14 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699440.jpg"
  },
- "273916": {
-  "id": 273916,
+ "273906": {
+  "id": 273906,
   "name": {
-   "en": "Justice Legguards",
-   "fr": "Justice Legguards"
+   "en": "Manaflare Mantle",
+   "fr": "Manaflare Mantle"
   },
   "quality": "EPIC",
-  "inventoryType": "LEGS",
+  "inventoryType": "SHOULDER",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
@@ -16350,7 +16214,7 @@
   "itemLevel": 60,
   "stats": {},
   "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699057.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672599.jpg"
  },
  "273928": {
   "id": 273928,
@@ -16408,6 +16272,25 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583603.jpg"
+ },
+ "273946": {
+  "id": 273946,
+  "name": {
+   "en": "Shoulders of Glory",
+   "fr": "Shoulders of Glory"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699252.jpg"
  },
  "274217": {
   "id": 274217,
@@ -16582,8 +16465,8 @@
    "speed": 3.3,
    "dps": 27.1
   },
-  "spellPowerUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135468.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135468.jpg",
+  "spellPowerUnknown": true
  },
  "274613": {
   "id": 274613,
@@ -24673,6 +24556,7 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
+  "itemLevel": 75,
   "sources": [
    {
     "type": "raid",
@@ -27746,6 +27630,25 @@
   },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134333.jpg",
   "itemLevel": 62
+ },
+ "280010": {
+  "id": 280010,
+  "name": {
+   "en": "Gargantuan Wristguards",
+   "fr": "Gargantuan Wristguards"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 63,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg"
  },
  "280011": {
   "id": 280011,
@@ -32087,25 +31990,6 @@
   "armor": 124,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg",
   "itemLevel": 53
- },
- "287022": {
-  "id": 287022,
-  "name": {
-   "en": "Spaulders of Containment",
-   "fr": "Spaulders of Containment"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 52,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135053.jpg"
  },
  "287034": {
   "id": 287034,

@@ -5,14 +5,15 @@
   "memberCount": 181
  },
  "region": "eu",
- "generatedAt": "2026-12-31T15:59:21.627Z",
- "lastSuccessAt": "2026-12-31T15:59:21.627Z",
+ "generatedAt": "2026-12-31T18:59:50.127Z",
+ "lastSuccessAt": "2026-12-31T18:59:50.127Z",
  "raiderCount": 58,
  "staleCount": 0,
  "errors": [
-  "1 raider could not be read and has no earlier data (HTTP 404)"
+  "1 raider could not be read and has no earlier data (HTTP 404)",
+  "Warcraft Logs druid-feral-dps on Hyjal Summit: The Wild King: no database points remaining"
  ],
- "catalogSize": 1373,
+ "catalogSize": 1376,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -54,8 +55,8 @@
  },
  "topGear": {
   "specs": 28,
-  "refreshed": 0,
-  "queries": 0,
+  "refreshed": 25,
+  "queries": 51,
   "pointsLeft": 999
  }
 }

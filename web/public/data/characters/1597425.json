@@ -11,24 +11,17 @@
  "talentPoints": [
   {
    "name": {
-    "en": "Beast Mastery",
-    "fr": "Maîtrise des bêtes"
-   },
-   "points": 5
-  },
-  {
-   "name": {
     "en": "Marksmanship",
     "fr": "Précision"
    },
-   "points": 41
+   "points": 37
   },
   {
    "name": {
     "en": "Survival",
     "fr": "Survie"
    },
-   "points": 5
+   "points": 14
   }
  ],
  "caps": [
@@ -108,7 +101,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 22321
+   "itemId": 274445
   },
   {
    "slot": "back",
@@ -219,7 +212,7 @@
   {
    "slot": "trinket_2",
    "itemId": 22321,
-   "worn": true,
+   "worn": false,
    "curated": true
   },
   {
@@ -229,7 +222,7 @@
    "curated": true
   }
  ],
- "ilvl": 63.3,
+ "ilvl": 59.3,
  "wishlist": [
   {
    "itemId": 278436,
@@ -322,6 +315,15 @@
    "isBis": true
   },
   {
+   "itemId": 22321,
+   "slot": "trinket",
+   "gain": 0,
+   "replaces": [
+    274445
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278219,
    "slot": "ranged",
    "gain": -1.8,
@@ -376,6 +378,15 @@
    "isBis": false
   },
   {
+   "itemId": 278939,
+   "slot": "trinket",
+   "gain": 2,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 15411,
    "slot": "neck",
    "gain": 1.8,
@@ -421,6 +432,15 @@
    "isBis": false
   },
   {
+   "itemId": 13968,
+   "slot": "trinket",
+   "gain": 1.4,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278266,
    "slot": "feet",
    "gain": 1.2,
@@ -435,6 +455,24 @@
    "gain": 1.2,
    "replaces": [
     276746
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18473,
+   "slot": "trinket",
+   "gain": 1.2,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 276337,
+   "slot": "trinket",
+   "gain": 1.2,
+   "replaces": [
+    274445
    ],
    "isBis": false
   },
@@ -462,6 +500,15 @@
    "gain": 1,
    "replaces": [
     22340
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 270275,
+   "slot": "trinket",
+   "gain": 1,
+   "replaces": [
+    274445
    ],
    "isBis": false
   },
@@ -507,6 +554,24 @@
    "gain": 0.9,
    "replaces": [
     13963
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 11815,
+   "slot": "trinket",
+   "gain": 0.8,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 19992,
+   "slot": "trinket",
+   "gain": 0.8,
+   "replaces": [
+    274445
    ],
    "isBis": false
   },
@@ -583,6 +648,15 @@
    "isBis": false
   },
   {
+   "itemId": 17064,
+   "slot": "trinket",
+   "gain": 0.2,
+   "replaces": [
+    274445
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 18204,
    "slot": "back",
    "gain": 0.2,
@@ -637,6 +711,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T15:59:21.627Z",
+ "updatedAt": "2026-12-31T18:59:50.127Z",
  "stale": false
 }

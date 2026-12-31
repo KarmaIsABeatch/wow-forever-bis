@@ -34,17 +34,17 @@
  "caps": [
   {
    "group": "HIT",
-   "value": 6.7,
+   "value": 6,
    "cap": 8,
-   "gear": 2.7,
+   "gear": 2,
    "talent": 4,
    "talentSource": "talents"
   },
   {
    "group": "EXPERTISE",
-   "value": 0,
+   "value": 1.1,
    "cap": 6.5,
-   "gear": 0,
+   "gear": 1.1,
    "talent": 0
   }
  ],
@@ -113,7 +113,7 @@
   },
   {
    "slot": "trinket_2",
-   "itemId": 270275
+   "itemId": 272437
   },
   {
    "slot": "back",
@@ -234,7 +234,7 @@
    "curated": true
   }
  ],
- "ilvl": 61.4,
+ "ilvl": 62.3,
  "wishlist": [
   {
    "itemId": 272105,
@@ -358,7 +358,7 @@
    "slot": "trinket",
    "gain": null,
    "replaces": [
-    270275
+    272437
    ],
    "isBis": true
   },
@@ -417,6 +417,15 @@
    "isBis": false
   },
   {
+   "itemId": 278939,
+   "slot": "trinket",
+   "gain": 0.9,
+   "replaces": [
+    272437
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278311,
    "slot": "finger",
    "gain": 0.9,
@@ -453,20 +462,20 @@
    "isBis": false
   },
   {
+   "itemId": 270275,
+   "slot": "trinket",
+   "gain": 0.6,
+   "replaces": [
+    272437
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278259,
    "slot": "back",
    "gain": 0.3,
    "replaces": [
     13340
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278939,
-   "slot": "trinket",
-   "gain": 0.3,
-   "replaces": [
-    270275
    ],
    "isBis": false
   },
@@ -516,11 +525,29 @@
    "isBis": false
   },
   {
+   "itemId": 278304,
+   "slot": "trinket",
+   "gain": 0.2,
+   "replaces": [
+    272437
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 12553,
    "slot": "feet",
    "gain": 0.2,
    "replaces": [
     226794
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 276337,
+   "slot": "trinket",
+   "gain": 0.2,
+   "replaces": [
+    272437
    ],
    "isBis": false
   },
@@ -541,8 +568,17 @@
     19491
    ],
    "isBis": false
+  },
+  {
+   "itemId": 13968,
+   "slot": "trinket",
+   "gain": 0.1,
+   "replaces": [
+    272437
+   ],
+   "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T15:59:21.627Z",
+ "updatedAt": "2026-12-31T18:59:50.127Z",
  "stale": false
 }

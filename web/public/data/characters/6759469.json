@@ -510,15 +510,6 @@
    "isBis": false
   },
   {
-   "itemId": 252484,
-   "slot": "chest",
-   "gain": 3.4,
-   "replaces": [
-    13944
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278432,
    "slot": "head",
    "gain": 3.1,
@@ -1041,6 +1032,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T15:59:21.627Z",
+ "updatedAt": "2026-12-31T18:59:50.127Z",
  "stale": false
 }

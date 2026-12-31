@@ -14,31 +14,31 @@
     "en": "Assassination",
     "fr": "Assassinat"
    },
-   "points": 28
+   "points": 31
   },
   {
    "name": {
     "en": "Combat",
     "fr": "Combat"
    },
-   "points": 2
+   "points": 19
   },
   {
    "name": {
     "en": "Subtlety",
     "fr": "Finesse"
    },
-   "points": 21
+   "points": 1
   }
  ],
- "otherSpec": "rogue-combat",
  "caps": [
   {
    "group": "HIT",
-   "value": 9.2,
+   "value": 12.2,
    "cap": 8,
    "gear": 9.2,
-   "talent": 0
+   "talent": 3,
+   "talentSource": "talents"
   },
   {
    "group": "EXPERTISE",
@@ -133,7 +133,11 @@
   },
   {
    "slot": "off_hand",
-   "itemId": 13368
+   "itemId": 13368,
+   "enchant": {
+    "en": "Deadly Poison IV (239 |4Charge:Charges;)",
+    "fr": "Poison mortel IV (239 |4charge:charges;)"
+   }
   },
   {
    "slot": "ranged",
@@ -652,6 +656,15 @@
    "isBis": false
   },
   {
+   "itemId": 252484,
+   "slot": "chest",
+   "gain": 1.1,
+   "replaces": [
+    226825
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 276337,
    "slot": "trinket",
    "gain": 1.1,
@@ -684,15 +697,6 @@
    "gain": 0.8,
    "replaces": [
     12651
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 252484,
-   "slot": "chest",
-   "gain": 0.8,
-   "replaces": [
-    226825
    ],
    "isBis": false
   },
@@ -886,6 +890,15 @@
    "isBis": false
   },
   {
+   "itemId": 278616,
+   "slot": "waist",
+   "gain": 0.2,
+   "replaces": [
+    272395
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278319,
    "slot": "legs",
    "gain": 0.1,
@@ -904,6 +917,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T15:59:21.627Z",
+ "updatedAt": "2026-12-31T18:59:50.127Z",
  "stale": false
 }
