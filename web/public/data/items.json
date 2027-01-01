@@ -2897,33 +2897,6 @@
   "itemLevel": 63,
   "spellPowerUnknown": true
  },
- "13368": {
-  "id": 13368,
-  "name": {
-   "en": "Bonescraper",
-   "fr": "Lacéreuse"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 15,
-  "subclassName": {
-   "en": "Dagger",
-   "fr": "Dague"
-  },
-  "stats": {
-   "ATTACK_POWER": 30
-  },
-  "requiredLevel": 57,
-  "weapon": {
-   "min": 40,
-   "max": 74,
-   "speed": 1.4,
-   "dps": 40.7
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
-  "itemLevel": 62
- },
  "13373": {
   "id": 13373,
   "name": {
