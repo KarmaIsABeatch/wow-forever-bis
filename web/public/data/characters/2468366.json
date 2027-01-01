@@ -79,7 +79,11 @@
   },
   {
    "slot": "legs",
-   "itemId": 278389
+   "itemId": 278389,
+   "enchant": {
+    "en": "Enchanted: Spell Power +6 and Armor +40",
+    "fr": "Enchanté : Puissance des sorts +40 et Armure +6"
+   }
   },
   {
    "slot": "feet",
@@ -702,6 +706,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-01T19:01:47.447Z",
+ "updatedAt": "2027-01-01T21:49:01.553Z",
  "stale": false
 }

@@ -5,15 +5,14 @@
   "memberCount": 185
  },
  "region": "eu",
- "generatedAt": "2027-01-01T19:01:47.447Z",
- "lastSuccessAt": "2027-01-01T19:01:47.447Z",
+ "generatedAt": "2027-01-01T21:49:01.553Z",
+ "lastSuccessAt": "2027-01-01T21:49:01.553Z",
  "raiderCount": 60,
  "staleCount": 0,
  "errors": [
-  "1 raider could not be read and has no earlier data (HTTP 404)",
-  "Warcraft Logs druid-balance on The Barrow Deeps: Umbrinoth: no database points remaining"
+  "1 raider could not be read and has no earlier data (HTTP 404)"
  ],
- "catalogSize": 1391,
+ "catalogSize": 1392,
  "unweightedStats": [
   "ARCANE_RESISTANCE",
   "ATTACK_POWER_VS_BEAST",
@@ -55,8 +54,8 @@
  },
  "topGear": {
   "specs": 28,
-  "refreshed": 24,
-  "queries": 50,
+  "refreshed": 4,
+  "queries": 8,
   "pointsLeft": 999
  }
 }

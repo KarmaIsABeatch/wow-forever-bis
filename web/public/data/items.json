@@ -324,8 +324,8 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
   "spells": [
    {
-    "en": "Chance on hit: Delivers a fatal wound for 92 to 118 Physical damage. Deals 100% increased damage to targets below 25% health",
-    "fr": "Chances quand vous touchez : Assène une blessure fatale qui inflige 92 à 118 points de dégâts physiques. Inflige 100 % de dégâts supplémentaires aux cibles ayant moins de 25 % de leurs points de vie."
+    "en": "Chance on hit: Delivers a fatal wound for 23 to 30 Physical damage. Deals 100% increased damage to targets below 25% health",
+    "fr": "Chances quand vous touchez : Assène une blessure fatale qui inflige 23 à 30 points de dégâts physiques. Inflige 100 % de dégâts supplémentaires aux cibles ayant moins de 25 % de leurs points de vie."
    }
   ]
  },
@@ -440,8 +440,8 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
   "spells": [
    {
-    "en": "Use: Hurls a fiery ball that causes 286 to 376 Fire damage and an additional 132 damage over 8 sec. (5 Min Cooldown)",
-    "fr": "Utiliser : Projette une boule ardente qui inflige 286 à 376 points de dégâts de Feu et 132 points de dégâts supplémentaires en 8 sec. (5 min de recharge.)"
+    "en": "Use: Hurls a fiery ball that causes 71 to 94 Fire damage and an additional 33 damage over 8 sec. (5 Min Cooldown)",
+    "fr": "Utiliser : Projette une boule ardente qui inflige 71 à 94 points de dégâts de Feu et 33 points de dégâts supplémentaires en 8 sec. (5 min de recharge.)"
    }
   ]
  },
@@ -2633,8 +2633,8 @@
   "itemLevel": 61,
   "spells": [
    {
-    "en": "Use: Flick the lighter, dealing 210 Fire damage to all enemies in a cone in front of you. Deals 2 times as much damage to Plants. (1 Min 30 Sec Cooldown)",
-    "fr": "Utiliser : Vous allumez le briquet, ce qui inflige 210 points de dégâts de feu aux adversaires dans un cône devant vous. Inflige 2 fois plus de dégâts aux plantes. (1 min 30 s de recharge.)"
+    "en": "Use: Flick the lighter, dealing 52 Fire damage to all enemies in a cone in front of you. Deals 2 times as much damage to Plants. (1 Min 30 Sec Cooldown)",
+    "fr": "Utiliser : Vous allumez le briquet, ce qui inflige 52 points de dégâts de feu aux adversaires dans un cône devant vous. Inflige 2 fois plus de dégâts aux plantes. (1 min 30 s de recharge.)"
    }
   ]
  },
@@ -2785,28 +2785,6 @@
   "armor": 155,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
   "itemLevel": 60
- },
- "13212": {
-  "id": 13212,
-  "name": {
-   "en": "Halycon's Spiked Collar",
-   "fr": "Collier clouté d'Halycon"
-  },
-  "quality": "RARE",
-  "inventoryType": "NECK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STAMINA": 7,
-   "ATTACK_POWER": 20
-  },
-  "requiredLevel": 55,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132503.jpg"
  },
  "13213": {
   "id": 13213,
@@ -3095,6 +3073,37 @@
   "itemLevel": 63,
   "spellPowerUnknown": true
  },
+ "13361": {
+  "id": 13361,
+  "name": {
+   "en": "Skullforge Reaver",
+   "fr": "Déchireuse de Stratholme"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 7,
+  "subclassName": {
+   "en": "Sword",
+   "fr": "Epée"
+  },
+  "stats": {},
+  "requiredLevel": 58,
+  "weapon": {
+   "min": 72,
+   "max": 135,
+   "speed": 2.5,
+   "dps": 41.4
+  },
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135302.jpg",
+  "spells": [
+   {
+    "en": "Chance on hit: Drains target for 21 Shadow damage every 1 sec and transfers it to the caster. Lasts for 10 sec.",
+    "fr": "Chances quand vous touchez : Draine 21 points de vie sous la forme de dégâts d'Ombre toutes 1 sec. à la cible et les transfère au lanceur de sorts. Dure 10 sec."
+   }
+  ]
+ },
  "13368": {
   "id": 13368,
   "name": {
@@ -3146,6 +3155,35 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133721.jpg",
   "itemLevel": 60
+ },
+ "13375": {
+  "id": 13375,
+  "name": {
+   "en": "Crest of Retribution",
+   "fr": "Ecu de vindicte"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STRENGTH": 14,
+   "BLOCK_RATING": 6
+  },
+  "requiredLevel": 55,
+  "armor": 2057,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
+  "spells": [
+   {
+    "en": "Equip: Deals 6 to 39 Physical damage every time you block.",
+    "fr": "Equipé : Inflige 6 à 39 points de dégâts physiques chaque fois que vous bloquez."
+   }
+  ]
  },
  "13376": {
   "id": 13376,
@@ -8985,6 +9023,25 @@
   },
   "itemLevel": 63,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg"
+ },
+ "22204": {
+  "id": 22204,
+  "name": {
+   "en": "Wristguards of Renown",
+   "fr": "Wristguards of Renown"
+  },
+  "quality": "RARE",
+  "inventoryType": "WRIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg"
  },
  "22231": {
   "id": 22231,
