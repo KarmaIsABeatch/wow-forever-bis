@@ -106,11 +106,19 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 12940
+   "itemId": 12940,
+   "enchant": {
+    "en": "Sharpened +8",
+    "fr": "Arme aiguisée +8"
+   }
   },
   {
    "slot": "off_hand",
-   "itemId": 12939
+   "itemId": 12939,
+   "enchant": {
+    "en": "Sharpened +8",
+    "fr": "Arme aiguisée +8"
+   }
   },
   {
    "slot": "ranged",
@@ -629,6 +637,15 @@
    "isBis": false
   },
   {
+   "itemId": 280065,
+   "slot": "trinket",
+   "gain": 0.9,
+   "replaces": [
+    13965
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 15062,
    "slot": "legs",
    "gain": 0.8,
@@ -818,6 +835,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-01T09:59:58.176Z",
+ "updatedAt": "2027-01-01T13:11:41.428Z",
  "stale": false
 }

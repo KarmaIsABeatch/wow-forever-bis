@@ -1377,6 +1377,29 @@
   "itemLevel": 59,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132416.jpg"
  },
+ "11979": {
+  "id": 11979,
+  "name": {
+   "en": "Peridot Circle of the Defender",
+   "fr": "Cercle de péridot de défense"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 11,
+   "DEFENSE_SKILL_RATING": 4,
+   "SPELL_POWER": 6
+  },
+  "requiredLevel": 56,
+  "itemLevel": 61,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133356.jpg"
+ },
  "11991": {
   "id": 11991,
   "name": {
@@ -1420,50 +1443,6 @@
   "requiredLevel": 56,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg"
- },
- "12021": {
-  "id": 12021,
-  "name": {
-   "en": "Shieldplate Sabatons",
-   "fr": "Bottillons renforcés"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 12,
-   "STAMINA": 15,
-   "SPIRIT": 9
-  },
-  "armor": 390,
-  "itemLevel": 54,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg"
- },
- "12043": {
-  "id": 12043,
-  "name": {
-   "en": "Desert Choker of the Monkey",
-   "fr": "Collier du désert du singe"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "NECK",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "AGILITY": 7,
-   "STAMINA": 7
-  },
-  "requiredLevel": 42,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133295.jpg"
  },
  "12103": {
   "id": 12103,
@@ -2182,6 +2161,30 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
   "itemLevel": 63
  },
+ "13072": {
+  "id": 13072,
+  "name": {
+   "en": "Stonegrip Gauntlets",
+   "fr": "Gantelets poigne-de-pierre"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 9,
+   "STAMINA": 14,
+   "DEFENSE_SKILL_RATING": 10
+  },
+  "requiredLevel": 55,
+  "armor": 392,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132937.jpg"
+ },
  "13091": {
   "id": 13091,
   "name": {
@@ -2401,31 +2404,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
   "itemLevel": 60
  },
- "13168": {
-  "id": 13168,
-  "name": {
-   "en": "Plate of the Shaman King",
-   "fr": "Harnois du roi-chaman"
-  },
-  "quality": "RARE",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "INTELLECT": 14,
-   "STRENGTH": 12,
-   "STAMINA": 15,
-   "SPELL_POWER": 18
-  },
-  "requiredLevel": 55,
-  "armor": 627,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132748.jpg",
-  "itemLevel": 60
- },
  "13170": {
   "id": 13170,
   "name": {
@@ -2621,6 +2599,28 @@
   "armor": 155,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
   "itemLevel": 60
+ },
+ "13212": {
+  "id": 13212,
+  "name": {
+   "en": "Halycon's Spiked Collar",
+   "fr": "Collier clouté d'Halycon"
+  },
+  "quality": "RARE",
+  "inventoryType": "NECK",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "STAMINA": 7,
+   "ATTACK_POWER": 20
+  },
+  "requiredLevel": 55,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132503.jpg"
  },
  "13213": {
   "id": 13213,
@@ -5814,6 +5814,34 @@
     "fr": "Utiliser : Vous renvoie au sanctuaire de Dun Baldar. (1 s de recharge.)"
    }
   ]
+ },
+ "18048": {
+  "id": 18048,
+  "name": {
+   "en": "Mastersmith's Hammer",
+   "fr": "Marteau du maître-forgeron"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "itemLevel": 60,
+  "stats": {
+   "STAMINA": 10,
+   "HIT_RATING": 10
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg",
+  "requiredLevel": 55,
+  "weapon": {
+   "min": 44,
+   "max": 82,
+   "speed": 2.4,
+   "dps": 26.2
+  }
  },
  "18083": {
   "id": 18083,
@@ -13745,29 +13773,6 @@
    }
   ]
  },
- "250540": {
-  "id": 250540,
-  "name": {
-   "en": "Shining Mithril Breastplate",
-   "fr": "Cuirasse brillante en mithril"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "CHEST",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 14,
-   "SPELL_POWER": 14
-  },
-  "requiredLevel": 40,
-  "armor": 437,
-  "itemLevel": 45,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132736.jpg"
- },
  "250563": {
   "id": 250563,
   "name": {
@@ -15318,8 +15323,8 @@
   ],
   "spells": [
    {
-    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 99 to 121 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
-    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 99 à 121 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
+    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
    }
   ]
  },
@@ -28025,23 +28030,33 @@
   "id": 280065,
   "name": {
    "en": "Behemoth Bones",
-   "fr": "Behemoth Bones"
+   "fr": "Os de béhémoth"
   },
-  "quality": "EPIC",
+  "quality": "RARE",
   "inventoryType": "TRINKET",
   "itemClass": 4,
   "itemSubclass": 0,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Miscellaneous",
+   "fr": "Divers"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "ATTACK_POWER": 34
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133718.jpg",
+  "requiredLevel": 56,
+  "uniqueEquipped": true,
+  "itemLevel": 61,
   "sources": [
    {
     "type": "dungeon",
     "note": "Blackmaw Hold"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)",
+    "fr": "Utiliser : Briser cet os vous rend 480 à 530 points de vie et rend 480 à 530 points de vie à votre personnage allié le plus proche.  (5 min de recharge.)"
    }
   ]
  },

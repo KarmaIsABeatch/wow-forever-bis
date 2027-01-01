@@ -494,6 +494,15 @@
    "isBis": false
   },
   {
+   "itemId": 280065,
+   "slot": "trinket",
+   "gain": 2.1,
+   "replaces": [
+    260205
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278939,
    "slot": "trinket",
    "gain": 1.9,
@@ -791,15 +800,6 @@
    "isBis": false
   },
   {
-   "itemId": 13213,
-   "slot": "trinket",
-   "gain": 0.5,
-   "replaces": [
-    260205
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 12653,
    "slot": "ranged",
    "gain": 0.5,
@@ -899,6 +899,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-01T09:59:58.176Z",
+ "updatedAt": "2027-01-01T13:11:41.428Z",
  "stale": false
 }
