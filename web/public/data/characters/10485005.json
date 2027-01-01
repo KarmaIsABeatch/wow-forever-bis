@@ -27,9 +27,9 @@
  "caps": [
   {
    "group": "HIT",
-   "value": 12.3,
+   "value": 12.8,
    "cap": 8,
-   "gear": 9.3,
+   "gear": 9.8,
    "talent": 3,
    "talentSource": "talents"
   },
@@ -106,23 +106,15 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 12940,
-   "enchant": {
-    "en": "Sharpened +8",
-    "fr": "Arme aiguisée +8"
-   }
+   "itemId": 12940
   },
   {
    "slot": "off_hand",
-   "itemId": 12939,
-   "enchant": {
-    "en": "Sharpened +8",
-    "fr": "Arme aiguisée +8"
-   }
+   "itemId": 12939
   },
   {
    "slot": "ranged",
-   "itemId": 18680
+   "itemId": 280020
   }
  ],
  "bis": [
@@ -229,7 +221,7 @@
    "curated": true
   }
  ],
- "ilvl": 61.5,
+ "ilvl": 61.6,
  "wishlist": [
   {
    "itemId": 278218,
@@ -295,20 +287,20 @@
    "isBis": true
   },
   {
+   "itemId": 278260,
+   "slot": "ranged",
+   "gain": 0.4,
+   "replaces": [
+    280020
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 280878,
    "slot": "feet",
    "gain": 0.3,
    "replaces": [
     226831
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278260,
-   "slot": "ranged",
-   "gain": 0.2,
-   "replaces": [
-    18680
    ],
    "isBis": true
   },
@@ -423,7 +415,7 @@
   {
    "itemId": 278224,
    "slot": "weapons",
-   "gain": 7.4,
+   "gain": 7.3,
    "replaces": [
     12940
    ],
@@ -504,7 +496,7 @@
   {
    "itemId": 278271,
    "slot": "neck",
-   "gain": 1.8,
+   "gain": 1.7,
    "replaces": [
     22150
    ],
@@ -727,6 +719,15 @@
    "isBis": false
   },
   {
+   "itemId": 278666,
+   "slot": "ranged",
+   "gain": 0.5,
+   "replaces": [
+    280020
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278237,
    "slot": "head",
    "gain": 0.5,
@@ -790,15 +791,6 @@
    "isBis": false
   },
   {
-   "itemId": 278666,
-   "slot": "ranged",
-   "gain": 0.2,
-   "replaces": [
-    18680
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278300,
    "slot": "wrist",
    "gain": 0.2,
@@ -813,6 +805,42 @@
    "gain": 0.2,
    "replaces": [
     272395
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 19107,
+   "slot": "ranged",
+   "gain": 0.2,
+   "replaces": [
+    280020
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 18680,
+   "slot": "ranged",
+   "gain": 0.2,
+   "replaces": [
+    280020
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 12653,
+   "slot": "ranged",
+   "gain": 0.2,
+   "replaces": [
+    280020
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 278957,
+   "slot": "ranged",
+   "gain": 0.1,
+   "replaces": [
+    280020
    ],
    "isBis": false
   },
@@ -835,6 +863,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-01T13:11:41.428Z",
+ "updatedAt": "2027-01-01T15:58:44.667Z",
  "stale": false
 }

@@ -296,6 +296,29 @@
    }
   ]
  },
+ "4197": {
+  "id": 4197,
+  "name": {
+   "en": "Berylline Pads",
+   "fr": "Ailettes de Berylline"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 10,
+   "STAMINA": 5,
+   "SPELL_POWER": 7
+  },
+  "armor": 39,
+  "itemLevel": 36,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg"
+ },
  "4744": {
   "id": 4744,
   "name": {
@@ -765,6 +788,31 @@
    }
   ]
  },
+ "10751": {
+  "id": 10751,
+  "name": {
+   "en": "Gemburst Circlet",
+   "fr": "Diadème suprême"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 17,
+   "STAMINA": 9,
+   "SPELL_DAMAGE_DONE": 4,
+   "SPELL_HEALING_DONE": 13,
+   "SPIRIT": 18
+  },
+  "armor": 63,
+  "itemLevel": 54,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg"
+ },
  "10769": {
   "id": 10769,
   "name": {
@@ -835,6 +883,29 @@
   "armor": 271,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133127.jpg",
   "itemLevel": 56
+ },
+ "11118": {
+  "id": 11118,
+  "name": {
+   "en": "Archaedic Stone of the Tiger",
+   "fr": "Pierre archaïque du tigre"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "AGILITY": 8,
+   "STRENGTH": 8,
+   "EXTRA_ARMOR": 50
+  },
+  "requiredLevel": 42,
+  "uniqueEquipped": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135241.jpg"
  },
  "11122": {
   "id": 11122,
@@ -1444,6 +1515,27 @@
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg"
  },
+ "12065": {
+  "id": 12065,
+  "name": {
+   "en": "Ward of the Elements",
+   "fr": "Gardien des éléments"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "BONUS_STAT_SPELL_RESISTANCE_ALL_SCHOOLS": 7
+  },
+  "uniqueEquipped": true,
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133435.jpg"
+ },
  "12103": {
   "id": 12103,
   "name": {
@@ -1627,8 +1719,8 @@
   "itemLevel": 63,
   "spells": [
    {
-    "en": "Chance on hit: Delivers a fatal wound for 98 to 139 Physical damage. Deals 50% increased damage to targets below 25% health.",
-    "fr": "Chances quand vous touchez : Assène une blessure fatale qui inflige 98 à 139 points de dégâts physiques. Inflige 50 % de dégâts supplémentaires aux cibles ayant moins de 25 % de leurs points de vie."
+    "en": "Chance on hit: Delivers a fatal wound for 395 to 555 Physical damage. Deals 50% increased damage to targets below 25% health.",
+    "fr": "Chances quand vous touchez : Assène une blessure fatale qui inflige 395 à 555 points de dégâts physiques. Inflige 50 % de dégâts supplémentaires aux cibles ayant moins de 25 % de leurs points de vie."
    }
   ]
  },
@@ -2160,6 +2252,30 @@
   "armor": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
   "itemLevel": 63
+ },
+ "12968": {
+  "id": 12968,
+  "name": {
+   "en": "Frostweaver Cape",
+   "fr": "Cape de tisseur de givre"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 13,
+   "FROST_RESISTANCE": 10,
+   "SPELL_DAMAGE_FROST": 13
+  },
+  "requiredLevel": 58,
+  "armor": 45,
+  "itemLevel": 63,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg"
  },
  "13072": {
   "id": 13072,
@@ -5732,6 +5848,35 @@
   "itemLevel": 53,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg"
  },
+ "17745": {
+  "id": 17745,
+  "name": {
+   "en": "Noxious Shooter",
+   "fr": "Fusil nuisible"
+  },
+  "quality": "RARE",
+  "inventoryType": "RANGEDRIGHT",
+  "itemClass": 2,
+  "itemSubclass": 19,
+  "subclassName": {
+   "en": "Wand",
+   "fr": "Baguette"
+  },
+  "stats": {
+   "STAMINA": 5,
+   "SPELL_POWER": 5,
+   "NATURE_RESISTANCE": 5
+  },
+  "requiredLevel": 46,
+  "weapon": {
+   "min": 56,
+   "max": 104,
+   "speed": 1.6,
+   "dps": 50
+  },
+  "itemLevel": 51,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135466.jpg"
+ },
  "17774": {
   "id": 17774,
   "name": {
@@ -8317,36 +8462,6 @@
    }
   ]
  },
- "20036": {
-  "id": 20036,
-  "name": {
-   "en": "Fire Ruby",
-   "fr": "Rubis de feu"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "SPELL_DAMAGE_FIRE": 14
-  },
-  "classes": [
-   8
-  ],
-  "uniqueEquipped": true,
-  "itemLevel": 52,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134085.jpg",
-  "spells": [
-   {
-    "en": "Use: Refreshes the cooldown of Fire Ward and causes Fire damage absorbed by it to increase the damage of your next Fire Blast cast within 1 min by 50% of the damage absorbed. (5 Min Cooldown)",
-    "fr": "Utiliser : Met fin au temps de recharge de Gardien de feu, et augmente les dégâts infligés par votre prochain Trait de feu lancé dans les 1 min de 50 % des dégâts des sorts de feu qu’il a absorbés. (5 min de recharge.)"
-   }
-  ]
- },
  "20037": {
   "id": 20037,
   "name": {
@@ -8567,8 +8682,8 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135047.jpg",
   "spells": [
    {
-    "en": "Equip: When struck in combat, inflicts 0 Physical damage to the attacker.",
-    "fr": "Equipé : Un coup qui vous touche en combat inflige 0 points de dégâts physiques au personnage assaillant."
+    "en": "Equip: When struck in combat, inflicts 3 Physical damage to the attacker.",
+    "fr": "Equipé : Un coup qui vous touche en combat inflige 3 points de dégâts physiques au personnage assaillant."
    }
   ]
  },
@@ -9118,36 +9233,6 @@
   "armor": 112,
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
- },
- "22311": {
-  "id": 22311,
-  "name": {
-   "en": "Ironweave Boots",
-   "fr": "Bottes Tisse-fer"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "INTELLECT": 11,
-   "STAMINA": 17,
-   "HIT_RATING": 10,
-   "EXTRA_ARMOR": 90
-  },
-  "requiredLevel": 56,
-  "armor": 60,
-  "classes": [
-   5,
-   8,
-   9
-  ],
-  "itemLevel": 61,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132562.jpg"
  },
  "22315": {
   "id": 22315,
@@ -13941,6 +14026,55 @@
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135128.jpg"
  },
+ "252466": {
+  "id": 252466,
+  "name": {
+   "en": "Warden's Leather Shoes",
+   "fr": "Chaussures de garde en cuir"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 7,
+   "STRENGTH": 7,
+   "STAMINA": 11,
+   "EXTRA_ARMOR": 49
+  },
+  "requiredLevel": 40,
+  "armor": 92,
+  "itemLevel": 45,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132577.jpg"
+ },
+ "252475": {
+  "id": 252475,
+  "name": {
+   "en": "Warden's Leather Waistguard",
+   "fr": "Sangle de garde en cuir"
+  },
+  "quality": "RARE",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "STRENGTH": 12,
+   "STAMINA": 14,
+   "EXTRA_ARMOR": 102
+  },
+  "requiredLevel": 50,
+  "armor": 89,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg"
+ },
  "252483": {
   "id": 252483,
   "name": {
@@ -14046,6 +14180,31 @@
   "armor": 92,
   "itemLevel": 45,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+ },
+ "252549": {
+  "id": 252549,
+  "name": {
+   "en": "Warden's Leather Gauntlets",
+   "fr": "Gantelets de garde en cuir"
+  },
+  "quality": "RARE",
+  "inventoryType": "HAND",
+  "itemClass": 4,
+  "itemSubclass": 2,
+  "subclassName": {
+   "en": "Leather",
+   "fr": "Cuir"
+  },
+  "stats": {
+   "AGILITY": 9,
+   "STRENGTH": 9,
+   "STAMINA": 14,
+   "EXTRA_ARMOR": 62
+  },
+  "requiredLevel": 50,
+  "armor": 99,
+  "itemLevel": 55,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg"
  },
  "252561": {
   "id": 252561,
@@ -15323,8 +15482,8 @@
   ],
   "spells": [
    {
-    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
-    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 99 to 121 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
+    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 99 à 121 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
    }
   ]
  },
@@ -17219,6 +17378,58 @@
     "fr": "Equipé : Les attaques en mêlée ont 15 % de chances de conférer un état d’Idées claires, réduisant le coût en mana de votre prochain sort de dégâts de 100 %."
    }
   ]
+ },
+ "276732": {
+  "id": 276732,
+  "name": {
+   "en": "Alcaz Willcrusher",
+   "fr": "Alcaz Brisespoir"
+  },
+  "quality": "RARE",
+  "inventoryType": "TWOHWEAPON",
+  "itemClass": 2,
+  "itemSubclass": 5,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "STRENGTH": 20,
+   "DODGE_RATING": 12,
+   "CRIT_RATING": 14
+  },
+  "requiredLevel": 47,
+  "weapon": {
+   "min": 115,
+   "max": 173,
+   "speed": 3.2,
+   "dps": 45
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133479.jpg"
+ },
+ "276737": {
+  "id": 276737,
+  "name": {
+   "en": "Cloak of the Tidemistress",
+   "fr": "Cape de la maîtresse des marées"
+  },
+  "quality": "RARE",
+  "inventoryType": "CLOAK",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "STAMINA": 13,
+   "HIT_RATING": 5,
+   "EXTRA_ARMOR": 60
+  },
+  "requiredLevel": 47,
+  "armor": 37,
+  "itemLevel": 52,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg"
  },
  "276740": {
   "id": 276740,
@@ -28047,16 +28258,16 @@
   "requiredLevel": 56,
   "uniqueEquipped": true,
   "itemLevel": 61,
-  "sources": [
-   {
-    "type": "dungeon",
-    "note": "Blackmaw Hold"
-   }
-  ],
   "spells": [
    {
     "en": "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)",
     "fr": "Utiliser : Briser cet os vous rend 480 à 530 points de vie et rend 480 à 530 points de vie à votre personnage allié le plus proche.  (5 min de recharge.)"
+   }
+  ],
+  "sources": [
+   {
+    "type": "dungeon",
+    "note": "Blackmaw Hold"
    }
   ]
  },

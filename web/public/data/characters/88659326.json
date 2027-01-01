@@ -42,9 +42,9 @@
   },
   {
    "group": "EXPERTISE",
-   "value": 0,
+   "value": 1.1,
    "cap": 6.5,
-   "gear": 0,
+   "gear": 1.1,
    "talent": 0
   }
  ],
@@ -109,7 +109,7 @@
   },
   {
    "slot": "trinket_1",
-   "itemId": 280065
+   "itemId": 272437
   },
   {
    "slot": "trinket_2",
@@ -218,7 +218,7 @@
   {
    "slot": "trinket_1",
    "itemId": 280065,
-   "worn": true,
+   "worn": false,
    "curated": true
   },
   {
@@ -234,7 +234,7 @@
    "curated": true
   }
  ],
- "ilvl": 62.1,
+ "ilvl": 62.3,
  "wishlist": [
   {
    "itemId": 272105,
@@ -242,6 +242,15 @@
    "gain": 1.2,
    "replaces": [
     226790
+   ],
+   "isBis": true
+  },
+  {
+   "itemId": 280065,
+   "slot": "trinket",
+   "gain": 1.1,
+   "replaces": [
+    272437
    ],
    "isBis": true
   },
@@ -408,6 +417,15 @@
    "isBis": false
   },
   {
+   "itemId": 278939,
+   "slot": "trinket",
+   "gain": 0.9,
+   "replaces": [
+    272437
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278311,
    "slot": "finger",
    "gain": 0.9,
@@ -426,6 +444,15 @@
    "isBis": false
   },
   {
+   "itemId": 278503,
+   "slot": "feet",
+   "gain": 0.6,
+   "replaces": [
+    226794
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278390,
    "slot": "hands",
    "gain": 0.6,
@@ -435,11 +462,11 @@
    "isBis": false
   },
   {
-   "itemId": 278503,
-   "slot": "feet",
-   "gain": 0.5,
+   "itemId": 270275,
+   "slot": "trinket",
+   "gain": 0.6,
    "replaces": [
-    226794
+    272437
    ],
    "isBis": false
   },
@@ -498,11 +525,29 @@
    "isBis": false
   },
   {
+   "itemId": 278304,
+   "slot": "trinket",
+   "gain": 0.2,
+   "replaces": [
+    272437
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 12553,
    "slot": "feet",
    "gain": 0.2,
    "replaces": [
     226794
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 276337,
+   "slot": "trinket",
+   "gain": 0.2,
+   "replaces": [
+    272437
    ],
    "isBis": false
   },
@@ -523,8 +568,17 @@
     19491
    ],
    "isBis": false
+  },
+  {
+   "itemId": 13968,
+   "slot": "trinket",
+   "gain": 0.1,
+   "replaces": [
+    272437
+   ],
+   "isBis": false
   }
  ],
- "updatedAt": "2027-01-01T13:11:41.428Z",
+ "updatedAt": "2027-01-01T15:58:44.667Z",
  "stale": false
 }
