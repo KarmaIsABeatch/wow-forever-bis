@@ -108,6 +108,39 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg"
  },
+ "1168": {
+  "id": 1168,
+  "name": {
+   "en": "Skullflame Shield",
+   "fr": "Bouclier flamboyant"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "FIRE_RESISTANCE": 10,
+   "SHADOW_RESISTANCE": 10
+  },
+  "requiredLevel": 54,
+  "armor": 2256,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134947.jpg",
+  "itemLevel": 59,
+  "spells": [
+   {
+    "en": "Equip: When struck in melee combat, has a 3% chance of stealing 270 life from target enemy.",
+    "fr": "Equipé : Lorsqu’un coup vous touche en combat en mêlée, vous avez 3 % de chances de voler 270 points de vie à la cible adverse."
+   },
+   {
+    "en": "Equip: When struck in combat has a 2% chance of dealing 90 to 140 Fire damage to all targets around you.",
+    "fr": "Equipé : Lorsqu’un coup vous touche en combat, vous avez 2 % de chances d’infliger 90 à 140 points de dégâts de feu à toutes les cibles qui vous entourent."
+   }
+  ]
+ },
  "1443": {
   "id": 1443,
   "name": {
@@ -457,6 +490,28 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133489.jpg"
  },
+ "9470": {
+  "id": 9470,
+  "name": {
+   "en": "Bad Mojo Mask",
+   "fr": "Masque du grand mojo"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 21,
+   "SPELL_DAMAGE_SHADOW": 20
+  },
+  "requiredLevel": 44,
+  "armor": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132482.jpg"
+ },
  "9533": {
   "id": 9533,
   "name": {
@@ -612,6 +667,25 @@
   "requiredLevel": 56,
   "armor": 54
  },
+ "10144": {
+  "id": 10144,
+  "name": {
+   "en": "High Councillor's Sash",
+   "fr": "High Councillor's Sash"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "WAIST",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg"
+ },
  "10146": {
   "id": 10146,
   "name": {
@@ -654,6 +728,25 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
+ },
+ "10210": {
+  "id": 10210,
+  "name": {
+   "en": "Elegant Mantle",
+   "fr": "Elegant Mantle"
+  },
+  "quality": "UNCOMMON",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 60,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135041.jpg"
  },
  "10213": {
   "id": 10213,
@@ -1151,34 +1244,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
   "itemLevel": 58
  },
- "11810": {
-  "id": 11810,
-  "name": {
-   "en": "Force of Will",
-   "fr": "Force de volonté"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "DEFENSE_SKILL_RATING": 4
-  },
-  "requiredLevel": 55,
-  "uniqueEquipped": true,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133276.jpg",
-  "spells": [
-   {
-    "en": "Equip: When struck in combat has a chance to reduce all damage taken by 51 for 10 sec.",
-    "fr": "Equipé : Lorsque vous êtes touchée en combat, vous avez une chance de réduire les dégâts subis de 51 pendant 10 sec."
-   }
-  ]
- },
  "11815": {
   "id": 11815,
   "name": {
@@ -1417,6 +1482,30 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
   "itemLevel": 60
+ },
+ "11929": {
+  "id": 11929,
+  "name": {
+   "en": "Haunting Specter Leggings",
+   "fr": "Jambières du spectre frappeur"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 12,
+   "SPIRIT": 26,
+   "SPELL_DAMAGE_SHADOW": 11
+  },
+  "requiredLevel": 52,
+  "armor": 71,
+  "itemLevel": 57,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
  },
  "11931": {
   "id": 11931,
@@ -2134,25 +2223,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135353.jpg",
   "itemLevel": 63
  },
- "12945": {
-  "id": 12945,
-  "name": {
-   "en": "Legplates of the Chromatic Defier",
-   "fr": "Legplates of the Chromatic Defier"
-  },
-  "quality": "EPIC",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 62,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg"
- },
  "12960": {
   "id": 12960,
   "name": {
@@ -2843,20 +2913,32 @@
   "id": 13285,
   "name": {
    "en": "The Blackrock Slicer",
-   "fr": "The Blackrock Slicer"
+   "fr": "Tranchoir rochenoire"
   },
   "quality": "RARE",
-  "inventoryType": "WEAPON",
+  "inventoryType": "TWOHWEAPON",
   "itemClass": 2,
-  "itemSubclass": 0,
+  "itemSubclass": 1,
   "subclassName": {
-   "en": "",
-   "fr": ""
+   "en": "Axe",
+   "fr": "Hache"
   },
   "itemLevel": 58,
   "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135581.jpg"
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135581.jpg",
+  "requiredLevel": 53,
+  "weapon": {
+   "min": 159,
+   "max": 239,
+   "speed": 4,
+   "dps": 49.8
+  },
+  "spells": [
+   {
+    "en": "Chance on hit: Wounds the target for 50 to 150 damage and deals an additional 13 damage every 1 sec for 10 sec.",
+    "fr": "Chances quand vous touchez : Blesse la cible et lui inflige 50 à 150 points de dégâts, plus 13 points de dégâts supplémentaires toutes les 1 sec. pendant 10 sec."
+   }
+  ]
  },
  "13314": {
   "id": 13314,
@@ -3013,6 +3095,33 @@
   "itemLevel": 63,
   "spellPowerUnknown": true
  },
+ "13368": {
+  "id": 13368,
+  "name": {
+   "en": "Bonescraper",
+   "fr": "Lacéreuse"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dague"
+  },
+  "stats": {
+   "ATTACK_POWER": 30
+  },
+  "requiredLevel": 57,
+  "weapon": {
+   "min": 40,
+   "max": 74,
+   "speed": 1.4,
+   "dps": 40.7
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
+  "itemLevel": 62
+ },
  "13373": {
   "id": 13373,
   "name": {
@@ -3086,34 +3195,6 @@
   "armor": 165,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132679.jpg",
   "itemLevel": 58
- },
- "13380": {
-  "id": 13380,
-  "name": {
-   "en": "Willey's Portable Howitzer",
-   "fr": "Obusier portatif de Willey"
-  },
-  "quality": "RARE",
-  "inventoryType": "RANGEDRIGHT",
-  "itemClass": 2,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Gun",
-   "fr": "Arme à feu"
-  },
-  "stats": {
-   "STAMINA": 9,
-   "ATTACK_POWER": 10
-  },
-  "requiredLevel": 56,
-  "weapon": {
-   "min": 63,
-   "max": 118,
-   "speed": 2.9,
-   "dps": 31.2
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg",
-  "itemLevel": 61
  },
  "13382": {
   "id": 13382,
@@ -6544,6 +6625,32 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg"
  },
+ "18395": {
+  "id": 18395,
+  "name": {
+   "en": "Emerald Flame Ring",
+   "fr": "Anneau de flamme émeraude"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "itemLevel": 62,
+  "stats": {
+   "INTELLECT": 12,
+   "STAMINA": 7,
+   "SPELL_DAMAGE_DONE": 5,
+   "SPELL_HEALING_DONE": 15,
+   "SPIRIT": 8
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg",
+  "requiredLevel": 57,
+  "uniqueEquipped": true
+ },
  "18403": {
   "id": 18403,
   "name": {
@@ -7085,29 +7192,6 @@
   "armor": 48,
   "itemLevel": 62,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133753.jpg"
- },
- "18522": {
-  "id": 18522,
-  "name": {
-   "en": "Band of the Ogre King",
-   "fr": "Anneau du roi ogre"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "STRENGTH": 14,
-   "STAMINA": 13
-  },
-  "requiredLevel": 58,
-  "uniqueEquipped": true,
-  "itemLevel": 63,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133374.jpg"
  },
  "18527": {
   "id": 18527,
@@ -9314,25 +9398,6 @@
     "fr": "Equipé : Les attaques en mêlée et à distance ont une chance d’infliger 112 à 168 points de dégâts de feu. Inflige 3 fois plus de dégâts aux cibles orques."
    }
   ]
- },
- "22326": {
-  "id": 22326,
-  "name": {
-   "en": "Amalgam's Band",
-   "fr": "Amalgam's Band"
-  },
-  "quality": "RARE",
-  "inventoryType": "FINGER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 63,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133361.jpg"
  },
  "22327": {
   "id": 22327,
@@ -14612,28 +14677,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
   "itemLevel": 44
  },
- "270099": {
-  "id": 270099,
-  "name": {
-   "en": "Magister Cowl",
-   "fr": "Capuche de magistère"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "MANA_REGENERATION": 8,
-   "SPELL_POWER": 18
-  },
-  "armor": 57,
-  "itemLevel": 49,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg"
- },
  "270112": {
   "id": 270112,
   "name": {
@@ -15628,25 +15671,6 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132602.jpg"
  },
- "272549": {
-  "id": 272549,
-  "name": {
-   "en": "Premier Felweave Shoulders",
-   "fr": "Premier Felweave Shoulders"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHOULDER",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "",
-   "fr": ""
-  },
-  "itemLevel": 60,
-  "stats": {},
-  "statsUnknown": true,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg"
- },
  "272555": {
   "id": 272555,
   "name": {
@@ -15854,6 +15878,33 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
+ },
+ "272738": {
+  "id": 272738,
+  "name": {
+   "en": "Premier Plate Helm",
+   "fr": "Heaume de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 16,
+   "STAMINA": 25,
+   "CRIT_RATING": 7
+  },
+  "requiredLevel": 55,
+  "armor": 509,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
  },
  "272739": {
   "id": 272739,
@@ -16303,6 +16354,34 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg"
  },
+ "273447": {
+  "id": 273447,
+  "name": {
+   "en": "Premier Mooncloth Leggings",
+   "fr": "Jambières de qualité en étoffe lunaire"
+  },
+  "quality": "RARE",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 1,
+  "subclassName": {
+   "en": "Cloth",
+   "fr": "Tissu"
+  },
+  "stats": {
+   "INTELLECT": 14,
+   "STAMINA": 25,
+   "SPELL_DAMAGE_DONE": 8,
+   "SPELL_HEALING_DONE": 24
+  },
+  "requiredLevel": 55,
+  "armor": 75,
+  "classes": [
+   5
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
+ },
  "273800": {
   "id": 273800,
   "name": {
@@ -16639,6 +16718,34 @@
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg"
  },
+ "274641": {
+  "id": 274641,
+  "name": {
+   "en": "Theka's Last Breath",
+   "fr": "Dernier souffle de Theka"
+  },
+  "quality": "RARE",
+  "inventoryType": "TRINKET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "Miscellaneous",
+   "fr": "Divers"
+  },
+  "stats": {
+   "MANA_REGENERATION": 6
+  },
+  "requiredLevel": 42,
+  "uniqueEquipped": true,
+  "itemLevel": 47,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134457.jpg",
+  "spells": [
+   {
+    "en": "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)",
+    "fr": "Utiliser : Transforme tous les personnages adverses à moins de 10 m en scarabées, ce qui réduit leur vitesse de déplacement de 45 % pendant 10 sec. Les cibles qiraji et silithides sont étourdies pendant 5 sec. (7 min de recharge.)"
+   }
+  ]
+ },
  "274643": {
   "id": 274643,
   "name": {
@@ -16666,6 +16773,40 @@
   },
   "itemLevel": 48,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg"
+ },
+ "274647": {
+  "id": 274647,
+  "name": {
+   "en": "Farraki Kris",
+   "fr": "Kriss farraki"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 15,
+  "subclassName": {
+   "en": "Dagger",
+   "fr": "Dague"
+  },
+  "stats": {
+   "SPELL_PENETRATION": 2
+  },
+  "requiredLevel": 42,
+  "weapon": {
+   "min": 23,
+   "max": 44,
+   "speed": 1.6,
+   "dps": 20.9
+  },
+  "itemLevel": 47,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135651.jpg",
+  "spellPowerUnknown": true,
+  "spells": [
+   {
+    "en": "Equip: Chance on harmful spell cast to afflict the target with a draining ritual, leeching 20 health every 2 sec for 6 sec.",
+    "fr": "Equipé : Un sort néfaste lancé confère une chance d’infliger un rituel de drain à la cible, ponctionnant 20 points de vie toutes les 2 s pendant 6 sec."
+   }
+  ]
  },
  "275630": {
   "id": 275630,
@@ -16930,6 +17071,25 @@
   "requiredLevel": 60,
   "limitCategory": "Unique-Equipped: Watcher's Ring (1)"
  },
+ "275973": {
+  "id": 275973,
+  "name": {
+   "en": "Tracker's Signet of Brilliance",
+   "fr": "Tracker's Signet of Brilliance"
+  },
+  "quality": "RARE",
+  "inventoryType": "FINGER",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 68,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg"
+ },
  "275974": {
   "id": 275974,
   "name": {
@@ -17151,28 +17311,6 @@
   "uniqueEquipped": true,
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg"
- },
- "276336": {
-  "id": 276336,
-  "name": {
-   "en": "Yashiro's Spirit Bead",
-   "fr": "Perles d’esprit de Yashiro"
-  },
-  "quality": "UNCOMMON",
-  "inventoryType": "HOLDABLE",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "SPELL_DAMAGE_DONE": 5,
-   "SPELL_HEALING_DONE": 15,
-   "SPIRIT": 12
-  },
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134337.jpg"
  },
  "276337": {
   "id": 276337,
@@ -24737,6 +24875,25 @@
    }
   ]
  },
+ "278678": {
+  "id": 278678,
+  "name": {
+   "en": "Drazhuul, Harvester of Empires",
+   "fr": "Drazhuul, Harvester of Empires"
+  },
+  "quality": "EPIC",
+  "inventoryType": "WEAPON",
+  "itemClass": 2,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 70,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135126.jpg"
+ },
  "278685": {
   "id": 278685,
   "name": {
@@ -28801,7 +28958,7 @@
   "id": 280875,
   "name": {
    "en": "Grimstitch Gloves",
-   "fr": "Grimstitch Gloves"
+   "fr": "Gants sombrepoint"
   },
   "quality": "EPIC",
   "inventoryType": "HAND",
@@ -28809,12 +28966,22 @@
   "itemSubclass": 2,
   "subclassName": {
    "en": "Leather",
-   "fr": "Leather"
+   "fr": "Cuir"
   },
-  "stats": {},
-  "statsUnknown": true,
+  "stats": {
+   "AGILITY": 16,
+   "STRENGTH": 14,
+   "STAMINA": 17,
+   "CRIT_RATING": 14,
+   "NATURE_RESISTANCE": 8
+  },
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583590.jpg",
   "itemLevel": 70,
+  "requiredLevel": 60,
+  "armor": 131,
+  "classes": [
+   4
+  ],
   "sources": [
    {
     "type": "raid",
@@ -32151,6 +32318,28 @@
    }
   ]
  },
+ "281637": {
+  "id": 281637,
+  "name": {
+   "en": "Antique Bulwark",
+   "fr": "Rempart antique"
+  },
+  "quality": "RARE",
+  "inventoryType": "SHIELD",
+  "itemClass": 4,
+  "itemSubclass": 6,
+  "subclassName": {
+   "en": "Shield",
+   "fr": "Bouclier"
+  },
+  "stats": {
+   "STAMINA": 13,
+   "DEFENSE_SKILL_RATING": 8
+  },
+  "armor": 1994,
+  "itemLevel": 58,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
+ },
  "286428": {
   "id": 286428,
   "name": {
@@ -32224,6 +32413,25 @@
   "armor": 124,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg",
   "itemLevel": 53
+ },
+ "287033": {
+  "id": 287033,
+  "name": {
+   "en": "Furbolg Berserker's Boots",
+   "fr": "Furbolg Berserker's Boots"
+  },
+  "quality": "RARE",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 0,
+  "subclassName": {
+   "en": "",
+   "fr": ""
+  },
+  "itemLevel": 58,
+  "stats": {},
+  "statsUnknown": true,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132551.jpg"
  },
  "287034": {
   "id": 287034,

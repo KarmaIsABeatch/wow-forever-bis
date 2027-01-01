@@ -287,6 +287,15 @@
    "isBis": true
   },
   {
+   "itemId": 280875,
+   "slot": "hands",
+   "gain": 1.1,
+   "replaces": [
+    15063
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 18204,
    "slot": "back",
    "gain": 0.8,
@@ -355,15 +364,6 @@
    "gain": null,
    "replaces": [
     15062
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 280875,
-   "slot": "hands",
-   "gain": null,
-   "replaces": [
-    15063
    ],
    "isBis": true
   },
@@ -746,6 +746,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-01T15:58:44.667Z",
+ "updatedAt": "2027-01-01T19:01:47.447Z",
  "stale": false
 }
