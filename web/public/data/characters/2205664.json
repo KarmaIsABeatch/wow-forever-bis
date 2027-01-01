@@ -35,9 +35,9 @@
   },
   {
    "group": "EXPERTISE",
-   "value": 1,
+   "value": 1.8,
    "cap": 6.5,
-   "gear": 1,
+   "gear": 1.8,
    "talent": 0
   }
  ],
@@ -46,7 +46,7 @@
  "gear": [
   {
    "slot": "head",
-   "itemId": 227021
+   "itemId": 280957
   },
   {
    "slot": "neck",
@@ -235,12 +235,12 @@
    "curated": true
   }
  ],
- "ilvl": 62.7,
+ "ilvl": 63.3,
  "wishlist": [
   {
    "itemId": 278217,
    "slot": "weapons",
-   "gain": 8.6,
+   "gain": 8.5,
    "replaces": [
     19323
    ],
@@ -305,7 +305,7 @@
    "slot": "head",
    "gain": null,
    "replaces": [
-    227021
+    280957
    ],
    "isBis": true
   },
@@ -472,15 +472,6 @@
    "isBis": false
   },
   {
-   "itemId": 278302,
-   "slot": "head",
-   "gain": 1.1,
-   "replaces": [
-    227021
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 13213,
    "slot": "trinket",
    "gain": 1.1,
@@ -607,29 +598,20 @@
    "isBis": false
   },
   {
+   "itemId": 278302,
+   "slot": "head",
+   "gain": 0.6,
+   "replaces": [
+    280957
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278918,
    "slot": "hands",
    "gain": 0.6,
    "replaces": [
     227022
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 252605,
-   "slot": "head",
-   "gain": 0.6,
-   "replaces": [
-    227021
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 280957,
-   "slot": "head",
-   "gain": 0.5,
-   "replaces": [
-    227021
    ],
    "isBis": false
   },
@@ -742,6 +724,15 @@
    "isBis": false
   },
   {
+   "itemId": 252605,
+   "slot": "head",
+   "gain": 0.1,
+   "replaces": [
+    280957
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 11815,
    "slot": "trinket",
    "gain": 0.1,
@@ -760,6 +751,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2026-12-31T21:51:07.285Z",
+ "updatedAt": "2027-01-01T01:26:01.298Z",
  "stale": false
 }
