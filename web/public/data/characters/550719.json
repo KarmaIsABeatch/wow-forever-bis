@@ -134,7 +134,11 @@
   },
   {
    "slot": "off_hand",
-   "itemId": 278658
+   "itemId": 278658,
+   "enchant": {
+    "en": "Enchanted: Stamina +9",
+    "fr": "Enchanté : Endurance +9"
+   }
   },
   {
    "slot": "ranged",
@@ -743,6 +747,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-02T09:52:38.043Z",
+ "updatedAt": "2027-01-02T13:02:15.421Z",
  "stale": false
 }

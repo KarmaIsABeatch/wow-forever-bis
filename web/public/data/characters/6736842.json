@@ -414,6 +414,15 @@
    "isBis": false
   },
   {
+   "itemId": 272788,
+   "slot": "legs",
+   "gain": 3,
+   "replaces": [
+    13498
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278297,
    "slot": "shoulder",
    "gain": 2.4,
@@ -536,6 +545,15 @@
    "gain": 1.3,
    "replaces": [
     272409
+   ],
+   "isBis": false
+  },
+  {
+   "itemId": 272789,
+   "slot": "shoulder",
+   "gain": 1.3,
+   "replaces": [
+    226867
    ],
    "isBis": false
   },
@@ -774,6 +792,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-02T09:52:38.043Z",
+ "updatedAt": "2027-01-02T13:02:15.421Z",
  "stale": false
 }

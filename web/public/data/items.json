@@ -329,6 +329,26 @@
    }
   ]
  },
+ "2967": {
+  "id": 2967,
+  "name": {
+   "en": "Warrior's Boots",
+   "fr": "Bottes de guerrier"
+  },
+  "quality": "COMMON",
+  "inventoryType": "FEET",
+  "itemClass": 4,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Mail",
+   "fr": "Mailles"
+  },
+  "stats": {},
+  "requiredLevel": 5,
+  "armor": 70,
+  "itemLevel": 10,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132589.jpg"
+ },
  "4197": {
   "id": 4197,
   "name": {
@@ -1220,30 +1240,6 @@
   "requiredLevel": 52,
   "armor": 61
  },
- "11802": {
-  "id": 11802,
-  "name": {
-   "en": "Lavacrest Leggings",
-   "fr": "Jambières de force volcanique"
-  },
-  "quality": "RARE",
-  "inventoryType": "LEGS",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 27,
-   "STAMINA": 12,
-   "SPIRIT": 5
-  },
-  "requiredLevel": 53,
-  "armor": 531,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
-  "itemLevel": 58
- },
  "11815": {
   "id": 11815,
   "name": {
@@ -1506,36 +1502,6 @@
   "armor": 71,
   "itemLevel": 57,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
- },
- "11931": {
-  "id": 11931,
-  "name": {
-   "en": "Dreadforge Retaliator",
-   "fr": "Vengeresse d'effroi"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Axe",
-   "fr": "Hache"
-  },
-  "stats": {
-   "STAMINA": 8,
-   "PARRY_RATING": 15,
-   "CRIT_RATING": 14,
-   "ATTACK_POWER": 42
-  },
-  "requiredLevel": 54,
-  "weapon": {
-   "min": 149,
-   "max": 225,
-   "speed": 3.7,
-   "dps": 50.5
-  },
-  "itemLevel": 59,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132416.jpg"
  },
  "11979": {
   "id": 11979,
@@ -3173,34 +3139,6 @@
   "armor": 165,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132679.jpg",
   "itemLevel": 58
- },
- "13380": {
-  "id": 13380,
-  "name": {
-   "en": "Willey's Portable Howitzer",
-   "fr": "Obusier portatif de Willey"
-  },
-  "quality": "RARE",
-  "inventoryType": "RANGEDRIGHT",
-  "itemClass": 2,
-  "itemSubclass": 3,
-  "subclassName": {
-   "en": "Gun",
-   "fr": "Arme à feu"
-  },
-  "stats": {
-   "STAMINA": 9,
-   "ATTACK_POWER": 10
-  },
-  "requiredLevel": 56,
-  "weapon": {
-   "min": 63,
-   "max": 118,
-   "speed": 2.9,
-   "dps": 31.2
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg",
-  "itemLevel": 61
  },
  "13382": {
   "id": 13382,
@@ -6339,6 +6277,40 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133290.jpg"
  },
+ "18321": {
+  "id": 18321,
+  "name": {
+   "en": "Energetic Rod",
+   "fr": "Bâtonnet énergétique"
+  },
+  "quality": "RARE",
+  "inventoryType": "WEAPONMAINHAND",
+  "itemClass": 2,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Mace",
+   "fr": "Masse"
+  },
+  "stats": {
+   "INTELLECT": 5
+  },
+  "requiredLevel": 54,
+  "weapon": {
+   "min": 41,
+   "max": 78,
+   "speed": 2.3,
+   "dps": 25.9
+  },
+  "itemLevel": 59,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg",
+  "spellPowerUnknown": true,
+  "spells": [
+   {
+    "en": "Equip: Chance on landing a damaging spell to restore 48 mana to you.",
+    "fr": "Equipé : Un sort de dégâts réussi confère une chance de récupérer 48 points de mana."
+   }
+  ]
+ },
  "18323": {
   "id": 18323,
   "name": {
@@ -7670,31 +7642,6 @@
   "requiredLevel": 55,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
   "itemLevel": 60
- },
- "18734": {
-  "id": 18734,
-  "name": {
-   "en": "Pale Moon Cloak",
-   "fr": "Cape de la lune blafarde"
-  },
-  "quality": "RARE",
-  "inventoryType": "CLOAK",
-  "itemClass": 4,
-  "itemSubclass": 1,
-  "subclassName": {
-   "en": "Cloth",
-   "fr": "Tissu"
-  },
-  "stats": {
-   "STRENGTH": 9,
-   "STAMINA": 12,
-   "HIT_RATING": 3,
-   "SHADOW_RESISTANCE": 10
-  },
-  "requiredLevel": 57,
-  "armor": 44,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
-  "itemLevel": 62
  },
  "18735": {
   "id": 18735,
@@ -15830,6 +15777,33 @@
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
  },
+ "272738": {
+  "id": 272738,
+  "name": {
+   "en": "Premier Plate Helm",
+   "fr": "Heaume de qualité en plaques"
+  },
+  "quality": "RARE",
+  "inventoryType": "HEAD",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 16,
+   "STAMINA": 25,
+   "CRIT_RATING": 7
+  },
+  "requiredLevel": 55,
+  "armor": 509,
+  "classes": [
+   1
+  ],
+  "itemLevel": 60,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
+ },
  "272739": {
   "id": 272739,
   "name": {
@@ -16027,6 +16001,60 @@
   ],
   "itemLevel": 68,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135041.jpg"
+ },
+ "272788": {
+  "id": 272788,
+  "name": {
+   "en": "Premier Marshal's Plate Legguards",
+   "fr": "Jambières de qualité de maréchal en plaques"
+  },
+  "quality": "EPIC",
+  "inventoryType": "LEGS",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "AGILITY": 14,
+   "STRENGTH": 22,
+   "STAMINA": 35
+  },
+  "requiredLevel": 60,
+  "armor": 693,
+  "classes": [
+   1
+  ],
+  "itemLevel": 70,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
+ },
+ "272789": {
+  "id": 272789,
+  "name": {
+   "en": "Premier Marshal's Plate Shoulderguards",
+   "fr": "Garde-épaules de qualité de maréchal en plaques"
+  },
+  "quality": "EPIC",
+  "inventoryType": "SHOULDER",
+  "itemClass": 4,
+  "itemSubclass": 4,
+  "subclassName": {
+   "en": "Plate",
+   "fr": "Plaques"
+  },
+  "stats": {
+   "STRENGTH": 14,
+   "STAMINA": 27,
+   "CRIT_RATING": 14
+  },
+  "requiredLevel": 60,
+  "armor": 578,
+  "classes": [
+   1
+  ],
+  "itemLevel": 68,
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg"
  },
  "272790": {
   "id": 272790,
@@ -17261,35 +17289,6 @@
   "uniqueEquipped": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
   "itemLevel": 59
- },
- "276403": {
-  "id": 276403,
-  "name": {
-   "en": "Scarlet Bonebreaker",
-   "fr": "Brise-os écarlate"
-  },
-  "quality": "RARE",
-  "inventoryType": "TWOHWEAPON",
-  "itemClass": 2,
-  "itemSubclass": 5,
-  "subclassName": {
-   "en": "Mace",
-   "fr": "Masse"
-  },
-  "stats": {
-   "STAMINA": 23,
-   "ATTACK_POWER": 22,
-   "SPIRIT": 15,
-   "BONUS_STAT_ATTACK_POWER_VS_UNDEAD": 21
-  },
-  "requiredLevel": 55,
-  "weapon": {
-   "min": 148,
-   "max": 222,
-   "speed": 3.6,
-   "dps": 51.4
-  },
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg"
  },
  "276404": {
   "id": 276404,

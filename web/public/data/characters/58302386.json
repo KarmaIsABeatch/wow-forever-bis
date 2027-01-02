@@ -455,6 +455,15 @@
    "isBis": false
   },
   {
+   "itemId": 272789,
+   "slot": "shoulder",
+   "gain": 2.3,
+   "replaces": [
+    13166
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 278239,
    "slot": "hands",
    "gain": 2.2,
@@ -671,15 +680,6 @@
    "isBis": false
   },
   {
-   "itemId": 20517,
-   "slot": "shoulder",
-   "gain": 0.2,
-   "replaces": [
-    13166
-   ],
-   "isBis": false
-  },
-  {
    "itemId": 278271,
    "slot": "neck",
    "gain": 0.1,
@@ -698,6 +698,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-02T09:52:38.043Z",
+ "updatedAt": "2027-01-02T13:02:15.421Z",
  "stale": false
 }
