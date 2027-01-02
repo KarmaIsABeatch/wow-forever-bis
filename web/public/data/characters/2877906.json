@@ -6,25 +6,25 @@
  "level": 60,
  "rank": 3,
  "classId": 3,
- "specKey": "hunter-survival",
+ "specKey": "hunter-beast-mastery",
  "specSource": "talents",
  "talentPoints": [
+  {
+   "name": {
+    "en": "Beast Mastery",
+    "fr": "Maîtrise des bêtes"
+   },
+   "points": 31
+  },
   {
    "name": {
     "en": "Marksmanship",
     "fr": "Précision"
    },
    "points": 20
-  },
-  {
-   "name": {
-    "en": "Survival",
-    "fr": "Survie"
-   },
-   "points": 31
   }
  ],
- "otherSpec": "hunter-beast-mastery",
+ "otherSpec": "hunter-survival",
  "caps": [
   {
    "group": "HIT",
@@ -138,7 +138,11 @@
   },
   {
    "slot": "ranged",
-   "itemId": 278957
+   "itemId": 278957,
+   "enchant": {
+    "en": "Enchanted: +2% Crit",
+    "fr": "Enchanté : Coups critiques +2 %"
+   }
   }
  ],
  "bis": [
@@ -234,8 +238,8 @@
   },
   {
    "slot": "main_hand",
-   "itemId": 278614,
-   "worn": true,
+   "itemId": 278669,
+   "worn": false,
    "curated": true
   }
  ],
@@ -244,7 +248,7 @@
   {
    "itemId": 280894,
    "slot": "feet",
-   "gain": 4.1,
+   "gain": 4.2,
    "replaces": [
     16675
    ],
@@ -260,20 +264,20 @@
    "isBis": true
   },
   {
+   "itemId": 278308,
+   "slot": "waist",
+   "gain": 2.8,
+   "replaces": [
+    278256
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278205,
    "slot": "hands",
    "gain": 2.7,
    "replaces": [
     272772
-   ],
-   "isBis": true
-  },
-  {
-   "itemId": 278308,
-   "slot": "waist",
-   "gain": 2.7,
-   "replaces": [
-    278256
    ],
    "isBis": true
   },
@@ -289,7 +293,7 @@
   {
    "itemId": 278433,
    "slot": "finger",
-   "gain": 2.1,
+   "gain": 2.2,
    "replaces": [
     272408
    ],
@@ -323,6 +327,15 @@
    "isBis": true
   },
   {
+   "itemId": 278669,
+   "slot": "weapons",
+   "gain": 0.2,
+   "replaces": [
+    278614
+   ],
+   "isBis": true
+  },
+  {
    "itemId": 278219,
    "slot": "ranged",
    "gain": -0.9,
@@ -332,20 +345,20 @@
    "isBis": true
   },
   {
+   "itemId": 278410,
+   "slot": "shoulder",
+   "gain": 2.1,
+   "replaces": [
+    18686
+   ],
+   "isBis": false
+  },
+  {
    "itemId": 280065,
    "slot": "trinket",
    "gain": 2.1,
    "replaces": [
     274445
-   ],
-   "isBis": false
-  },
-  {
-   "itemId": 278410,
-   "slot": "shoulder",
-   "gain": 2,
-   "replaces": [
-    18686
    ],
    "isBis": false
   },
@@ -361,7 +374,7 @@
   {
    "itemId": 278919,
    "slot": "feet",
-   "gain": 1.9,
+   "gain": 2,
    "replaces": [
     16675
    ],
@@ -575,6 +588,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-01T21:49:01.553Z",
+ "updatedAt": "2027-01-02T01:16:37.741Z",
  "stale": false
 }

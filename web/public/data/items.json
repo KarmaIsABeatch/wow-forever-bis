@@ -3073,37 +3073,6 @@
   "itemLevel": 63,
   "spellPowerUnknown": true
  },
- "13361": {
-  "id": 13361,
-  "name": {
-   "en": "Skullforge Reaver",
-   "fr": "Déchireuse de Stratholme"
-  },
-  "quality": "RARE",
-  "inventoryType": "WEAPON",
-  "itemClass": 2,
-  "itemSubclass": 7,
-  "subclassName": {
-   "en": "Sword",
-   "fr": "Epée"
-  },
-  "stats": {},
-  "requiredLevel": 58,
-  "weapon": {
-   "min": 72,
-   "max": 135,
-   "speed": 2.5,
-   "dps": 41.4
-  },
-  "itemLevel": 63,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135302.jpg",
-  "spells": [
-   {
-    "en": "Chance on hit: Drains target for 21 Shadow damage every 1 sec and transfers it to the caster. Lasts for 10 sec.",
-    "fr": "Chances quand vous touchez : Draine 21 points de vie sous la forme de dégâts d'Ombre toutes 1 sec. à la cible et les transfère au lanceur de sorts. Dure 10 sec."
-   }
-  ]
- },
  "13368": {
   "id": 13368,
   "name": {
@@ -3156,35 +3125,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133721.jpg",
   "itemLevel": 60
  },
- "13375": {
-  "id": 13375,
-  "name": {
-   "en": "Crest of Retribution",
-   "fr": "Ecu de vindicte"
-  },
-  "quality": "RARE",
-  "inventoryType": "SHIELD",
-  "itemClass": 4,
-  "itemSubclass": 6,
-  "subclassName": {
-   "en": "Shield",
-   "fr": "Bouclier"
-  },
-  "stats": {
-   "STRENGTH": 14,
-   "BLOCK_RATING": 6
-  },
-  "requiredLevel": 55,
-  "armor": 2057,
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
-  "spells": [
-   {
-    "en": "Equip: Deals 6 to 39 Physical damage every time you block.",
-    "fr": "Equipé : Inflige 6 à 39 points de dégâts physiques chaque fois que vous bloquez."
-   }
-  ]
- },
  "13376": {
   "id": 13376,
   "name": {
@@ -3233,6 +3173,34 @@
   "armor": 165,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132679.jpg",
   "itemLevel": 58
+ },
+ "13380": {
+  "id": 13380,
+  "name": {
+   "en": "Willey's Portable Howitzer",
+   "fr": "Obusier portatif de Willey"
+  },
+  "quality": "RARE",
+  "inventoryType": "RANGEDRIGHT",
+  "itemClass": 2,
+  "itemSubclass": 3,
+  "subclassName": {
+   "en": "Gun",
+   "fr": "Arme à feu"
+  },
+  "stats": {
+   "STAMINA": 9,
+   "ATTACK_POWER": 10
+  },
+  "requiredLevel": 56,
+  "weapon": {
+   "min": 63,
+   "max": 118,
+   "speed": 2.9,
+   "dps": 31.2
+  },
+  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg",
+  "itemLevel": 61
  },
  "13382": {
   "id": 13382,
@@ -5382,31 +5350,6 @@
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
   "itemLevel": 59
  },
- "16712": {
-  "id": 16712,
-  "name": {
-   "en": "Shadowcraft Gloves",
-   "fr": "Gants Sombreruse"
-  },
-  "quality": "RARE",
-  "inventoryType": "HAND",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "AGILITY": 14,
-   "STRENGTH": 9,
-   "STAMINA": 10,
-   "SPIRIT": 11
-  },
-  "requiredLevel": 54,
-  "armor": 105,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
-  "itemLevel": 59
- },
  "16713": {
   "id": 16713,
   "name": {
@@ -5919,30 +5862,6 @@
   "armor": 63,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132767.jpg",
   "itemLevel": 54
- },
- "17728": {
-  "id": 17728,
-  "name": {
-   "en": "Albino Crocscale Boots",
-   "fr": "Bottes en écailles de crocilisque albinos"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "AGILITY": 20,
-   "STAMINA": 5,
-   "NATURE_RESISTANCE": 6
-  },
-  "requiredLevel": 48,
-  "armor": 105,
-  "itemLevel": 53,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
  },
  "17732": {
   "id": 17732,
@@ -14278,31 +14197,6 @@
   "itemLevel": 61,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134651.jpg"
  },
- "252531": {
-  "id": 252531,
-  "name": {
-   "en": "Skulker's Leather Shoes",
-   "fr": "Chaussures de furtivité en cuir"
-  },
-  "quality": "RARE",
-  "inventoryType": "FEET",
-  "itemClass": 4,
-  "itemSubclass": 2,
-  "subclassName": {
-   "en": "Leather",
-   "fr": "Cuir"
-  },
-  "stats": {
-   "AGILITY": 11,
-   "STRENGTH": 7,
-   "STAMINA": 7,
-   "SPIRIT": 5
-  },
-  "requiredLevel": 40,
-  "armor": 92,
-  "itemLevel": 45,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
- },
  "252549": {
   "id": 252549,
   "name": {
@@ -15582,8 +15476,8 @@
   ],
   "spells": [
    {
-    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 99 to 121 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
-    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 99 à 121 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
+    "en": "Use: Absorbs 450 damage for 15 sec. If this shield expires before 15 sec, 90 to 110 Nature damage will be dealt to all enemies in melee range. (5 Min Cooldown)",
+    "fr": "Utiliser : Absorbe 450 points de dégâts pendant 15 sec. Si le bouclier expire avant 15 sec, inflige 90 à 110 points de dégâts de nature à l’ensemble des adversaires à portée des attaques en mêlée. (5 min de recharge.)"
    }
   ]
  },
@@ -15935,33 +15829,6 @@
   "stats": {},
   "statsUnknown": true,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
- },
- "272738": {
-  "id": 272738,
-  "name": {
-   "en": "Premier Plate Helm",
-   "fr": "Heaume de qualité en plaques"
-  },
-  "quality": "RARE",
-  "inventoryType": "HEAD",
-  "itemClass": 4,
-  "itemSubclass": 4,
-  "subclassName": {
-   "en": "Plate",
-   "fr": "Plaques"
-  },
-  "stats": {
-   "STRENGTH": 16,
-   "STAMINA": 25,
-   "CRIT_RATING": 7
-  },
-  "requiredLevel": 55,
-  "armor": 509,
-  "classes": [
-   1
-  ],
-  "itemLevel": 60,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133073.jpg"
  },
  "272739": {
   "id": 272739,
@@ -16774,34 +16641,6 @@
   "armor": 29,
   "itemLevel": 40,
   "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg"
- },
- "274641": {
-  "id": 274641,
-  "name": {
-   "en": "Theka's Last Breath",
-   "fr": "Dernier souffle de Theka"
-  },
-  "quality": "RARE",
-  "inventoryType": "TRINKET",
-  "itemClass": 4,
-  "itemSubclass": 0,
-  "subclassName": {
-   "en": "Miscellaneous",
-   "fr": "Divers"
-  },
-  "stats": {
-   "MANA_REGENERATION": 6
-  },
-  "requiredLevel": 42,
-  "uniqueEquipped": true,
-  "itemLevel": 47,
-  "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134457.jpg",
-  "spells": [
-   {
-    "en": "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)",
-    "fr": "Utiliser : Transforme tous les personnages adverses à moins de 10 m en scarabées, ce qui réduit leur vitesse de déplacement de 45 % pendant 10 sec. Les cibles qiraji et silithides sont étourdies pendant 5 sec. (7 min de recharge.)"
-   }
-  ]
  },
  "274643": {
   "id": 274643,
@@ -25896,8 +25735,8 @@
   },
   "spells": [
    {
-    "en": "Chance on hit: Deal 55 to 69 Frost damage and slow movement speed by 40% for 5 sec. Strikes up to 2 additional nearby enemies, may strike the original target multiple times.",
-    "fr": "Chances quand vous touchez : Inflige 55 à 69 points de dégâts de givre et réduit la vitesse de déplacement de 40 % pendant 5 sec. Frappe jusqu’à 2 ennemis supplémentaires et peut toucher la cible originale plusieurs fois."
+    "en": "Chance on hit: Deal 48 to 60 Frost damage and slow movement speed by 40% for 5 sec. Strikes up to 2 additional nearby enemies, may strike the original target multiple times.",
+    "fr": "Chances quand vous touchez : Inflige 48 à 60 points de dégâts de givre et réduit la vitesse de déplacement de 40 % pendant 5 sec. Frappe jusqu’à 2 ennemis supplémentaires et peut toucher la cible originale plusieurs fois."
    }
   ]
  },
@@ -28472,16 +28311,16 @@
   "requiredLevel": 56,
   "uniqueEquipped": true,
   "itemLevel": 61,
-  "spells": [
-   {
-    "en": "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)",
-    "fr": "Utiliser : Briser cet os vous rend 480 à 530 points de vie et rend 480 à 530 points de vie à votre personnage allié le plus proche.  (5 min de recharge.)"
-   }
-  ],
   "sources": [
    {
     "type": "dungeon",
     "note": "Blackmaw Hold"
+   }
+  ],
+  "spells": [
+   {
+    "en": "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)",
+    "fr": "Utiliser : Briser cet os vous rend 480 à 530 points de vie et rend 480 à 530 points de vie à votre personnage allié le plus proche.  (5 min de recharge.)"
    }
   ]
  },

@@ -4,7 +4,7 @@
  "name": "Mar",
  "surname": "Phä",
  "level": 60,
- "rank": 7,
+ "rank": 1,
  "classId": 5,
  "specKey": "priest-shadow",
  "specSource": "talents",
@@ -51,7 +51,11 @@
   },
   {
    "slot": "chest",
-   "itemId": 9415
+   "itemId": 9415,
+   "enchant": {
+    "en": "Enchanted: Intellect +6",
+    "fr": "Enchanté : Intelligence +6"
+   }
   },
   {
    "slot": "waist",
@@ -67,11 +71,19 @@
   },
   {
    "slot": "feet",
-   "itemId": 273024
+   "itemId": 273024,
+   "enchant": {
+    "en": "Enchanted: Agility +4",
+    "fr": "Enchanté : Agilité +4"
+   }
   },
   {
    "slot": "wrist",
-   "itemId": 16703
+   "itemId": 16703,
+   "enchant": {
+    "en": "Enchanted: Stamina +2",
+    "fr": "Enchanté : Endurance +2"
+   }
   },
   {
    "slot": "hands",
@@ -1107,6 +1119,6 @@
    "isBis": false
   }
  ],
- "updatedAt": "2027-01-01T21:49:01.553Z",
+ "updatedAt": "2027-01-02T01:16:37.741Z",
  "stale": false
 }
